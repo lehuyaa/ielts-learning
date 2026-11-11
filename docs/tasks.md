@@ -2222,7 +2222,7 @@ Checklist:
 
 # Part 3 - A1 Extension and A2 Foundation
 
-Goal of Part 3: reach the Cambridge guided-learning hours — A1 about 90-100 hours (8 weeks), A2 about 90-100 more (8 weeks) — at about 2 hours a day, with a fast track for learners who already know a part. Spec: `docs/foundation-spec.md` §1.1, §2.3-§2.5. Same conventions as Part 2; A2 content prefix `a2-`, built in `content/a2/` with the shared `lesson_kit.py`.
+Goal of Part 3: reach the Cambridge guided-learning hours — A1 about 90-100 hours (8 weeks), A2 about 90-100 more (8 weeks); A1 gets five more grammar points (G10-G14) and A2 has ten (G15-G24) — at about 2 hours a day, with a fast track for learners who already know a part. Spec: `docs/foundation-spec.md` §1.1, §2.3-§2.5. Same conventions as Part 2; A2 content prefix `a2-`, built in `content/a2/` with the shared `lesson_kit.py`.
 
 ## 23. Milestone 22 - Fast Track
 
@@ -2252,7 +2252,8 @@ Requirements:
 
 ### Task D18-D21 - A1 Weeks 5-8
 
-- One task per week (spec §2.3 table): 9 lessons reviewing G1-G9 + checkpoint, longer dialogues (≤ 60 s) and texts (≤ 120 words), writing prompts, scenarios, audio manifest; import and `check_import.py` clean.
+- Grammar bundle: add A1 points G10-G14 (Wh- questions, pronouns and possessives, some/any + How much/many, like + -ing / would like, imperatives + Let's) to `a1-grammar.json` with theory cards and practice banks.
+- One task per week (spec §2.3 table): 9 lessons with the week's new point(s) and review of G1-G9 + checkpoint, longer dialogues (≤ 60 s) and texts (≤ 120 words), writing prompts, scenarios, audio manifest; import and `check_import.py` clean.
 
 ## 25. Milestone 24 - Make the Engine Level-Aware
 
@@ -2309,7 +2310,7 @@ Requirements:
 
 ### Task D12 - A2 Grammar and Sounds Bundles
 
-- `a2-grammar.json`: G10-G19 theory cards and practice banks. `a2-sounds.json`: A2 sound rules and minimal pairs.
+- `a2-grammar.json`: G15-G24 theory cards and practice banks. `a2-sounds.json`: A2 sound rules and minimal pairs.
 
 ### Task D13 - A2 Scenarios
 

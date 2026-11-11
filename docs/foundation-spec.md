@@ -64,7 +64,7 @@ Roadmap rule change: the "previous lesson completed" chain is computed **per cou
 
 ### 2.3 A1 syllabus
 
-8 weeks × 9 situation lessons + 1 checkpoint per week = 80 CORE lessons. Weeks 1-4 teach G1-G9; weeks 5-8 add no new grammar point but recycle G1-G9 in new situations with longer texts (A1+ stretch: dialogues up to 60 s, reading up to 120 words, writing up to 8 sentences).
+8 weeks × 9 situation lessons + 1 checkpoint per week = 80 CORE lessons. Weeks 1-4 teach G1-G9; weeks 5-8 add five small A1 points (G10-G14) and recycle G1-G9 in new situations with longer texts (A1+ stretch: dialogues up to 60 s, reading up to 120 words, writing up to 8 sentences).
 
 Every situation lesson contains, in this order (activities marked * are optional):
 
@@ -84,19 +84,20 @@ Every situation lesson contains, in this order (activities marked * are optional
 | 4 | G8 past simple (regular + 20 irregular) · G9 future: *will / be going to* | Phone messages · Invitations · Arranging to meet · Changing plans · Weather small talk · Your weekend · Sending a parcel · Reporting a problem · Emergency help | /m/ /n/ /ŋ/ · /h/ /w/ /j/ · past -ed /t/ /d/ /ɪd/ · sentence stress · linking sounds |
 
 
-Weeks 5-8 (consolidation, each lesson reviews the grammar points listed):
+Weeks 5-8 (consolidation: new A1 points G10-G14 plus review):
 
-| Week | Grammar review | Situations (lessons) | Sounds (review in context) |
+| Week | Grammar | Situations (lessons) | Sounds (review in context) |
 |---|---|---|---|
-| 5 · Home and Neighbourhood | G1-G3, G5 | Describing your home · Your neighbourhood · Household chores · Meeting a new neighbour · At the supermarket · Paying bills · Calling a repair service · Lost keys · A typical Sunday | long/short vowels in sentences · plural and 3rd person -s · word stress (2 syllables) |
-| 6 · Food, Clothes and Health | G3-G4, G6 | Cooking at home · Healthy habits · Breakfast at a café · Clothes shopping · Describing clothes · At the pharmacy · Making a doctor's appointment · Feeling sick at work · Food you like and dislike | diphthongs in sentences · /p/–/b/ /t/–/d/ /k/–/ɡ/ in final position · consonant clusters |
-| 7 · Free Time and Travel | G6-G8 | Sports you play · Going to the cinema · A day trip · At the museum · Renting a bike · Asking a stranger to take a photo · Camping weekend · Talking about a trip you took · Buying souvenirs | /θ/–/ð/ · /l/–/r/ · past -ed in sentences |
-| 8 · Real Life Review | G1-G9 | Birthday party · Tết holiday · Plans for next month · Writing a postcard · Shopping online · A job fair · Helping a tourist · A busy day at work · About me: then and now | sentence stress · linking sounds · intonation of questions |
+| 5 · Home and Neighbourhood | G10 *Wh-* questions (*what, where, when, why, who, which, how, how old / long / often*) · G11 object pronouns (*me, him, them*), possessive adjectives and pronouns (*my / mine*), *whose* · review G1-G3, G5 | Describing your home · Your neighbourhood · Household chores · Meeting a new neighbour · At the supermarket · Paying bills · Calling a repair service · Lost keys · A typical Sunday | long/short vowels in sentences · plural and 3rd person -s · word stress (2 syllables) |
+| 6 · Food, Clothes and Health | G12 *some / any*, countable and uncountable nouns, *How much / How many* · G13 *like / love / hate + -ing*, *would like* + noun / *to*-infinitive · review G3-G4, G6 | Cooking at home · Healthy habits · Breakfast at a café · Clothes shopping · Describing clothes · At the pharmacy · Making a doctor's appointment · Feeling sick at work · Food you like and dislike | diphthongs in sentences · /p/–/b/ /t/–/d/ /k/–/ɡ/ in final position · consonant clusters |
+| 7 · Free Time and Travel | G14 imperatives (*Turn left. Don't touch.*) and *Let's …* · review G6-G8 | Sports you play · Going to the cinema · A day trip · At the museum · Renting a bike · Asking a stranger to take a photo · Camping weekend · Talking about a trip you took · Buying souvenirs | /θ/–/ð/ · /l/–/r/ · past -ed in sentences |
+| 8 · Real Life Review | review G1-G14 | Birthday party · Tết holiday · Plans for next month · Writing a postcard · Shopping online · A job fair · Helping a tourist · A busy day at work · About me: then and now | sentence stress · linking sounds · intonation of questions |
+
 Checkpoint lesson (end of each week): one `CHECKPOINT` activity mixing exercises from the week (grammar, listening, reading) and one speaking role-play without hints. Pass mark 70.
 
 ### 2.4 A2 syllabus
 
-Same shape as A1: 8 weeks × 9 situation lessons + 1 checkpoint per week = 80 CORE lessons in band level A2 (`band_score = 2.0`, `cefr_level = A2`), plus VOCABULARY topics with the A2 word list. Slugs are prefixed `a2-`; grammar points continue the numbering (G10…G19), so `grammar_points` stays one list. A2 does not have more lessons than A1: each lesson is longer and denser (about 75 minutes instead of 55).
+Same shape as A1: 8 weeks × 9 situation lessons + 1 checkpoint per week = 80 CORE lessons in band level A2 (`band_score = 2.0`, `cefr_level = A2`), plus VOCABULARY topics with the A2 word list. Slugs are prefixed `a2-`; grammar points continue the numbering (G15…G24), so `grammar_points` stays one list. A2 does not have more lessons than A1: each lesson is longer and denser (about 75 minutes instead of 55).
 
 Differences from A1 inside a lesson:
 
@@ -113,14 +114,14 @@ Differences from A1 inside a lesson:
 
 | Week | Grammar points | Situations (lessons) | Sounds and connected speech |
 |---|---|---|---|
-| 1 · Past and Stories | G10 past continuous + *when / while* · G11 *used to* + 40 more irregular verbs | Your childhood · Telling what happened · Describing a holiday · Lost property · Your last job · Life events · A funny story · Witness report · Catching up with an old friend | schwa /ə/ in unstressed syllables · weak *was / were* · word stress (3+ syllables) |
-| 2 · Experiences | G12 present perfect: *ever / never, just / already / yet* | Travel experiences · Sharing news · Food you have tried · Films and books you have seen · Checking tasks before a trip · Visiting a friend's new home · Hotel problems · Lost luggage · Video call with family | contractions *I've, she's, hasn't* · weak *have / has* (h-dropping) |
-| 3 · Work | G13 present perfect vs past simple, *for / since* | Job interview · Talking about your experience · First day at a new job · Progress update (stand-up) · Complaining about a delay · Renewing documents · Opening a bank account · Getting to know a colleague · Performance review | linking consonant → vowel · intonation: yes/no vs wh- questions |
-| 4 · Review 1 | G10-G13 mixed, longer texts | Reporting a stolen phone · An insurance claim · Telling a travel story at work · Customer service follow-up · Applying for a course · Medical history at the doctor's · A school reunion · Introducing a guest · My year so far | /ɔː/–/ɑː/ · past -ed in fast speech · review of weeks 1-3 |
-| 5 · Home and Food | G14 countable/uncountable + *some / any / much / many / a few / a little* · G16 verb + *-ing* / *to*-infinitive, *would like to* | Grocery shopping · Following a recipe · At the market · Ordering food online · Renting a flat · Asking for repairs · Moving house · Planning a party · Asking a neighbour for a favour | initial clusters /str/ /spl/ /skr/ · weak *to* /tə/ · weak *of* /əv/ |
-| 6 · Rules, Health and Services | G15 *have to / don't have to / mustn't* + *might / could* (possibility) | Workplace rules · Joining a gym · Doctor's follow-up · At the dentist · Pharmacy advice · Building rules · At the repair shop · Parent-teacher meeting · Visa appointment | *can / can't* in fast speech · silent letters · /ʃ/–/tʃ/ review |
-| 7 · Plans and People | G17 first conditional + *when / as soon as* · G18 relative clauses *who / which / that / where* | Planning a trip · Making suggestions · Weather and plans · Booking a tour · Describing people · Recommending places · Introducing your team · Explaining how something works · Online meeting problems | sentence stress for contrast · intonation in lists and offers |
-| 8 · Opinions and Review 2 | G19 *too / enough*, *(not) as … as*, adverbs of manner · review G10-G18 | Comparing options · Giving opinions on a film · Negotiating a price · Choosing a phone plan · The room is too small · Weekend debate · Feedback on a service · A farewell party · Looking back: then and now | linking /j/ /w/ · elision (*nex(t) day*) · *gonna / wanna / gotta* (recognition only) |
+| 1 · Past and Stories | G15 past continuous + *when / while* · G16 *used to* + 40 more irregular verbs | Your childhood · Telling what happened · Describing a holiday · Lost property · Your last job · Life events · A funny story · Witness report · Catching up with an old friend | schwa /ə/ in unstressed syllables · weak *was / were* · word stress (3+ syllables) |
+| 2 · Experiences | G17 present perfect: *ever / never, just / already / yet* | Travel experiences · Sharing news · Food you have tried · Films and books you have seen · Checking tasks before a trip · Visiting a friend's new home · Hotel problems · Lost luggage · Video call with family | contractions *I've, she's, hasn't* · weak *have / has* (h-dropping) |
+| 3 · Work | G18 present perfect vs past simple, *for / since* | Job interview · Talking about your experience · First day at a new job · Progress update (stand-up) · Complaining about a delay · Renewing documents · Opening a bank account · Getting to know a colleague · Performance review | linking consonant → vowel · intonation: yes/no vs wh- questions |
+| 4 · Review 1 | G15-G18 mixed, longer texts | Reporting a stolen phone · An insurance claim · Telling a travel story at work · Customer service follow-up · Applying for a course · Medical history at the doctor's · A school reunion · Introducing a guest · My year so far | /ɔː/–/ɑː/ · past -ed in fast speech · review of weeks 1-3 |
+| 5 · Home and Food | G19 quantifiers: *much / many / a lot of / a few / a little / too much* (extends A1 G12) · G21 verb + *-ing* / *to*-infinitive (*enjoy, finish, decide, want, hope…*) (extends A1 G13) | Grocery shopping · Following a recipe · At the market · Ordering food online · Renting a flat · Asking for repairs · Moving house · Planning a party · Asking a neighbour for a favour | initial clusters /str/ /spl/ /skr/ · weak *to* /tə/ · weak *of* /əv/ |
+| 6 · Rules, Health and Services | G20 *have to / don't have to / mustn't* + *might / could* (possibility) | Workplace rules · Joining a gym · Doctor's follow-up · At the dentist · Pharmacy advice · Building rules · At the repair shop · Parent-teacher meeting · Visa appointment | *can / can't* in fast speech · silent letters · /ʃ/–/tʃ/ review |
+| 7 · Plans and People | G22 first conditional + *when / as soon as* · G23 relative clauses *who / which / that / where* | Planning a trip · Making suggestions · Weather and plans · Booking a tour · Describing people · Recommending places · Introducing your team · Explaining how something works · Online meeting problems | sentence stress for contrast · intonation in lists and offers |
+| 8 · Opinions and Review 2 | G24 *too / enough*, *(not) as … as*, adverbs of manner · review G15-G23 | Comparing options · Giving opinions on a film · Negotiating a price · Choosing a phone plan · The room is too small · Weekend debate · Feedback on a service · A farewell party · Looking back: then and now | linking /j/ /w/ · elision (*nex(t) day*) · *gonna / wanna / gotta* (recognition only) |
 
 Rules:
 
@@ -614,7 +615,7 @@ Validation (preview reports per item): unknown references (grammarPointSlug, pas
 
 ### 8.4 Sources (personal study)
 
-Grammar: *Essential Grammar in Use* (units for G1-G9; A2 points G10-G19 from the same book and *English Grammar in Use* for review). A2 vocabulary: CEFR-J Wordlist A2 entries. A2 listening/reading: *English File Pre-intermediate*, BBC Learning English *6 Minute English*, VOA Learning English Level 2. Listening/reading: *English File Elementary* audio + transcripts, BBC Learning English, VOA Learning English. Pronunciation: *Ship or Sheep?*, *English Pronunciation in Use Elementary*. Sentences: Tatoeba. Everything imported is stored with `source` so it can be traced.
+Grammar: *Essential Grammar in Use* (units for A1 points G1-G14; A2 points G15-G24 from the same book and *English Grammar in Use* for review). A2 vocabulary: CEFR-J Wordlist A2 entries. A2 listening/reading: *English File Pre-intermediate*, BBC Learning English *6 Minute English*, VOA Learning English Level 2. Listening/reading: *English File Elementary* audio + transcripts, BBC Learning English, VOA Learning English. Pronunciation: *Ship or Sheep?*, *English Pronunciation in Use Elementary*. Sentences: Tatoeba. Everything imported is stored with `source` so it can be traced.
 
 ---
 
