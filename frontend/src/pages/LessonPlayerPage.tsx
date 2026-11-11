@@ -9,6 +9,7 @@ import {
   Mic,
   PenLine,
   Puzzle,
+  Rocket,
   Volume2,
   type LucideIcon,
 } from "lucide-react";
@@ -21,7 +22,7 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { ActivityRunner } from "@/features/activity/ActivityRunner";
 import { useLessonActivities } from "@/features/activity/hooks/useLessonActivities";
 import { cn } from "@/lib/utils";
-import type { ActivityItem, ActivityType } from "@/types/activity";
+import type { ActivityItem, ActivityType, LessonActivitiesResponse } from "@/types/activity";
 
 const activityIcons: Record<ActivityType, LucideIcon> = {
   PRONUNCIATION: Volume2,
@@ -103,6 +104,8 @@ export function LessonPlayerPage() {
 
   return (
     <PlayerShell lessonId={lessonId} title={lesson.title}>
+      <TestOutBanner info={activitiesQuery.data.testOut} lessonId={lesson.id} lessonStatus={lesson.status} />
+
       <ActivityStepper
         activities={activities}
         currentId={current?.id}
@@ -213,5 +216,38 @@ function ActivityStepper({
         })}
       </ol>
     </nav>
+  );
+}
+
+/** "Tôi biết rồi": skip the lesson with a quick test (Task 78). */
+function TestOutBanner({
+  info,
+  lessonId,
+  lessonStatus,
+}: {
+  info: LessonActivitiesResponse["testOut"] | undefined;
+  lessonId: number;
+  lessonStatus: LessonActivitiesResponse["lesson"]["status"];
+}) {
+  if (!info || lessonStatus === "COMPLETED") return null;
+  if (!info.available && info.todayStatus !== "IN_PROGRESS") return null;
+  const failedToday = info.todayStatus === "FAILED";
+  return (
+    <div className="mb-5 flex flex-wrap items-center gap-3 rounded-2xl border border-primary/20 bg-white px-4 py-3">
+      <Rocket className="size-5 shrink-0 text-primary" aria-hidden="true" />
+      <p className="min-w-0 flex-1 text-sm text-muted-foreground">
+        {failedToday
+          ? "Hôm nay bạn đã kiểm tra nhanh bài này nhưng chưa đủ điểm. Học bài nhé, mai có thể thử lại."
+          : `Đã biết bài này? Làm ${info.itemCount} câu kiểm tra nhanh, đạt từ ${info.passScore} điểm là qua bài.`}
+      </p>
+      {failedToday ? null : (
+        <Link
+          className="rounded-full border border-primary/30 px-3 py-1.5 text-sm font-semibold text-primary hover:bg-primary/5"
+          to={`/lessons/${lessonId}/test-out`}
+        >
+          {info.todayStatus === "IN_PROGRESS" ? "Tiếp tục kiểm tra nhanh" : "Tôi biết rồi"}
+        </Link>
+      )}
+    </div>
   );
 }

@@ -264,24 +264,29 @@ func (r Repository) SaveLessonProgress(progress *models.UserLessonProgress) erro
 	return nil
 }
 
-// UnlockNextLesson creates an UNLOCKED progress row for the next lesson of
-// the topic, mirroring what a passed quiz does.
-func (r Repository) UnlockNextLesson(userID uint, lesson models.Lesson, now time.Time) error {
+// NextLesson is the lesson after this one: the next in the topic, or the
+// first lesson of the next week after a week's checkpoint (Task 75).
+func (r Repository) NextLesson(lesson models.Lesson) (models.Lesson, bool, error) {
 	var nextLesson models.Lesson
 	err := r.db.
 		Where("topic_id = ? AND is_published = ? AND (order_index > ? OR (order_index = ? AND id > ?))", lesson.TopicID, true, lesson.OrderIndex, lesson.OrderIndex, lesson.ID).
 		Order("order_index ASC, id ASC").
 		First(&nextLesson).Error
 	if errors.Is(err, gorm.ErrRecordNotFound) {
-		// The last lesson (the week's checkpoint) opens the next week (Task 75).
-		var found bool
-		nextLesson, found, err = weekgate.NextWeekFirstLesson(r.db, lesson.TopicID)
-		if err != nil || !found {
-			return err
-		}
+		return weekgate.NextWeekFirstLesson(r.db, lesson.TopicID)
 	}
-	if err != nil && !errors.Is(err, gorm.ErrRecordNotFound) {
-		return fmt.Errorf("find next lesson: %w", err)
+	if err != nil {
+		return models.Lesson{}, false, fmt.Errorf("find next lesson: %w", err)
+	}
+	return nextLesson, true, nil
+}
+
+// UnlockNextLesson creates an UNLOCKED progress row for the next lesson,
+// mirroring what a passed quiz does.
+func (r Repository) UnlockNextLesson(userID uint, lesson models.Lesson, now time.Time) error {
+	nextLesson, found, err := r.NextLesson(lesson)
+	if err != nil || !found {
+		return err
 	}
 
 	var count int64
@@ -302,6 +307,71 @@ func (r Repository) UnlockNextLesson(userID uint, lesson models.Lesson, now time
 	}
 	if err := r.db.Create(&progress).Error; err != nil {
 		return fmt.Errorf("unlock next lesson: %w", err)
+	}
+	return nil
+}
+
+// FindExercisesOfActivities loads the exercises of several activities.
+func (r Repository) FindExercisesOfActivities(activityIDs []uint) ([]models.Exercise, error) {
+	var exercises []models.Exercise
+	if len(activityIDs) == 0 {
+		return exercises, nil
+	}
+	if err := r.db.Where("activity_id IN ?", activityIDs).Order("activity_id ASC, order_index ASC, id ASC").Find(&exercises).Error; err != nil {
+		return nil, fmt.Errorf("find lesson exercises: %w", err)
+	}
+	return exercises, nil
+}
+
+// FindExercisesByIDs loads exercises by id (any order).
+func (r Repository) FindExercisesByIDs(ids []uint) ([]models.Exercise, error) {
+	var exercises []models.Exercise
+	if len(ids) == 0 {
+		return exercises, nil
+	}
+	if err := r.db.Where("id IN ?", ids).Find(&exercises).Error; err != nil {
+		return nil, fmt.Errorf("find exercises: %w", err)
+	}
+	return exercises, nil
+}
+
+// FindTodayTestOut returns the learner's test-out of a lesson for a day.
+func (r Repository) FindTodayTestOut(userID, lessonID uint, day string) (models.LessonTestOut, bool, error) {
+	var testOut models.LessonTestOut
+	err := r.db.Where("user_id = ? AND lesson_id = ? AND day = ?", userID, lessonID, day).Take(&testOut).Error
+	if errors.Is(err, gorm.ErrRecordNotFound) {
+		return testOut, false, nil
+	}
+	if err != nil {
+		return testOut, false, fmt.Errorf("find test-out: %w", err)
+	}
+	return testOut, true, nil
+}
+
+// FindTestOut loads one of the learner's test-outs, locked for update when lock is set.
+func (r Repository) FindTestOut(userID, id uint, lock bool) (models.LessonTestOut, bool, error) {
+	var testOut models.LessonTestOut
+	query := r.db.Where("id = ? AND user_id = ?", id, userID)
+	if lock {
+		query = query.Clauses(clause.Locking{Strength: "UPDATE"})
+	}
+	err := query.Take(&testOut).Error
+	if errors.Is(err, gorm.ErrRecordNotFound) {
+		return testOut, false, nil
+	}
+	if err != nil {
+		return testOut, false, fmt.Errorf("find test-out: %w", err)
+	}
+	return testOut, true, nil
+}
+
+func (r Repository) CreateTestOut(testOut *models.LessonTestOut) error {
+	return r.db.Create(testOut).Error
+}
+
+func (r Repository) SaveTestOut(testOut *models.LessonTestOut) error {
+	if err := r.db.Save(testOut).Error; err != nil {
+		return fmt.Errorf("save test-out: %w", err)
 	}
 	return nil
 }

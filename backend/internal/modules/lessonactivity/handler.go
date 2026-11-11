@@ -220,6 +220,16 @@ func writeActivityError(c *gin.Context, err error) {
 	case errors.Is(err, ErrAIUnavailable):
 		log.Printf("lessonactivity ai: %v", err)
 		response.Error(c, http.StatusServiceUnavailable, "AI_UNAVAILABLE", "AI grading is not available right now")
+	case errors.Is(err, ErrTestOutUnavailable):
+		response.Error(c, http.StatusBadRequest, "TEST_OUT_UNAVAILABLE", "This lesson cannot be skipped with a quick test")
+	case errors.Is(err, ErrTestOutUsedToday):
+		response.Error(c, http.StatusConflict, "TEST_OUT_USED_TODAY", "You have already taken the quick test for this lesson today. Try again tomorrow.")
+	case errors.Is(err, ErrTestOutNotFound):
+		response.Error(c, http.StatusNotFound, "TEST_OUT_NOT_FOUND", "Quick test was not found")
+	case errors.Is(err, ErrTestOutFinished):
+		response.Error(c, http.StatusConflict, "TEST_OUT_FINISHED", "This quick test is already finished")
+	case errors.Is(err, ErrAlreadyAnswered):
+		response.Error(c, http.StatusConflict, "ALREADY_ANSWERED", "This item is already answered")
 	case errors.Is(err, ErrInvalidAnswerKey):
 		log.Printf("lessonactivity: %v", err)
 		response.Error(c, http.StatusInternalServerError, "EXERCISE_DATA_INVALID", "This exercise is misconfigured")
@@ -293,6 +303,143 @@ func (h Handler) RewriteWriting(c *gin.Context) {
 		return
 	}
 	result, err := h.service.RewriteWriting(c.Request.Context(), userID, submissionID, req)
+	if err != nil {
+		writeActivityError(c, err)
+		return
+	}
+	response.OK(c, result)
+}
+
+// GetTestOut godoc
+// @Summary Lesson quick test status
+// @Description Whether the lesson can be skipped with a quick test (6 items from its exercises, pass mark 90, one per lesson per day) and today's test with its answers, if any.
+// @Tags Activities
+// @Produce json
+// @Security BearerAuth
+// @Param lessonId path int true "Lesson ID"
+// @Success 200 {object} response.SuccessResponse{data=TestOutResponse}
+// @Failure 403 {object} response.ErrorResponse
+// @Failure 404 {object} response.ErrorResponse
+// @Router /lessons/{lessonId}/test-out [get]
+func (h Handler) GetTestOut(c *gin.Context) {
+	userID, ok := middleware.GetUserID(c)
+	if !ok {
+		response.Error(c, http.StatusUnauthorized, "UNAUTHORIZED", "Authentication is required")
+		return
+	}
+	lessonID, ok := parseIDParam(c, "lessonId")
+	if !ok {
+		return
+	}
+	result, err := h.service.GetTestOut(userID, lessonID)
+	if err != nil {
+		writeActivityError(c, err)
+		return
+	}
+	response.OK(c, result)
+}
+
+// StartTestOut godoc
+// @Summary Start a lesson quick test
+// @Description Draws today's quick test for the lesson (or returns the open one). Not available for completed lessons and checkpoints.
+// @Tags Activities
+// @Produce json
+// @Security BearerAuth
+// @Param lessonId path int true "Lesson ID"
+// @Success 200 {object} response.SuccessResponse{data=TestOutResponse}
+// @Failure 400 {object} response.ErrorResponse
+// @Failure 403 {object} response.ErrorResponse
+// @Failure 409 {object} response.ErrorResponse
+// @Router /lessons/{lessonId}/test-out [post]
+func (h Handler) StartTestOut(c *gin.Context) {
+	userID, ok := middleware.GetUserID(c)
+	if !ok {
+		response.Error(c, http.StatusUnauthorized, "UNAUTHORIZED", "Authentication is required")
+		return
+	}
+	lessonID, ok := parseIDParam(c, "lessonId")
+	if !ok {
+		return
+	}
+	result, err := h.service.StartTestOut(userID, lessonID)
+	if err != nil {
+		writeActivityError(c, err)
+		return
+	}
+	response.OK(c, result)
+}
+
+// AnswerTestOut godoc
+// @Summary Answer a quick test item
+// @Description Grades one item of an open quick test. Wrong answers go to the mistake log.
+// @Tags Activities
+// @Accept json
+// @Produce json
+// @Security BearerAuth
+// @Param testOutId path int true "Quick test ID"
+// @Param request body SubmitAnswerRequest true "Answer"
+// @Success 200 {object} response.SuccessResponse{data=AnswerResult}
+// @Failure 400 {object} response.ErrorResponse
+// @Failure 404 {object} response.ErrorResponse
+// @Failure 409 {object} response.ErrorResponse
+// @Router /test-outs/{testOutId}/answers [post]
+func (h Handler) AnswerTestOut(c *gin.Context) {
+	userID, ok := middleware.GetUserID(c)
+	if !ok {
+		response.Error(c, http.StatusUnauthorized, "UNAUTHORIZED", "Authentication is required")
+		return
+	}
+	testOutID, ok := parseIDParam(c, "testOutId")
+	if !ok {
+		return
+	}
+	var req SubmitAnswerRequest
+	if err := c.ShouldBindJSON(&req); err != nil {
+		response.ValidationError(c, map[string]string{"request": "Invalid JSON request body"})
+		return
+	}
+	fields := map[string]string{}
+	if req.ExerciseID == 0 {
+		fields["exerciseId"] = "exerciseId is required"
+	}
+	if len(req.Answer) == 0 || string(req.Answer) == "null" {
+		fields["answer"] = "answer is required"
+	}
+	if len(fields) > 0 {
+		response.ValidationError(c, fields)
+		return
+	}
+	result, err := h.service.AnswerTestOut(c.Request.Context(), userID, testOutID, req)
+	if err != nil {
+		writeActivityError(c, err)
+		return
+	}
+	response.OK(c, result)
+}
+
+// FinishTestOut godoc
+// @Summary Finish a quick test
+// @Description Scores the quick test. At 90 or more every required activity of the lesson is passed, the lesson is completed (quick-test XP only) and the next lesson unlocks.
+// @Tags Activities
+// @Produce json
+// @Security BearerAuth
+// @Param testOutId path int true "Quick test ID"
+// @Success 200 {object} response.SuccessResponse{data=FinishTestOutResponse}
+// @Failure 403 {object} response.ErrorResponse
+// @Failure 404 {object} response.ErrorResponse
+// @Failure 409 {object} response.ErrorResponse
+// @Router /test-outs/{testOutId}/finish [post]
+func (h Handler) FinishTestOut(c *gin.Context) {
+	userID, ok := middleware.GetUserID(c)
+	if !ok {
+		response.Error(c, http.StatusUnauthorized, "UNAUTHORIZED", "Authentication is required")
+		return
+	}
+	testOutID, ok := parseIDParam(c, "testOutId")
+	if !ok {
+		return
+	}
+	result, err := h.service.FinishTestOut(userID, testOutID)
 	if err != nil {
 		writeActivityError(c, err)
 		return

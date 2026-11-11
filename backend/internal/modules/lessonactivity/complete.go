@@ -147,7 +147,7 @@ func (s Service) CompleteActivity(userID uint, activityID uint) (CompleteActivit
 			}
 		}
 
-		lessonResult, lessonXP, err := s.updateLessonProgress(tx, userID, ctx, now)
+		lessonResult, lessonXP, err := s.updateLessonProgress(tx, userID, ctx, now, true)
 		if err != nil {
 			return err
 		}
@@ -180,8 +180,9 @@ func (s Service) CompleteActivity(userID uint, activityID uint) (CompleteActivit
 }
 
 // updateLessonProgress marks the lesson started, and completed once every
-// required activity has been passed. It returns the lesson XP awarded.
-func (s Service) updateLessonProgress(tx Repository, userID uint, ctx lessonContext, now time.Time) (LessonResult, int, error) {
+// required activity has been passed. It returns the lesson XP awarded
+// (none when awardXP is false: a test-out gives its own XP).
+func (s Service) updateLessonProgress(tx Repository, userID uint, ctx lessonContext, now time.Time, awardXP bool) (LessonResult, int, error) {
 	lessonProgress, _, err := tx.FindLessonProgressForUpdate(userID, ctx.lesson.ID)
 	if err != nil {
 		return LessonResult{}, 0, err
@@ -222,7 +223,7 @@ func (s Service) updateLessonProgress(tx Repository, userID uint, ctx lessonCont
 		lessonProgress.CompletedAt = &now
 		result.JustCompleted = true
 
-		if ctx.lesson.XPReward > 0 {
+		if awardXP && ctx.lesson.XPReward > 0 {
 			sourceID := ctx.lesson.ID
 			created, err := tx.AwardXP(xpmodule.AwardInput{
 				UserID:           userID,

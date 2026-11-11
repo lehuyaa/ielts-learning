@@ -77,15 +77,16 @@ func (s Service) ListActivities(userID uint, lessonID uint) (LessonActivitiesRes
 		}
 	}
 
+	testOut, _, err := s.testOutInfo(userID, ctx)
+	if err != nil {
+		return LessonActivitiesResponse{}, err
+	}
+
 	return LessonActivitiesResponse{
-		Lesson: LessonSummary{
-			ID:     ctx.lesson.ID,
-			Title:  ctx.lesson.Title,
-			Slug:   ctx.lesson.Slug,
-			Status: ctx.status,
-		},
+		Lesson:     lessonSummary(ctx),
 		Progress:   summary,
 		Activities: items,
+		TestOut:    testOut,
 	}, nil
 }
 

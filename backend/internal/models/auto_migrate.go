@@ -49,5 +49,6 @@ func AutoMigrateModels() []interface{} {
 		&WritingSubmission{},
 		&LearnerMistake{},
 		&AIConversationSession{},
+		&LessonTestOut{},
 	}
 }

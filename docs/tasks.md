@@ -2234,6 +2234,8 @@ Requirements:
 - Score ≥ 90 marks every required activity done, unlocks the next lesson, gives the test XP only. Wrong items go to the mistake log.
 - Lesson Player shows the button and the result.
 
+Status: done. Model `lesson_test_outs` (one per user, lesson and day; drawn item ids + results JSON). `GET/POST /lessons/:lessonId/test-out`, `POST /test-outs/:id/answers`, `POST /test-outs/:id/finish` in `lessonactivity/testout.go`. The pool is the lesson's exercises that stand alone: no SPEAK, no checkpoint lessons, and from LISTENING/READING only items with their own audio (dictation, numbers, gap fill); 6 items drawn round-robin by skill. A pass (≥ 90) marks every required activity passed with the test score, completes the lesson without the lesson XP, gives 10 XP (`LESSON_TEST_OUT`) and unlocks the next lesson; wrong answers go to the mistake log and grammar progress. `GET /lessons/:id/activities` returns `testOut` (available, reason, today's status). Frontend: banner "Tôi biết rồi" in the Lesson Player, page `/lessons/:lessonId/test-out` (intro → items → result with "Học bài tiếp theo").
+
 ### Task 79 - Skip a Week
 
 Requirements:

@@ -3,8 +3,10 @@ import type {
   ActivityDetailResponse,
   AnswerResult,
   CompleteActivityResponse,
+  FinishTestOutResponse,
   LessonActivitiesResponse,
   SubmitAnswerInput,
+  TestOutResponse,
 } from '@/types/activity'
 import type { APIResponse } from '@/types/api'
 
@@ -42,4 +44,24 @@ export async function completeActivity(activityId: number | string) {
   )
 
   return unwrapData<CompleteActivityResponse>(response)
+}
+
+export async function getTestOut(lessonId: number | string) {
+  const response = await api.get<APIResponse<TestOutResponse>>(`/lessons/${lessonId}/test-out`)
+  return unwrapData<TestOutResponse>(response)
+}
+
+export async function startTestOut(lessonId: number | string) {
+  const response = await api.post<APIResponse<TestOutResponse>>(`/lessons/${lessonId}/test-out`)
+  return unwrapData<TestOutResponse>(response)
+}
+
+export async function answerTestOut(testOutId: number, input: SubmitAnswerInput) {
+  const response = await api.post<APIResponse<AnswerResult>>(`/test-outs/${testOutId}/answers`, input)
+  return unwrapData<AnswerResult>(response)
+}
+
+export async function finishTestOut(testOutId: number) {
+  const response = await api.post<APIResponse<FinishTestOutResponse>>(`/test-outs/${testOutId}/finish`)
+  return unwrapData<FinishTestOutResponse>(response)
 }

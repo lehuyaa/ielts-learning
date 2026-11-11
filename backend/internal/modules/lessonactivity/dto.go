@@ -14,6 +14,8 @@ type LessonActivitiesResponse struct {
 	Lesson     LessonSummary      `json:"lesson"`
 	Progress   ActivitiesProgress `json:"progress"`
 	Activities []ActivityItem     `json:"activities"`
+	// TestOut says whether the lesson can be skipped with a quick test (Task 78).
+	TestOut TestOutInfo `json:"testOut"`
 }
 
 type LessonSummary struct {
@@ -262,4 +264,42 @@ type SpeakingSummary struct {
 	Score         *int       `json:"score"`
 	TaskCompleted bool       `json:"taskCompleted"`
 	FinishedAt    *time.Time `json:"finishedAt"`
+}
+
+// TestOutInfo says whether a lesson can be skipped with a quick test.
+type TestOutInfo struct {
+	Available bool `json:"available"`
+	// Reason is COMPLETED, CHECKPOINT or NOT_ENOUGH_ITEMS when not available.
+	Reason    string `json:"reason,omitempty"`
+	ItemCount int    `json:"itemCount"`
+	PassScore int    `json:"passScore"`
+	// TodayStatus is the status of today's test (IN_PROGRESS, PASSED, FAILED).
+	TodayStatus string `json:"todayStatus,omitempty"`
+	TestOutID   *uint  `json:"testOutId,omitempty"`
+}
+
+// TestOutDetail is one quick test with its items and the answers so far.
+type TestOutDetail struct {
+	ID         uint               `json:"id"`
+	LessonID   uint               `json:"lessonId"`
+	Status     string             `json:"status"`
+	Score      *int               `json:"score"`
+	PassScore  int                `json:"passScore"`
+	XPAwarded  int                `json:"xpAwarded"`
+	FinishedAt *time.Time         `json:"finishedAt"`
+	Exercises  []ExerciseResponse `json:"exercises"`
+	Answers    []AnswerResult     `json:"answers"`
+}
+
+type TestOutResponse struct {
+	Lesson  LessonSummary  `json:"lesson"`
+	Info    TestOutInfo    `json:"info"`
+	TestOut *TestOutDetail `json:"testOut"`
+}
+
+type FinishTestOutResponse struct {
+	TestOut      TestOutDetail `json:"testOut"`
+	Passed       bool          `json:"passed"`
+	Lesson       *LessonResult `json:"lesson"`
+	NextLessonID *uint         `json:"nextLessonId"`
 }

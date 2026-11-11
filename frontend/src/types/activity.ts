@@ -67,6 +67,44 @@ export type LessonActivitiesResponse = {
     nextActivityId: number | null
   }
   activities: ActivityItem[]
+  testOut: TestOutInfo
+}
+
+/** Quick test to skip a lesson the learner already knows (Task 78). */
+export type TestOutInfo = {
+  available: boolean
+  reason?: 'COMPLETED' | 'CHECKPOINT' | 'NOT_ENOUGH_ITEMS'
+  itemCount: number
+  passScore: number
+  todayStatus?: TestOutStatus
+  testOutId?: number
+}
+
+export type TestOutStatus = 'IN_PROGRESS' | 'PASSED' | 'FAILED'
+
+export type TestOutDetail = {
+  id: number
+  lessonId: number
+  status: TestOutStatus
+  score: number | null
+  passScore: number
+  xpAwarded: number
+  finishedAt: string | null
+  exercises: Exercise[]
+  answers: AnswerResult[]
+}
+
+export type TestOutResponse = {
+  lesson: LessonActivitiesResponse['lesson']
+  info: TestOutInfo
+  testOut: TestOutDetail | null
+}
+
+export type FinishTestOutResponse = {
+  testOut: TestOutDetail
+  passed: boolean
+  lesson: CompleteActivityResponse['lesson'] | null
+  nextLessonId: number | null
 }
 
 export type ActivityDetail = ActivityItem & {
