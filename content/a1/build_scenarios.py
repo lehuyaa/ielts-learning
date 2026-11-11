@@ -349,6 +349,62 @@ WEEKS = {
          ["I love eating ...", "I don't like ...", "You should try ...", "Would you like to ...?"],
          "I want to try some Vietnamese food. What do you like eating?", 7),
     ]),
+    7: ("Week 7 · Free Time and Travel", [
+        ("sports-you-play", "Thể thao",
+         "A new colleague wants to join a company sports club.",
+         "a new colleague called Ryan",
+         "talk about the sports you play, what you can and can't do, and invite him to a club",
+         ["I play/go ...", "I can ..., but I can't ...", "We play every ...", "Why don't you join us?"],
+         "Hi! Do you play any sports here at the company?", 7),
+        ("going-to-the-cinema", "Đi xem phim",
+         "Friday evening. You and a friend want to see a film.",
+         "a friend called Emma",
+         "suggest a film and a time, disagree with one idea politely and agree a plan",
+         ["Let's ...", "How about ...?", "Let's not ...", "Good idea!", "What time does it start?"],
+         "I'm free tonight. Shall we do something?", 7),
+        ("a-day-trip", "Chuyến đi trong ngày",
+         "You are organising a day trip for your team. A colleague asks about it.",
+         "a colleague called Mike",
+         "explain where you're going, when and where to meet, and what to bring and not to bring",
+         ["We're going to ...", "Meet at ... at ...", "Bring ...", "Don't forget ...", "Don't ..."],
+         "So, what's the plan for the trip on Saturday?", 7),
+        ("at-the-museum", "Ở bảo tàng",
+         "At the ticket desk of a museum.",
+         "a museum ticket seller",
+         "buy tickets, ask about the audio guide, photos and closing time",
+         ["Two adults, please.", "Can we take photos?", "Is there an audio guide?", "What time do you close?"],
+         "Hello! How many tickets would you like?", 6),
+        ("renting-a-bike", "Thuê xe đạp",
+         "A bike rental shop in Hoi An.",
+         "a bike rental shop owner",
+         "rent a bike for the day, ask the price and the rules, and ask for a place to ride to",
+         ["I'd like to rent a bike.", "How much is it per day?", "When do I return it?", "Where can I ride?"],
+         "Hello! Bike or motorbike today?", 6),
+        ("taking-a-photo", "Nhờ chụp ảnh",
+         "You are at a famous place and want a photo with your friend.",
+         "a friendly tourist",
+         "ask the tourist to take a photo, explain which button to press and where to stand, and thank them",
+         ["Excuse me, could you take a photo of us?", "Just press ...", "Can you get the ... in the photo?", "Thank you so much!"],
+         "Hi! Do you need some help?", 6),
+        ("camping-weekend", "Cắm trại",
+         "You and a friend plan a camping weekend.",
+         "a friend called Tom",
+         "choose a campsite (compare them), decide who brings what and agree a time to leave",
+         ["Let's go to ...", "... is the cheapest/most beautiful.", "I'll bring ...", "Don't forget ..."],
+         "Let's go camping this weekend! Where should we go?", 7),
+        ("a-trip-you-took", "Kể về chuyến đi",
+         "Back at work after a holiday.",
+         "a colleague called Sophie",
+         "tell her where you went, how you got there, what you did and how it was",
+         ["I went to ...", "We went by ...", "We visited/saw/ate ...", "It was ..."],
+         "Welcome back! How was your holiday?", 7),
+        ("buying-souvenirs", "Mua quà lưu niệm",
+         "At a souvenir stall in a market.",
+         "a market seller",
+         "ask about prices, compare two things, ask for a discount and buy presents",
+         ["How much is this?", "This one is cheaper/more beautiful.", "Can you give me a discount?", "I'll take ..."],
+         "Hello! Lanterns, scarves, coffee — what are you looking for?", 6),
+    ]),
 }
 
 
@@ -397,13 +453,20 @@ CHECKPOINTS = {
         "describe what you are going to wear and say you feel a bit tired",
         ["We need some ...", "How many ... do we need?", "My friends love ...ing.", "I'd like to ...", "I'm going to wear ..."],
         "OK, we're at the market. What do we need for the dinner?", 8),
+    7: ("Kiểm tra tuần 7: Kế hoạch cuối tuần",
+        "A friend wants to plan a weekend trip with you and asks about your last trip.",
+        "a friend called Ngoc",
+        "tell her about a trip you took (past simple), suggest a place for this weekend and compare two options, "
+        "and say what to bring and what not to forget",
+        ["Last ... I went to ...", "Let's go to ...", "... is cheaper / the most beautiful.", "Bring ...", "Don't forget ..."],
+        "I need a break! Where did you go on your last trip? Let's plan something.", 8),
 }
 
 
 # Weeks whose lessons exist: their scenarios use the lesson dialogue as the
 # model dialogue (the passage must be imported with the week bundle first).
 # Add 5-8 here as their build_weekN.py scripts are written (Tasks D18-D21).
-BUILT_WEEKS = {1, 2, 3, 4, 5, 6}
+BUILT_WEEKS = {1, 2, 3, 4, 5, 6, 7}
 
 
 def build():

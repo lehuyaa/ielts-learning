@@ -1208,6 +1208,208 @@
       "group": "Week 6 · Food, Clothes and Health",
       "duration": "7 min",
       "orderIndex": 60
+    },
+    {
+      "slug": "a1-w7-sports-you-play",
+      "title": "Thể thao",
+      "description": "A new colleague wants to join a company sports club.",
+      "cefrLevel": "A1",
+      "role": "a new colleague called Ryan",
+      "task": "talk about the sports you play, what you can and can't do, and invite him to a club",
+      "targetPatterns": [
+        "I play/go ...",
+        "I can ..., but I can't ...",
+        "We play every ...",
+        "Why don't you join us?"
+      ],
+      "maxTurns": 7,
+      "openingLine": "Hi! Do you play any sports here at the company?",
+      "group": "Week 7 · Free Time and Travel",
+      "duration": "5 min",
+      "orderIndex": 61,
+      "passageSlug": "a1-w7-l1-dialogue"
+    },
+    {
+      "slug": "a1-w7-going-to-the-cinema",
+      "title": "Đi xem phim",
+      "description": "Friday evening. You and a friend want to see a film.",
+      "cefrLevel": "A1",
+      "role": "a friend called Emma",
+      "task": "suggest a film and a time, disagree with one idea politely and agree a plan",
+      "targetPatterns": [
+        "Let's ...",
+        "How about ...?",
+        "Let's not ...",
+        "Good idea!",
+        "What time does it start?"
+      ],
+      "maxTurns": 7,
+      "openingLine": "I'm free tonight. Shall we do something?",
+      "group": "Week 7 · Free Time and Travel",
+      "duration": "5 min",
+      "orderIndex": 62,
+      "passageSlug": "a1-w7-l2-dialogue"
+    },
+    {
+      "slug": "a1-w7-a-day-trip",
+      "title": "Chuyến đi trong ngày",
+      "description": "You are organising a day trip for your team. A colleague asks about it.",
+      "cefrLevel": "A1",
+      "role": "a colleague called Mike",
+      "task": "explain where you're going, when and where to meet, and what to bring and not to bring",
+      "targetPatterns": [
+        "We're going to ...",
+        "Meet at ... at ...",
+        "Bring ...",
+        "Don't forget ...",
+        "Don't ..."
+      ],
+      "maxTurns": 7,
+      "openingLine": "So, what's the plan for the trip on Saturday?",
+      "group": "Week 7 · Free Time and Travel",
+      "duration": "5 min",
+      "orderIndex": 63,
+      "passageSlug": "a1-w7-l3-dialogue"
+    },
+    {
+      "slug": "a1-w7-at-the-museum",
+      "title": "Ở bảo tàng",
+      "description": "At the ticket desk of a museum.",
+      "cefrLevel": "A1",
+      "role": "a museum ticket seller",
+      "task": "buy tickets, ask about the audio guide, photos and closing time",
+      "targetPatterns": [
+        "Two adults, please.",
+        "Can we take photos?",
+        "Is there an audio guide?",
+        "What time do you close?"
+      ],
+      "maxTurns": 6,
+      "openingLine": "Hello! How many tickets would you like?",
+      "group": "Week 7 · Free Time and Travel",
+      "duration": "5 min",
+      "orderIndex": 64,
+      "passageSlug": "a1-w7-l4-dialogue"
+    },
+    {
+      "slug": "a1-w7-renting-a-bike",
+      "title": "Thuê xe đạp",
+      "description": "A bike rental shop in Hoi An.",
+      "cefrLevel": "A1",
+      "role": "a bike rental shop owner",
+      "task": "rent a bike for the day, ask the price and the rules, and ask for a place to ride to",
+      "targetPatterns": [
+        "I'd like to rent a bike.",
+        "How much is it per day?",
+        "When do I return it?",
+        "Where can I ride?"
+      ],
+      "maxTurns": 6,
+      "openingLine": "Hello! Bike or motorbike today?",
+      "group": "Week 7 · Free Time and Travel",
+      "duration": "5 min",
+      "orderIndex": 65,
+      "passageSlug": "a1-w7-l5-dialogue"
+    },
+    {
+      "slug": "a1-w7-taking-a-photo",
+      "title": "Nhờ chụp ảnh",
+      "description": "You are at a famous place and want a photo with your friend.",
+      "cefrLevel": "A1",
+      "role": "a friendly tourist",
+      "task": "ask the tourist to take a photo, explain which button to press and where to stand, and thank them",
+      "targetPatterns": [
+        "Excuse me, could you take a photo of us?",
+        "Just press ...",
+        "Can you get the ... in the photo?",
+        "Thank you so much!"
+      ],
+      "maxTurns": 6,
+      "openingLine": "Hi! Do you need some help?",
+      "group": "Week 7 · Free Time and Travel",
+      "duration": "5 min",
+      "orderIndex": 66,
+      "passageSlug": "a1-w7-l6-dialogue"
+    },
+    {
+      "slug": "a1-w7-camping-weekend",
+      "title": "Cắm trại",
+      "description": "You and a friend plan a camping weekend.",
+      "cefrLevel": "A1",
+      "role": "a friend called Tom",
+      "task": "choose a campsite (compare them), decide who brings what and agree a time to leave",
+      "targetPatterns": [
+        "Let's go to ...",
+        "... is the cheapest/most beautiful.",
+        "I'll bring ...",
+        "Don't forget ..."
+      ],
+      "maxTurns": 7,
+      "openingLine": "Let's go camping this weekend! Where should we go?",
+      "group": "Week 7 · Free Time and Travel",
+      "duration": "5 min",
+      "orderIndex": 67,
+      "passageSlug": "a1-w7-l7-dialogue"
+    },
+    {
+      "slug": "a1-w7-a-trip-you-took",
+      "title": "Kể về chuyến đi",
+      "description": "Back at work after a holiday.",
+      "cefrLevel": "A1",
+      "role": "a colleague called Sophie",
+      "task": "tell her where you went, how you got there, what you did and how it was",
+      "targetPatterns": [
+        "I went to ...",
+        "We went by ...",
+        "We visited/saw/ate ...",
+        "It was ..."
+      ],
+      "maxTurns": 7,
+      "openingLine": "Welcome back! How was your holiday?",
+      "group": "Week 7 · Free Time and Travel",
+      "duration": "5 min",
+      "orderIndex": 68,
+      "passageSlug": "a1-w7-l8-dialogue"
+    },
+    {
+      "slug": "a1-w7-buying-souvenirs",
+      "title": "Mua quà lưu niệm",
+      "description": "At a souvenir stall in a market.",
+      "cefrLevel": "A1",
+      "role": "a market seller",
+      "task": "ask about prices, compare two things, ask for a discount and buy presents",
+      "targetPatterns": [
+        "How much is this?",
+        "This one is cheaper/more beautiful.",
+        "Can you give me a discount?",
+        "I'll take ..."
+      ],
+      "maxTurns": 6,
+      "openingLine": "Hello! Lanterns, scarves, coffee — what are you looking for?",
+      "group": "Week 7 · Free Time and Travel",
+      "duration": "5 min",
+      "orderIndex": 69,
+      "passageSlug": "a1-w7-l9-dialogue"
+    },
+    {
+      "slug": "a1-w7-checkpoint",
+      "title": "Kiểm tra tuần 7: Kế hoạch cuối tuần",
+      "description": "A friend wants to plan a weekend trip with you and asks about your last trip.",
+      "cefrLevel": "A1",
+      "role": "a friend called Ngoc",
+      "task": "tell her about a trip you took (past simple), suggest a place for this weekend and compare two options, and say what to bring and what not to forget",
+      "targetPatterns": [
+        "Last ... I went to ...",
+        "Let's go to ...",
+        "... is cheaper / the most beautiful.",
+        "Bring ...",
+        "Don't forget ..."
+      ],
+      "maxTurns": 8,
+      "openingLine": "I need a break! Where did you go on your last trip? Let's plan something.",
+      "group": "Week 7 · Free Time and Travel",
+      "duration": "7 min",
+      "orderIndex": 70
     }
   ]
 }

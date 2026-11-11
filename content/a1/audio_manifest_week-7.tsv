@@ -1,0 +1,118 @@
+w7/l1-s1	Do you play any sports, Lan?	male
+w7/l1-s2	Yes, I play badminton with my colleagues every Thursday.	female
+w7/l1-s3	Are you good?	male
+w7/l1-s4	Not bad! What about you?	female
+w7/l1-s5	I go running three times a week, and I play football on Sundays.	male
+w7/l1-s6	Wow. Can you swim too?	female
+w7/l1-s7	No, I can't. I really want to learn.	male
+w7/l1-s8	There's a pool near our office. Let's go together!	female
+w7/l11-mp	think
+w7/l11-num	I play tennis three times a week.
+w7/l12-mp	sick
+w7/l13-mp	mouth
+w7/l2-s1	I'm bored. Let's do something tonight.	female
+w7/l2-s2	OK. Let's go to the cinema!	male
+w7/l2-s3	Good idea. What's on?	female
+w7/l2-s4	There's a new horror film at eight.	male
+w7/l2-s5	Let's not see a horror film. How about the comedy at seven fifteen?	female
+w7/l2-s6	Fine. Let's buy the tickets online now.	male
+w7/l2-s7	And let's get some popcorn too!	female
+w7/l21-heard	Let's see that film.
+w7/l21-mp	they
+w7/l21-num	How about the comedy at seven fifteen?
+w7/l22-mp	den
+w7/l23-mp	though
+w7/l3-s1	OK, everyone. Tomorrow we're going to Ba Vi mountain.	male
+w7/l3-s2	What time do we meet?	female
+w7/l3-s3	Meet at the office at six thirty. Don't be late, the bus leaves at six forty-five.	male
+w7/l3-s4	What should we bring?	female
+w7/l3-s5	Bring some water, a hat and sun cream. Wear good shoes, we're going to walk a lot.	male
+w7/l3-s6	What about lunch?	female
+w7/l3-s7	Don't worry, we're having a picnic. The company is buying the food.	male
+w7/l31-heard	Turn right at the lake.
+w7/l31-mp	right
+w7/l31-num	Meet at the office at six thirty.
+w7/l32-mp	long
+w7/l33-mp	grass
+w7/l4-s1	Hello. Two adults, please.	female
+w7/l4-s2	That's forty thousand dong each. Would you like an audio guide?	male
+w7/l4-s3	Yes, please. Is it in English?	female
+w7/l4-s4	Yes, it's in English, French and Vietnamese. It's thirty thousand.	male
+w7/l4-s5	Can we take photos?	female
+w7/l4-s6	Yes, but don't use the flash. And please leave your big bags here.	male
+w7/l4-s7	OK. What time do you close?	female
+w7/l4-s8	At five. The last ticket is at four thirty.	male
+w7/l41-end	visited
+w7/l41-heard	We visited the museum yesterday.
+w7/l41-num	That's forty thousand dong each.
+w7/l42-end	opened
+w7/l42-num	The last ticket is at four thirty.
+w7/l43-end	looked
+w7/l5-s1	Hi. I'd like to rent a bike for the day.	male
+w7/l5-s2	Sure. It's twenty thousand per hour or sixty thousand for the whole day.	female
+w7/l5-s3	The whole day, please.	male
+w7/l5-s4	OK. Please leave your passport or ID card here.	female
+w7/l5-s5	No problem. Is there a lock?	male
+w7/l5-s6	Yes, here's the key. Always lock the bike when you stop, and return it before eight p.m.	female
+w7/l5-s7	Thanks. Any tips?	male
+w7/l5-s8	Ride to An Bang beach. It's only four kilometres. But don't ride in the Old Town in the evening, it's for walking only.	female
+w7/l51-mp	play
+w7/l51-num	It's sixty thousand for the whole day.
+w7/l52-mp	crowd
+w7/l52-num	Return it before eight p.m.
+w7/l53-mp	fly
+w7/l6-s1	Excuse me, could you take a photo of us?	female
+w7/l6-s2	Sure! What do I press?	male
+w7/l6-s3	Just press the big white button.	female
+w7/l6-s4	OK. Move a bit to the right. I want the bridge in the photo.	male
+w7/l6-s5	Like this?	female
+w7/l6-s6	Perfect. Ready? Say cheese! … Let me take one more.	male
+w7/l6-s7	Thank you so much! Would you like me to take one of you?	female
+w7/l6-s8	That's kind, but I'm OK. Enjoy your trip!	male
+w7/l61-heard	Thank you so much.
+w7/l61-mp	thin
+w7/l62-heard	Could you take one more, with the tower?
+w7/l62-mp	those
+w7/l7-s1	Let's go camping this weekend!	male
+w7/l7-s2	Good idea. Where?	female
+w7/l7-s3	There are three campsites near Hanoi. Dong Mo is the closest, but Ba Vi is the most beautiful.	male
+w7/l7-s4	Let's go to Ba Vi, then. Is it expensive?	female
+w7/l7-s5	No, it's the cheapest one: one hundred thousand per tent.	male
+w7/l7-s6	Great. Don't forget warm clothes. It gets cold at night in the mountains.	female
+w7/l7-s7	OK. I'll bring the tent. You bring the food!	male
+w7/l71-end	walked
+w7/l71-heard	We cooked dinner by the river.
+w7/l71-num	It's the cheapest one: one hundred thousand per tent.
+w7/l72-end	stayed
+w7/l73-end	washed
+w7/l8-s1	How was your holiday, Hoa?	female
+w7/l8-s2	It was amazing! We went to Phu Quoc for five days.	male
+w7/l8-s3	Lucky you! How did you get there?	female
+w7/l8-s4	We flew from Hanoi. It took two hours.	male
+w7/l8-s5	What did you do?	female
+w7/l8-s6	We swam every day and took a boat trip to the small islands. And we ate a lot of seafood!	male
+w7/l8-s7	Was the weather good?	female
+w7/l8-s8	Yes, except one day. It rained all afternoon, so we stayed in the hotel.	male
+w7/l81-end	travelled
+w7/l81-heard	We stayed in a small hotel.
+w7/l81-num	We went to Phu Quoc for five days.
+w7/l82-heard	I visited a lot of temples.
+w7/l83-heard	We walked along the beach.
+w7/l9-s1	How much is this lantern?	female
+w7/l9-s2	One hundred and twenty thousand.	male
+w7/l9-s3	Hmm, that's a bit expensive. What about the small one?	female
+w7/l9-s4	The small one is eighty thousand.	male
+w7/l9-s5	I'd like three small ones. Can you give me a discount?	female
+w7/l9-s6	OK, three for two hundred thousand.	male
+w7/l9-s7	Great. Can you wrap them, please? They're presents.	female
+w7/l9-s8	Of course.	male
+w7/l91-heard	This one is the cheapest.
+w7/l91-mp	three
+w7/l91-num	The small one is eighty thousand.
+w7/l92-mp	rice
+w7/l92-num	OK, three for two hundred thousand.
+w7/l93-mp	day
+w7/rv1-dict	Let's meet at the bus stop.
+w7/rv1-end	visited
+w7/rv1-mp	right
+w7/rv2-num	The museum opens at eight thirty.

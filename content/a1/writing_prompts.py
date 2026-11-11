@@ -1,6 +1,6 @@
 """A1 writing prompts (Task D9, docs/foundation-spec.md §4.1).
 
-5 prompts a week (weeks 1-6 so far), each with sentence frames and a model answer.
+5 prompts a week (weeks 1-7 so far), each with sentence frames and a model answer.
 A week's builder adds them as optional WRITING activities with
 writing_activity(PROMPTS[key]). Each prompt names the lesson it is attached to ("lesson").
 """
@@ -371,6 +371,68 @@ PROMPTS = {
         "targetGrammar": ["g13-like-ing-would-like"],
         "targetVocabulary": ["a1-favorite", "a1-delicious", "a1-noodles"],
         "modelAnswer": "I love eating noodles. My favourite dish is bun cha from Hanoi. I also enjoy fruit, especially mango. I don't like durian because the smell is too strong. I hate very spicy food. One day, I'd like to try real Italian pizza in Italy.",
+    },
+
+    # Week 7 · Free time and travel (G14 imperatives and Let's; review G6-G8)
+    "w7-my-sport": {
+        "lesson": "a1-w7-l1-sports-you-play",
+        "week": 7, "situation": "sports you play",
+        "title": "Viết: Thể thao và tôi",
+        "promptVi": "Viết về môn thể thao bạn chơi hoặc muốn chơi: chơi khi nào, với ai, bạn làm được gì và không làm được gì.",
+        "promptEn": "Write about the sports you play.",
+        "frame": ["I play / go ...", "I play it with ... every ...", "I can ..., but I can't ...", "I want to learn ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g7-can-must-should", "g3-present-simple"],
+        "targetVocabulary": ["a1-sport", "a1-play", "a1-team"],
+        "modelAnswer": "I play badminton with my colleagues every Thursday evening. We play on the third floor of our office. I can play quite well, but I can't run very fast. I also go swimming at the weekend. I want to learn tennis next year.",
+    },
+    "w7-trip-plan": {
+        "lesson": "a1-w7-l3-a-day-trip",
+        "week": 7, "situation": "a day trip",
+        "title": "Viết: Tin nhắn cho chuyến đi",
+        "promptVi": "Viết tin nhắn nhóm cho một chuyến đi chơi trong ngày: đi đâu, gặp ở đâu, mấy giờ, mang gì và lưu ý gì.",
+        "promptEn": "Write a group message about a day trip.",
+        "frame": ["Hi all! Our trip to ... is on ...", "Meet at ... at ...", "Bring ...", "Don't forget ...", "Don't ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g14-imperatives-lets"],
+        "targetVocabulary": ["a1-trip", "a1-bring", "a1-early"],
+        "modelAnswer": "Hi all! Our trip to Ba Vi is on Saturday. Meet at the office at 6:30. Please don't be late. Bring some water, a hat and sun cream. Wear comfortable shoes because we are going to walk a lot. Don't forget your phone charger. See you!",
+    },
+    "w7-museum-rules": {
+        "lesson": "a1-w7-l4-at-the-museum",
+        "week": 7, "situation": "rules",
+        "title": "Viết: Nội quy",
+        "promptVi": "Viết 5–8 điều nội quy cho một nơi bạn biết (văn phòng, thư viện, phòng gym, căn hộ…), dùng câu mệnh lệnh.",
+        "promptEn": "Write the rules for a place you know.",
+        "frame": ["Rules for ...", "Please ...", "Don't ...", "Always ...", "You mustn't ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g14-imperatives-lets", "g7-can-must-should"],
+        "targetVocabulary": ["a1-rule", "a1-quiet"],
+        "modelAnswer": "Rules for our office kitchen. Please wash your cup after you use it. Don't leave food in the fridge on Friday. Always turn off the coffee machine. Don't use the microwave for more than five minutes. You mustn't smoke here. Thank you!",
+    },
+    "w7-my-trip": {
+        "lesson": "a1-w7-l8-a-trip-you-took",
+        "week": 7, "situation": "a trip you took",
+        "title": "Viết: Một chuyến đi đáng nhớ",
+        "promptVi": "Kể về một chuyến đi bạn đã đi: đi đâu, khi nào, với ai, đi bằng gì, làm gì và cảm nhận.",
+        "promptEn": "Write about a trip you took.",
+        "frame": ["Last ..., I went to ... with ...", "We went by ...", "We visited / saw / ate ...", "The best thing was ...", "It was ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g8-past-simple", "g6-adjectives-comparison"],
+        "targetVocabulary": ["a1-trip", "a1-visit", "a1-beautiful"],
+        "modelAnswer": "Last summer, I went to Hoi An with my family. We went by plane to Da Nang and then by taxi. We visited the Old Town and rode bikes to the beach. We ate cao lau and drank a lot of coffee. The best thing was the lanterns at night. It was the most beautiful trip of the year.",
+    },
+    "w7-souvenirs": {
+        "lesson": "a1-w7-l9-buying-souvenirs",
+        "week": 7, "situation": "buying souvenirs",
+        "title": "Viết: Quà cho đồng nghiệp",
+        "promptVi": "Bạn đi du lịch về và mua quà: bạn mua gì, ở đâu, giá bao nhiêu, cho ai và vì sao chọn món đó.",
+        "promptEn": "Write about the souvenirs you bought on a trip.",
+        "frame": ["I bought ... for ...", "It was ... dong.", "It was cheaper / more beautiful than ...", "I chose it because ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g6-adjectives-comparison", "g8-past-simple"],
+        "targetVocabulary": ["a1-gift", "a1-buy", "a1-cheap"],
+        "modelAnswer": "I bought some coffee for my colleagues at a market in Da Lat. It was 100,000 dong a bag. It was cheaper than the coffee in the airport. I also bought a silk scarf for my mother. It was more expensive, but it was the most beautiful one in the shop. I chose it because her favourite colour is blue.",
     },
 }
 
