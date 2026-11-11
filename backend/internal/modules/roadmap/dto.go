@@ -53,6 +53,9 @@ type TopicResponse struct {
 	TotalLessons       int                 `json:"totalLessons"`
 	ProgressPercentage int                 `json:"progressPercentage"`
 	Lessons            []LessonResponse    `json:"lessons"`
+	// WeekTestOutLessonID is the week's checkpoint when it can be taken
+	// early to skip the week (Task 79).
+	WeekTestOutLessonID *uint `json:"weekTestOutLessonId"`
 }
 
 type LessonResponse struct {

@@ -6,7 +6,10 @@ type Response struct {
 	Topic     TopicResponse     `json:"topic"`
 	BandLevel BandLevelResponse `json:"bandLevel"`
 	Summary   SummaryResponse   `json:"summary"`
-	Lessons   []LessonResponse  `json:"lessons"`
+	// WeekTestOutLessonID is the week's checkpoint when it can be taken
+	// early to skip the week (Task 79).
+	WeekTestOutLessonID *uint            `json:"weekTestOutLessonId"`
+	Lessons             []LessonResponse `json:"lessons"`
 }
 
 type TopicResponse struct {

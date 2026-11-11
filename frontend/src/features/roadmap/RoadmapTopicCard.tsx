@@ -1,4 +1,4 @@
-import { ArrowRight, CheckCircle2, Lock } from "lucide-react";
+import { ArrowRight, CheckCircle2, Lock, Rocket } from "lucide-react";
 import { Link } from "react-router-dom";
 
 import { RoadmapProgressBar } from "@/features/roadmap/RoadmapProgressBar";
@@ -72,10 +72,25 @@ export function RoadmapTopicCard({ topic, isLocked }: RoadmapTopicCardProps) {
     return content;
   }
 
-  return (
+  const card = (
     <Link aria-label={`Open ${topic.title}`} to={`/topics/${topic.id}`}>
       {content}
     </Link>
+  );
+  if (!topic.weekTestOutLessonId) {
+    return card;
+  }
+  return (
+    <div className="space-y-1.5">
+      {card}
+      <Link
+        className="flex items-center justify-center gap-1.5 rounded-xl border border-dashed border-primary/30 px-3 py-1.5 text-xs font-semibold text-primary hover:bg-primary/5"
+        title="Làm bài kiểm tra cuối tuần ngay, đạt từ 85 điểm là qua cả tuần"
+        to={`/lessons/${topic.weekTestOutLessonId}/learn`}
+      >
+        <Rocket className="size-3.5" aria-hidden="true" /> Kiểm tra vượt tuần
+      </Link>
+    </div>
   );
 }
 

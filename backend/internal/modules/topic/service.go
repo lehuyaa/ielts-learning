@@ -52,7 +52,19 @@ func (s Service) Get(userID uint, topicID uint) (Response, error) {
 	if err != nil {
 		return Response{}, err
 	}
-	return s.toResponse(topic, lessons, progressRows, wordCounts, previousWeekDone), nil
+	response := s.toResponse(topic, lessons, progressRows, wordCounts, previousWeekDone)
+	if n := len(response.Lessons); !topic.IsAlwaysUnlocked() && n >= 2 &&
+		response.Lessons[0].Status != models.LessonStatusLocked && response.Lessons[n-1].Status == models.LessonStatusLocked {
+		checkpoints, err := s.repository.CheckpointLessons([]uint{response.Lessons[n-1].ID})
+		if err != nil {
+			return Response{}, err
+		}
+		if checkpoints[response.Lessons[n-1].ID] {
+			id := response.Lessons[n-1].ID
+			response.WeekTestOutLessonID = &id
+		}
+	}
+	return response, nil
 }
 
 func (s Service) toResponse(

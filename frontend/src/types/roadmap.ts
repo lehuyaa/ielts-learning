@@ -53,6 +53,8 @@ export type RoadmapTopic = {
   totalLessons: number
   progressPercentage: number
   lessons: RoadmapLesson[]
+  /** The week's checkpoint when it can be taken early to skip the week (Task 79). */
+  weekTestOutLessonId?: number | null
 }
 
 export type RoadmapBandLevel = {

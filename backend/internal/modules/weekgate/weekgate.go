@@ -102,3 +102,22 @@ func NextWeekFirstLesson(db *gorm.DB, topicID uint) (models.Lesson, bool, error)
 	}
 	return models.Lesson{}, false, nil
 }
+
+// CheckpointLessons returns which of the lessons are a week's checkpoint
+// (they have a CHECKPOINT activity).
+func CheckpointLessons(db *gorm.DB, lessonIDs []uint) (map[uint]bool, error) {
+	result := map[uint]bool{}
+	if len(lessonIDs) == 0 {
+		return result, nil
+	}
+	var ids []uint
+	if err := db.Model(&models.LessonActivity{}).
+		Where("lesson_id IN ? AND type = ?", lessonIDs, models.ActivityCheckpoint).
+		Distinct().Pluck("lesson_id", &ids).Error; err != nil {
+		return nil, fmt.Errorf("find checkpoint lessons: %w", err)
+	}
+	for _, id := range ids {
+		result[id] = true
+	}
+	return result, nil
+}

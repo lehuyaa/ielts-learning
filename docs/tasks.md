@@ -2243,6 +2243,8 @@ Requirements:
 - The week's checkpoint can be opened from the first lesson of the week. Taken early, its pass mark is 85; passing marks all lessons of the week done and unlocks the next week. One early attempt per day.
 - Roadmap shows "Kiểm tra vượt tuần" on the current week.
 
+Status: done. `lessonactivity/weekskip.go`: a week's checkpoint (last lesson of a CORE topic with a CHECKPOINT activity) opens while its lessons are not all done, once the week has started (first lesson open). Opened early, the checkpoint's pass mark is 85 (`WeekTestOutPassScore`) and its role-play must still be done without hints; the first answer of each early attempt records a `lesson_test_outs` row for the day, so a second attempt the same day gets `TEST_OUT_USED_TODAY`. A pass marks every lesson of the week completed (required activities passed with the checkpoint score, no lesson XP), completes the checkpoint and unlocks the next week. `GET /lessons/:id/activities` returns `weekTestOut` (pass score, today's status); `GET /roadmap` topics and `GET /topics/:id` return `weekTestOutLessonId`. Frontend: "Kiểm tra vượt tuần" under the current week on the roadmap, a card on the week page, and a banner in the Lesson Player.
+
 ## 24. Milestone 23 - A1 Weeks 5-8
 
 ### Task 80 - Lesson Targets from Content

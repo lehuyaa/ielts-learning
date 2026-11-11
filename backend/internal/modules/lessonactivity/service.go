@@ -35,6 +35,10 @@ type lessonContext struct {
 	status     models.LessonStatus
 	activities []models.LessonActivity
 	progress   map[uint]models.UserActivityProgress
+	// early is set when a week's checkpoint is opened before the week's
+	// lessons are done (Task 79): pass mark WeekTestOutPassScore, one
+	// attempt a day, a pass completes the whole week.
+	early bool
 }
 
 func (s Service) ListActivities(userID uint, lessonID uint) (LessonActivitiesResponse, error) {
@@ -81,12 +85,17 @@ func (s Service) ListActivities(userID uint, lessonID uint) (LessonActivitiesRes
 	if err != nil {
 		return LessonActivitiesResponse{}, err
 	}
+	weekTestOut, err := s.weekTestOutInfo(userID, ctx)
+	if err != nil {
+		return LessonActivitiesResponse{}, err
+	}
 
 	return LessonActivitiesResponse{
-		Lesson:     lessonSummary(ctx),
-		Progress:   summary,
-		Activities: items,
-		TestOut:    testOut,
+		Lesson:      lessonSummary(ctx),
+		Progress:    summary,
+		Activities:  items,
+		TestOut:     testOut,
+		WeekTestOut: weekTestOut,
 	}, nil
 }
 
@@ -249,7 +258,13 @@ func (s Service) SubmitAnswer(ctx context.Context, userID uint, activityID uint,
 			return err
 		}
 		// The first answer after a finished attempt starts a new attempt.
-		if !found || progress.Status != models.ActivityInProgress || progress.Attempts == 0 {
+		newAttempt := !found || progress.Status != models.ActivityInProgress || progress.Attempts == 0
+		if newAttempt && lessonCtx.early && activity.Type == models.ActivityCheckpoint {
+			if err := s.startEarlyCheckpoint(tx, userID, activity.LessonID); err != nil {
+				return err
+			}
+		}
+		if newAttempt {
 			progress.UserID = userID
 			progress.ActivityID = activity.ID
 			progress.Status = models.ActivityInProgress
@@ -314,6 +329,22 @@ func (s Service) loadLessonContext(userID uint, lessonID uint) (lessonContext, e
 
 	progressByLesson := mapLessonProgress(lessonProgress)
 	status := lessonStatus(lesson.ID, topicLessons, progressByLesson, lesson.Topic.IsAlwaysUnlocked())
+	// A week's checkpoint taken while the week's lessons are not all done
+	// is an early attempt (Task 79).
+	early := false
+	if n := len(topicLessons); n > 1 && topicLessons[n-1].ID == lesson.ID && !lesson.Topic.IsAlwaysUnlocked() &&
+		status != models.LessonStatusCompleted && progressByLesson[topicLessons[n-2].ID].Status != models.LessonStatusCompleted {
+		open, err := s.weekOpen(userID, lesson.Topic, topicLessons[0], progressByLesson)
+		if err != nil {
+			return lessonContext{}, err
+		}
+		if open {
+			early = true
+			if status == models.LessonStatusLocked {
+				status = models.LessonStatusUnlocked
+			}
+		}
+	}
 	if _, started := progressByLesson[lesson.ID]; status == models.LessonStatusUnlocked && !started &&
 		len(topicLessons) > 0 && topicLessons[0].ID == lesson.ID {
 		// A week's first lesson waits for the previous week's checkpoint (Task 75).
@@ -333,6 +364,16 @@ func (s Service) loadLessonContext(userID uint, lessonID uint) (lessonContext, e
 	if err != nil {
 		return lessonContext{}, err
 	}
+	if early {
+		if !hasCheckpoint(activities) {
+			return lessonContext{}, ErrLessonLocked
+		}
+		for i := range activities {
+			if activities[i].Type == models.ActivityCheckpoint {
+				activities[i].PassScore = max(activities[i].PassScore, WeekTestOutPassScore)
+			}
+		}
+	}
 	activityIDs := make([]uint, 0, len(activities))
 	for _, activity := range activities {
 		activityIDs = append(activityIDs, activity.ID)
@@ -346,7 +387,7 @@ func (s Service) loadLessonContext(userID uint, lessonID uint) (lessonContext, e
 		progress[row.ActivityID] = row
 	}
 
-	return lessonContext{lesson: lesson, status: status, activities: activities, progress: progress}, nil
+	return lessonContext{lesson: lesson, status: status, activities: activities, progress: progress, early: early}, nil
 }
 
 func (s Service) loadAccessibleActivity(userID uint, activityID uint) (models.LessonActivity, lessonContext, error) {
@@ -362,6 +403,11 @@ func (s Service) loadAccessibleActivity(userID uint, activityID uint) (models.Le
 
 	if activityLocks(ctx.activities, ctx.progress)[activity.ID] {
 		return models.LessonActivity{}, lessonContext{}, ErrActivityLocked
+	}
+	for _, loaded := range ctx.activities {
+		if loaded.ID == activity.ID {
+			activity = loaded // carries the early checkpoint pass mark
+		}
 	}
 
 	return activity, ctx, nil

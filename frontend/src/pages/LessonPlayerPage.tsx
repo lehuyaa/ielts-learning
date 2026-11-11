@@ -105,6 +105,7 @@ export function LessonPlayerPage() {
   return (
     <PlayerShell lessonId={lessonId} title={lesson.title}>
       <TestOutBanner info={activitiesQuery.data.testOut} lessonId={lesson.id} lessonStatus={lesson.status} />
+      <WeekTestOutBanner info={activitiesQuery.data.weekTestOut} />
 
       <ActivityStepper
         activities={activities}
@@ -248,6 +249,27 @@ function TestOutBanner({
           {info.todayStatus === "IN_PROGRESS" ? "Tiếp tục kiểm tra nhanh" : "Tôi biết rồi"}
         </Link>
       )}
+    </div>
+  );
+}
+
+/** The week's checkpoint taken early to skip the week (Task 79). */
+function WeekTestOutBanner({ info }: { info: LessonActivitiesResponse["weekTestOut"] | undefined }) {
+  if (!info) return null;
+  const used = info.todayStatus === "FAILED";
+  return (
+    <div className={cn("mb-5 flex items-start gap-3 rounded-2xl border px-4 py-3", used ? "border-amber-200 bg-amber-50" : "border-primary/20 bg-white")}>
+      <Rocket className={cn("mt-0.5 size-5 shrink-0", used ? "text-amber-600" : "text-primary")} aria-hidden="true" />
+      <p className="text-sm text-muted-foreground">
+        {used ? (
+          "Hôm nay bạn đã thử kiểm tra vượt tuần nhưng chưa đạt. Hãy học các bài trong tuần, hoặc ngày mai thử lại."
+        ) : (
+          <>
+            <span className="font-semibold text-foreground">Kiểm tra vượt tuần:</span> cần từ {info.passScore} điểm (thay vì 70) và hoàn thành phần
+            nói không dùng gợi ý. Đạt thì cả tuần được tính hoàn thành và mở tuần sau. Mỗi ngày được thử 1 lần.
+          </>
+        )}
+      </p>
     </div>
   );
 }

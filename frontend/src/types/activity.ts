@@ -68,6 +68,8 @@ export type LessonActivitiesResponse = {
   }
   activities: ActivityItem[]
   testOut: TestOutInfo
+  /** Set on a week's checkpoint opened before the week is done (Task 79). */
+  weekTestOut: { passScore: number; todayStatus?: TestOutStatus } | null
 }
 
 /** Quick test to skip a lesson the learner already knows (Task 78). */

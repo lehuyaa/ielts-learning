@@ -66,8 +66,12 @@ func (s Service) Get(userID uint, courseSlug string) (Response, error) {
 	if err != nil {
 		return Response{}, err
 	}
+	checkpoints, err := s.repository.CheckpointLessons(lessonIDs)
+	if err != nil {
+		return Response{}, err
+	}
 
-	return s.toResponse(course, user, bands, topics, lessons, progressRows, wordsMastered), nil
+	return s.toResponse(course, user, bands, topics, lessons, progressRows, wordsMastered, checkpoints), nil
 }
 
 func (s Service) toResponse(
@@ -78,6 +82,7 @@ func (s Service) toResponse(
 	lessons []models.Lesson,
 	progressRows []models.UserLessonProgress,
 	wordsMastered int,
+	checkpoints map[uint]bool,
 ) Response {
 	topicsByBand := groupTopicsByBand(topics)
 	lessonsByTopic := groupLessonsByTopic(lessons)
@@ -139,17 +144,18 @@ func (s Service) toResponse(
 			totalTopics++
 
 			topicResponses = append(topicResponses, TopicResponse{
-				ID:                 topic.ID,
-				Title:              topic.Title,
-				Slug:               topic.Slug,
-				Track:              topic.Track,
-				Emoji:              topic.Emoji,
-				Color:              topic.Color,
-				Status:             topicStatus,
-				LessonsCompleted:   topicCompletedLessons,
-				TotalLessons:       len(topicLessons),
-				ProgressPercentage: percentage(topicCompletedLessons, len(topicLessons)),
-				Lessons:            lessonResponses,
+				ID:                  topic.ID,
+				Title:               topic.Title,
+				Slug:                topic.Slug,
+				Track:               topic.Track,
+				Emoji:               topic.Emoji,
+				Color:               topic.Color,
+				Status:              topicStatus,
+				LessonsCompleted:    topicCompletedLessons,
+				TotalLessons:        len(topicLessons),
+				ProgressPercentage:  percentage(topicCompletedLessons, len(topicLessons)),
+				Lessons:             lessonResponses,
+				WeekTestOutLessonID: weekTestOutLesson(topic, lessonResponses, checkpoints),
 			})
 		}
 
@@ -275,4 +281,18 @@ func percentage(completed int, total int) int {
 		return 0
 	}
 	return (completed * 100) / total
+}
+
+// weekTestOutLesson is the checkpoint of a started week whose lessons are
+// not all done: it can be taken early to skip the week (Task 79).
+func weekTestOutLesson(topic models.Topic, lessons []LessonResponse, checkpoints map[uint]bool) *uint {
+	if topic.IsAlwaysUnlocked() || len(lessons) < 2 {
+		return nil
+	}
+	first, last := lessons[0], lessons[len(lessons)-1]
+	if first.Status == models.LessonStatusLocked || last.Status != models.LessonStatusLocked || !checkpoints[last.ID] {
+		return nil
+	}
+	id := last.ID
+	return &id
 }

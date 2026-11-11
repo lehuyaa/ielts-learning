@@ -22,6 +22,8 @@ export type RoadmapTopic = {
   completedLessons: number;
   totalLessons: number;
   lessons: RoadmapLesson[];
+  /** The week's checkpoint when it can be taken early (Task 79). */
+  weekTestOutLessonId?: number | null;
 };
 
 export type RoadmapBand = {

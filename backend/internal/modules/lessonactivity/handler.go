@@ -223,7 +223,7 @@ func writeActivityError(c *gin.Context, err error) {
 	case errors.Is(err, ErrTestOutUnavailable):
 		response.Error(c, http.StatusBadRequest, "TEST_OUT_UNAVAILABLE", "This lesson cannot be skipped with a quick test")
 	case errors.Is(err, ErrTestOutUsedToday):
-		response.Error(c, http.StatusConflict, "TEST_OUT_USED_TODAY", "You have already taken the quick test for this lesson today. Try again tomorrow.")
+		response.Error(c, http.StatusConflict, "TEST_OUT_USED_TODAY", "You have already used today's attempt for this test. Try again tomorrow.")
 	case errors.Is(err, ErrTestOutNotFound):
 		response.Error(c, http.StatusNotFound, "TEST_OUT_NOT_FOUND", "Quick test was not found")
 	case errors.Is(err, ErrTestOutFinished):

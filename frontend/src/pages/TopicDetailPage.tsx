@@ -1,4 +1,5 @@
-import { useParams } from "react-router-dom";
+import { Rocket } from "lucide-react";
+import { Link, useParams } from "react-router-dom";
 
 import { APIError } from "@/api/api";
 import { CardSkeleton } from "@/components/state/CardSkeleton";
@@ -79,6 +80,7 @@ export function TopicDetailPage() {
         {!topicQuery.isLoading && !errorMessage && !isEmpty ? (
           <>
             <TopicHero topic={topic} />
+            {topic.weekTestOutLessonId ? <WeekTestOutCard lessonId={topic.weekTestOutLessonId} /> : null}
             <LessonList topic={topic} />
           </>
         ) : null}
@@ -102,6 +104,7 @@ function mapTopicDetailToViewModel(
     completedLessons: response.summary.completedLessons,
     totalLessons: response.summary.totalLessons,
     totalXP: response.summary.totalXP,
+    weekTestOutLessonId: response.weekTestOutLessonId ?? null,
     lessons: response.lessons.map((lesson) => ({
       id: String(lesson.id),
       title: lesson.title,
@@ -173,5 +176,24 @@ function TopicLoadingSkeleton() {
         ))}
       </div>
     </>
+  );
+}
+
+/** Take the week's checkpoint now to skip the week (Task 79). */
+function WeekTestOutCard({ lessonId }: { lessonId: number }) {
+  return (
+    <section className="flex flex-wrap items-center gap-4 rounded-2xl border border-primary/20 bg-white p-5">
+      <Rocket className="size-6 shrink-0 text-primary" aria-hidden="true" />
+      <div className="min-w-0 flex-1">
+        <h2 className="font-bold tracking-normal">Đã biết hết tuần này?</h2>
+        <p className="text-sm text-muted-foreground">
+          Làm bài kiểm tra cuối tuần ngay bây giờ. Đạt từ 85 điểm (thay vì 70) và hoàn thành phần nói không dùng gợi ý thì cả tuần được tính
+          hoàn thành và mở tuần sau. Mỗi ngày được thử 1 lần.
+        </p>
+      </div>
+      <Link className="rounded-full bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground hover:bg-primary/90" to={`/lessons/${lessonId}/learn`}>
+        Kiểm tra vượt tuần
+      </Link>
+    </section>
   );
 }

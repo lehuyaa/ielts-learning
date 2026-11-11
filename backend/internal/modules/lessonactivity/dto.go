@@ -16,6 +16,15 @@ type LessonActivitiesResponse struct {
 	Activities []ActivityItem     `json:"activities"`
 	// TestOut says whether the lesson can be skipped with a quick test (Task 78).
 	TestOut TestOutInfo `json:"testOut"`
+	// WeekTestOut is set on a week's checkpoint opened early (Task 79).
+	WeekTestOut *WeekTestOutInfo `json:"weekTestOut"`
+}
+
+// WeekTestOutInfo describes taking a week's checkpoint before its lessons.
+type WeekTestOutInfo struct {
+	PassScore int `json:"passScore"`
+	// TodayStatus is the status of today's early attempt (IN_PROGRESS, PASSED, FAILED).
+	TodayStatus string `json:"todayStatus,omitempty"`
 }
 
 type LessonSummary struct {

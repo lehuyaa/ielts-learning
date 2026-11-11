@@ -68,6 +68,7 @@ function mapTopic(topic: RoadmapTopic) {
     icon: getTopicDisplayIcon(topic),
     completedLessons: topic.lessonsCompleted,
     totalLessons: topic.totalLessons,
+    weekTestOutLessonId: topic.weekTestOutLessonId ?? null,
     lessons: topic.lessons.map((lesson) => ({
       id: String(lesson.id),
       title: lesson.title,

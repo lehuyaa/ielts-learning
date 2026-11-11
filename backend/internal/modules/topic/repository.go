@@ -110,3 +110,8 @@ func (r Repository) CountVocabularyByLesson(lessonIDs []uint) (map[uint]int, err
 func (r Repository) PreviousWeekDone(userID uint, topic models.Topic) (bool, error) {
 	return weekgate.PreviousWeekDone(r.db, userID, topic)
 }
+
+// CheckpointLessons returns which lessons are a week's checkpoint (Task 79).
+func (r Repository) CheckpointLessons(lessonIDs []uint) (map[uint]bool, error) {
+	return weekgate.CheckpointLessons(r.db, lessonIDs)
+}

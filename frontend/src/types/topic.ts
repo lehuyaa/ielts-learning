@@ -47,6 +47,8 @@ export type TopicDetailResponse = {
   bandLevel: TopicBandLevel
   summary: TopicSummary
   lessons: TopicLesson[]
+  /** The week's checkpoint when it can be taken early to skip the week (Task 79). */
+  weekTestOutLessonId?: number | null
 }
 
 export type TopicLessonViewStatus =
@@ -80,4 +82,5 @@ export type TopicDetailViewModel = {
   totalLessons: number
   totalXP: number
   lessons: TopicLessonViewModel[]
+  weekTestOutLessonId?: number | null
 }

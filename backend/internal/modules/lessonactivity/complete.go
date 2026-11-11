@@ -126,6 +126,12 @@ func (s Service) CompleteActivity(userID uint, activityID uint) (CompleteActivit
 		}
 		ctx.progress[activity.ID] = row
 
+		if ctx.early && activity.Type == models.ActivityCheckpoint {
+			if err := s.finishEarlyCheckpoint(tx, userID, ctx, tally.Score, passed, now); err != nil {
+				return err
+			}
+		}
+
 		xpEarned := 0
 		if firstPass && activity.XPReward > 0 {
 			sourceID := activity.ID
