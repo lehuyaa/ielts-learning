@@ -5,17 +5,18 @@ Skill lessons for the A1 level, imported at `/admin/content/import`
 
 | File | What it is |
 |---|---|
-| `build_grammar.py` → `a1-grammar.json` | The 9 A1 grammar theory cards (G1-G9). **Import first** |
+| `build_grammar.py` → `a1-grammar.json` | The 14 A1 grammar theory cards (G1-G9 for weeks 1-4, G10-G14 for weeks 5-7). **Import first** |
 | `build_sounds.py` → `a1-sounds.json` | The 40 sound cards (IPA chart) + the always-open "Sound Lab" topic: 178 minimal pairs, ending -s / -ed, 2-syllable stress. **Import first** |
 | `audio_manifest_sounds.tsv` | Words and minimal-pair audio for the sound cards and Sound Lab |
 | `lesson_kit.py` | Shared helpers for the week builders: exercise / activity helpers, role-plays, writing tasks, checkpoint pool, output files |
-| `build_week1.py` … `build_week4.py` | Authoring source for each week (edit these, not the JSON) |
-| `build_scenarios.py` → `a1-scenarios.json` | The 40 AI role-play scenarios: 9 per week (Task D10) + one per weekly checkpoint (Task 75): role, task, target patterns, max turns, opening line. **Import before the week bundles** |
-| `writing_prompts.py` | The 20 A1 writing prompts with frames and model answers (Task D9); weeks add them with `writing_activity(key)` |
+| `build_week1.py` … `build_week5.py` | Authoring source for each week (edit these, not the JSON) |
+| `build_scenarios.py` → `a1-scenarios.json` | The 50 AI role-play scenarios (weeks 1-5): 9 per week (Task D10) + one per weekly checkpoint (Task 75): role, task, target patterns, max turns, opening line. **Import before the week bundles** |
+| `writing_prompts.py` | The 25 A1 writing prompts (5 a week) with frames and model answers (Task D9); weeks add them with `writing_activity(key)` |
 | `week-1.json` | Generated bundle: 18 passages (9 dialogues, 9 reading texts), 1 topic, 9 situation lessons + review, 69 activities (5 optional writing tasks, 9 optional AI role-plays), 229 exercises |
 | `week-2.json` | Generated bundle: 18 passages, 1 topic, 9 situation lessons + review, 69 activities (5 optional writing tasks, 9 optional AI role-plays), 297 exercises |
 | `week-3.json` | Generated bundle: 18 passages, 1 topic, 9 situation lessons + review, 69 activities, 307 exercises |
 | `week-4.json` | Generated bundle: 18 passages, 1 topic, 9 situation lessons + review, 69 activities, 301 exercises |
+| `week-5.json` | Generated bundle: 18 passages, 1 topic, 9 situation lessons + review, 69 activities, 302 exercises |
 | `audio_manifest_week-N.tsv` | Sentences/words to synthesise (`path<TAB>text[<TAB>voice]`) |
 | `check_import.py` | Checks that every bundle is imported (import preview: nothing left to create, no warnings) and every audio file exists |
 | `generate_lesson_audio.sh` | Creates the `.m4a` files with macOS text-to-speech |
@@ -31,10 +32,11 @@ python3 build_week1.py --vocab ../a1-vocabulary/out/a1_rows.json   # --vocab opt
 python3 build_week2.py --vocab ../a1-vocabulary/out/a1_rows.json
 python3 build_week3.py --vocab ../a1-vocabulary/out/a1_rows.json
 python3 build_week4.py --vocab ../a1-vocabulary/out/a1_rows.json
-./generate_lesson_audio.sh                                          # → frontend/public/audio/a1/{w1,w2,w3,w4,sounds,words}/*.m4a
+python3 build_week5.py --vocab ../a1-vocabulary/out/a1_rows.json
+./generate_lesson_audio.sh                                          # → frontend/public/audio/a1/{w1,…,w5,sounds,words}/*.m4a
 ```
 
-Then upload `a1-grammar.json`, `a1-sounds.json` and `a1-scenarios.json`, then `week-1.json` … `week-4.json`, and `a1-scenarios.json` once more (it links each scenario to its week's dialogue) at **Admin → Import Lessons**
+Then upload `a1-grammar.json`, `a1-sounds.json` and `a1-scenarios.json`, then `week-1.json` … `week-5.json`, and `a1-scenarios.json` once more (it links each scenario to its week's dialogue) at **Admin → Import Lessons**
 (Preview, then Confirm import). GRAMMAR activities link to their theory card
 through `content.grammarPointSlug`; exercises practise a card through the skill
 tag `grammar:<slug>`, which also drives the learner's mastery on `/grammar`.
@@ -114,7 +116,24 @@ completes the scenario task.
 | 7 | Sending a parcel | /n/ vs /ŋ/, -ing | Past simple questions: Did…? |
 | 8 | Reporting a problem | Stress on can't / didn't | Past simple negatives: didn't |
 | 9 | Emergency help | Week review | Past simple + will review |
-| R | Week 4 review | | Checkpoint: 15 random items + a role-play without hints (70 to pass; completes A1) |
+| R | Week 4 review | | Checkpoint: 15 random items + a role-play without hints (70 to pass; unlocks Week 5) |
+
+## Week 5 · Home and Neighbourhood
+
+New grammar: G10 Wh- questions · G11 object pronouns and possessives. Review: G1-G3, G5.
+
+| # | Lesson | Sounds | Grammar |
+|---|---|---|---|
+| 1 | Describing your home | /iː/ – /ɪ/ in sentences | Where…? How many…? |
+| 2 | Your neighbourhood | /uː/ – /ʊ/ | Is there…? Are there any…? How far…? |
+| 3 | Household chores | 3rd person -s: /s/ /z/ /ɪz/ | How often…? + adverbs of frequency |
+| 4 | Meeting a new neighbour | /e/ – /æ/ | Object pronouns: me, him, her, us, them |
+| 5 | At the supermarket | Plural -s in sentences | it / them for things; Where can I find…? |
+| 6 | Paying bills | 2-syllable word stress | my bill / ours, Whose…? How much…? |
+| 7 | Calling a repair service | /ʌ/ – /ɑː/ | What's wrong? When can you come? Who + verb |
+| 8 | Lost keys | /iː/ – /ɪ/ and -s review | mine, yours, his, hers |
+| 9 | A typical Sunday | Week review | Wh- questions + pronouns + present simple review |
+| R | Week 5 review | | Checkpoint: 15 random items + a role-play without hints (70 to pass, 85 to skip the week early; unlocks Week 6) |
 
 ## Sound cards and Sound Lab
 

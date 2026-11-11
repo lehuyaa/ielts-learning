@@ -2261,6 +2261,8 @@ Status: done. `foundation` summary: `lessons.target` = published situation lesso
 - Grammar bundle: add A1 points G10-G14 (Wh- questions, pronouns and possessives, some/any + How much/many, like + -ing / would like, imperatives + Let's) to `a1-grammar.json` with theory cards and practice banks.
 - One task per week (spec §2.3 table): 9 lessons with the week's new point(s) and review of G1-G9 + checkpoint, longer dialogues (≤ 60 s) and texts (≤ 120 words), writing prompts, scenarios, audio manifest; import and `check_import.py` clean.
 
+Status: Week 5 done (D18). `a1-grammar.json` has G10-G14 (14 cards). `build_week5.py` → `week-5.json`: Home and Neighbourhood, 9 lessons + checkpoint (G10 Wh- questions, G11 pronouns and possessives), 18 passages, 302 exercises; 5 writing prompts (`w5-*`) and 9 + 1 role-plays in `build_scenarios.py` (50 scenarios). Weeks 6-8 next.
+
 ## 25. Milestone 24 - Make the Engine Level-Aware
 
 ### Task 81 - A2 Band Level and Cross-Level Unlocking

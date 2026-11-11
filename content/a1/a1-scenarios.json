@@ -802,6 +802,208 @@
       "group": "Week 4 · Plans and Problems",
       "duration": "7 min",
       "orderIndex": 40
+    },
+    {
+      "slug": "a1-w5-describing-your-home",
+      "title": "Tả nhà của bạn",
+      "description": "A new colleague wants to know about your home.",
+      "cefrLevel": "A1",
+      "role": "a new colleague called Anna",
+      "task": "say where you live, what kind of home it is, how many rooms it has and your favourite room",
+      "targetPatterns": [
+        "I live in a ... in ...",
+        "There are ... rooms.",
+        "My favourite room is ...",
+        "Where do you live?"
+      ],
+      "maxTurns": 7,
+      "openingLine": "So, where do you live? Is it a house or a flat?",
+      "group": "Week 5 · Home and Neighbourhood",
+      "duration": "5 min",
+      "orderIndex": 41,
+      "passageSlug": "a1-w5-l1-dialogue"
+    },
+    {
+      "slug": "a1-w5-your-neighbourhood",
+      "title": "Khu phố của bạn",
+      "description": "A friend is thinking about moving to your area.",
+      "cefrLevel": "A1",
+      "role": "a friend called Ben",
+      "task": "say what there is near your home, how far things are, and one good and one bad thing about the area",
+      "targetPatterns": [
+        "There is/are ... near my house.",
+        "It's a ...-minute walk.",
+        "It's quiet/noisy.",
+        "The only problem is ..."
+      ],
+      "maxTurns": 7,
+      "openingLine": "I want to move to your area. What's it like?",
+      "group": "Week 5 · Home and Neighbourhood",
+      "duration": "5 min",
+      "orderIndex": 42,
+      "passageSlug": "a1-w5-l2-dialogue"
+    },
+    {
+      "slug": "a1-w5-household-chores",
+      "title": "Việc nhà",
+      "description": "You and your flatmate plan the housework for the week.",
+      "cefrLevel": "A1",
+      "role": "your flatmate, Chris",
+      "task": "agree who does which chores and how often",
+      "targetPatterns": [
+        "I can ...",
+        "How often do we ...?",
+        "You do ... and I do ...",
+        "Once/Twice a week."
+      ],
+      "maxTurns": 7,
+      "openingLine": "The flat is a mess! Let's plan the housework.",
+      "group": "Week 5 · Home and Neighbourhood",
+      "duration": "5 min",
+      "orderIndex": 43,
+      "passageSlug": "a1-w5-l3-dialogue"
+    },
+    {
+      "slug": "a1-w5-meeting-a-new-neighbour",
+      "title": "Gặp hàng xóm mới",
+      "description": "In the lift you meet a family who moved in next door.",
+      "cefrLevel": "A1",
+      "role": "a new neighbour called Mrs Hanh",
+      "task": "welcome her, introduce yourself and your family, and offer help",
+      "targetPatterns": [
+        "Welcome to the building!",
+        "I'm ... from flat ...",
+        "This is my ...",
+        "Let me know if you need anything."
+      ],
+      "maxTurns": 6,
+      "openingLine": "Hello! Do you live on this floor too?",
+      "group": "Week 5 · Home and Neighbourhood",
+      "duration": "5 min",
+      "orderIndex": 44,
+      "passageSlug": "a1-w5-l4-dialogue"
+    },
+    {
+      "slug": "a1-w5-at-the-supermarket",
+      "title": "Trong siêu thị",
+      "description": "You can't find some things in a big supermarket.",
+      "cefrLevel": "A1",
+      "role": "a supermarket assistant",
+      "task": "ask where to find three things and ask about one price",
+      "targetPatterns": [
+        "Excuse me, where can I find ...?",
+        "Do you have ...?",
+        "How much is ...?",
+        "Thank you!"
+      ],
+      "maxTurns": 6,
+      "openingLine": "Hello! Can I help you find something?",
+      "group": "Week 5 · Home and Neighbourhood",
+      "duration": "5 min",
+      "orderIndex": 45,
+      "passageSlug": "a1-w5-l5-dialogue"
+    },
+    {
+      "slug": "a1-w5-paying-bills",
+      "title": "Hỏi về hóa đơn",
+      "description": "Your water bill is much higher this month. You go to the building office.",
+      "cefrLevel": "A1",
+      "role": "the building office manager",
+      "task": "explain the problem with your bill, ask why and ask when and how to pay",
+      "targetPatterns": [
+        "I have a question about my bill.",
+        "It's ... this month.",
+        "When do I have to pay?",
+        "Can I pay online?"
+      ],
+      "maxTurns": 7,
+      "openingLine": "Good morning. How can I help you?",
+      "group": "Week 5 · Home and Neighbourhood",
+      "duration": "5 min",
+      "orderIndex": 46,
+      "passageSlug": "a1-w5-l6-dialogue"
+    },
+    {
+      "slug": "a1-w5-calling-a-repair-service",
+      "title": "Gọi thợ sửa",
+      "description": "Your fridge is broken. You phone a repair company.",
+      "cefrLevel": "A1",
+      "role": "a repair company receptionist",
+      "task": "say what is broken, give your address, and agree a time and the price",
+      "targetPatterns": [
+        "My ... is broken.",
+        "It doesn't ...",
+        "My address is ...",
+        "When can you come?",
+        "How much does it cost?"
+      ],
+      "maxTurns": 7,
+      "openingLine": "Hello, Home Fix. What can we do for you?",
+      "group": "Week 5 · Home and Neighbourhood",
+      "duration": "5 min",
+      "orderIndex": 47,
+      "passageSlug": "a1-w5-l7-dialogue"
+    },
+    {
+      "slug": "a1-w5-lost-keys",
+      "title": "Mất chìa khóa",
+      "description": "You can't get into your flat. You go to the building security desk.",
+      "cefrLevel": "A1",
+      "role": "the building security guard",
+      "task": "explain that you lost your keys, say where you had them last and describe them",
+      "targetPatterns": [
+        "I lost my keys.",
+        "I had them at ...",
+        "They're on a ... keyring.",
+        "Whose keys are these?",
+        "They're mine!"
+      ],
+      "maxTurns": 6,
+      "openingLine": "Good evening. Is everything OK?",
+      "group": "Week 5 · Home and Neighbourhood",
+      "duration": "5 min",
+      "orderIndex": 48,
+      "passageSlug": "a1-w5-l8-dialogue"
+    },
+    {
+      "slug": "a1-w5-a-typical-sunday",
+      "title": "Ngày Chủ nhật",
+      "description": "Monday at work. A colleague asks how you usually spend Sundays.",
+      "cefrLevel": "A1",
+      "role": "a colleague called Linda",
+      "task": "describe a typical Sunday: when you get up, what you do and who with, and ask about her Sunday",
+      "targetPatterns": [
+        "On Sundays I ...",
+        "I usually ...",
+        "We visit ...",
+        "What about you?"
+      ],
+      "maxTurns": 7,
+      "openingLine": "What do you usually do on Sundays?",
+      "group": "Week 5 · Home and Neighbourhood",
+      "duration": "5 min",
+      "orderIndex": 49,
+      "passageSlug": "a1-w5-l9-dialogue"
+    },
+    {
+      "slug": "a1-w5-checkpoint",
+      "title": "Kiểm tra tuần 5: Ngôi nhà mới",
+      "description": "You moved into a new flat last week. A colleague asks you about it at lunch.",
+      "cefrLevel": "A1",
+      "role": "a curious colleague called Thao",
+      "task": "describe your new home and neighbourhood, say who does the chores, and answer her questions about your neighbours and a problem in the flat",
+      "targetPatterns": [
+        "I live in a ... near ...",
+        "There are ...",
+        "My ... does the ...",
+        "My neighbours are ...",
+        "The ... is broken, so ..."
+      ],
+      "maxTurns": 8,
+      "openingLine": "I heard you moved! Where's your new place?",
+      "group": "Week 5 · Home and Neighbourhood",
+      "duration": "7 min",
+      "orderIndex": 50
     }
   ]
 }

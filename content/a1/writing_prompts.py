@@ -1,6 +1,6 @@
 """A1 writing prompts (Task D9, docs/foundation-spec.md §4.1).
 
-20 prompts over the 4 weeks, each with sentence frames and a model answer.
+5 prompts a week (weeks 1-5 so far), each with sentence frames and a model answer.
 A week's builder adds them as optional WRITING activities with
 writing_activity(PROMPTS[key]). Each prompt names the lesson it is attached to ("lesson").
 """
@@ -247,6 +247,68 @@ PROMPTS = {
         "targetGrammar": ["g8-past-simple", "g7-can-must-should"],
         "targetVocabulary": ["a1-problem", "a1-broken", "a1-help"],
         "modelAnswer": "Dear IT team, I am writing about my laptop. Yesterday, it stopped working after an update. I tried to restart it, but the screen is still black. Can you check it this morning, please? Thank you, Minh",
+    },
+
+    # Week 5 · Home and neighbourhood (G10 Wh- questions, G11 pronouns and possessives)
+    "w5-my-home": {
+        "lesson": "a1-w5-l1-describing-your-home",
+        "week": 5, "situation": "describing your home",
+        "title": "Viết: Nhà của tôi",
+        "promptVi": "Tả nhà hoặc căn hộ của bạn: ở đâu, có những phòng nào, phòng nào bạn thích nhất và vì sao.",
+        "promptEn": "Describe your home.",
+        "frame": ["I live in a ... in ...", "There are ... rooms.", "Downstairs/Upstairs there is ...", "My favourite room is ... because ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g5-there-is-prepositions", "g11-pronouns-possessives"],
+        "targetVocabulary": ["a1-apartment", "a1-bedroom", "a1-kitchen", "a1-living-room"],
+        "modelAnswer": "I live in a small apartment in Cau Giay with my wife. There are four rooms: a living room, a kitchen, a bedroom and a bathroom. The kitchen is next to the living room. My favourite room is the living room because it has a big window. We often watch films there in the evening.",
+    },
+    "w5-neighbourhood": {
+        "lesson": "a1-w5-l2-your-neighbourhood",
+        "week": 5, "situation": "your neighbourhood",
+        "title": "Viết: Khu phố của tôi",
+        "promptVi": "Giới thiệu khu phố của bạn: có gì gần nhà, đi bộ bao xa, bạn thích và không thích điều gì.",
+        "promptEn": "Write about your neighbourhood.",
+        "frame": ["I live on/in ...", "There is/are ... near my house.", "It's a ...-minute walk to ...", "I like it because ...", "The only problem is ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g5-there-is-prepositions"],
+        "targetVocabulary": ["a1-street", "a1-near", "a1-quiet", "a1-noisy"],
+        "modelAnswer": "I live on Le Van Luong Street. There is a big supermarket near my house. There are also some cafes and a small park. It's a ten-minute walk to my office. I like my neighbourhood because the people are friendly. The only problem is that it's very noisy at night.",
+    },
+    "w5-chores": {
+        "lesson": "a1-w5-l3-household-chores",
+        "week": 5, "situation": "household chores",
+        "title": "Viết: Việc nhà trong gia đình tôi",
+        "promptVi": "Viết về việc nhà trong gia đình bạn: ai làm việc gì và bao lâu một lần.",
+        "promptEn": "Who does the housework in your family?",
+        "frame": ["In my family, ...", "I usually ...", "My ... always/sometimes ...", "We ... once a week.", "Nobody likes ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g3-present-simple", "g10-wh-questions"],
+        "targetVocabulary": ["a1-clean", "a1-wash", "a1-share"],
+        "modelAnswer": "In my family, we share the housework. I usually cook dinner. My husband always does the washing-up. Our daughter tidies her room on Saturday. We clean the whole house once a week. Nobody likes ironing, so we don't do it very often!",
+    },
+    "w5-repair-request": {
+        "lesson": "a1-w5-l7-calling-a-repair-service",
+        "week": 5, "situation": "asking for a repair",
+        "title": "Viết: Nhờ sửa đồ",
+        "promptVi": "Viết tin nhắn cho chủ nhà hoặc thợ sửa: cái gì hỏng, từ khi nào, bạn ở nhà lúc nào và hỏi khi nào họ đến được.",
+        "promptEn": "Write a message to ask for a repair.",
+        "frame": ["Hi ..., this is ... from flat ...", "There is a problem with ...", "It doesn't ...", "I'm at home ...", "When can you ...?"],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g10-wh-questions", "g3-present-simple"],
+        "targetVocabulary": ["a1-broken", "a1-problem", "a1-check"],
+        "modelAnswer": "Hi Mr Long, this is Thu from flat 3C. There is a problem with the air conditioner in the bedroom. It doesn't turn on. I think it's broken. I'm at home every evening after six. When can you come to check it? Thank you!",
+    },
+    "w5-sunday": {
+        "lesson": "a1-w5-l9-a-typical-sunday",
+        "week": 5, "situation": "a typical Sunday",
+        "title": "Viết: Ngày Chủ nhật của tôi",
+        "promptVi": "Kể một ngày Chủ nhật bình thường của bạn: dậy lúc mấy giờ, làm gì buổi sáng, buổi chiều, buổi tối và với ai.",
+        "promptEn": "Describe a typical Sunday.",
+        "frame": ["On Sundays, I get up at ...", "In the morning, I ...", "In the afternoon, we ...", "In the evening, ...", "I like Sundays because ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g3-present-simple", "g11-pronouns-possessives"],
+        "targetVocabulary": ["a1-sunday", "a1-relax", "a1-together"],
+        "modelAnswer": "On Sundays, I get up at nine. In the morning, I have a long breakfast with my family. Then my son and I play football in the park. In the afternoon, we visit my parents and have dinner with them. In the evening, I prepare my clothes for Monday. I like Sundays because I can relax.",
     },
 }
 

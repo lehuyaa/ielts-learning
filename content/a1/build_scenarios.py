@@ -237,6 +237,62 @@ WEEKS = {
          ["I need an ambulance.", "A man fell down.", "I'm on ... Street, near ...", "He can't move his leg."],
          "Emergency services. What's happening?", 6),
     ]),
+    5: ("Week 5 · Home and Neighbourhood", [
+        ("describing-your-home", "Tả nhà của bạn",
+         "A new colleague wants to know about your home.",
+         "a new colleague called Anna",
+         "say where you live, what kind of home it is, how many rooms it has and your favourite room",
+         ["I live in a ... in ...", "There are ... rooms.", "My favourite room is ...", "Where do you live?"],
+         "So, where do you live? Is it a house or a flat?", 7),
+        ("your-neighbourhood", "Khu phố của bạn",
+         "A friend is thinking about moving to your area.",
+         "a friend called Ben",
+         "say what there is near your home, how far things are, and one good and one bad thing about the area",
+         ["There is/are ... near my house.", "It's a ...-minute walk.", "It's quiet/noisy.", "The only problem is ..."],
+         "I want to move to your area. What's it like?", 7),
+        ("household-chores", "Việc nhà",
+         "You and your flatmate plan the housework for the week.",
+         "your flatmate, Chris",
+         "agree who does which chores and how often",
+         ["I can ...", "How often do we ...?", "You do ... and I do ...", "Once/Twice a week."],
+         "The flat is a mess! Let's plan the housework.", 7),
+        ("meeting-a-new-neighbour", "Gặp hàng xóm mới",
+         "In the lift you meet a family who moved in next door.",
+         "a new neighbour called Mrs Hanh",
+         "welcome her, introduce yourself and your family, and offer help",
+         ["Welcome to the building!", "I'm ... from flat ...", "This is my ...", "Let me know if you need anything."],
+         "Hello! Do you live on this floor too?", 6),
+        ("at-the-supermarket", "Trong siêu thị",
+         "You can't find some things in a big supermarket.",
+         "a supermarket assistant",
+         "ask where to find three things and ask about one price",
+         ["Excuse me, where can I find ...?", "Do you have ...?", "How much is ...?", "Thank you!"],
+         "Hello! Can I help you find something?", 6),
+        ("paying-bills", "Hỏi về hóa đơn",
+         "Your water bill is much higher this month. You go to the building office.",
+         "the building office manager",
+         "explain the problem with your bill, ask why and ask when and how to pay",
+         ["I have a question about my bill.", "It's ... this month.", "When do I have to pay?", "Can I pay online?"],
+         "Good morning. How can I help you?", 7),
+        ("calling-a-repair-service", "Gọi thợ sửa",
+         "Your fridge is broken. You phone a repair company.",
+         "a repair company receptionist",
+         "say what is broken, give your address, and agree a time and the price",
+         ["My ... is broken.", "It doesn't ...", "My address is ...", "When can you come?", "How much does it cost?"],
+         "Hello, Home Fix. What can we do for you?", 7),
+        ("lost-keys", "Mất chìa khóa",
+         "You can't get into your flat. You go to the building security desk.",
+         "the building security guard",
+         "explain that you lost your keys, say where you had them last and describe them",
+         ["I lost my keys.", "I had them at ...", "They're on a ... keyring.", "Whose keys are these?", "They're mine!"],
+         "Good evening. Is everything OK?", 6),
+        ("a-typical-sunday", "Ngày Chủ nhật",
+         "Monday at work. A colleague asks how you usually spend Sundays.",
+         "a colleague called Linda",
+         "describe a typical Sunday: when you get up, what you do and who with, and ask about her Sunday",
+         ["On Sundays I ...", "I usually ...", "We visit ...", "What about you?"],
+         "What do you usually do on Sundays?", 7),
+    ]),
 }
 
 
@@ -271,13 +327,20 @@ CHECKPOINTS = {
         "suggest another day and time, and agree a place to meet",
         ["I'd love to, but ...", "I'm sorry, I can't ...", "How about ...?", "Let's meet at ...", "See you then!"],
         "Hi! Are you free on Saturday evening? Let's go to the cinema!", 8),
+    5: ("Kiểm tra tuần 5: Ngôi nhà mới",
+        "You moved into a new flat last week. A colleague asks you about it at lunch.",
+        "a curious colleague called Thao",
+        "describe your new home and neighbourhood, say who does the chores, "
+        "and answer her questions about your neighbours and a problem in the flat",
+        ["I live in a ... near ...", "There are ...", "My ... does the ...", "My neighbours are ...", "The ... is broken, so ..."],
+        "I heard you moved! Where's your new place?", 8),
 }
 
 
 # Weeks whose lessons exist: their scenarios use the lesson dialogue as the
 # model dialogue (the passage must be imported with the week bundle first).
 # Add 5-8 here as their build_weekN.py scripts are written (Tasks D18-D21).
-BUILT_WEEKS = {1, 2, 3, 4}
+BUILT_WEEKS = {1, 2, 3, 4, 5}
 
 
 def build():
