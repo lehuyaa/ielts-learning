@@ -12,8 +12,10 @@ The password is asked for (or set CHECK_PASSWORD). The account must be an admin.
 """
 import argparse
 import getpass
+import glob
 import json
 import os
+import re
 import sys
 import urllib.error
 import urllib.request
@@ -21,8 +23,9 @@ import uuid
 
 # Import order (docs/admin-guide.md): grammar and sounds first, scenarios
 # before and again after the weeks (to link each scenario to its dialogue).
-BUNDLES = ["a1-grammar.json", "a1-sounds.json", "a1-scenarios.json",
-           "week-1.json", "week-2.json", "week-3.json", "week-4.json"]
+# Every built week-N.json is checked (weeks 1-8), in week order.
+WEEKS = sorted(glob.glob("week-*.json"), key=lambda name: int(re.sub(r"\D", "", name) or 0))
+BUNDLES = ["a1-grammar.json", "a1-sounds.json", "a1-scenarios.json"] + (WEEKS or ["week-1.json"])
 AUDIO_ROOT = os.path.join("..", "..", "frontend", "public")
 
 

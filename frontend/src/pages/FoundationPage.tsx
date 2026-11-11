@@ -66,11 +66,11 @@ export function FoundationPage() {
       {data ? (
         <>
           <section className="grid gap-3 sm:grid-cols-3">
-            <Stat icon={Flag} label="Bài tình huống" value={`${data.lessons.completed}/${data.lessons.target}`} note={`Hiện có ${data.lessons.total} bài`} />
+            <Stat icon={Flag} label="Bài tình huống" value={`${data.lessons.completed}/${data.lessons.target}`} note="Mỗi bài là một tình huống" />
             <Stat
               icon={CheckCircle2}
               label="Kiểm tra cuối tuần"
-              value={`${data.lessons.checkpointsPassed}/${Math.max(data.lessons.checkpointsTotal, 4)}`}
+              value={`${data.lessons.checkpointsPassed}/${data.lessons.checkpointsTotal}`}
               note="Qua bài kiểm tra để mở tuần sau"
             />
             <Stat icon={Flame} label="Chuỗi ngày học" value={`${data.streak.current} ngày`} note={`Dài nhất ${data.streak.longest} ngày`} />

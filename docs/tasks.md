@@ -2254,6 +2254,8 @@ Requirements:
 - The dashboard targets (lessons, checkpoints) are counted from the level's published CORE lessons instead of the fixed 36/4, so A1 becomes 72/8 when weeks 5-8 are imported.
 - `build_scenarios.py` handles weeks 5-8 (72 + 8 scenarios).
 
+Status: done. `foundation` summary: `lessons.target` = published situation lessons of the level and the checkpoint count = published checkpoints (no fixed 36/4); the "situations" goal uses that number. `build_scenarios.py` builds any weeks in `WEEKS` and refuses a week without its checkpoint role-play; `check_import.py` checks every `week-N.json` present (weeks 1-8).
+
 ### Task D18-D21 - A1 Weeks 5-8
 
 - Grammar bundle: add A1 points G10-G14 (Wh- questions, pronouns and possessives, some/any + How much/many, like + -ing / would like, imperatives + Let's) to `a1-grammar.json` with theory cards and practice banks.

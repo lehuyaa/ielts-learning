@@ -22,7 +22,6 @@ var ErrLevelNotFound = errors.New("level not found")
 
 // Targets of the A1 checklist (spec §1).
 const (
-	situationTarget  = 36
 	soundTarget      = 36 // of the 40 sounds, at accuracy >= soundGoodScore
 	soundGoodScore   = 70
 	soundMinAttempts = 3
@@ -103,7 +102,9 @@ func (s Service) Summary(userID uint, level string) (SummaryResponse, error) {
 			response.NextLesson = &LessonLink{ID: lesson.ID, Title: lesson.Title, TopicTitle: lesson.TopicTitle}
 		}
 	}
-	response.Lessons.Target = max(response.Lessons.Total, situationTarget)
+	// Targets follow the imported content (Task 80): 36 situations with
+	// weeks 1-4, 72 once weeks 5-8 are imported.
+	response.Lessons.Target = response.Lessons.Total
 
 	skills, sounds, err := s.skills(userID, band.ID, level)
 	if err != nil {
@@ -301,9 +302,9 @@ func (s Service) checklist(userID uint, lessons LessonsSummary, sounds soundStat
 			Hint:   "Làm hoạt động \"Nói chuyện với AI\" trong các bài này.", Link: "/ai-conversation",
 		},
 		{
-			Key: "situations", Title: "Xử lý 36 tình huống hằng ngày (công sở, mua sắm, đi lại, sức khỏe, điện thoại)",
-			Done: lessons.Completed >= situationTarget, Progress: percent(lessons.Completed, situationTarget),
-			Detail: fmt.Sprintf("Đã xong %d/%d bài tình huống (hiện có %d bài)", lessons.Completed, situationTarget, lessons.Total),
+			Key: "situations", Title: fmt.Sprintf("Xử lý %d tình huống hằng ngày (công sở, mua sắm, đi lại, sức khỏe, điện thoại, nhà cửa, giải trí)", lessons.Target),
+			Done: lessons.Target > 0 && lessons.Completed >= lessons.Target, Progress: percent(lessons.Completed, lessons.Target),
+			Detail: fmt.Sprintf("Đã xong %d/%d bài tình huống", lessons.Completed, lessons.Target),
 			Hint:   "Học tiếp lộ trình, mỗi bài là một tình huống.", Link: "/roadmap",
 		},
 		{

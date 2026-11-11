@@ -1,4 +1,5 @@
-"""A1 role-play scenarios (Task D10): one per situation lesson, 36 in all,
+"""A1 role-play scenarios (Task D10): one per situation lesson (9 a week:
+36 for weeks 1-4, 72 once weeks 5-8 are added to WEEKS and CHECKPOINTS),
 plus one longer role-play per week for the week's checkpoint (Task 75).
 
 Builds a1-scenarios.json (a bundle with only "scenarios"), imported at
@@ -275,10 +276,14 @@ CHECKPOINTS = {
 
 # Weeks whose lessons exist: their scenarios use the lesson dialogue as the
 # model dialogue (the passage must be imported with the week bundle first).
+# Add 5-8 here as their build_weekN.py scripts are written (Tasks D18-D21).
 BUILT_WEEKS = {1, 2, 3, 4}
 
 
 def build():
+    missing = sorted(set(WEEKS) ^ set(CHECKPOINTS))
+    if missing:
+        raise SystemExit(f"weeks {missing}: need both lesson scenarios (WEEKS) and a checkpoint (CHECKPOINTS)")
     scenarios = []
     order = 0
     for week, (group, items) in WEEKS.items():

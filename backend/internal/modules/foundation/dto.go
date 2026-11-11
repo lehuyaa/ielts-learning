@@ -17,7 +17,7 @@ type LessonsSummary struct {
 	// Situation lessons (CORE, without the weekly checkpoints).
 	Completed int `json:"completed"`
 	Total     int `json:"total"`
-	// Target is the planned number of situation lessons for the level.
+	// Target is the number of situation lessons of the level (published content).
 	Target            int `json:"target"`
 	CheckpointsPassed int `json:"checkpointsPassed"`
 	CheckpointsTotal  int `json:"checkpointsTotal"`
