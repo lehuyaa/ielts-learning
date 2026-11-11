@@ -293,6 +293,62 @@ WEEKS = {
          ["On Sundays I ...", "I usually ...", "We visit ...", "What about you?"],
          "What do you usually do on Sundays?", 7),
     ]),
+    6: ("Week 6 · Food, Clothes and Health", [
+        ("cooking-at-home", "Nấu bữa tối",
+         "You and your flatmate want to cook dinner. You check what is in the kitchen.",
+         "your flatmate, Sam",
+         "decide what to cook, check what food you have and what you need to buy",
+         ["Is there any ...?", "We have some ...", "We don't have any ...", "Let's cook ...", "We need to buy ..."],
+         "I'm so hungry! What can we cook tonight?", 7),
+        ("healthy-habits", "Thói quen sức khỏe",
+         "A health app coach asks about your lifestyle.",
+         "a friendly health coach",
+         "talk about your sleep, food and exercise, say what you like and hate doing, and agree one new habit",
+         ["I usually ...", "I love ...ing.", "I hate ...ing.", "I don't ... any ...", "I'll try to ..."],
+         "Hi! Let's talk about your habits. How many hours do you sleep?", 7),
+        ("breakfast-at-a-cafe", "Gọi đồ ăn sáng",
+         "A busy café in the morning.",
+         "a café waiter",
+         "order breakfast and a drink, answer the waiter's questions and ask for the price",
+         ["I'd like ..., please.", "No sugar, thanks.", "Do you have any ...?", "For here, please.", "How much is that?"],
+         "Good morning! What would you like?", 6),
+        ("clothes-shopping", "Mua quần áo",
+         "You are in a clothes shop looking for something for work.",
+         "a shop assistant",
+         "say what you are looking for, your size and colour, try it on and ask for a different size",
+         ["I'm looking for ...", "Do you have it in ...?", "Can I try it on?", "It's too big/small.", "I'll take it."],
+         "Hi there! Are you looking for anything special?", 7),
+        ("describing-clothes", "Tả quần áo",
+         "You are meeting a friend's friend at a busy station. She calls to find you.",
+         "a friend's friend called Rosie",
+         "describe what you are wearing so she can find you, and ask what she is wearing",
+         ["I'm wearing ...", "I have a ... bag.", "I'm standing near ...", "What are you wearing?"],
+         "Hi! I'm at the station. How can I find you?", 6),
+        ("at-the-pharmacy", "Ở hiệu thuốc",
+         "You have a cold and go to a pharmacy.",
+         "a pharmacist",
+         "describe your symptoms, ask for medicine and how to take it, and ask the price",
+         ["I have a ...", "Do you have anything for ...?", "How many tablets do I take?", "How much is it?"],
+         "Hello. What can I get for you?", 6),
+        ("making-a-doctors-appointment", "Đặt lịch khám",
+         "You phone a clinic because your back hurts.",
+         "a clinic receptionist",
+         "make an appointment, say what the problem is and agree a day and time that works for you",
+         ["I'd like to make an appointment.", "I have a pain in my ...", "Is there anything on ...?", "My name is ..."],
+         "Good morning, City Clinic. How can I help?", 6),
+        ("feeling-sick-at-work", "Ốm ở chỗ làm",
+         "You feel ill in the office. Your manager comes to your desk.",
+         "your manager, Mr Long",
+         "say how you feel, ask to go home early and say who can do your work",
+         ["I'm not feeling well.", "I have a ...", "Can I go home early?", "... can do ... for me."],
+         "Are you OK? You look very tired.", 6),
+        ("food-you-like", "Món ăn yêu thích",
+         "A foreign colleague wants to try Vietnamese food with you.",
+         "a colleague from Australia called Jack",
+         "say what food you love and hate, recommend a dish and invite him to try it",
+         ["I love eating ...", "I don't like ...", "You should try ...", "Would you like to ...?"],
+         "I want to try some Vietnamese food. What do you like eating?", 7),
+    ]),
 }
 
 
@@ -334,13 +390,20 @@ CHECKPOINTS = {
         "and answer her questions about your neighbours and a problem in the flat",
         ["I live in a ... near ...", "There are ...", "My ... does the ...", "My neighbours are ...", "The ... is broken, so ..."],
         "I heard you moved! Where's your new place?", 8),
+    6: ("Kiểm tra tuần 6: Đi chợ và ăn uống",
+        "You are planning a dinner for friends. A friend helps you at the market and asks about you.",
+        "a friend called Hoa",
+        "decide what to cook and what to buy (how much / how many), say what food your guests like, "
+        "describe what you are going to wear and say you feel a bit tired",
+        ["We need some ...", "How many ... do we need?", "My friends love ...ing.", "I'd like to ...", "I'm going to wear ..."],
+        "OK, we're at the market. What do we need for the dinner?", 8),
 }
 
 
 # Weeks whose lessons exist: their scenarios use the lesson dialogue as the
 # model dialogue (the passage must be imported with the week bundle first).
 # Add 5-8 here as their build_weekN.py scripts are written (Tasks D18-D21).
-BUILT_WEEKS = {1, 2, 3, 4, 5}
+BUILT_WEEKS = {1, 2, 3, 4, 5, 6}
 
 
 def build():

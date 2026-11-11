@@ -1,6 +1,6 @@
 """A1 writing prompts (Task D9, docs/foundation-spec.md §4.1).
 
-5 prompts a week (weeks 1-5 so far), each with sentence frames and a model answer.
+5 prompts a week (weeks 1-6 so far), each with sentence frames and a model answer.
 A week's builder adds them as optional WRITING activities with
 writing_activity(PROMPTS[key]). Each prompt names the lesson it is attached to ("lesson").
 """
@@ -309,6 +309,68 @@ PROMPTS = {
         "targetGrammar": ["g3-present-simple", "g11-pronouns-possessives"],
         "targetVocabulary": ["a1-sunday", "a1-relax", "a1-together"],
         "modelAnswer": "On Sundays, I get up at nine. In the morning, I have a long breakfast with my family. Then my son and I play football in the park. In the afternoon, we visit my parents and have dinner with them. In the evening, I prepare my clothes for Monday. I like Sundays because I can relax.",
+    },
+
+    # Week 6 · Food, clothes and health (G12 some / any, G13 like + -ing, would like)
+    "w6-favourite-dish": {
+        "lesson": "a1-w6-l1-cooking-at-home",
+        "week": 6, "situation": "cooking at home",
+        "title": "Viết: Món tôi hay nấu",
+        "promptVi": "Viết về một món bạn hay nấu ở nhà: cần những nguyên liệu gì và làm thế nào.",
+        "promptEn": "Write about a dish you often cook.",
+        "frame": ["I often cook ...", "You need some ... and some ...", "First, ...", "Then, ...", "We eat it with ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g12-some-any-quantity", "g14-imperatives-lets"],
+        "targetVocabulary": ["a1-cook-verb", "a1-egg", "a1-vegetable"],
+        "modelAnswer": "I often cook egg fried rice for my family. You need some rice, three eggs and some vegetables. First, fry the eggs in a little oil. Then, add the rice and the vegetables. Add some salt and fish sauce. We eat it with soup. My children love it!",
+    },
+    "w6-healthy-habits": {
+        "lesson": "a1-w6-l2-healthy-habits",
+        "week": 6, "situation": "healthy habits",
+        "title": "Viết: Thói quen sức khỏe của tôi",
+        "promptVi": "Viết về thói quen sức khỏe của bạn: bạn thích và ghét hoạt động gì, ăn uống và ngủ thế nào.",
+        "promptEn": "Write about your healthy (and unhealthy) habits.",
+        "frame": ["I love/like ...ing.", "I hate ...ing.", "I usually ...", "I don't ... any ...", "I want to ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g13-like-ing-would-like", "g3-present-simple"],
+        "targetVocabulary": ["a1-healthy", "a1-exercise", "a1-sleep"],
+        "modelAnswer": "I love walking, so I walk to work every day. I hate going to the gym because it's boring. I usually drink two litres of water. I don't drink any soft drinks. But I sleep only six hours, and that is not healthy. I want to go to bed earlier.",
+    },
+    "w6-what-they-wear": {
+        "lesson": "a1-w6-l5-describing-clothes",
+        "week": 6, "situation": "describing clothes",
+        "title": "Viết: Hôm nay họ mặc gì?",
+        "promptVi": "Tả quần áo của bạn và một người bạn / đồng nghiệp hôm nay: màu sắc, kiểu dáng, và bạn có thích không.",
+        "promptEn": "Describe what you and a friend are wearing today.",
+        "frame": ["Today I'm wearing ...", "My ... is wearing ...", "He/She usually wears ...", "I like ... because ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g4-present-continuous", "g6-adjectives-comparison"],
+        "targetVocabulary": ["a1-wear", "a1-shirt", "a1-shoe"],
+        "modelAnswer": "Today I'm wearing a white shirt, black trousers and brown shoes. My colleague Lan is wearing a long green dress. She usually wears jeans, but today she has a meeting. Her dress is very pretty. I like my new shoes because they are comfortable.",
+    },
+    "w6-sick-day": {
+        "lesson": "a1-w6-l8-feeling-sick-at-work",
+        "week": 6, "situation": "a sick day",
+        "title": "Viết: Email xin nghỉ ốm",
+        "promptVi": "Viết email cho quản lý: bạn bị ốm gì, hôm nay không đi làm được, ai làm thay việc của bạn và khi nào bạn quay lại.",
+        "promptEn": "Write an email to say you are sick.",
+        "frame": ["Dear ...,", "I'm sorry, but I can't come to work today.", "I have ...", "I'm going to ...", "... can ... for me.", "I hope to be back ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g4-present-continuous", "g9-future"],
+        "targetVocabulary": ["a1-sick", "a1-fever", "a1-doctor"],
+        "modelAnswer": "Dear Ms Huong, I'm sorry, but I can't come to work today. I have a fever and a bad headache. I'm going to see a doctor this morning. Nam can take my meeting at 3 p.m. I sent him the report. I hope to be back tomorrow. Best regards, Duc",
+    },
+    "w6-food-i-love": {
+        "lesson": "a1-w6-l9-food-you-like",
+        "week": 6, "situation": "food you like",
+        "title": "Viết: Món ăn tôi thích và không thích",
+        "promptVi": "Viết về món ăn bạn rất thích, món bạn không thích và món bạn muốn thử.",
+        "promptEn": "Write about food you love, food you hate and food you'd like to try.",
+        "frame": ["I love eating ...", "My favourite ... is ...", "I don't like ... because ...", "I'd like to try ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g13-like-ing-would-like"],
+        "targetVocabulary": ["a1-favorite", "a1-delicious", "a1-noodles"],
+        "modelAnswer": "I love eating noodles. My favourite dish is bun cha from Hanoi. I also enjoy fruit, especially mango. I don't like durian because the smell is too strong. I hate very spicy food. One day, I'd like to try real Italian pizza in Italy.",
     },
 }
 

@@ -1,0 +1,114 @@
+w6/l1-s1	What are you cooking tonight?	female
+w6/l1-s2	Fried rice with chicken. Is there any rice?	male
+w6/l1-s3	Yes, there's some in the cupboard. But there isn't any chicken.	female
+w6/l1-s4	Oh no. Are there any eggs?	male
+w6/l1-s5	Yes, there are six eggs.	female
+w6/l1-s6	OK, let's make egg fried rice. Can you chop some onions?	male
+w6/l1-s7	Sure. How many do you need?	female
+w6/l1-s8	Just two, please.	male
+w6/l11-heard	Bake the cake for an hour.
+w6/l11-mp	taste
+w6/l11-num	Yes, there are six eggs.
+w6/l12-mp	let
+w6/l2-s1	You look great, Dad! What's your secret?	male
+w6/l2-s2	I go to bed early and I get up at six.	female
+w6/l2-s3	Every day?	male
+w6/l2-s4	Yes. Then I walk in the park for forty minutes. I love walking.	female
+w6/l2-s5	What about food?	male
+w6/l2-s6	I eat a lot of vegetables and I don't drink soft drinks.	female
+w6/l2-s7	Do you like going to the gym?	male
+w6/l2-s8	No, I hate it! It's too noisy.	female
+w6/l21-heard	I like cycling at night.
+w6/l21-mp	bike
+w6/l21-num	I go to bed early and I get up at six.
+w6/l22-mp	wait
+w6/l22-num	Then I walk in the park for forty minutes.
+w6/l23-mp	line
+w6/l3-s1	Good morning. What would you like?	male
+w6/l3-s2	I'd like a cheese sandwich and a black coffee, please.	female
+w6/l3-s3	Would you like any sugar?	male
+w6/l3-s4	No, thanks. Do you have any fresh juice?	female
+w6/l3-s5	Yes, we have orange and mango.	male
+w6/l3-s6	A small mango juice, please.	female
+w6/l3-s7	For here or to go?	male
+w6/l3-s8	For here. How much is that?	female
+w6/l3-s9	That's ninety-five thousand dong.	male
+w6/l31-heard	I'd like some bread.
+w6/l31-mp	ride
+w6/l31-num	That's ninety-five thousand dong.
+w6/l32-mp	seat
+w6/l33-mp	bed
+w6/l4-s1	Hi. Can I help you?	female
+w6/l4-s2	Yes, I'm looking for a jacket for the winter.	male
+w6/l4-s3	What about this black one? It's very warm.	female
+w6/l4-s4	It's nice. Do you have it in a medium?	male
+w6/l4-s5	Yes, here you are. The fitting room is over there.	female
+w6/l4-s6	Thanks. Hmm, it's a bit tight. Do you have a large?	male
+w6/l4-s7	Sorry, we don't. But this grey one is bigger and cheaper.	female
+w6/l4-s8	OK, I'll try it.	male
+w6/l41-heard	I'm trying on a dress.
+w6/l42-heard	Where are the skirts?
+w6/l5-s1	Which one is your sister? There are so many people here.	female
+w6/l5-s2	She's over there, near the window.	male
+w6/l5-s3	Is she wearing a red dress?	female
+w6/l5-s4	No, that's her friend. My sister is wearing a long blue dress.	male
+w6/l5-s5	And white shoes?	female
+w6/l5-s6	Yes! And she has a small black bag.	male
+w6/l5-s7	Oh, I see her now. She looks lovely.	female
+w6/l51-heard	He's wearing an old coat.
+w6/l51-mp	coat
+w6/l52-mp	bought
+w6/l6-s1	Hello. How can I help you?	male
+w6/l6-s2	Hi. I have a bad cough and a sore throat. Do you have anything for it?	female
+w6/l6-s3	Do you have a fever?	male
+w6/l6-s4	No, I don't.	female
+w6/l6-s5	OK. Try this syrup. Take one spoon three times a day, after meals.	male
+w6/l6-s6	How many days do I take it for?	female
+w6/l6-s7	Five days. If you don't feel better, see a doctor.	male
+w6/l6-s8	Thank you. How much is it?	female
+w6/l6-s9	Sixty-five thousand dong.	male
+w6/l61-heard	Take two tablets a day.
+w6/l61-mp	bag
+w6/l61-num	Five days.
+w6/l62-mp	pick
+w6/l62-num	Sixty-five thousand dong.
+w6/l63-mp	duck
+w6/l7-s1	Good morning, City Clinic.	female
+w6/l7-s2	Hello. I'd like to make an appointment with Dr Hoa, please.	male
+w6/l7-s3	What's the problem?	female
+w6/l7-s4	I have a pain in my back. It started last week.	male
+w6/l7-s5	Dr Hoa is free tomorrow at ten thirty. Is that OK?	female
+w6/l7-s6	Sorry, I work in the morning. Is there anything in the afternoon?	male
+w6/l7-s7	Yes, at four fifteen.	female
+w6/l7-s8	Perfect. My name is Nguyen Van An.	male
+w6/l71-heard	Can you help me?
+w6/l71-mp	cab
+w6/l71-num	Yes, at four fifteen.
+w6/l72-mp	rope
+w6/l73-mp	mop
+w6/l8-s1	Are you OK, Mai? You look pale.	male
+w6/l8-s2	I'm not feeling well. I have a headache and I feel cold.	female
+w6/l8-s3	Do you have a fever?	male
+w6/l8-s4	I think so. I'm feeling worse now than this morning.	female
+w6/l8-s5	You should go home and rest. I'll tell the manager.	male
+w6/l8-s6	Thanks. Can you send me the meeting notes later?	female
+w6/l8-s7	Of course. Get well soon!	male
+w6/l81-heard	I'm going home now.
+w6/l81-mp	now
+w6/l82-mp	tone
+w6/l83-mp	loud
+w6/l9-s1	Dinner is ready! Help yourself.	female
+w6/l9-s2	Wow, it smells delicious. What is it?	male
+w6/l9-s3	It's bun cha. Do you like Vietnamese food?	female
+w6/l9-s4	I love it! But I don't eat pork. Is there any pork in it?	male
+w6/l9-s5	Oh, yes, there is. But there's some chicken and fish too.	female
+w6/l9-s6	Great, I'll have some chicken.	male
+w6/l9-s7	Would you like some chilli?	female
+w6/l9-s8	Just a little. I don't like very spicy food.	male
+w6/l91-mp	rice
+w6/l92-mp	bowl
+w6/l93-mp	bad
+w6/rv1-dict	I'd like a black coffee, please.
+w6/rv1-mp	bag
+w6/rv2-mp	no
+w6/rv2-num	Take two tablets three times a day.

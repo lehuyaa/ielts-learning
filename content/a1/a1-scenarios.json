@@ -1004,6 +1004,210 @@
       "group": "Week 5 · Home and Neighbourhood",
       "duration": "7 min",
       "orderIndex": 50
+    },
+    {
+      "slug": "a1-w6-cooking-at-home",
+      "title": "Nấu bữa tối",
+      "description": "You and your flatmate want to cook dinner. You check what is in the kitchen.",
+      "cefrLevel": "A1",
+      "role": "your flatmate, Sam",
+      "task": "decide what to cook, check what food you have and what you need to buy",
+      "targetPatterns": [
+        "Is there any ...?",
+        "We have some ...",
+        "We don't have any ...",
+        "Let's cook ...",
+        "We need to buy ..."
+      ],
+      "maxTurns": 7,
+      "openingLine": "I'm so hungry! What can we cook tonight?",
+      "group": "Week 6 · Food, Clothes and Health",
+      "duration": "5 min",
+      "orderIndex": 51,
+      "passageSlug": "a1-w6-l1-dialogue"
+    },
+    {
+      "slug": "a1-w6-healthy-habits",
+      "title": "Thói quen sức khỏe",
+      "description": "A health app coach asks about your lifestyle.",
+      "cefrLevel": "A1",
+      "role": "a friendly health coach",
+      "task": "talk about your sleep, food and exercise, say what you like and hate doing, and agree one new habit",
+      "targetPatterns": [
+        "I usually ...",
+        "I love ...ing.",
+        "I hate ...ing.",
+        "I don't ... any ...",
+        "I'll try to ..."
+      ],
+      "maxTurns": 7,
+      "openingLine": "Hi! Let's talk about your habits. How many hours do you sleep?",
+      "group": "Week 6 · Food, Clothes and Health",
+      "duration": "5 min",
+      "orderIndex": 52,
+      "passageSlug": "a1-w6-l2-dialogue"
+    },
+    {
+      "slug": "a1-w6-breakfast-at-a-cafe",
+      "title": "Gọi đồ ăn sáng",
+      "description": "A busy café in the morning.",
+      "cefrLevel": "A1",
+      "role": "a café waiter",
+      "task": "order breakfast and a drink, answer the waiter's questions and ask for the price",
+      "targetPatterns": [
+        "I'd like ..., please.",
+        "No sugar, thanks.",
+        "Do you have any ...?",
+        "For here, please.",
+        "How much is that?"
+      ],
+      "maxTurns": 6,
+      "openingLine": "Good morning! What would you like?",
+      "group": "Week 6 · Food, Clothes and Health",
+      "duration": "5 min",
+      "orderIndex": 53,
+      "passageSlug": "a1-w6-l3-dialogue"
+    },
+    {
+      "slug": "a1-w6-clothes-shopping",
+      "title": "Mua quần áo",
+      "description": "You are in a clothes shop looking for something for work.",
+      "cefrLevel": "A1",
+      "role": "a shop assistant",
+      "task": "say what you are looking for, your size and colour, try it on and ask for a different size",
+      "targetPatterns": [
+        "I'm looking for ...",
+        "Do you have it in ...?",
+        "Can I try it on?",
+        "It's too big/small.",
+        "I'll take it."
+      ],
+      "maxTurns": 7,
+      "openingLine": "Hi there! Are you looking for anything special?",
+      "group": "Week 6 · Food, Clothes and Health",
+      "duration": "5 min",
+      "orderIndex": 54,
+      "passageSlug": "a1-w6-l4-dialogue"
+    },
+    {
+      "slug": "a1-w6-describing-clothes",
+      "title": "Tả quần áo",
+      "description": "You are meeting a friend's friend at a busy station. She calls to find you.",
+      "cefrLevel": "A1",
+      "role": "a friend's friend called Rosie",
+      "task": "describe what you are wearing so she can find you, and ask what she is wearing",
+      "targetPatterns": [
+        "I'm wearing ...",
+        "I have a ... bag.",
+        "I'm standing near ...",
+        "What are you wearing?"
+      ],
+      "maxTurns": 6,
+      "openingLine": "Hi! I'm at the station. How can I find you?",
+      "group": "Week 6 · Food, Clothes and Health",
+      "duration": "5 min",
+      "orderIndex": 55,
+      "passageSlug": "a1-w6-l5-dialogue"
+    },
+    {
+      "slug": "a1-w6-at-the-pharmacy",
+      "title": "Ở hiệu thuốc",
+      "description": "You have a cold and go to a pharmacy.",
+      "cefrLevel": "A1",
+      "role": "a pharmacist",
+      "task": "describe your symptoms, ask for medicine and how to take it, and ask the price",
+      "targetPatterns": [
+        "I have a ...",
+        "Do you have anything for ...?",
+        "How many tablets do I take?",
+        "How much is it?"
+      ],
+      "maxTurns": 6,
+      "openingLine": "Hello. What can I get for you?",
+      "group": "Week 6 · Food, Clothes and Health",
+      "duration": "5 min",
+      "orderIndex": 56,
+      "passageSlug": "a1-w6-l6-dialogue"
+    },
+    {
+      "slug": "a1-w6-making-a-doctors-appointment",
+      "title": "Đặt lịch khám",
+      "description": "You phone a clinic because your back hurts.",
+      "cefrLevel": "A1",
+      "role": "a clinic receptionist",
+      "task": "make an appointment, say what the problem is and agree a day and time that works for you",
+      "targetPatterns": [
+        "I'd like to make an appointment.",
+        "I have a pain in my ...",
+        "Is there anything on ...?",
+        "My name is ..."
+      ],
+      "maxTurns": 6,
+      "openingLine": "Good morning, City Clinic. How can I help?",
+      "group": "Week 6 · Food, Clothes and Health",
+      "duration": "5 min",
+      "orderIndex": 57,
+      "passageSlug": "a1-w6-l7-dialogue"
+    },
+    {
+      "slug": "a1-w6-feeling-sick-at-work",
+      "title": "Ốm ở chỗ làm",
+      "description": "You feel ill in the office. Your manager comes to your desk.",
+      "cefrLevel": "A1",
+      "role": "your manager, Mr Long",
+      "task": "say how you feel, ask to go home early and say who can do your work",
+      "targetPatterns": [
+        "I'm not feeling well.",
+        "I have a ...",
+        "Can I go home early?",
+        "... can do ... for me."
+      ],
+      "maxTurns": 6,
+      "openingLine": "Are you OK? You look very tired.",
+      "group": "Week 6 · Food, Clothes and Health",
+      "duration": "5 min",
+      "orderIndex": 58,
+      "passageSlug": "a1-w6-l8-dialogue"
+    },
+    {
+      "slug": "a1-w6-food-you-like",
+      "title": "Món ăn yêu thích",
+      "description": "A foreign colleague wants to try Vietnamese food with you.",
+      "cefrLevel": "A1",
+      "role": "a colleague from Australia called Jack",
+      "task": "say what food you love and hate, recommend a dish and invite him to try it",
+      "targetPatterns": [
+        "I love eating ...",
+        "I don't like ...",
+        "You should try ...",
+        "Would you like to ...?"
+      ],
+      "maxTurns": 7,
+      "openingLine": "I want to try some Vietnamese food. What do you like eating?",
+      "group": "Week 6 · Food, Clothes and Health",
+      "duration": "5 min",
+      "orderIndex": 59,
+      "passageSlug": "a1-w6-l9-dialogue"
+    },
+    {
+      "slug": "a1-w6-checkpoint",
+      "title": "Kiểm tra tuần 6: Đi chợ và ăn uống",
+      "description": "You are planning a dinner for friends. A friend helps you at the market and asks about you.",
+      "cefrLevel": "A1",
+      "role": "a friend called Hoa",
+      "task": "decide what to cook and what to buy (how much / how many), say what food your guests like, describe what you are going to wear and say you feel a bit tired",
+      "targetPatterns": [
+        "We need some ...",
+        "How many ... do we need?",
+        "My friends love ...ing.",
+        "I'd like to ...",
+        "I'm going to wear ..."
+      ],
+      "maxTurns": 8,
+      "openingLine": "OK, we're at the market. What do we need for the dinner?",
+      "group": "Week 6 · Food, Clothes and Health",
+      "duration": "7 min",
+      "orderIndex": 60
     }
   ]
 }

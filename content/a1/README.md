@@ -9,14 +9,15 @@ Skill lessons for the A1 level, imported at `/admin/content/import`
 | `build_sounds.py` → `a1-sounds.json` | The 40 sound cards (IPA chart) + the always-open "Sound Lab" topic: 178 minimal pairs, ending -s / -ed, 2-syllable stress. **Import first** |
 | `audio_manifest_sounds.tsv` | Words and minimal-pair audio for the sound cards and Sound Lab |
 | `lesson_kit.py` | Shared helpers for the week builders: exercise / activity helpers, role-plays, writing tasks, checkpoint pool, output files |
-| `build_week1.py` … `build_week5.py` | Authoring source for each week (edit these, not the JSON) |
-| `build_scenarios.py` → `a1-scenarios.json` | The 50 AI role-play scenarios (weeks 1-5): 9 per week (Task D10) + one per weekly checkpoint (Task 75): role, task, target patterns, max turns, opening line. **Import before the week bundles** |
-| `writing_prompts.py` | The 25 A1 writing prompts (5 a week) with frames and model answers (Task D9); weeks add them with `writing_activity(key)` |
+| `build_week1.py` … `build_week6.py` | Authoring source for each week (edit these, not the JSON) |
+| `build_scenarios.py` → `a1-scenarios.json` | The 60 AI role-play scenarios (weeks 1-6): 9 per week (Task D10) + one per weekly checkpoint (Task 75): role, task, target patterns, max turns, opening line. **Import before the week bundles** |
+| `writing_prompts.py` | The 30 A1 writing prompts (5 a week) with frames and model answers (Task D9); weeks add them with `writing_activity(key)` |
 | `week-1.json` | Generated bundle: 18 passages (9 dialogues, 9 reading texts), 1 topic, 9 situation lessons + review, 69 activities (5 optional writing tasks, 9 optional AI role-plays), 229 exercises |
 | `week-2.json` | Generated bundle: 18 passages, 1 topic, 9 situation lessons + review, 69 activities (5 optional writing tasks, 9 optional AI role-plays), 297 exercises |
 | `week-3.json` | Generated bundle: 18 passages, 1 topic, 9 situation lessons + review, 69 activities, 307 exercises |
 | `week-4.json` | Generated bundle: 18 passages, 1 topic, 9 situation lessons + review, 69 activities, 301 exercises |
 | `week-5.json` | Generated bundle: 18 passages, 1 topic, 9 situation lessons + review, 69 activities, 302 exercises |
+| `week-6.json` | Generated bundle: 18 passages, 1 topic, 9 situation lessons + review, 69 activities, 300 exercises |
 | `audio_manifest_week-N.tsv` | Sentences/words to synthesise (`path<TAB>text[<TAB>voice]`) |
 | `check_import.py` | Checks that every bundle is imported (import preview: nothing left to create, no warnings) and every audio file exists |
 | `generate_lesson_audio.sh` | Creates the `.m4a` files with macOS text-to-speech |
@@ -33,10 +34,11 @@ python3 build_week2.py --vocab ../a1-vocabulary/out/a1_rows.json
 python3 build_week3.py --vocab ../a1-vocabulary/out/a1_rows.json
 python3 build_week4.py --vocab ../a1-vocabulary/out/a1_rows.json
 python3 build_week5.py --vocab ../a1-vocabulary/out/a1_rows.json
-./generate_lesson_audio.sh                                          # → frontend/public/audio/a1/{w1,…,w5,sounds,words}/*.m4a
+python3 build_week6.py --vocab ../a1-vocabulary/out/a1_rows.json
+./generate_lesson_audio.sh                                          # → frontend/public/audio/a1/{w1,…,w6,sounds,words}/*.m4a
 ```
 
-Then upload `a1-grammar.json`, `a1-sounds.json` and `a1-scenarios.json`, then `week-1.json` … `week-5.json`, and `a1-scenarios.json` once more (it links each scenario to its week's dialogue) at **Admin → Import Lessons**
+Then upload `a1-grammar.json`, `a1-sounds.json` and `a1-scenarios.json`, then `week-1.json` … `week-6.json`, and `a1-scenarios.json` once more (it links each scenario to its week's dialogue) at **Admin → Import Lessons**
 (Preview, then Confirm import). GRAMMAR activities link to their theory card
 through `content.grammarPointSlug`; exercises practise a card through the skill
 tag `grammar:<slug>`, which also drives the learner's mastery on `/grammar`.
@@ -134,6 +136,23 @@ New grammar: G10 Wh- questions · G11 object pronouns and possessives. Review: G
 | 8 | Lost keys | /iː/ – /ɪ/ and -s review | mine, yours, his, hers |
 | 9 | A typical Sunday | Week review | Wh- questions + pronouns + present simple review |
 | R | Week 5 review | | Checkpoint: 15 random items + a role-play without hints (70 to pass, 85 to skip the week early; unlocks Week 6) |
+
+## Week 6 · Food, Clothes and Health
+
+New grammar: G12 some / any, How much / How many · G13 like / love + -ing, would like. Review: G3-G4, G6.
+
+| # | Lesson | Sounds | Grammar |
+|---|---|---|---|
+| 1 | Cooking at home | /eɪ/ – /e/ | some / any, countable and uncountable |
+| 2 | Healthy habits | /aɪ/ – /eɪ/ | like / love / hate + -ing |
+| 3 | Breakfast at a café | Final /t/ – /d/ | I'd like…, Would you like…? |
+| 4 | Clothes shopping | Initial clusters: dr, tr, cl, sk | I'm looking for…, comparatives |
+| 5 | Describing clothes | /oʊ/ – /ɔː/ | She's wearing… + adjective before noun |
+| 6 | At the pharmacy | Final /k/ – /ɡ/ | anything for…? How many / How much |
+| 7 | Making a doctor's appointment | Final /p/ – /b/ | would like + to + verb |
+| 8 | Feeling sick at work | /aʊ/ – /oʊ/ | I'm feeling…, should |
+| 9 | Food you like and dislike | Week review | like + -ing, would like, some / any review |
+| R | Week 6 review | | Checkpoint: 15 random items + a role-play without hints (70 to pass, 85 to skip the week early; unlocks Week 7) |
 
 ## Sound cards and Sound Lab
 
