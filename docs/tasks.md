@@ -2219,3 +2219,86 @@ Checklist:
 - Every A1 lesson can be completed end-to-end; each exercise type renders and grades correctly.
 - AI failures show a friendly retry message, never a blank page.
 - Full study run of A1 by the learner; content fixes logged and applied.
+
+# Part 3 - A2 Foundation
+
+Goal of Part 3: a second level built on the A1 engine — 40 CORE lessons, 10 grammar points (G10-G19), connected speech, A2 vocabulary. Syllabus and goals: `docs/foundation-spec.md` §1.1 and §2.4. Same conventions as Part 2; content prefix `a2-`, built in `content/a2/` with the A1 `lesson_kit.py`.
+
+## 23. Milestone 22 - Make the Engine Level-Aware
+
+### Task 78 - A2 Band Level and Cross-Level Unlocking
+
+Requirements:
+
+- Seed band level A2 (`band_score = 2.0`, `cefr_level = A2`) in course `foundation-english`, idempotent, in `-only-foundation`.
+- `weekgate`: the first CORE week of a level is locked until the last checkpoint of the previous level in the same course is passed (A1 Week 4 → A2 Week 1). IELTS bands unchanged.
+- Roadmap shows A2 under A1 with the lock reason "Hoàn thành A1 để mở A2".
+
+Acceptance criteria:
+
+- A user who has not passed the A1 Week 4 checkpoint sees A2 Week 1 locked; after passing it, A2 Week 1 lesson 1 opens.
+
+### Task 79 - Remove A1 Hard-Coding
+
+Requirements:
+
+- Level comes from the lesson's band level everywhere it is now fixed to "A1": AI practice generation (`practice/generate.go`: max 12 words at A1, 15 at A2), practice focus level, short-answer and writing grading prompts (A2 rubric, spec §2.4), content import defaults (`cefrLevel` from the bundle, else the topic's level).
+- Writing validation and prompts accept 8-12 sentences when the activity sets them.
+- Unit tests for the A1/A2 rules.
+
+### Task 80 - Foundation Dashboard per Level
+
+Requirements:
+
+- `/foundation` gets A1 / A2 tabs (default: the level of the next lesson); `GET /foundation/summary?level=A2` returns the same shape with A2 targets.
+- "A2 reached" checklist from spec §1.1.
+
+## 24. Milestone 23 - A2 Content Tools
+
+### Task 81 - Content Kit for A2
+
+Requirements:
+
+- `lesson_kit.py` takes the level (`start_week(level="A2", ...)`): slugs, vocabulary prefix, sentence-length check (≤ 15 words), listening rate 0.95 in the audio manifest.
+- `content/a2/` with `build_grammar.py`, `build_sounds.py`, `build_scenarios.py`, `build_weekN.py`, `check_import.py` (A2 bundle list).
+- `generate_lesson_audio.sh` accepts the content folder and speaking rate.
+
+### Task 82 - Connected-Speech Exercises
+
+Requirements:
+
+- `DICTATION` and `GAP_FILL` accept `connectedSpeech: true`: feedback shows the written form and the spoken form (e.g. *going to* → /ˈɡʌnə/) and the sound card for the rule.
+- Sound cards for the A2 rules (weak forms, linking, elision, contractions) in `a2-sounds.json`.
+
+## 25. Milestone 24 - A2 Content
+
+### Task D11 - A2 Vocabulary
+
+- CEFR-J Wordlist A2 entries, grouped into theme topics (track `VOCABULARY`, slugs `a2-…`), with IPA, Vietnamese meaning, definition, example + translation, audio — same pipeline as D1-D4.
+
+### Task D12 - A2 Grammar and Sounds Bundles
+
+- `a2-grammar.json`: G10-G19 theory cards and practice banks. `a2-sounds.json`: A2 sound rules and minimal pairs.
+
+### Task D13 - A2 Scenarios
+
+- 36 situation scenarios + 4 checkpoint scenarios (`cefrLevel = A2`, `maxTurns = 10`), each with a small problem to solve.
+
+### Task D14-D17 - A2 Weeks 1-4
+
+- One task per week: 9 lessons + checkpoint, writing prompts, audio manifest; import and `check_import.py` clean.
+
+## 26. Milestone 25 - A2 Completion
+
+### Task 83 - A2 Level Completion
+
+Requirements:
+
+- Passing the A2 Week 4 checkpoint marks A2 done on the dashboard (badge + date) and the roadmap.
+
+### Task 84 - A2 QA and Study Run
+
+Checklist:
+
+- Every A2 lesson can be completed end-to-end; connected-speech feedback is correct.
+- Full study run of A2 by the learner; content fixes logged and applied.
