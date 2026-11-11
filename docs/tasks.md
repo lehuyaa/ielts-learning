@@ -2220,42 +2220,73 @@ Checklist:
 - AI failures show a friendly retry message, never a blank page.
 - Full study run of A1 by the learner; content fixes logged and applied.
 
-# Part 3 - A2 Foundation
+# Part 3 - A1 Extension and A2 Foundation
 
-Goal of Part 3: a second level built on the A1 engine — 40 CORE lessons, 10 grammar points (G10-G19), connected speech, A2 vocabulary. Syllabus and goals: `docs/foundation-spec.md` §1.1 and §2.4. Same conventions as Part 2; content prefix `a2-`, built in `content/a2/` with the A1 `lesson_kit.py`.
+Goal of Part 3: reach the Cambridge guided-learning hours — A1 about 90-100 hours (8 weeks), A2 about 90-100 more (8 weeks) — at about 2 hours a day, with a fast track for learners who already know a part. Spec: `docs/foundation-spec.md` §1.1, §2.3-§2.5. Same conventions as Part 2; A2 content prefix `a2-`, built in `content/a2/` with the shared `lesson_kit.py`.
 
-## 23. Milestone 22 - Make the Engine Level-Aware
+## 23. Milestone 22 - Fast Track
 
-### Task 78 - A2 Band Level and Cross-Level Unlocking
+### Task 78 - Skip a Lesson
+
+Requirements:
+
+- "Tôi biết rồi" on an unlocked CORE lesson that is not done: `POST /lessons/:id/test-out` starts a 6-item quick test drawn from the lesson's exercises (one per skill where possible, same draw rule as checkpoints); answers through the existing exercise endpoints.
+- Score ≥ 90 marks every required activity done, unlocks the next lesson, gives the test XP only. Wrong items go to the mistake log.
+- Lesson Player shows the button and the result.
+
+### Task 79 - Skip a Week
+
+Requirements:
+
+- The week's checkpoint can be opened from the first lesson of the week. Taken early, its pass mark is 85; passing marks all lessons of the week done and unlocks the next week. One early attempt per day.
+- Roadmap shows "Kiểm tra vượt tuần" on the current week.
+
+## 24. Milestone 23 - A1 Weeks 5-8
+
+### Task 80 - Lesson Targets from Content
+
+Requirements:
+
+- The dashboard targets (lessons, checkpoints) are counted from the level's published CORE lessons instead of the fixed 36/4, so A1 becomes 72/8 when weeks 5-8 are imported.
+- `build_scenarios.py` handles weeks 5-8 (72 + 8 scenarios).
+
+### Task D18-D21 - A1 Weeks 5-8
+
+- One task per week (spec §2.3 table): 9 lessons reviewing G1-G9 + checkpoint, longer dialogues (≤ 60 s) and texts (≤ 120 words), writing prompts, scenarios, audio manifest; import and `check_import.py` clean.
+
+## 25. Milestone 24 - Make the Engine Level-Aware
+
+### Task 81 - A2 Band Level and Cross-Level Unlocking
 
 Requirements:
 
 - Seed band level A2 (`band_score = 2.0`, `cefr_level = A2`) in course `foundation-english`, idempotent, in `-only-foundation`.
-- `weekgate`: the first CORE week of a level is locked until the last checkpoint of the previous level in the same course is passed (A1 Week 4 → A2 Week 1). IELTS bands unchanged.
+- `weekgate`: the first CORE week of a level is locked until the last checkpoint of the previous level in the same course is passed (A1 Week 8 → A2 Week 1). IELTS bands unchanged.
 - Roadmap shows A2 under A1 with the lock reason "Hoàn thành A1 để mở A2".
 
 Acceptance criteria:
 
-- A user who has not passed the A1 Week 4 checkpoint sees A2 Week 1 locked; after passing it, A2 Week 1 lesson 1 opens.
+- A user who has not passed the A1 Week 8 checkpoint sees A2 Week 1 locked; after passing it, A2 Week 1 lesson 1 opens.
 
-### Task 79 - Remove A1 Hard-Coding
+### Task 82 - Remove A1 Hard-Coding
 
 Requirements:
 
 - Level comes from the lesson's band level everywhere it is now fixed to "A1": AI practice generation (`practice/generate.go`: max 12 words at A1, 15 at A2), practice focus level, short-answer and writing grading prompts (A2 rubric, spec §2.4), content import defaults (`cefrLevel` from the bundle, else the topic's level).
 - Writing validation and prompts accept 8-12 sentences when the activity sets them.
+- Checkpoints accept `itemCount` 20 for review weeks.
 - Unit tests for the A1/A2 rules.
 
-### Task 80 - Foundation Dashboard per Level
+### Task 83 - Foundation Dashboard per Level
 
 Requirements:
 
 - `/foundation` gets A1 / A2 tabs (default: the level of the next lesson); `GET /foundation/summary?level=A2` returns the same shape with A2 targets.
-- "A2 reached" checklist from spec §1.1.
+- "A2 reached" checklist from spec §1.1; study hours (sum of time in lessons) against the 90-100 h target.
 
-## 24. Milestone 23 - A2 Content Tools
+## 26. Milestone 25 - A2 Content Tools
 
-### Task 81 - Content Kit for A2
+### Task 84 - Content Kit for A2
 
 Requirements:
 
@@ -2263,14 +2294,14 @@ Requirements:
 - `content/a2/` with `build_grammar.py`, `build_sounds.py`, `build_scenarios.py`, `build_weekN.py`, `check_import.py` (A2 bundle list).
 - `generate_lesson_audio.sh` accepts the content folder and speaking rate.
 
-### Task 82 - Connected-Speech Exercises
+### Task 85 - Connected-Speech Exercises
 
 Requirements:
 
 - `DICTATION` and `GAP_FILL` accept `connectedSpeech: true`: feedback shows the written form and the spoken form (e.g. *going to* → /ˈɡʌnə/) and the sound card for the rule.
 - Sound cards for the A2 rules (weak forms, linking, elision, contractions) in `a2-sounds.json`.
 
-## 25. Milestone 24 - A2 Content
+## 27. Milestone 26 - A2 Content
 
 ### Task D11 - A2 Vocabulary
 
@@ -2282,23 +2313,23 @@ Requirements:
 
 ### Task D13 - A2 Scenarios
 
-- 36 situation scenarios + 4 checkpoint scenarios (`cefrLevel = A2`, `maxTurns = 10`), each with a small problem to solve.
+- 72 situation scenarios + 8 checkpoint scenarios (`cefrLevel = A2`, `maxTurns = 10`), each with a small problem to solve.
 
-### Task D14-D17 - A2 Weeks 1-4
+### Task D14-D17 and D22-D25 - A2 Weeks 1-8
 
-- One task per week: 9 lessons + checkpoint, writing prompts, audio manifest; import and `check_import.py` clean.
+- One task per week (D14-D17 = weeks 1-4, D22-D25 = weeks 5-8): 9 lessons + checkpoint, writing prompts, audio manifest; import and `check_import.py` clean. Weeks 4 and 8 are review weeks with 20-item checkpoints.
 
-## 26. Milestone 25 - A2 Completion
+## 28. Milestone 27 - A2 Completion
 
-### Task 83 - A2 Level Completion
+### Task 86 - Level Completion
 
 Requirements:
 
-- Passing the A2 Week 4 checkpoint marks A2 done on the dashboard (badge + date) and the roadmap.
+- Passing the last checkpoint of a level marks it done on the dashboard (badge + date) and the roadmap (A1 and A2).
 
-### Task 84 - A2 QA and Study Run
+### Task 87 - A1 Extension and A2 QA and Study Run
 
 Checklist:
 
-- Every A2 lesson can be completed end-to-end; connected-speech feedback is correct.
-- Full study run of A2 by the learner; content fixes logged and applied.
+- Every lesson of A1 weeks 5-8 and A2 can be completed end-to-end; fast-track tests and connected-speech feedback are correct.
+- Full study run by the learner; content fixes logged and applied.

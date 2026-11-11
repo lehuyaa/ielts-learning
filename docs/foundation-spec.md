@@ -1,6 +1,6 @@
 # Foundation English Spec (CEFR A1 → B2)
 
-Status: A1 done (Milestones 13-21, Tasks 49-77). A2 drafted in §1.1 and §2.4 (Milestones 22-25, Tasks 78-84). B1-B2 reuse the same model with new content.
+Status: A1 done (Milestones 13-21, Tasks 49-77). A1 extended to 8 weeks and A2 (8 weeks) drafted in §1.1, §2.3-§2.5 (Part 3: Milestones 22-27, Tasks 78-87). B1-B2 reuse the same model with new content.
 
 This spec is the source of truth for Part 2 of `docs/tasks.md`. Table and endpoint summaries are mirrored in `docs/database-v2.md` §14 and `docs/api-v2.md` §23. Coding rules from `AGENTS.md` still apply (module pattern, React Query, axios only, validation contracts on both sides, Swagger after endpoint changes).
 
@@ -13,7 +13,7 @@ Content is for private, personal study only.
 The learner is a Vietnamese adult who has lost their English foundation. After A1 they can:
 
 - introduce themselves and talk about work, family and daily routine in simple sentences;
-- handle 36 everyday situations (office, shopping, travel, health, phone);
+- handle 72 everyday situations (office, shopping, travel, health, phone, home, free time);
 - read and pronounce any word from its IPA, including final sounds;
 - understand slow, clear speech and short texts (messages, notices, menus, schedules);
 - write a 5-7 sentence paragraph with no tense mistakes.
@@ -26,7 +26,7 @@ After A2 the learner can:
 
 - tell what happened and what used to be true (childhood, last job, a holiday, a small accident);
 - talk about experience and recent news (*Have you ever…? I've just…*), e.g. in a job interview or a stand-up;
-- handle 36 more situations around home, work, services and social life, including problems (repairs, complaints, delays, negotiating);
+- handle 72 more situations around home, work, services and social life, including problems (repairs, complaints, delays, negotiating);
 - follow everyday conversations at a natural but clear speed (1-2 minutes) and texts of 150-250 words (emails, ads, rules, reviews);
 - recognise connected speech: weak forms, contractions, linking and *gonna / wanna* when listening;
 - write an 8-10 sentence email or story (80-120 words) with past, present perfect and future forms used correctly.
@@ -55,7 +55,7 @@ A CEFR level has two kinds of topics, stored in `topics.track`:
 
 | Track | Purpose | Unlocking |
 |---|---|---|
-| `CORE` | Week 1…4: one lesson per everyday situation, each lesson = a sequence of skill activities | Sequential inside the level (finish lesson n to unlock n+1); a week's checkpoint must be passed to unlock the next week |
+| `CORE` | Week 1…8: one lesson per everyday situation, each lesson = a sequence of skill activities | Sequential inside the level (finish lesson n to unlock n+1); a week's checkpoint must be passed to unlock the next week |
 | `VOCABULARY` | Theme word banks (the 14 topics / 92 lessons from Task 44) for flashcards and quick quizzes | Always unlocked, no effect on CORE unlocking |
 
 IELTS topics are `CORE` (default), so the IELTS roadmap behaves exactly as today.
@@ -64,7 +64,7 @@ Roadmap rule change: the "previous lesson completed" chain is computed **per cou
 
 ### 2.3 A1 syllabus
 
-4 weeks × 9 situation lessons + 1 checkpoint per week = 40 CORE lessons.
+8 weeks × 9 situation lessons + 1 checkpoint per week = 80 CORE lessons. Weeks 1-4 teach G1-G9; weeks 5-8 add no new grammar point but recycle G1-G9 in new situations with longer texts (A1+ stretch: dialogues up to 60 s, reading up to 120 words, writing up to 8 sentences).
 
 Every situation lesson contains, in this order (activities marked * are optional):
 
@@ -83,11 +83,20 @@ Every situation lesson contains, in this order (activities marked * are optional
 | 3 | G6 adjectives, comparatives, superlatives · G7 *can / must / should* | Asking for directions · Taking a taxi · Buying tickets · Airport check-in · Hotel check-in/out · Train and bus times · Describing symptoms · Buying medicine · At the bank | /θ/–/ð/ · /s/–/z/ · /ʃ/–/ʒ/ · /tʃ/–/dʒ/ · /f/–/v/ · /l/–/r/ · final consonant clusters |
 | 4 | G8 past simple (regular + 20 irregular) · G9 future: *will / be going to* | Phone messages · Invitations · Arranging to meet · Changing plans · Weather small talk · Your weekend · Sending a parcel · Reporting a problem · Emergency help | /m/ /n/ /ŋ/ · /h/ /w/ /j/ · past -ed /t/ /d/ /ɪd/ · sentence stress · linking sounds |
 
+
+Weeks 5-8 (consolidation, each lesson reviews the grammar points listed):
+
+| Week | Grammar review | Situations (lessons) | Sounds (review in context) |
+|---|---|---|---|
+| 5 · Home and Neighbourhood | G1-G3, G5 | Describing your home · Your neighbourhood · Household chores · Meeting a new neighbour · At the supermarket · Paying bills · Calling a repair service · Lost keys · A typical Sunday | long/short vowels in sentences · plural and 3rd person -s · word stress (2 syllables) |
+| 6 · Food, Clothes and Health | G3-G4, G6 | Cooking at home · Healthy habits · Breakfast at a café · Clothes shopping · Describing clothes · At the pharmacy · Making a doctor's appointment · Feeling sick at work · Food you like and dislike | diphthongs in sentences · /p/–/b/ /t/–/d/ /k/–/ɡ/ in final position · consonant clusters |
+| 7 · Free Time and Travel | G6-G8 | Sports you play · Going to the cinema · A day trip · At the museum · Renting a bike · Asking a stranger to take a photo · Camping weekend · Talking about a trip you took · Buying souvenirs | /θ/–/ð/ · /l/–/r/ · past -ed in sentences |
+| 8 · Real Life Review | G1-G9 | Birthday party · Tết holiday · Plans for next month · Writing a postcard · Shopping online · A job fair · Helping a tourist · A busy day at work · About me: then and now | sentence stress · linking sounds · intonation of questions |
 Checkpoint lesson (end of each week): one `CHECKPOINT` activity mixing exercises from the week (grammar, listening, reading) and one speaking role-play without hints. Pass mark 70.
 
 ### 2.4 A2 syllabus
 
-Same shape as A1: 4 weeks × 9 situation lessons + 1 checkpoint per week = 40 CORE lessons in band level A2 (`band_score = 2.0`, `cefr_level = A2`), plus VOCABULARY topics with the A2 word list. Slugs are prefixed `a2-`; grammar points continue the numbering (G10…G19), so `grammar_points` stays one list.
+Same shape as A1: 8 weeks × 9 situation lessons + 1 checkpoint per week = 80 CORE lessons in band level A2 (`band_score = 2.0`, `cefr_level = A2`), plus VOCABULARY topics with the A2 word list. Slugs are prefixed `a2-`; grammar points continue the numbering (G10…G19), so `grammar_points` stays one list. A2 does not have more lessons than A1: each lesson is longer and denser (about 75 minutes instead of 55).
 
 Differences from A1 inside a lesson:
 
@@ -99,21 +108,42 @@ Differences from A1 inside a lesson:
 | `READING`* | 40-80 words | 150-250 words (email, notice, ad, review, rules) |
 | `WRITING`* | 5-7 sentences | 8-10 sentences / 80-120 words; email, message or short story with a frame |
 | `SPEAKING` | max 10-word AI turns | A2 rules in §6.1; the task has a small problem to solve (e.g. the room is not ready) |
+| Time per lesson | about 55 min | about 75 min |
 | Checkpoint pass mark | 70 | 70 |
 
 | Week | Grammar points | Situations (lessons) | Sounds and connected speech |
 |---|---|---|---|
-| 1 · Past and Stories | G10 past continuous + *when / while* · G11 *used to* + 40 more irregular verbs | Your childhood · Telling what happened · Describing a holiday · Lost property · Your last job · Life events · A funny story · Witness report · Catching up with an old friend | schwa /ə/ in unstressed syllables · weak *was / were* · word stress (3+ syllables) · /ɔː/–/ɑː/ · past -ed review in fast speech |
-| 2 · Experience and Work | G12 present perfect: *ever / never, just / already / yet* · G13 present perfect vs past simple, *for / since* | Job interview · Talking about your experience · First day at a new job · Progress update (stand-up) · Sharing news · Travel experiences · Reviewing a restaurant · Complaining about a delay · Renewing documents | contractions *I've, she's, hasn't* · weak *have / has* (h-dropping) · linking consonant → vowel · intonation: yes/no vs wh- questions |
-| 3 · Home, Food and Rules | G14 countable/uncountable + *some / any / much / many / a few / a little* · G15 *have to / don't have to / mustn't* + *might / could* (possibility) · G16 verb + *-ing* / *to*-infinitive, *would like to* | Grocery shopping · Following a recipe · Renting a flat · Asking for repairs · Workplace rules · Joining a gym · Doctor's follow-up · Planning a party · Asking a neighbour for a favour | initial clusters /str/ /spl/ /skr/ · silent letters · weak *to* /tə/ · *can / can't* in fast speech · /ʃ/–/tʃ/ review |
-| 4 · Plans, People and Opinions | G17 first conditional + *when / as soon as* · G18 relative clauses *who / which / that / where* · G19 *too / enough*, *(not) as … as*, adverbs of manner | Planning a trip · Making suggestions · Describing people · Recommending places · Comparing options · Giving opinions on a film · Negotiating a price · Online meeting problems · A farewell party | sentence stress for contrast · intonation in lists and offers · linking /j/ /w/ · elision (*nex(t) day*) · *gonna / wanna / gotta* (recognition only) |
+| 1 · Past and Stories | G10 past continuous + *when / while* · G11 *used to* + 40 more irregular verbs | Your childhood · Telling what happened · Describing a holiday · Lost property · Your last job · Life events · A funny story · Witness report · Catching up with an old friend | schwa /ə/ in unstressed syllables · weak *was / were* · word stress (3+ syllables) |
+| 2 · Experiences | G12 present perfect: *ever / never, just / already / yet* | Travel experiences · Sharing news · Food you have tried · Films and books you have seen · Checking tasks before a trip · Visiting a friend's new home · Hotel problems · Lost luggage · Video call with family | contractions *I've, she's, hasn't* · weak *have / has* (h-dropping) |
+| 3 · Work | G13 present perfect vs past simple, *for / since* | Job interview · Talking about your experience · First day at a new job · Progress update (stand-up) · Complaining about a delay · Renewing documents · Opening a bank account · Getting to know a colleague · Performance review | linking consonant → vowel · intonation: yes/no vs wh- questions |
+| 4 · Review 1 | G10-G13 mixed, longer texts | Reporting a stolen phone · An insurance claim · Telling a travel story at work · Customer service follow-up · Applying for a course · Medical history at the doctor's · A school reunion · Introducing a guest · My year so far | /ɔː/–/ɑː/ · past -ed in fast speech · review of weeks 1-3 |
+| 5 · Home and Food | G14 countable/uncountable + *some / any / much / many / a few / a little* · G16 verb + *-ing* / *to*-infinitive, *would like to* | Grocery shopping · Following a recipe · At the market · Ordering food online · Renting a flat · Asking for repairs · Moving house · Planning a party · Asking a neighbour for a favour | initial clusters /str/ /spl/ /skr/ · weak *to* /tə/ · weak *of* /əv/ |
+| 6 · Rules, Health and Services | G15 *have to / don't have to / mustn't* + *might / could* (possibility) | Workplace rules · Joining a gym · Doctor's follow-up · At the dentist · Pharmacy advice · Building rules · At the repair shop · Parent-teacher meeting · Visa appointment | *can / can't* in fast speech · silent letters · /ʃ/–/tʃ/ review |
+| 7 · Plans and People | G17 first conditional + *when / as soon as* · G18 relative clauses *who / which / that / where* | Planning a trip · Making suggestions · Weather and plans · Booking a tour · Describing people · Recommending places · Introducing your team · Explaining how something works · Online meeting problems | sentence stress for contrast · intonation in lists and offers |
+| 8 · Opinions and Review 2 | G19 *too / enough*, *(not) as … as*, adverbs of manner · review G10-G18 | Comparing options · Giving opinions on a film · Negotiating a price · Choosing a phone plan · The room is too small · Weekend debate · Feedback on a service · A farewell party · Looking back: then and now | linking /j/ /w/ · elision (*nex(t) day*) · *gonna / wanna / gotta* (recognition only) |
 
 Rules:
 
-- A2 Week 1 unlocks when the A1 Week 4 checkpoint is passed (same `weekgate` rule across levels inside the course). A2 VOCABULARY topics are always open.
+- A2 Week 1 unlocks when the A1 Week 8 checkpoint is passed (same `weekgate` rule across levels inside the course). A2 VOCABULARY topics are always open.
+- Weeks 4 and 8 are review weeks: their checkpoints draw from all weeks since the previous review (mid-level and end-of-level test, `itemCount` 20 instead of 12).
 - Exercises reuse the A1 types (§5); sentences may be up to 15 words. Connected-speech items use `DICTATION` and `GAP_FILL` on the listening transcript; relative clauses and conditionals use `TRANSFORM` (join two sentences) and `REORDER`.
-- Role-play scenarios: 36 + 4 checkpoint scenarios with `cefrLevel = A2`, 10 learner turns (`maxTurns = 10`).
+- Role-play scenarios: 72 + 8 checkpoint scenarios with `cefrLevel = A2`, 10 learner turns (`maxTurns = 10`).
 - Writing prompts use `minSentences = 8`, `maxSentences = 12` and are graded with the A2 rubric (§6.3: tense consistency and linking words *because, so, but, then, after that* count).
+
+### 2.5 Study time and fast track
+
+Target hours follow Cambridge guided learning hours: A1 about 90-100 hours from zero, A2 about 180-200 hours from zero (90-100 more after A1).
+
+| Level | Lessons | One content week | Weeks at 2 h/day, 6 days |
+|---|---|---|---|
+| A1 | 72 + 8 checkpoints | 9 × ~55 min + checkpoint + flashcard/mistake review ≈ 11-12 h | ~8 weeks (~95 h) |
+| A2 | 72 + 8 checkpoints | 9 × ~75 min + checkpoint + review ≈ 14 h | ~8-9 weeks at 2 h every day (~110 h) |
+
+Weeks are content units, not calendar weeks: the app never blocks by date. Progress is gated by mastery, so a fast learner moves on sooner:
+
+- Vocabulary: spaced repetition already spreads known words out (an "Easy" card comes back after days, then weeks).
+- Skip a lesson ("Tôi biết rồi"): a 6-item quick test drawn from the lesson's exercises; ≥ 90 marks the lesson done (XP for the test only) and unlocks the next one. Wrong items go to the mistake log.
+- Skip a week: the week's checkpoint can be taken from the first day of the week; ≥ 85 (instead of 70) completes every lesson of the week and unlocks the next week. One early attempt per day.
 
 ---
 
@@ -632,7 +662,7 @@ Error codes added: `ACTIVITY_LOCKED`, `EXERCISE_NOT_IN_ACTIVITY`, `INVALID_ANSWE
 | `/grammar` · `/grammar/:slug` | grammar list with mastery, theory card | 54, 56 |
 | `/pronunciation` · `/pronunciation/:symbol` | IPA chart, sound card | 57 |
 | `/mistakes` | mistake log and review | 73 |
-| `/foundation` | A1 dashboard; level tabs A1/A2 | 76, 80 |
+| `/foundation` | A1 dashboard; level tabs A1/A2 | 76, 83 |
 
 Components (in `src/features/`): `activity/` (player shell, progress, result), `exercise/` (one renderer per exercise type, registered in a map keyed by type), `audio/` (player with speed, sentence replay, blurred transcript; reuses `lib/pronunciation.ts`), `writing/` (editor, diff view), `speaking/` (existing session page upgraded), `pronunciation/` (recorder, coloured IPA).
 
@@ -645,5 +675,5 @@ UI language: instructions and feedback in Vietnamese, content in English.
 - Azure free tier (5 audio hours/month) is enough for one learner; confirm before Task 71.
 - Whether CHECKPOINT failures should re-lock the following week or only block it (current rule: only block).
 - A2 syllabus drafted in §2.4; B1-B2 syllabi are not yet defined.
-- A2 Week 1 locked until A1 is finished (current proposal), or open to anyone who wants to skip A1?
+- A2 Week 1 locked until A1 is finished (current rule); the fast track (§2.5) is the way to go faster.
 - With OpenAI pronunciation scoring (word-level only), A2 connected-speech items are checked by listening exercises, not by recording.
