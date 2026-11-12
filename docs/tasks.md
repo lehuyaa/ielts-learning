@@ -2338,6 +2338,8 @@ Status: done. `content/a2/build_grammar.py` → `a2-grammar.json`: 10 theory car
 
 - 72 situation scenarios + 8 checkpoint scenarios (`cefrLevel = A2`, `maxTurns = 10`), each with a small problem to solve.
 
+Status: done. `content/a2/build_scenarios.py` → `a2-scenarios.json`: 72 situation role-plays (the situations of spec §2.4, week by week) + 8 checkpoints, `cefrLevel` A2, 10 learner turns (end-of-A2 checkpoint: 12), opening lines of at most 15 words and target patterns from the week's grammar (G15-G24). Each situation ends with "Problem: …" (room not ready, lost luggage, wrong order, a gap in the CV…); the role-play prompt now tells the AI partner to raise the problem and let the learner solve it (`aiconversation/prompt.go`, only when the situation has a problem), and the task ends with "and solve the problem" so the report checks it. Groups "A2 · Week N · …", listed after A1 (`orderIndex` 101+). Model dialogues are linked once the week bundles exist (`BUILT_WEEKS`).
+
 ### Task D14-D17 and D22-D25 - A2 Weeks 1-8
 
 - One task per week (D14-D17 = weeks 1-4, D22-D25 = weeks 5-8): 9 lessons + checkpoint, writing prompts, audio manifest; import and `check_import.py` clean. Weeks 4 and 8 are review weeks with 20-item checkpoints.

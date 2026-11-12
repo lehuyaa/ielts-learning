@@ -239,6 +239,8 @@ Role-play scenarios:
 - A SPEAKING activity links to a scenario with `scenarioSlug`; it completes with the
   learner's latest finished session (passes only when the task was completed).
 - AI chat quota per learner per day: `AI_CHAT_DAILY_LIMIT` (default 200).
+- A2: import `content/a2/a2-scenarios.json` (80 role-plays, each with a problem to
+  solve) the same way: before and again after the A2 week bundles.
 
 Lesson audio: `content/a1/generate_lesson_audio.sh` (macOS) writes
 `frontend/public/audio/a1/**.m4a` from `audio_manifest_*.tsv`.

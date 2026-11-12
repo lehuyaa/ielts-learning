@@ -1,0 +1,1534 @@
+{
+  "version": 1,
+  "courseSlug": "foundation-english",
+  "cefrLevel": "A2",
+  "scenarios": [
+    {
+      "slug": "a2-w1-your-childhood",
+      "title": "Tuổi thơ của bạn",
+      "description": "A new colleague asks about where you grew up. Problem: She grew up in a big city and does not understand village life, so you must explain it with examples.",
+      "cefrLevel": "A2",
+      "role": "a new colleague called Emma who grew up in London",
+      "task": "describe your childhood: where you lived, what you used to do and one thing that was different, and solve the problem",
+      "targetPatterns": [
+        "I grew up in ...",
+        "I used to ... every day.",
+        "We didn't use to have ...",
+        "When I was ..., I ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "So where did you grow up? Was it a big city?",
+      "group": "A2 · Week 1 · Past and Stories",
+      "duration": "8 min",
+      "orderIndex": 101
+    },
+    {
+      "slug": "a2-w1-telling-what-happened",
+      "title": "Kể lại chuyện đã xảy ra",
+      "description": "You arrive at work late and wet. Your manager asks what happened. Problem: Your manager thinks you overslept; you must explain the real story in order.",
+      "cefrLevel": "A2",
+      "role": "the learner's manager, Ms Lan",
+      "task": "explain why you are late: what you were doing when the problem happened and what you did next, and solve the problem",
+      "targetPatterns": [
+        "I was ...ing when ...",
+        "While I was ..., ...",
+        "Suddenly, ...",
+        "In the end, I ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "You're very late today. Did you oversleep?",
+      "group": "A2 · Week 1 · Past and Stories",
+      "duration": "8 min",
+      "orderIndex": 102
+    },
+    {
+      "slug": "a2-w1-describing-a-holiday",
+      "title": "Kể về kỳ nghỉ",
+      "description": "Back at work after a holiday. A colleague wants to hear about your trip. Problem: It rained for two days of the holiday; tell him what you did instead.",
+      "cefrLevel": "A2",
+      "role": "a colleague called Ben",
+      "task": "talk about your holiday: where you went, what you did, the weather problem and what you liked best, and solve the problem",
+      "targetPatterns": [
+        "We went to ...",
+        "It was raining when we ...",
+        "So we ... instead.",
+        "The best part was ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Welcome back! How was your holiday?",
+      "group": "A2 · Week 1 · Past and Stories",
+      "duration": "8 min",
+      "orderIndex": 103
+    },
+    {
+      "slug": "a2-w1-lost-property",
+      "title": "Báo mất đồ",
+      "description": "At the lost property office of a train station. Problem: Many black bags were handed in today; you must describe yours in detail and say where you left it.",
+      "cefrLevel": "A2",
+      "role": "a lost property officer",
+      "task": "report your lost bag: when and where you lost it, what it looks like and what is inside, and solve the problem",
+      "targetPatterns": [
+        "I left my bag on the ...",
+        "I was getting off when ...",
+        "It's black with a ...",
+        "There was a ... inside."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Good morning. Lost property. What did you lose?",
+      "group": "A2 · Week 1 · Past and Stories",
+      "duration": "8 min",
+      "orderIndex": 104
+    },
+    {
+      "slug": "a2-w1-your-last-job",
+      "title": "Công việc cũ của bạn",
+      "description": "Coffee with a new manager who wants to know your work history. Problem: She asks why you left your last job; give a clear, polite reason.",
+      "cefrLevel": "A2",
+      "role": "the learner's new manager, Ms Hoa",
+      "task": "describe your last job: the company, what you used to do and why you left, and solve the problem",
+      "targetPatterns": [
+        "I used to work for ...",
+        "I was responsible for ...",
+        "I left because ...",
+        "I learned how to ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Tell me about your last job. What did you do there?",
+      "group": "A2 · Week 1 · Past and Stories",
+      "duration": "8 min",
+      "orderIndex": 105
+    },
+    {
+      "slug": "a2-w1-life-events",
+      "title": "Những dấu mốc trong đời",
+      "description": "A friend is making a photo book about your life for your birthday. Problem: She has the dates wrong on two photos; correct her.",
+      "cefrLevel": "A2",
+      "role": "a friend called Mai",
+      "task": "talk about important events in your life and correct the wrong dates, and solve the problem",
+      "targetPatterns": [
+        "I was born in ...",
+        "I graduated in ...",
+        "No, that was in ..., not ...",
+        "We moved to ... when I was ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Look at this photo! Is this your graduation in 2015?",
+      "group": "A2 · Week 1 · Past and Stories",
+      "duration": "8 min",
+      "orderIndex": 106
+    },
+    {
+      "slug": "a2-w1-a-funny-story",
+      "title": "Một câu chuyện vui",
+      "description": "At a team dinner, everyone tells a funny story. Problem: A colleague doesn't believe your story; give more details to convince him.",
+      "cefrLevel": "A2",
+      "role": "a colleague called Tuan",
+      "task": "tell a funny thing that happened to you, with background (was ...ing) and main events, and solve the problem",
+      "targetPatterns": [
+        "One day, I was ...ing when ...",
+        "Then ...",
+        "Everyone laughed because ...",
+        "It really happened!"
+      ],
+      "maxTurns": 10,
+      "openingLine": "OK, your turn! Tell us something funny that happened to you.",
+      "group": "A2 · Week 1 · Past and Stories",
+      "duration": "8 min",
+      "orderIndex": 107
+    },
+    {
+      "slug": "a2-w1-witness-report",
+      "title": "Làm nhân chứng",
+      "description": "You saw a motorbike accident near your office. A police officer asks you questions. Problem: The officer needs exact details; you saw only part of it, so say what you saw and what you didn't see.",
+      "cefrLevel": "A2",
+      "role": "a police officer",
+      "task": "describe the accident: where you were, what you were doing, what you saw and what the people looked like, and solve the problem",
+      "targetPatterns": [
+        "I was standing at ... when ...",
+        "The man was wearing ...",
+        "He was driving very fast.",
+        "I didn't see ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Excuse me, did you see the accident? What happened?",
+      "group": "A2 · Week 1 · Past and Stories",
+      "duration": "8 min",
+      "orderIndex": 108
+    },
+    {
+      "slug": "a2-w1-catching-up",
+      "title": "Gặp lại bạn cũ",
+      "description": "You meet an old school friend at a cafe after ten years. Problem: She remembers a school event differently; tell her your version.",
+      "cefrLevel": "A2",
+      "role": "an old school friend called Linh",
+      "task": "catch up: talk about school days, what you used to do together and what you did after school, and solve the problem",
+      "targetPatterns": [
+        "Do you remember when we ...?",
+        "We used to ...",
+        "After school, I ...",
+        "No, I think it was ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Oh my god, is that you? It's been ten years!",
+      "group": "A2 · Week 1 · Past and Stories",
+      "duration": "8 min",
+      "orderIndex": 109
+    },
+    {
+      "slug": "a2-w1-checkpoint",
+      "title": "Kiểm tra tuần 1: Chuyện hồi đó",
+      "description": "A new friend asks about your past at a dinner party. Problem: She mixes you up with another guest; correct her and tell your real story.",
+      "cefrLevel": "A2",
+      "role": "a new friend called Hanna",
+      "task": "talk about your childhood (used to), a life event and something surprising that happened (was ...ing when ...), and solve the problem",
+      "targetPatterns": [
+        "I used to ...",
+        "When I was ..., I ...",
+        "I was ...ing when ...",
+        "No, that wasn't me. I ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "So you grew up in Hanoi and used to be a teacher, right?",
+      "group": "A2 · Week 1 · Past and Stories",
+      "duration": "10 min",
+      "orderIndex": 110
+    },
+    {
+      "slug": "a2-w2-travel-experiences",
+      "title": "Kinh nghiệm du lịch",
+      "description": "A new colleague who loves travel asks about places you have been. Problem: He recommends a place you have never been to; ask questions and decide if you want to go.",
+      "cefrLevel": "A2",
+      "role": "a colleague called Daniel who has travelled a lot",
+      "task": "talk about places you have been to and things you have never done, and ask about his trips, and solve the problem",
+      "targetPatterns": [
+        "Have you ever been to ...?",
+        "I've been to ... twice.",
+        "I've never ...",
+        "What was it like?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Have you ever been abroad? I just love travelling.",
+      "group": "A2 · Week 2 · Experiences",
+      "duration": "8 min",
+      "orderIndex": 111
+    },
+    {
+      "slug": "a2-w2-sharing-news",
+      "title": "Chia sẻ tin mới",
+      "description": "You call your sister with some news. Problem: She has heard a wrong version of your news from a cousin; correct it.",
+      "cefrLevel": "A2",
+      "role": "the learner's sister",
+      "task": "share your recent news (new job, new flat or a course) and correct what she heard, and solve the problem",
+      "targetPatterns": [
+        "I've just ...",
+        "I've already ...",
+        "No, I haven't ... yet.",
+        "Guess what!"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Hi! Cousin Nam says you've quit your job. Is it true?",
+      "group": "A2 · Week 2 · Experiences",
+      "duration": "8 min",
+      "orderIndex": 112
+    },
+    {
+      "slug": "a2-w2-food-you-have-tried",
+      "title": "Món ăn bạn đã thử",
+      "description": "At a food festival with a foreign friend. Problem: Your friend wants to try a very spicy dish; warn her and suggest something else.",
+      "cefrLevel": "A2",
+      "role": "a foreign friend called Sophie",
+      "task": "talk about dishes you have tried and never tried, and recommend food to her, and solve the problem",
+      "targetPatterns": [
+        "Have you ever tried ...?",
+        "I've never eaten ...",
+        "It's too spicy for ...",
+        "I recommend ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Wow, so much food! What have you tried here before?",
+      "group": "A2 · Week 2 · Experiences",
+      "duration": "8 min",
+      "orderIndex": 113
+    },
+    {
+      "slug": "a2-w2-films-and-books",
+      "title": "Phim và sách",
+      "description": "Choosing a film for a movie night with friends. Problem: Your friend has already seen your first choice; find a film you both haven't seen.",
+      "cefrLevel": "A2",
+      "role": "a friend called Khoa",
+      "task": "talk about films and books you have seen or read and agree on one film, and solve the problem",
+      "targetPatterns": [
+        "Have you seen ...?",
+        "I've already seen it.",
+        "I haven't read the book yet.",
+        "What about ...?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Movie night! What shall we watch? Have you seen Dune?",
+      "group": "A2 · Week 2 · Experiences",
+      "duration": "8 min",
+      "orderIndex": 114
+    },
+    {
+      "slug": "a2-w2-checking-before-a-trip",
+      "title": "Kiểm tra trước chuyến đi",
+      "description": "The night before a family trip. Your partner checks the list with you. Problem: You haven't booked the taxi to the airport yet; decide what to do now.",
+      "cefrLevel": "A2",
+      "role": "the learner's partner",
+      "task": "check the trip list: say what you have already done and what you haven't done yet, and solve the problem",
+      "targetPatterns": [
+        "Have you packed ... yet?",
+        "I've already ...",
+        "I haven't ... yet.",
+        "I'll do it now."
+      ],
+      "maxTurns": 10,
+      "openingLine": "OK, let's check the list. Have you printed the tickets yet?",
+      "group": "A2 · Week 2 · Experiences",
+      "duration": "8 min",
+      "orderIndex": 115
+    },
+    {
+      "slug": "a2-w2-visiting-a-new-home",
+      "title": "Thăm nhà mới của bạn",
+      "description": "You visit a friend who has just moved to a new flat. Problem: You have brought a present but it's a plant and she has a cat that eats plants; find a solution.",
+      "cefrLevel": "A2",
+      "role": "a friend called Thu",
+      "task": "ask about the new flat (how long, what she has done) and solve the present problem, and solve the problem",
+      "targetPatterns": [
+        "How long have you lived here?",
+        "Have you met the neighbours yet?",
+        "You've done a great job!",
+        "Maybe I can ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Welcome to my new flat! Come in. Oh, what's that?",
+      "group": "A2 · Week 2 · Experiences",
+      "duration": "8 min",
+      "orderIndex": 116
+    },
+    {
+      "slug": "a2-w2-hotel-problems",
+      "title": "Sự cố ở khách sạn",
+      "description": "You arrive at a hotel at 2 p.m. for check-in. Problem: Your room isn't ready yet and you have a meeting at 4 p.m.",
+      "cefrLevel": "A2",
+      "role": "a hotel receptionist",
+      "task": "check in, deal with the room problem (store luggage, wait, change room) and agree a time, and solve the problem",
+      "targetPatterns": [
+        "I've booked a room for ...",
+        "Has the room been cleaned yet?",
+        "Can I leave my luggage here?",
+        "I have a meeting at ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Good afternoon. Welcome to Riverside Hotel. Do you have a booking?",
+      "group": "A2 · Week 2 · Experiences",
+      "duration": "8 min",
+      "orderIndex": 117
+    },
+    {
+      "slug": "a2-w2-lost-luggage",
+      "title": "Mất hành lý",
+      "description": "At the airport baggage desk after a long flight. Problem: Your suitcase hasn't arrived; the airline says it might be in Bangkok.",
+      "cefrLevel": "A2",
+      "role": "an airline baggage officer",
+      "task": "report the missing suitcase, describe it, give your hotel address and ask what happens next, and solve the problem",
+      "targetPatterns": [
+        "My suitcase hasn't arrived.",
+        "It's a large blue suitcase with ...",
+        "I'm staying at ...",
+        "When will you deliver it?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Hello. Is there a problem with your luggage?",
+      "group": "A2 · Week 2 · Experiences",
+      "duration": "8 min",
+      "orderIndex": 118
+    },
+    {
+      "slug": "a2-w2-video-call-with-family",
+      "title": "Gọi video về nhà",
+      "description": "A video call with your parents while you are working in another city. Problem: The connection keeps cutting out; deal with it and still share your news.",
+      "cefrLevel": "A2",
+      "role": "the learner's mother",
+      "task": "tell your mother what you have done this week, deal with the bad connection and ask about home, and solve the problem",
+      "targetPatterns": [
+        "Can you hear me now?",
+        "You're cutting out.",
+        "This week I've ...",
+        "Have you been to the doctor yet?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Hello? Hello? Can you hear me? The picture is frozen!",
+      "group": "A2 · Week 2 · Experiences",
+      "duration": "8 min",
+      "orderIndex": 119
+    },
+    {
+      "slug": "a2-w2-checkpoint",
+      "title": "Kiểm tra tuần 2: Trải nghiệm của bạn",
+      "description": "A travel blogger interviews you about your experiences. Problem: Your hotel booking for next week has just been cancelled; ask her for advice too.",
+      "cefrLevel": "A2",
+      "role": "a travel blogger called Leo",
+      "task": "talk about places you have been, things you have never done, what you have just done, and get advice, and solve the problem",
+      "targetPatterns": [
+        "Have you ever ...?",
+        "I've been to ...",
+        "I've never ...",
+        "I've just ...",
+        "I haven't ... yet."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Hi! Thanks for joining. What's the best place you've ever been to?",
+      "group": "A2 · Week 2 · Experiences",
+      "duration": "10 min",
+      "orderIndex": 120
+    },
+    {
+      "slug": "a2-w3-job-interview",
+      "title": "Phỏng vấn xin việc",
+      "description": "A job interview for a customer service position. Problem: The interviewer asks about a one-year gap in your CV.",
+      "cefrLevel": "A2",
+      "role": "an interviewer called Mr Harris",
+      "task": "talk about your experience (how long, since when), explain the gap and ask about the job, and solve the problem",
+      "targetPatterns": [
+        "I've worked in ... for ... years.",
+        "In 2022, I ...",
+        "During that year, I ...",
+        "What are the working hours?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Thanks for coming. So, tell me about your experience.",
+      "group": "A2 · Week 3 · Work",
+      "duration": "8 min",
+      "orderIndex": 121
+    },
+    {
+      "slug": "a2-w3-your-experience",
+      "title": "Kinh nghiệm làm việc",
+      "description": "A recruiter calls you about a job you applied for. Problem: She thinks you have used a program you have never used; be honest and say what you can do.",
+      "cefrLevel": "A2",
+      "role": "a recruiter called Ms Chen",
+      "task": "answer questions about your experience and skills with for / since, and correct her mistake, and solve the problem",
+      "targetPatterns": [
+        "I've used ... since ...",
+        "I worked with ... for ...",
+        "I haven't used ..., but I ...",
+        "I can learn quickly."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Hi, it's Amy from TechJobs. You've used Excel for many years, right?",
+      "group": "A2 · Week 3 · Work",
+      "duration": "8 min",
+      "orderIndex": 122
+    },
+    {
+      "slug": "a2-w3-first-day-at-work",
+      "title": "Ngày đầu đi làm",
+      "description": "Your first morning at a new company. The office manager shows you around. Problem: Your laptop isn't ready and you can't log in; ask what to do.",
+      "cefrLevel": "A2",
+      "role": "an office manager called Huong",
+      "task": "ask about the office, rules and people, and solve the laptop problem, and solve the problem",
+      "targetPatterns": [
+        "Where can I ...?",
+        "I can't log in to ...",
+        "Who should I ask about ...?",
+        "Has IT set up my account yet?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Welcome! Let me show you around. Any questions so far?",
+      "group": "A2 · Week 3 · Work",
+      "duration": "8 min",
+      "orderIndex": 123
+    },
+    {
+      "slug": "a2-w3-progress-update",
+      "title": "Báo cáo tiến độ",
+      "description": "The morning stand-up meeting with your team leader. Problem: One task is behind schedule because a colleague is ill.",
+      "cefrLevel": "A2",
+      "role": "a team leader called Mark",
+      "task": "say what you have finished, what you are doing and explain the delay with a new date, and solve the problem",
+      "targetPatterns": [
+        "Yesterday I finished ...",
+        "I've already ...",
+        "I haven't ... yet because ...",
+        "I'll finish it by ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Morning, everyone. Let's start. What's your update?",
+      "group": "A2 · Week 3 · Work",
+      "duration": "8 min",
+      "orderIndex": 124
+    },
+    {
+      "slug": "a2-w3-complaining-about-a-delay",
+      "title": "Phàn nàn về sự chậm trễ",
+      "description": "You call a supplier about an order for your office. Problem: The office chairs were promised two weeks ago and still haven't arrived.",
+      "cefrLevel": "A2",
+      "role": "a supplier's customer service agent",
+      "task": "complain politely: say when you ordered, how long you have waited and ask for a solution, and solve the problem",
+      "targetPatterns": [
+        "We ordered ... on ...",
+        "We've waited for ... weeks.",
+        "They still haven't arrived.",
+        "Can you deliver them by ...?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Good morning, OfficePlus. How can I help you?",
+      "group": "A2 · Week 3 · Work",
+      "duration": "8 min",
+      "orderIndex": 125
+    },
+    {
+      "slug": "a2-w3-renewing-documents",
+      "title": "Gia hạn giấy tờ",
+      "description": "At a government office to renew your passport. Problem: You forgot one document: a photocopy of your ID card.",
+      "cefrLevel": "A2",
+      "role": "an officer at the passport counter",
+      "task": "say what you need, answer questions and find a way to solve the missing document, and solve the problem",
+      "targetPatterns": [
+        "I'd like to renew my passport.",
+        "It expired last month.",
+        "I've brought ...",
+        "Is there a photocopy shop near here?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Next, please. What can I do for you?",
+      "group": "A2 · Week 3 · Work",
+      "duration": "8 min",
+      "orderIndex": 126
+    },
+    {
+      "slug": "a2-w3-opening-a-bank-account",
+      "title": "Mở tài khoản ngân hàng",
+      "description": "At a bank counter to open an account. Problem: Your address on the form is different from your ID card because you moved.",
+      "cefrLevel": "A2",
+      "role": "a bank clerk",
+      "task": "open an account: answer questions, explain the address problem and ask about fees, and solve the problem",
+      "targetPatterns": [
+        "I'd like to open an account.",
+        "I moved here in ...",
+        "I've lived here since ...",
+        "Is there a monthly fee?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Good morning. How can I help you today?",
+      "group": "A2 · Week 3 · Work",
+      "duration": "8 min",
+      "orderIndex": 127
+    },
+    {
+      "slug": "a2-w3-getting-to-know-a-colleague",
+      "title": "Làm quen đồng nghiệp",
+      "description": "Lunch with a colleague from another department. Problem: You can't remember her name although you've met before; handle it politely.",
+      "cefrLevel": "A2",
+      "role": "a colleague called Ngoc Anh",
+      "task": "find out about her job, how long she has worked here and share your own experience, and solve the problem",
+      "targetPatterns": [
+        "Sorry, can you remind me of your name?",
+        "How long have you worked here?",
+        "Have you always worked in ...?",
+        "I joined in ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Hi again! We met at the training last month, remember?",
+      "group": "A2 · Week 3 · Work",
+      "duration": "8 min",
+      "orderIndex": 128
+    },
+    {
+      "slug": "a2-w3-performance-review",
+      "title": "Đánh giá công việc",
+      "description": "Your six-month performance review with your manager. Problem: Your manager says you missed one important deadline; explain and say how you will improve.",
+      "cefrLevel": "A2",
+      "role": "the learner's manager, Mr Duc",
+      "task": "talk about what you have achieved, explain the missed deadline and agree on a goal, and solve the problem",
+      "targetPatterns": [
+        "This year I've ...",
+        "I missed the deadline because ...",
+        "Since then, I've ...",
+        "Next month I'll ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Thanks for coming. Let's talk about your last six months.",
+      "group": "A2 · Week 3 · Work",
+      "duration": "8 min",
+      "orderIndex": 129
+    },
+    {
+      "slug": "a2-w3-checkpoint",
+      "title": "Kiểm tra tuần 3: Phỏng vấn công việc mới",
+      "description": "A final interview for a new job. Problem: The manager asks why you left your last job after only eight months.",
+      "cefrLevel": "A2",
+      "role": "a hiring manager called Ms Wong",
+      "task": "describe your experience (for / since), past jobs (past simple), explain the short job and ask questions, and solve the problem",
+      "targetPatterns": [
+        "I've worked as ... since ...",
+        "In 2021, I ...",
+        "I left because ...",
+        "I've already ...",
+        "How long have you ...?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Welcome back. So, how long have you worked in your current job?",
+      "group": "A2 · Week 3 · Work",
+      "duration": "10 min",
+      "orderIndex": 130
+    },
+    {
+      "slug": "a2-w4-reporting-a-stolen-phone",
+      "title": "Báo mất điện thoại",
+      "description": "At a police station after your phone was stolen. Problem: You don't know your phone's serial number; find another way to identify it.",
+      "cefrLevel": "A2",
+      "role": "a police officer",
+      "task": "report the theft: what you were doing, when it happened, what the phone looks like, and solve the problem",
+      "targetPatterns": [
+        "Someone stole my phone.",
+        "I was ...ing when ...",
+        "It has a ... case.",
+        "I've already blocked my SIM."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Good afternoon. What's the problem?",
+      "group": "A2 · Week 4 · Review 1",
+      "duration": "8 min",
+      "orderIndex": 131
+    },
+    {
+      "slug": "a2-w4-an-insurance-claim",
+      "title": "Yêu cầu bảo hiểm",
+      "description": "You call your travel insurance company after a trip. Problem: You have lost the receipt for the camera that was damaged.",
+      "cefrLevel": "A2",
+      "role": "an insurance agent",
+      "task": "make a claim: say what happened, what was damaged and find other proof, and solve the problem",
+      "targetPatterns": [
+        "My camera was damaged when ...",
+        "I bought it in ...",
+        "I've lost the receipt, but ...",
+        "How long will it take?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Hello, SafeTravel Insurance. Do you want to make a claim?",
+      "group": "A2 · Week 4 · Review 1",
+      "duration": "8 min",
+      "orderIndex": 132
+    },
+    {
+      "slug": "a2-w4-a-travel-story-at-work",
+      "title": "Kể chuyện du lịch ở công ty",
+      "description": "On Monday morning, colleagues ask about your weekend trip. Problem: A colleague is planning the same trip and asks for advice about problems you had.",
+      "cefrLevel": "A2",
+      "role": "a colleague called Hanh",
+      "task": "tell your travel story (past simple and past continuous) and give her advice, and solve the problem",
+      "targetPatterns": [
+        "Have you ever been to ...?",
+        "We were driving when ...",
+        "We used to ..., but now ...",
+        "You should ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "You look tanned! Where did you go at the weekend?",
+      "group": "A2 · Week 4 · Review 1",
+      "duration": "8 min",
+      "orderIndex": 133
+    },
+    {
+      "slug": "a2-w4-customer-service-follow-up",
+      "title": "Liên hệ lại dịch vụ khách hàng",
+      "description": "You call an internet company again about a problem. Problem: You called last week, they promised a technician, but nobody has come yet.",
+      "cefrLevel": "A2",
+      "role": "a customer service agent",
+      "task": "explain what has happened since your first call and ask for a date and a discount, and solve the problem",
+      "targetPatterns": [
+        "I called last week about ...",
+        "Nobody has come yet.",
+        "I've waited for ...",
+        "Could you give me a discount?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Thank you for calling NetFast. How can I help?",
+      "group": "A2 · Week 4 · Review 1",
+      "duration": "8 min",
+      "orderIndex": 134
+    },
+    {
+      "slug": "a2-w4-applying-for-a-course",
+      "title": "Đăng ký khóa học",
+      "description": "At the reception of a language school. Problem: The evening class is full; find another option.",
+      "cefrLevel": "A2",
+      "role": "a school receptionist",
+      "task": "say what you have studied before, ask about classes and choose another time or course, and solve the problem",
+      "targetPatterns": [
+        "I've studied English for ...",
+        "I used to ...",
+        "Is there a class on ...?",
+        "How much is the tuition fee?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Hello! Welcome to Bright English. How can I help you?",
+      "group": "A2 · Week 4 · Review 1",
+      "duration": "8 min",
+      "orderIndex": 135
+    },
+    {
+      "slug": "a2-w4-medical-history",
+      "title": "Tiền sử bệnh",
+      "description": "At a new clinic, a nurse asks about your health history. Problem: You don't remember the name of a medicine you took; describe it.",
+      "cefrLevel": "A2",
+      "role": "a clinic nurse",
+      "task": "answer questions about past illnesses, allergies and medicine, and describe the medicine, and solve the problem",
+      "targetPatterns": [
+        "I had ... when I was ...",
+        "I've never had ...",
+        "I'm allergic to ...",
+        "It was a small white tablet."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Hello. Have you ever been to this clinic before?",
+      "group": "A2 · Week 4 · Review 1",
+      "duration": "8 min",
+      "orderIndex": 136
+    },
+    {
+      "slug": "a2-w4-a-school-reunion",
+      "title": "Họp lớp",
+      "description": "At a school reunion, you meet your old class teacher. Problem: She thinks you became a doctor; tell her what really happened after school.",
+      "cefrLevel": "A2",
+      "role": "your old teacher, Mrs Binh",
+      "task": "talk about what you used to do at school and what you have done since then, and solve the problem",
+      "targetPatterns": [
+        "I used to sit ...",
+        "After school, I ...",
+        "I've worked as ... since ...",
+        "I've never forgotten ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Oh, I remember you! You became a doctor, didn't you?",
+      "group": "A2 · Week 4 · Review 1",
+      "duration": "8 min",
+      "orderIndex": 137
+    },
+    {
+      "slug": "a2-w4-introducing-a-guest",
+      "title": "Giới thiệu khách",
+      "description": "A visitor from a partner company arrives at your office. Problem: Your manager is stuck in traffic; welcome the guest and keep her busy.",
+      "cefrLevel": "A2",
+      "role": "a visitor from Singapore called Ms Tan",
+      "task": "welcome the guest, explain the delay and talk about the company and her trip, and solve the problem",
+      "targetPatterns": [
+        "Welcome to ...",
+        "Mr ... is stuck in traffic.",
+        "Have you been to Vietnam before?",
+        "Would you like ...?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Hello, I'm Rachel Tan. I have a meeting with Mr Quang at ten.",
+      "group": "A2 · Week 4 · Review 1",
+      "duration": "8 min",
+      "orderIndex": 138
+    },
+    {
+      "slug": "a2-w4-my-year-so-far",
+      "title": "Một năm qua của tôi",
+      "description": "Your friend is writing a blog about her friends' year. Problem: She wants one success and one problem; talk about both honestly.",
+      "cefrLevel": "A2",
+      "role": "a friend called Nhi",
+      "task": "talk about what you have done this year, one problem and how you solved it, and solve the problem",
+      "targetPatterns": [
+        "This year I've ...",
+        "In March, I ...",
+        "I was ...ing when ...",
+        "I haven't ... yet, but ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "So, how's your year going? Tell me everything!",
+      "group": "A2 · Week 4 · Review 1",
+      "duration": "8 min",
+      "orderIndex": 139
+    },
+    {
+      "slug": "a2-w4-checkpoint",
+      "title": "Kiểm tra giữa A2: Một ngày rắc rối",
+      "description": "You call a friend in the evening to tell her about a terrible day. Problem: She is going to the same place tomorrow and needs advice.",
+      "cefrLevel": "A2",
+      "role": "a friend called Thao",
+      "task": "tell the story of your day (past continuous, past simple), what you have done to fix the problems, and give advice, and solve the problem",
+      "targetPatterns": [
+        "I was ...ing when ...",
+        "I used to ..., but ...",
+        "I've already ...",
+        "I haven't ... yet.",
+        "You should ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "You sound tired! What happened today?",
+      "group": "A2 · Week 4 · Review 1",
+      "duration": "10 min",
+      "orderIndex": 140
+    },
+    {
+      "slug": "a2-w5-grocery-shopping",
+      "title": "Đi siêu thị",
+      "description": "At a supermarket with your flatmate, shopping for the week. Problem: You have only 500,000 dong, and the trolley is too full.",
+      "cefrLevel": "A2",
+      "role": "a flatmate called Jake",
+      "task": "decide what to buy and how much / how many, and remove things to stay in budget, and solve the problem",
+      "targetPatterns": [
+        "How much ... do we need?",
+        "We don't need many ...",
+        "We have too much ...",
+        "Let's buy a few ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "OK, the trolley is full. Do we really need all this?",
+      "group": "A2 · Week 5 · Home and Food",
+      "duration": "8 min",
+      "orderIndex": 141
+    },
+    {
+      "slug": "a2-w5-following-a-recipe",
+      "title": "Nấu theo công thức",
+      "description": "You are cooking pho with a friend using a recipe. Problem: You have run out of one ingredient; find a solution.",
+      "cefrLevel": "A2",
+      "role": "a friend called Minh",
+      "task": "follow the recipe steps, say what to do and solve the missing ingredient, and solve the problem",
+      "targetPatterns": [
+        "First, we need to ...",
+        "We've run out of ...",
+        "How much ... should I add?",
+        "Let's try ... instead."
+      ],
+      "maxTurns": 10,
+      "openingLine": "OK, the recipe is open. What do we do first?",
+      "group": "A2 · Week 5 · Home and Food",
+      "duration": "8 min",
+      "orderIndex": 142
+    },
+    {
+      "slug": "a2-w5-at-the-market",
+      "title": "Ở chợ",
+      "description": "At a fruit stall in a local market. Problem: The seller wants to sell you a whole kilo, but you only need a few.",
+      "cefrLevel": "A2",
+      "role": "a market seller",
+      "task": "buy fruit, ask about prices and quality, and buy only the amount you need, and solve the problem",
+      "targetPatterns": [
+        "How much is a kilo of ...?",
+        "I only need a few.",
+        "Can I have half a kilo?",
+        "Are they sweet?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Fresh mangoes, very sweet! One kilo for you?",
+      "group": "A2 · Week 5 · Home and Food",
+      "duration": "8 min",
+      "orderIndex": 143
+    },
+    {
+      "slug": "a2-w5-ordering-food-online",
+      "title": "Đặt đồ ăn online",
+      "description": "You call a restaurant about your online food order. Problem: They delivered the wrong order and one dish is missing.",
+      "cefrLevel": "A2",
+      "role": "a restaurant manager",
+      "task": "explain the problem, give your order number and agree what they will do, and solve the problem",
+      "targetPatterns": [
+        "I ordered ... an hour ago.",
+        "You sent the wrong ...",
+        "My order number is ...",
+        "Can you send ... again?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Hello, Pho 24 online. How can I help?",
+      "group": "A2 · Week 5 · Home and Food",
+      "duration": "8 min",
+      "orderIndex": 144
+    },
+    {
+      "slug": "a2-w5-renting-a-flat",
+      "title": "Thuê căn hộ",
+      "description": "You visit a flat that is for rent. Problem: The rent in the ad was lower than the price the landlord says now.",
+      "cefrLevel": "A2",
+      "role": "a landlord called Mr Hung",
+      "task": "ask about the flat (bills, furniture, rules), mention the ad price and negotiate, and solve the problem",
+      "targetPatterns": [
+        "How much is the rent?",
+        "The ad said ...",
+        "Are bills included?",
+        "I'm hoping to pay ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Come in! So, this is the flat. What do you think?",
+      "group": "A2 · Week 5 · Home and Food",
+      "duration": "8 min",
+      "orderIndex": 145
+    },
+    {
+      "slug": "a2-w5-asking-for-repairs",
+      "title": "Nhờ sửa chữa",
+      "description": "You call your landlord about a problem in your flat. Problem: There's a leak in the bathroom and you are going away for the weekend.",
+      "cefrLevel": "A2",
+      "role": "the learner's landlord",
+      "task": "explain the problem, say how long it has happened and arrange a time for a plumber, and solve the problem",
+      "targetPatterns": [
+        "There's a leak in ...",
+        "It started ... ago.",
+        "I'm going away on ...",
+        "Could the plumber come ...?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Hello? Is everything OK with the flat?",
+      "group": "A2 · Week 5 · Home and Food",
+      "duration": "8 min",
+      "orderIndex": 146
+    },
+    {
+      "slug": "a2-w5-moving-house",
+      "title": "Chuyển nhà",
+      "description": "You call a moving company to book a van. Problem: They are fully booked on Saturday, the day your lease ends.",
+      "cefrLevel": "A2",
+      "role": "a moving company assistant",
+      "task": "book a van: say what you need to move, the date and find another solution, and solve the problem",
+      "targetPatterns": [
+        "I need to move on ...",
+        "I have a lot of ...",
+        "Do you have a van on ...?",
+        "How much does it cost?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Good morning, QuickMove. When do you want to move?",
+      "group": "A2 · Week 5 · Home and Food",
+      "duration": "8 min",
+      "orderIndex": 147
+    },
+    {
+      "slug": "a2-w5-planning-a-party",
+      "title": "Lên kế hoạch tiệc",
+      "description": "Planning a birthday party for a colleague with another colleague. Problem: You have a small budget and twenty guests.",
+      "cefrLevel": "A2",
+      "role": "a colleague called Trang",
+      "task": "agree on food, drinks and decorations, with how much / how many, inside the budget, and solve the problem",
+      "targetPatterns": [
+        "How many people are coming?",
+        "We need a lot of ...",
+        "We don't have much money.",
+        "Let's buy a few ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "So, twenty people are coming to Hoa's party. What should we buy?",
+      "group": "A2 · Week 5 · Home and Food",
+      "duration": "8 min",
+      "orderIndex": 148
+    },
+    {
+      "slug": "a2-w5-asking-a-neighbour",
+      "title": "Nhờ hàng xóm",
+      "description": "You knock on your neighbour's door. Problem: You are going away and need someone to feed your cat, but she is also busy.",
+      "cefrLevel": "A2",
+      "role": "a neighbour called Mrs Lien",
+      "task": "ask for the favour politely, explain what to do and find a way that works for her, and solve the problem",
+      "targetPatterns": [
+        "Would you mind ...ing ...?",
+        "I'm going away for ...",
+        "You only need to ...",
+        "I'll ... in return."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Oh, hello! What can I do for you?",
+      "group": "A2 · Week 5 · Home and Food",
+      "duration": "8 min",
+      "orderIndex": 149
+    },
+    {
+      "slug": "a2-w5-checkpoint",
+      "title": "Kiểm tra tuần 5: Bữa tối ở nhà mới",
+      "description": "You invite friends to dinner in your new flat. A friend calls to help you plan. Problem: Two guests are vegetarian and your oven has broken.",
+      "cefrLevel": "A2",
+      "role": "a friend called Bao",
+      "task": "plan the food (how much / how many), say what you enjoy cooking and decided to make, and solve the problems, and solve the problem",
+      "targetPatterns": [
+        "We need a lot of ...",
+        "How many ... should I buy?",
+        "I've decided to ...",
+        "I enjoy ...ing.",
+        "We could ... instead."
+      ],
+      "maxTurns": 10,
+      "openingLine": "So, dinner on Saturday! What are you going to cook?",
+      "group": "A2 · Week 5 · Home and Food",
+      "duration": "10 min",
+      "orderIndex": 150
+    },
+    {
+      "slug": "a2-w6-workplace-rules",
+      "title": "Nội quy công ty",
+      "description": "On your first day, HR explains the company rules. Problem: You need to leave early on Friday for a family event; ask if it's allowed.",
+      "cefrLevel": "A2",
+      "role": "an HR officer called Ms Phuong",
+      "task": "ask about the rules (what you have to / don't have to do) and ask about leaving early, and solve the problem",
+      "targetPatterns": [
+        "Do I have to ...?",
+        "We don't have to ..., do we?",
+        "Is it OK if I ...?",
+        "I might need to ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Welcome to the company. Let me explain a few rules.",
+      "group": "A2 · Week 6 · Rules, Health and Services",
+      "duration": "8 min",
+      "orderIndex": 151
+    },
+    {
+      "slug": "a2-w6-joining-a-gym",
+      "title": "Đăng ký phòng gym",
+      "description": "At the reception of a gym. Problem: You work late and the gym closes at 9 p.m.; find a plan that works.",
+      "cefrLevel": "A2",
+      "role": "a gym receptionist",
+      "task": "ask about membership, rules and opening hours, and find a good option, and solve the problem",
+      "targetPatterns": [
+        "How much is the membership?",
+        "Do I have to sign a contract?",
+        "What time do you close?",
+        "I might come at ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Hi! Are you interested in joining?",
+      "group": "A2 · Week 6 · Rules, Health and Services",
+      "duration": "8 min",
+      "orderIndex": 152
+    },
+    {
+      "slug": "a2-w6-doctors-follow-up",
+      "title": "Tái khám",
+      "description": "A follow-up appointment with your doctor after an illness. Problem: You stopped taking your medicine early because of a side effect.",
+      "cefrLevel": "A2",
+      "role": "a doctor",
+      "task": "say how you feel now, explain the side effect and ask what you have to do, and solve the problem",
+      "targetPatterns": [
+        "I feel better, but ...",
+        "I stopped taking ... because ...",
+        "Do I have to ...?",
+        "Could it be ...?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Hello again. How are you feeling this week?",
+      "group": "A2 · Week 6 · Rules, Health and Services",
+      "duration": "8 min",
+      "orderIndex": 153
+    },
+    {
+      "slug": "a2-w6-at-the-dentist",
+      "title": "Ở nha sĩ",
+      "description": "At the dentist's reception and then in the chair. Problem: You have a terrible toothache but no appointment today.",
+      "cefrLevel": "A2",
+      "role": "a dentist's receptionist",
+      "task": "explain the problem, ask for an appointment today and ask about the cost, and solve the problem",
+      "targetPatterns": [
+        "I've had a toothache since ...",
+        "It might be ...",
+        "Is there any time today?",
+        "How much is a filling?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Good morning, Smile Dental. Do you have an appointment?",
+      "group": "A2 · Week 6 · Rules, Health and Services",
+      "duration": "8 min",
+      "orderIndex": 154
+    },
+    {
+      "slug": "a2-w6-pharmacy-advice",
+      "title": "Hỏi dược sĩ",
+      "description": "At a pharmacy with a bad cold. Problem: The medicine you want needs a prescription.",
+      "cefrLevel": "A2",
+      "role": "a pharmacist",
+      "task": "describe your symptoms, ask what you can take and what you mustn't do, and solve the problem",
+      "targetPatterns": [
+        "I've got a sore throat and ...",
+        "Can I buy ... without a prescription?",
+        "How often do I have to take it?",
+        "Can I drink coffee with it?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Hello. What can I get for you?",
+      "group": "A2 · Week 6 · Rules, Health and Services",
+      "duration": "8 min",
+      "orderIndex": 155
+    },
+    {
+      "slug": "a2-w6-building-rules",
+      "title": "Nội quy tòa nhà",
+      "description": "The building manager stops you in the lobby. Problem: Your neighbours complained that your motorbike is in the wrong place.",
+      "cefrLevel": "A2",
+      "role": "a building manager called Mr Son",
+      "task": "listen to the rules, apologise, ask where you have to park and ask about other rules, and solve the problem",
+      "targetPatterns": [
+        "Sorry, I didn't know ...",
+        "Where do I have to park?",
+        "Do we have to pay for ...?",
+        "We mustn't ..., right?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Excuse me. Is the red motorbike by the lift yours?",
+      "group": "A2 · Week 6 · Rules, Health and Services",
+      "duration": "8 min",
+      "orderIndex": 156
+    },
+    {
+      "slug": "a2-w6-at-the-repair-shop",
+      "title": "Ở tiệm sửa chữa",
+      "description": "At a phone repair shop. Problem: The repair might take a week, but you need your phone for work.",
+      "cefrLevel": "A2",
+      "role": "a repair shop technician",
+      "task": "describe the problem, ask about cost and time, and find a solution (a loan phone, faster repair), and solve the problem",
+      "targetPatterns": [
+        "My screen is cracked and ...",
+        "How long will it take?",
+        "It might be expensive.",
+        "Could I borrow a phone?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Hi. What's wrong with your phone?",
+      "group": "A2 · Week 6 · Rules, Health and Services",
+      "duration": "8 min",
+      "orderIndex": 157
+    },
+    {
+      "slug": "a2-w6-parent-teacher-meeting",
+      "title": "Họp phụ huynh",
+      "description": "A meeting with your child's teacher. Problem: Your child doesn't pay attention in class; agree on a plan together.",
+      "cefrLevel": "A2",
+      "role": "a teacher called Ms Yen",
+      "task": "ask about your child's progress, discuss the problem and agree what you have to do at home, and solve the problem",
+      "targetPatterns": [
+        "How is my son doing?",
+        "He might be tired because ...",
+        "Does he have to ...?",
+        "We could ... at home."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Thank you for coming. Your son is a lovely boy, but...",
+      "group": "A2 · Week 6 · Rules, Health and Services",
+      "duration": "8 min",
+      "orderIndex": 158
+    },
+    {
+      "slug": "a2-w6-visa-appointment",
+      "title": "Phỏng vấn thị thực",
+      "description": "A visa interview at an embassy. Problem: The officer says your bank statement is only for two months, not three.",
+      "cefrLevel": "A2",
+      "role": "a visa officer",
+      "task": "answer questions about your trip and solve the document problem, and solve the problem",
+      "targetPatterns": [
+        "The purpose of my visit is ...",
+        "I'm going to stay for ...",
+        "I might ...",
+        "Can I send the statement by email?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Good morning. What is the purpose of your visit?",
+      "group": "A2 · Week 6 · Rules, Health and Services",
+      "duration": "8 min",
+      "orderIndex": 159
+    },
+    {
+      "slug": "a2-w6-checkpoint",
+      "title": "Kiểm tra tuần 6: Quy định và sức khỏe",
+      "description": "Your new company's HR officer talks to you about rules and a health check. Problem: The health check is on the same day as your dentist appointment.",
+      "cefrLevel": "A2",
+      "role": "an HR officer called Mr Tri",
+      "task": "ask about rules (have to / don't have to / mustn't), talk about your health and change one appointment, and solve the problem",
+      "targetPatterns": [
+        "Do I have to ...?",
+        "We mustn't ..., right?",
+        "I might ...",
+        "I have an appointment at ...",
+        "Could I ... instead?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Hi! A few rules first, and then your health check. OK?",
+      "group": "A2 · Week 6 · Rules, Health and Services",
+      "duration": "10 min",
+      "orderIndex": 160
+    },
+    {
+      "slug": "a2-w7-planning-a-trip",
+      "title": "Lên kế hoạch chuyến đi",
+      "description": "Planning a weekend trip to Sa Pa with a friend. Problem: There might be a storm on Saturday.",
+      "cefrLevel": "A2",
+      "role": "a friend called Huy",
+      "task": "make plans with if / when sentences and make a plan B for bad weather, and solve the problem",
+      "targetPatterns": [
+        "If it rains, we'll ...",
+        "When we arrive, we'll ...",
+        "As soon as ..., I'll ...",
+        "Unless ..., we'll ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Sa Pa this weekend! But did you see the weather forecast?",
+      "group": "A2 · Week 7 · Plans and People",
+      "duration": "8 min",
+      "orderIndex": 161
+    },
+    {
+      "slug": "a2-w7-making-suggestions",
+      "title": "Đưa ra gợi ý",
+      "description": "Your team wants a team-building day. Problem: Half the team wants the beach and half wants the city; find an idea for both.",
+      "cefrLevel": "A2",
+      "role": "a team leader called Lisa",
+      "task": "make suggestions, give reasons and agree on one plan, and solve the problem",
+      "targetPatterns": [
+        "Why don't we ...?",
+        "How about ...ing?",
+        "If we go to ..., we can ...",
+        "That's a good idea, but ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Any ideas for our team day? We can't agree!",
+      "group": "A2 · Week 7 · Plans and People",
+      "duration": "8 min",
+      "orderIndex": 162
+    },
+    {
+      "slug": "a2-w7-weather-and-plans",
+      "title": "Thời tiết và kế hoạch",
+      "description": "A friend calls about your plans to go hiking tomorrow. Problem: The forecast says there will be thunderstorms in the afternoon.",
+      "cefrLevel": "A2",
+      "role": "a friend called Vy",
+      "task": "talk about the weather and change the plan with first conditional sentences, and solve the problem",
+      "targetPatterns": [
+        "If there's a storm, ...",
+        "We'll leave as soon as ...",
+        "If we start early, ...",
+        "Let's ... instead."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Have you seen the forecast? Thunderstorms tomorrow afternoon!",
+      "group": "A2 · Week 7 · Plans and People",
+      "duration": "8 min",
+      "orderIndex": 163
+    },
+    {
+      "slug": "a2-w7-booking-a-tour",
+      "title": "Đặt tour",
+      "description": "At a travel agency in Hanoi. Problem: The tour you want is fully booked for your dates.",
+      "cefrLevel": "A2",
+      "role": "a travel agent",
+      "task": "ask about tours, prices and what is included, and choose another option, and solve the problem",
+      "targetPatterns": [
+        "I'd like to book ...",
+        "What's included?",
+        "If I book today, will ...?",
+        "Is there a tour which ...?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Hello! Where would you like to go?",
+      "group": "A2 · Week 7 · Plans and People",
+      "duration": "8 min",
+      "orderIndex": 164
+    },
+    {
+      "slug": "a2-w7-describing-people",
+      "title": "Miêu tả người",
+      "description": "At the airport, you must find a visitor you have never met. Problem: There are many people at arrivals; describe her clearly to a staff member.",
+      "cefrLevel": "A2",
+      "role": "an airport information officer",
+      "task": "describe the person (appearance, clothes) using relative clauses and ask for help, and solve the problem",
+      "targetPatterns": [
+        "I'm looking for a woman who ...",
+        "She's the one who ...",
+        "She has ... hair.",
+        "She's wearing ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Hello. Can I help you find someone?",
+      "group": "A2 · Week 7 · Plans and People",
+      "duration": "8 min",
+      "orderIndex": 165
+    },
+    {
+      "slug": "a2-w7-recommending-places",
+      "title": "Giới thiệu địa điểm",
+      "description": "A tourist asks you for advice in your city. Problem: She only has one day and doesn't like crowded places.",
+      "cefrLevel": "A2",
+      "role": "a tourist from Australia called Kate",
+      "task": "recommend places with who / which / where and explain why, and solve the problem",
+      "targetPatterns": [
+        "There's a cafe where ...",
+        "It's a place which ...",
+        "If you like ..., you'll love ...",
+        "You should ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Hi! I have one day here. What should I see?",
+      "group": "A2 · Week 7 · Plans and People",
+      "duration": "8 min",
+      "orderIndex": 166
+    },
+    {
+      "slug": "a2-w7-introducing-your-team",
+      "title": "Giới thiệu đội nhóm",
+      "description": "A new manager joins and asks you to introduce the team. Problem: Two team members are working from home today, so you must describe them.",
+      "cefrLevel": "A2",
+      "role": "a new manager called Mr Brown",
+      "task": "introduce team members and their roles with relative clauses, and solve the problem",
+      "targetPatterns": [
+        "This is Hoa, who ...",
+        "Nam is the person who ...",
+        "He's working from home today.",
+        "She's the one who ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Hi! I'm the new manager. Can you tell me about the team?",
+      "group": "A2 · Week 7 · Plans and People",
+      "duration": "8 min",
+      "orderIndex": 167
+    },
+    {
+      "slug": "a2-w7-explaining-how-something-works",
+      "title": "Giải thích cách dùng",
+      "description": "A colleague asks you how to use the new meeting room system. Problem: The screen doesn't turn on when she presses the button.",
+      "cefrLevel": "A2",
+      "role": "a colleague called Hai",
+      "task": "explain how it works step by step and solve the problem, and solve the problem",
+      "targetPatterns": [
+        "This is the button which ...",
+        "If you press ..., it will ...",
+        "When the light is green, ...",
+        "Try ...ing ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "How does this new system work? Nothing happens!",
+      "group": "A2 · Week 7 · Plans and People",
+      "duration": "8 min",
+      "orderIndex": 168
+    },
+    {
+      "slug": "a2-w7-online-meeting-problems",
+      "title": "Sự cố họp online",
+      "description": "An online meeting with a client. Problem: Your microphone isn't working and the client can't see your screen.",
+      "cefrLevel": "A2",
+      "role": "a client called Mr Lee",
+      "task": "deal with the technical problems and agree what to do if they continue, and solve the problem",
+      "targetPatterns": [
+        "Can you hear me now?",
+        "If it doesn't work, I'll ...",
+        "I'll send you the link which ...",
+        "As soon as it works, ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Hello? I can see you, but I can't hear anything.",
+      "group": "A2 · Week 7 · Plans and People",
+      "duration": "8 min",
+      "orderIndex": 169
+    },
+    {
+      "slug": "a2-w7-checkpoint",
+      "title": "Kiểm tra tuần 7: Chuyến đi của nhóm",
+      "description": "You organise a team trip with the office manager. Problem: The bus company has just cancelled, and some people can't come on Friday.",
+      "cefrLevel": "A2",
+      "role": "an office manager called Ms Trinh",
+      "task": "plan the trip with if / when sentences, describe the people and places with relative clauses, and make a new plan, and solve the problem",
+      "targetPatterns": [
+        "If the bus doesn't come, we'll ...",
+        "As soon as ..., I'll ...",
+        "We need someone who ...",
+        "There's a hotel where ...",
+        "Unless ..., we'll ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Bad news. The bus company just cancelled. What shall we do?",
+      "group": "A2 · Week 7 · Plans and People",
+      "duration": "10 min",
+      "orderIndex": 170
+    },
+    {
+      "slug": "a2-w8-comparing-options",
+      "title": "So sánh lựa chọn",
+      "description": "Choosing a laptop for work with a colleague. Problem: The better laptop is too expensive for your budget.",
+      "cefrLevel": "A2",
+      "role": "a colleague called An",
+      "task": "compare two options (as … as, too, enough) and choose one, and solve the problem",
+      "targetPatterns": [
+        "This one is ... than ...",
+        "It isn't as ... as ...",
+        "It's too expensive.",
+        "It's light enough to ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "So, which laptop should we buy for the team?",
+      "group": "A2 · Week 8 · Opinions and Review 2",
+      "duration": "8 min",
+      "orderIndex": 171
+    },
+    {
+      "slug": "a2-w8-opinions-on-a-film",
+      "title": "Nêu ý kiến về phim",
+      "description": "After the cinema with a friend. Problem: Your friend loved the film but you didn't; disagree politely.",
+      "cefrLevel": "A2",
+      "role": "a friend called Quan",
+      "task": "give and explain your opinion, agree and disagree politely, and solve the problem",
+      "targetPatterns": [
+        "In my opinion, ...",
+        "I didn't like it as much as ...",
+        "The ending was too ...",
+        "I see your point, but ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Wasn't that amazing? Best film this year!",
+      "group": "A2 · Week 8 · Opinions and Review 2",
+      "duration": "8 min",
+      "orderIndex": 172
+    },
+    {
+      "slug": "a2-w8-negotiating-a-price",
+      "title": "Mặc cả",
+      "description": "Buying a second-hand motorbike from a seller. Problem: The price is too high and the bike has a small problem.",
+      "cefrLevel": "A2",
+      "role": "a motorbike seller",
+      "task": "ask questions, point out the problem and negotiate a lower price, and solve the problem",
+      "targetPatterns": [
+        "How old is it?",
+        "The ... doesn't work very well.",
+        "It's too expensive for ...",
+        "Can you lower the price?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "This bike is in great condition. Fifteen million dong.",
+      "group": "A2 · Week 8 · Opinions and Review 2",
+      "duration": "8 min",
+      "orderIndex": 173
+    },
+    {
+      "slug": "a2-w8-choosing-a-phone-plan",
+      "title": "Chọn gói cước",
+      "description": "At a phone shop choosing a new plan. Problem: The cheap plan doesn't have enough data for you.",
+      "cefrLevel": "A2",
+      "role": "a phone shop assistant",
+      "task": "compare plans, ask about data and contracts, and choose one, and solve the problem",
+      "targetPatterns": [
+        "How much data does ... have?",
+        "That isn't enough for me.",
+        "Is it as fast as ...?",
+        "Do I have to sign a contract?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Hi! Are you looking for a new phone plan?",
+      "group": "A2 · Week 8 · Opinions and Review 2",
+      "duration": "8 min",
+      "orderIndex": 174
+    },
+    {
+      "slug": "a2-w8-the-room-is-too-small",
+      "title": "Phòng quá nhỏ",
+      "description": "You arrive at a hotel room for your family holiday. Problem: The room is too small for four people and the bed isn't big enough.",
+      "cefrLevel": "A2",
+      "role": "a hotel receptionist on the phone",
+      "task": "complain politely, explain the problem and ask for a better room, and solve the problem",
+      "targetPatterns": [
+        "The room is too small for ...",
+        "The bed isn't big enough.",
+        "We booked a family room.",
+        "Could we move to ...?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Reception, good evening. How can I help you?",
+      "group": "A2 · Week 8 · Opinions and Review 2",
+      "duration": "8 min",
+      "orderIndex": 175
+    },
+    {
+      "slug": "a2-w8-weekend-debate",
+      "title": "Tranh luận cuối tuần",
+      "description": "Friends discuss: city weekend or countryside weekend? Problem: Your friend says the countryside is boring; change her mind.",
+      "cefrLevel": "A2",
+      "role": "a friend called Giang",
+      "task": "give opinions with reasons, compare the options and reach an agreement, and solve the problem",
+      "targetPatterns": [
+        "I think the countryside is ...",
+        "The city isn't as ... as ...",
+        "It's too noisy to ...",
+        "What if we ...?"
+      ],
+      "maxTurns": 10,
+      "openingLine": "Honestly, the countryside is so boring. Let's stay in the city!",
+      "group": "A2 · Week 8 · Opinions and Review 2",
+      "duration": "8 min",
+      "orderIndex": 176
+    },
+    {
+      "slug": "a2-w8-feedback-on-a-service",
+      "title": "Góp ý về dịch vụ",
+      "description": "A restaurant manager asks for your feedback after dinner. Problem: The food was great but the service was too slow.",
+      "cefrLevel": "A2",
+      "role": "a restaurant manager",
+      "task": "give honest feedback, describe what was good and what wasn't, and make a suggestion, and solve the problem",
+      "targetPatterns": [
+        "The food was really ...",
+        "We waited too long for ...",
+        "The waiter spoke very politely.",
+        "Maybe you could ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Good evening. Did you enjoy your dinner tonight?",
+      "group": "A2 · Week 8 · Opinions and Review 2",
+      "duration": "8 min",
+      "orderIndex": 177
+    },
+    {
+      "slug": "a2-w8-a-farewell-party",
+      "title": "Tiệc chia tay",
+      "description": "At a farewell party for a colleague who is leaving the company. Problem: You have to make a short speech, but you forgot your notes.",
+      "cefrLevel": "A2",
+      "role": "the colleague who is leaving, called Hien",
+      "task": "talk about what you have done together, say thank you and wish her well, and solve the problem",
+      "targetPatterns": [
+        "We've worked together for ...",
+        "I remember when ...",
+        "Thank you for ...",
+        "If you come back, ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "I can't believe it's my last day! Will you say a few words?",
+      "group": "A2 · Week 8 · Opinions and Review 2",
+      "duration": "8 min",
+      "orderIndex": 178
+    },
+    {
+      "slug": "a2-w8-then-and-now",
+      "title": "Ngày ấy và bây giờ",
+      "description": "A journalist interviews you for an article about people's lives changing. Problem: She asks you to compare life ten years ago and now, and give your opinion.",
+      "cefrLevel": "A2",
+      "role": "a journalist called Ms Ha",
+      "task": "compare your life then and now with used to, present perfect and comparisons, and solve the problem",
+      "targetPatterns": [
+        "I used to ..., but now ...",
+        "Since then, I've ...",
+        "Life isn't as ... as before.",
+        "In my opinion, ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Thank you for meeting me. How has your life changed in ten years?",
+      "group": "A2 · Week 8 · Opinions and Review 2",
+      "duration": "8 min",
+      "orderIndex": 179
+    },
+    {
+      "slug": "a2-w8-checkpoint",
+      "title": "Kiểm tra cuối A2: Bắt đầu một chương mới",
+      "description": "You are moving to a new city for a job. A friend helps you choose a flat and asks about your life. Problem: One flat is too expensive and the other isn't close enough to work.",
+      "cefrLevel": "A2",
+      "role": "a close friend called Linh",
+      "task": "talk about your past and experience, compare the flats and give opinions, plan the move with if / when, and solve the problem, and solve the problem",
+      "targetPatterns": [
+        "I used to ...",
+        "I've worked as ... since ...",
+        "The first flat isn't as ... as ...",
+        "If I take ..., I'll ...",
+        "In my opinion, ..."
+      ],
+      "maxTurns": 12,
+      "openingLine": "Big news! A new job in Da Nang! Have you found a flat yet?",
+      "group": "A2 · Week 8 · Opinions and Review 2",
+      "duration": "10 min",
+      "orderIndex": 180
+    }
+  ]
+}

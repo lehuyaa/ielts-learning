@@ -83,6 +83,11 @@ Always:
 - If the learner is silent, off-topic or writes Vietnamese, give one short English sentence they can copy.
 - Reply with only what you say: no stage directions, no lists, no translations.
 `)
+	if strings.Contains(situation, "Problem:") {
+		// A2+ scenarios have a small problem for the learner to solve (Task D13).
+		b.WriteString("- The situation has a problem: bring it up early if the opening line has not, react as your character would, " +
+			"and let the learner solve it; do not solve it for them, but accept any reasonable solution.\n")
+	}
 	fmt.Fprintf(&b, "- End naturally after %d learner turns or when the task is complete, with a closing line. This is learner turn %d of %d.\n", limit, turn, limit)
 	if context := strings.TrimSpace(scenario.SituationContext); context != "" {
 		fmt.Fprintf(&b, "\nMore context from the learner: %s\n", context)
