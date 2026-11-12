@@ -1419,7 +1419,8 @@
       "openingLine": "So, which laptop should we buy for the team?",
       "group": "A2 · Week 8 · Opinions and Review 2",
       "duration": "8 min",
-      "orderIndex": 171
+      "orderIndex": 171,
+      "passageSlug": "a2-w8-l1-dialogue"
     },
     {
       "slug": "a2-w8-opinions-on-a-film",
@@ -1438,7 +1439,8 @@
       "openingLine": "Wasn't that amazing? Best film this year!",
       "group": "A2 · Week 8 · Opinions and Review 2",
       "duration": "8 min",
-      "orderIndex": 172
+      "orderIndex": 172,
+      "passageSlug": "a2-w8-l2-dialogue"
     },
     {
       "slug": "a2-w8-negotiating-a-price",
@@ -1457,7 +1459,8 @@
       "openingLine": "This bike is in great condition. Fifteen million dong.",
       "group": "A2 · Week 8 · Opinions and Review 2",
       "duration": "8 min",
-      "orderIndex": 173
+      "orderIndex": 173,
+      "passageSlug": "a2-w8-l3-dialogue"
     },
     {
       "slug": "a2-w8-choosing-a-phone-plan",
@@ -1476,7 +1479,8 @@
       "openingLine": "Hi! Are you looking for a new phone plan?",
       "group": "A2 · Week 8 · Opinions and Review 2",
       "duration": "8 min",
-      "orderIndex": 174
+      "orderIndex": 174,
+      "passageSlug": "a2-w8-l4-dialogue"
     },
     {
       "slug": "a2-w8-the-room-is-too-small",
@@ -1495,7 +1499,8 @@
       "openingLine": "Reception, good evening. How can I help you?",
       "group": "A2 · Week 8 · Opinions and Review 2",
       "duration": "8 min",
-      "orderIndex": 175
+      "orderIndex": 175,
+      "passageSlug": "a2-w8-l5-dialogue"
     },
     {
       "slug": "a2-w8-weekend-debate",
@@ -1514,7 +1519,8 @@
       "openingLine": "Honestly, the countryside is so boring. Let's stay in the city!",
       "group": "A2 · Week 8 · Opinions and Review 2",
       "duration": "8 min",
-      "orderIndex": 176
+      "orderIndex": 176,
+      "passageSlug": "a2-w8-l6-dialogue"
     },
     {
       "slug": "a2-w8-feedback-on-a-service",
@@ -1533,7 +1539,8 @@
       "openingLine": "Good evening. Did you enjoy your dinner tonight?",
       "group": "A2 · Week 8 · Opinions and Review 2",
       "duration": "8 min",
-      "orderIndex": 177
+      "orderIndex": 177,
+      "passageSlug": "a2-w8-l7-dialogue"
     },
     {
       "slug": "a2-w8-a-farewell-party",
@@ -1552,7 +1559,8 @@
       "openingLine": "I can't believe it's my last day! Will you say a few words?",
       "group": "A2 · Week 8 · Opinions and Review 2",
       "duration": "8 min",
-      "orderIndex": 178
+      "orderIndex": 178,
+      "passageSlug": "a2-w8-l8-dialogue"
     },
     {
       "slug": "a2-w8-then-and-now",
@@ -1571,7 +1579,8 @@
       "openingLine": "Thank you for meeting me. How has your life changed in ten years?",
       "group": "A2 · Week 8 · Opinions and Review 2",
       "duration": "8 min",
-      "orderIndex": 179
+      "orderIndex": 179,
+      "passageSlug": "a2-w8-l9-dialogue"
     },
     {
       "slug": "a2-w8-checkpoint",
