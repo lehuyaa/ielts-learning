@@ -1,6 +1,6 @@
 """A1 writing prompts (Task D9, docs/foundation-spec.md §4.1).
 
-5 prompts a week (weeks 1-7 so far), each with sentence frames and a model answer.
+5 prompts a week (40 over weeks 1-8), each with sentence frames and a model answer.
 A week's builder adds them as optional WRITING activities with
 writing_activity(PROMPTS[key]). Each prompt names the lesson it is attached to ("lesson").
 """
@@ -433,6 +433,68 @@ PROMPTS = {
         "targetGrammar": ["g6-adjectives-comparison", "g8-past-simple"],
         "targetVocabulary": ["a1-gift", "a1-buy", "a1-cheap"],
         "modelAnswer": "I bought some coffee for my colleagues at a market in Da Lat. It was 100,000 dong a bag. It was cheaper than the coffee in the airport. I also bought a silk scarf for my mother. It was more expensive, but it was the most beautiful one in the shop. I chose it because her favourite colour is blue.",
+    },
+
+    # Week 8 · Real life review (G1-G14)
+    "w8-invitation": {
+        "lesson": "a1-w8-l1-birthday-party",
+        "week": 8, "situation": "a party invitation",
+        "title": "Viết: Lời mời dự tiệc",
+        "promptVi": "Viết tin nhắn mời bạn bè đến một bữa tiệc: tiệc gì, khi nào, ở đâu, có gì và cần mang gì.",
+        "promptEn": "Write a message to invite friends to a party.",
+        "frame": ["We're going to have a ... party on ...", "It's at ...", "There will be ...", "Please bring ...", "Would you like to come?"],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g9-future", "g13-like-ing-would-like"],
+        "targetVocabulary": ["a1-party", "a1-invite", "a1-celebrate"],
+        "modelAnswer": "Hi everyone! We're going to have a birthday party for Lan on Saturday. It's at my flat at 7 p.m. There will be pizza, cake and karaoke. Please bring a drink if you can. Don't tell Lan — it's a surprise! Would you like to come? Please reply by Thursday.",
+    },
+    "w8-tet": {
+        "lesson": "a1-w8-l2-tet-holiday",
+        "week": 8, "situation": "Tết",
+        "title": "Viết: Tết của gia đình tôi",
+        "promptVi": "Giới thiệu Tết của gia đình bạn cho một người bạn nước ngoài: chuẩn bị gì, ăn gì, đi đâu, làm gì.",
+        "promptEn": "Write about Tết in your family for a foreign friend.",
+        "frame": ["Tết is ...", "Before Tết, we ...", "We eat ...", "On the first day, we ...", "My favourite part is ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g3-present-simple", "g13-like-ing-would-like"],
+        "targetVocabulary": ["a1-festival", "a1-family", "a1-visit"],
+        "modelAnswer": "Tết is the most important holiday in Vietnam. Before Tết, we clean the house and buy peach flowers. My mother makes banh chung with my grandmother. On the first day, we visit our grandparents and give lucky money to the children. We eat a lot and play cards. My favourite part is seeing all my family together.",
+    },
+    "w8-postcard": {
+        "lesson": "a1-w8-l4-writing-a-postcard",
+        "week": 8, "situation": "a postcard",
+        "title": "Viết: Bưu thiếp từ chuyến đi",
+        "promptVi": "Viết bưu thiếp cho một người bạn khi đang đi du lịch: bạn đang ở đâu, đang làm gì, hôm qua làm gì, ngày mai định làm gì.",
+        "promptEn": "Write a postcard from a trip.",
+        "frame": ["Dear ...,", "Greetings from ...!", "Right now I'm ...", "Yesterday we ...", "Tomorrow we're going to ...", "Wish you were here!"],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g4-present-continuous", "g8-past-simple", "g9-future"],
+        "targetVocabulary": ["a1-beach", "a1-weather", "a1-wish"],
+        "modelAnswer": "Dear Hoa, greetings from Nha Trang! Right now I'm sitting on the beach and drinking coconut water. The weather is sunny and hot. Yesterday we took a boat to the islands and swam in the sea. Tomorrow we're going to visit the Po Nagar towers. The seafood here is delicious. Wish you were here! Love, Mai",
+    },
+    "w8-job-application": {
+        "lesson": "a1-w8-l6-a-job-fair",
+        "week": 8, "situation": "a job application",
+        "title": "Viết: Email xin việc ngắn",
+        "promptVi": "Viết email ngắn ứng tuyển một công việc: bạn là ai, đã học / làm gì, bạn làm được gì và vì sao muốn công việc này.",
+        "promptEn": "Write a short email to apply for a job.",
+        "frame": ["Dear ...,", "I'd like to apply for the ... job.", "I studied ... / I worked at ... for ...", "I can ...", "I want this job because ...", "Best regards,"],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g7-can-must-should", "g8-past-simple", "g13-like-ing-would-like"],
+        "targetVocabulary": ["a1-job", "a1-company", "a1-speak"],
+        "modelAnswer": "Dear Ms Lan, I'd like to apply for the Customer Service Assistant job. I studied tourism at Hue University. I worked at a hotel in Da Nang for two years. I can speak English and a little Korean, and I can use a computer well. I want this job because I love helping people. Best regards, Hoang Minh",
+    },
+    "w8-then-and-now": {
+        "lesson": "a1-w8-l9-then-and-now",
+        "week": 8, "situation": "then and now",
+        "title": "Viết: Tôi ngày ấy và bây giờ",
+        "promptVi": "Bài viết cuối A1: kể về bạn mười năm trước, bây giờ và kế hoạch tương lai. Dùng quá khứ, hiện tại, tương lai và một câu so sánh.",
+        "promptEn": "Write about you: then, now and in the future.",
+        "frame": ["Ten years ago, I was / I lived ...", "I didn't ...", "Now I ...", "My life is ...er / more ... than before.", "In the future, I'm going to ..."],
+        "minSentences": 6, "maxSentences": 8,
+        "targetGrammar": ["g8-past-simple", "g3-present-simple", "g9-future", "g6-adjectives-comparison"],
+        "targetVocabulary": ["a1-then", "a1-now", "a1-different", "a1-dream"],
+        "modelAnswer": "Ten years ago, I was a student in Vinh. I lived with my parents and I rode my bike to school. I didn't speak any English. Now I live in Hanoi and I work as an accountant. My life is busier than before, but it's more interesting. I study English every evening. In the future, I'm going to work for an international company.",
     },
 }
 

@@ -9,9 +9,9 @@ Skill lessons for the A1 level, imported at `/admin/content/import`
 | `build_sounds.py` → `a1-sounds.json` | The 40 sound cards (IPA chart) + the always-open "Sound Lab" topic: 178 minimal pairs, ending -s / -ed, 2-syllable stress. **Import first** |
 | `audio_manifest_sounds.tsv` | Words and minimal-pair audio for the sound cards and Sound Lab |
 | `lesson_kit.py` | Shared helpers for the week builders: exercise / activity helpers, role-plays, writing tasks, checkpoint pool, output files |
-| `build_week1.py` … `build_week7.py` | Authoring source for each week (edit these, not the JSON) |
-| `build_scenarios.py` → `a1-scenarios.json` | The 70 AI role-play scenarios (weeks 1-7): 9 per week (Task D10) + one per weekly checkpoint (Task 75): role, task, target patterns, max turns, opening line. **Import before the week bundles** |
-| `writing_prompts.py` | The 35 A1 writing prompts (5 a week) with frames and model answers (Task D9); weeks add them with `writing_activity(key)` |
+| `build_week1.py` … `build_week8.py` | Authoring source for each week (edit these, not the JSON) |
+| `build_scenarios.py` → `a1-scenarios.json` | The 80 AI role-play scenarios (weeks 1-8): 9 per week (Task D10) + one per weekly checkpoint (Task 75): role, task, target patterns, max turns, opening line. **Import before the week bundles** |
+| `writing_prompts.py` | The 40 A1 writing prompts (5 a week) with frames and model answers (Task D9); weeks add them with `writing_activity(key)` |
 | `week-1.json` | Generated bundle: 18 passages (9 dialogues, 9 reading texts), 1 topic, 9 situation lessons + review, 69 activities (5 optional writing tasks, 9 optional AI role-plays), 229 exercises |
 | `week-2.json` | Generated bundle: 18 passages, 1 topic, 9 situation lessons + review, 69 activities (5 optional writing tasks, 9 optional AI role-plays), 297 exercises |
 | `week-3.json` | Generated bundle: 18 passages, 1 topic, 9 situation lessons + review, 69 activities, 307 exercises |
@@ -19,6 +19,7 @@ Skill lessons for the A1 level, imported at `/admin/content/import`
 | `week-5.json` | Generated bundle: 18 passages, 1 topic, 9 situation lessons + review, 69 activities, 302 exercises |
 | `week-6.json` | Generated bundle: 18 passages, 1 topic, 9 situation lessons + review, 69 activities, 300 exercises |
 | `week-7.json` | Generated bundle: 18 passages, 1 topic, 9 situation lessons + review, 69 activities, 303 exercises |
+| `week-8.json` | Generated bundle: 18 passages, 1 topic, 9 situation lessons + A1 final test (20 items), 69 activities, 304 exercises |
 | `audio_manifest_week-N.tsv` | Sentences/words to synthesise (`path<TAB>text[<TAB>voice]`) |
 | `check_import.py` | Checks that every bundle is imported (import preview: nothing left to create, no warnings) and every audio file exists |
 | `generate_lesson_audio.sh` | Creates the `.m4a` files with macOS text-to-speech |
@@ -37,10 +38,11 @@ python3 build_week4.py --vocab ../a1-vocabulary/out/a1_rows.json
 python3 build_week5.py --vocab ../a1-vocabulary/out/a1_rows.json
 python3 build_week6.py --vocab ../a1-vocabulary/out/a1_rows.json
 python3 build_week7.py --vocab ../a1-vocabulary/out/a1_rows.json
-./generate_lesson_audio.sh                                          # → frontend/public/audio/a1/{w1,…,w7,sounds,words}/*.m4a
+python3 build_week8.py --vocab ../a1-vocabulary/out/a1_rows.json
+./generate_lesson_audio.sh                                          # → frontend/public/audio/a1/{w1,…,w8,sounds,words}/*.m4a
 ```
 
-Then upload `a1-grammar.json`, `a1-sounds.json` and `a1-scenarios.json`, then `week-1.json` … `week-7.json`, and `a1-scenarios.json` once more (it links each scenario to its week's dialogue) at **Admin → Import Lessons**
+Then upload `a1-grammar.json`, `a1-sounds.json` and `a1-scenarios.json`, then `week-1.json` … `week-8.json`, and `a1-scenarios.json` once more (it links each scenario to its week's dialogue) at **Admin → Import Lessons**
 (Preview, then Confirm import). GRAMMAR activities link to their theory card
 through `content.grammarPointSlug`; exercises practise a card through the skill
 tag `grammar:<slug>`, which also drives the learner's mastery on `/grammar`.
@@ -172,6 +174,23 @@ New grammar: G14 imperatives and Let's. Review: G6 comparatives / superlatives, 
 | 8 | Talking about a trip you took | Linking with -ed | Past simple review: went, saw, took, was |
 | 9 | Buying souvenirs | Week review | Comparatives, How much, Let's review |
 | R | Week 7 review | | Checkpoint: 15 random items + a role-play without hints (70 to pass, 85 to skip the week early; unlocks Week 8) |
+
+## Week 8 · Real Life Review
+
+No new grammar: each lesson mixes G1-G14. The checkpoint is the A1 final test.
+
+| # | Lesson | Sounds | Grammar |
+|---|---|---|---|
+| 1 | Birthday party | Sentence stress | will / going to, would like, object pronouns |
+| 2 | Tết holiday | Question intonation (yes/no ↗, wh- ↘) | Present simple, Wh- questions |
+| 3 | Plans for next month | Linking consonant → vowel | going to, will, want to |
+| 4 | Writing a postcard | Weak forms: to, for, and, at, of | Present continuous + past simple |
+| 5 | Shopping online | thirteen vs thirty | Comparatives, How much / many, some / any |
+| 6 | A job fair | Word stress in job words | to be, past simple, can, would like to |
+| 7 | Helping a tourist | Intonation: Sorry? Can I help you? | Imperatives, there is, prepositions, should |
+| 8 | A busy day at work | Contractions: I'm, she's, I'll, didn't | Present simple vs continuous vs past |
+| 9 | About me: then and now | A1 sounds review | Past, present, future, comparatives |
+| R | A1 final test | | Checkpoint: 20 random items from all 14 grammar points + a role-play without hints (70 to pass; completes A1) |
 
 ## Sound cards and Sound Lab
 

@@ -405,6 +405,62 @@ WEEKS = {
          ["How much is this?", "This one is cheaper/more beautiful.", "Can you give me a discount?", "I'll take ..."],
          "Hello! Lanterns, scarves, coffee — what are you looking for?", 6),
     ]),
+    8: ("Week 8 · Real Life Review", [
+        ("birthday-party", "Tiệc sinh nhật bất ngờ",
+         "You and a colleague plan a surprise birthday party for your manager.",
+         "a colleague called Kate",
+         "agree when and where, who does what (cake, present, invitations) and keep it a secret",
+         ["Let's have a party on ...", "I'll ...", "We're going to ...", "Let's buy her ...", "Don't tell her!"],
+         "It's Ms Hoa's birthday next Friday! Shall we do something?", 7),
+        ("tet-holiday", "Giới thiệu Tết",
+         "A foreign colleague asks about Tết.",
+         "a colleague from Canada called David",
+         "explain what Tết is, what your family does and eats, and invite him to visit",
+         ["Tết is ...", "Before Tết, we ...", "We eat ...", "On the first day, we ...", "Would you like to come to my house?"],
+         "Everyone is talking about Tết! What is it like?", 8),
+        ("plans-for-next-month", "Kế hoạch tháng tới",
+         "A friend asks about your plans for next month.",
+         "a friend called Lucy",
+         "talk about two or three plans (going to), one prediction (will) and something you want to do",
+         ["I'm going to ...", "I think it will be ...", "I want to ...", "What about you?"],
+         "So, what are your plans for next month?", 7),
+        ("writing-a-postcard", "Gọi về từ chuyến đi",
+         "You are on holiday and your friend calls you.",
+         "a friend called Anh",
+         "say where you are and what you are doing now, what you did yesterday and your plan for tomorrow",
+         ["I'm in ...", "Right now I'm ...", "Yesterday we ...", "Tomorrow we're going to ..."],
+         "Hey! How's your holiday going? Where are you now?", 7),
+        ("shopping-online", "Đơn hàng online bị sai",
+         "You received the wrong item from an online shop. You call customer service.",
+         "an online shop customer service worker",
+         "explain what you ordered and what you got, give your order number and ask for the right item or your money back",
+         ["I ordered ...", "But you sent me ...", "My order number is ...", "Can you send ...?", "How long does it take?"],
+         "Hello, Fast Shop customer service. How can I help?", 7),
+        ("a-job-fair", "Hội chợ việc làm",
+         "At a company stand at a job fair.",
+         "a recruiter from a travel company",
+         "introduce yourself, say what you studied and did before, what you can do, and ask about the job",
+         ["I'd like to apply for ...", "I studied ...", "I worked at ... for ...", "I can ...", "What are the working hours?"],
+         "Hi! Are you interested in working with us?", 8),
+        ("helping-a-tourist", "Giúp khách du lịch",
+         "A tourist looks lost near Hoan Kiem Lake.",
+         "a lost tourist from Germany",
+         "offer help, give directions to a place and recommend something to eat or see",
+         ["Can I help you?", "Go straight and turn ...", "It's next to / opposite ...", "You should try ..."],
+         "Excuse me, do you speak English? I think I'm lost.", 7),
+        ("a-busy-day-at-work", "Ngày làm việc bận rộn",
+         "At the end of a busy day, your colleague asks how your day was.",
+         "a colleague called Ben",
+         "say what you usually do, what is different today and what you did this morning",
+         ["I usually ...", "But today I'm ...", "This morning I ...", "I didn't have time to ..."],
+         "Wow, you look tired! How's your day?", 7),
+        ("then-and-now", "Ngày ấy và bây giờ",
+         "A new friend wants to know about your life.",
+         "a new friend called Jess",
+         "talk about your childhood, your life now and your dream for the future, with one comparison",
+         ["When I was a child, I ...", "Now I ...", "My life is ...er than before.", "In the future, I'm going to ..."],
+         "Tell me about yourself! Where did you grow up?", 8),
+    ]),
 }
 
 
@@ -460,13 +516,19 @@ CHECKPOINTS = {
         "and say what to bring and what not to forget",
         ["Last ... I went to ...", "Let's go to ...", "... is cheaper / the most beautiful.", "Bring ...", "Don't forget ..."],
         "I need a break! Where did you go on your last trip? Let's plan something.", 8),
+    8: ("Kiểm tra cuối A1: Gặp đồng nghiệp mới",
+        "Your first day in a new team. A friendly colleague takes you for lunch and wants to know everything about you.",
+        "a friendly colleague called Phuong",
+        "introduce yourself and your family, describe your home and a normal day, talk about a past trip, "
+        "say what food you like and order lunch, and talk about your plans for next year",
+        ["My name is ... I'm a/an ...", "I live in ...", "I usually ...", "Last ... I went to ...", "I'd like ...", "Next year I'm going to ..."],
+        "Welcome to the team! Let's have lunch. So, tell me about yourself!", 10),
 }
 
 
 # Weeks whose lessons exist: their scenarios use the lesson dialogue as the
 # model dialogue (the passage must be imported with the week bundle first).
-# Add 5-8 here as their build_weekN.py scripts are written (Tasks D18-D21).
-BUILT_WEEKS = {1, 2, 3, 4, 5, 6, 7}
+BUILT_WEEKS = {1, 2, 3, 4, 5, 6, 7, 8}
 
 
 def build():

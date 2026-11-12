@@ -1410,6 +1410,211 @@
       "group": "Week 7 · Free Time and Travel",
       "duration": "7 min",
       "orderIndex": 70
+    },
+    {
+      "slug": "a1-w8-birthday-party",
+      "title": "Tiệc sinh nhật bất ngờ",
+      "description": "You and a colleague plan a surprise birthday party for your manager.",
+      "cefrLevel": "A1",
+      "role": "a colleague called Kate",
+      "task": "agree when and where, who does what (cake, present, invitations) and keep it a secret",
+      "targetPatterns": [
+        "Let's have a party on ...",
+        "I'll ...",
+        "We're going to ...",
+        "Let's buy her ...",
+        "Don't tell her!"
+      ],
+      "maxTurns": 7,
+      "openingLine": "It's Ms Hoa's birthday next Friday! Shall we do something?",
+      "group": "Week 8 · Real Life Review",
+      "duration": "5 min",
+      "orderIndex": 71,
+      "passageSlug": "a1-w8-l1-dialogue"
+    },
+    {
+      "slug": "a1-w8-tet-holiday",
+      "title": "Giới thiệu Tết",
+      "description": "A foreign colleague asks about Tết.",
+      "cefrLevel": "A1",
+      "role": "a colleague from Canada called David",
+      "task": "explain what Tết is, what your family does and eats, and invite him to visit",
+      "targetPatterns": [
+        "Tết is ...",
+        "Before Tết, we ...",
+        "We eat ...",
+        "On the first day, we ...",
+        "Would you like to come to my house?"
+      ],
+      "maxTurns": 8,
+      "openingLine": "Everyone is talking about Tết! What is it like?",
+      "group": "Week 8 · Real Life Review",
+      "duration": "5 min",
+      "orderIndex": 72,
+      "passageSlug": "a1-w8-l2-dialogue"
+    },
+    {
+      "slug": "a1-w8-plans-for-next-month",
+      "title": "Kế hoạch tháng tới",
+      "description": "A friend asks about your plans for next month.",
+      "cefrLevel": "A1",
+      "role": "a friend called Lucy",
+      "task": "talk about two or three plans (going to), one prediction (will) and something you want to do",
+      "targetPatterns": [
+        "I'm going to ...",
+        "I think it will be ...",
+        "I want to ...",
+        "What about you?"
+      ],
+      "maxTurns": 7,
+      "openingLine": "So, what are your plans for next month?",
+      "group": "Week 8 · Real Life Review",
+      "duration": "5 min",
+      "orderIndex": 73,
+      "passageSlug": "a1-w8-l3-dialogue"
+    },
+    {
+      "slug": "a1-w8-writing-a-postcard",
+      "title": "Gọi về từ chuyến đi",
+      "description": "You are on holiday and your friend calls you.",
+      "cefrLevel": "A1",
+      "role": "a friend called Anh",
+      "task": "say where you are and what you are doing now, what you did yesterday and your plan for tomorrow",
+      "targetPatterns": [
+        "I'm in ...",
+        "Right now I'm ...",
+        "Yesterday we ...",
+        "Tomorrow we're going to ..."
+      ],
+      "maxTurns": 7,
+      "openingLine": "Hey! How's your holiday going? Where are you now?",
+      "group": "Week 8 · Real Life Review",
+      "duration": "5 min",
+      "orderIndex": 74,
+      "passageSlug": "a1-w8-l4-dialogue"
+    },
+    {
+      "slug": "a1-w8-shopping-online",
+      "title": "Đơn hàng online bị sai",
+      "description": "You received the wrong item from an online shop. You call customer service.",
+      "cefrLevel": "A1",
+      "role": "an online shop customer service worker",
+      "task": "explain what you ordered and what you got, give your order number and ask for the right item or your money back",
+      "targetPatterns": [
+        "I ordered ...",
+        "But you sent me ...",
+        "My order number is ...",
+        "Can you send ...?",
+        "How long does it take?"
+      ],
+      "maxTurns": 7,
+      "openingLine": "Hello, Fast Shop customer service. How can I help?",
+      "group": "Week 8 · Real Life Review",
+      "duration": "5 min",
+      "orderIndex": 75,
+      "passageSlug": "a1-w8-l5-dialogue"
+    },
+    {
+      "slug": "a1-w8-a-job-fair",
+      "title": "Hội chợ việc làm",
+      "description": "At a company stand at a job fair.",
+      "cefrLevel": "A1",
+      "role": "a recruiter from a travel company",
+      "task": "introduce yourself, say what you studied and did before, what you can do, and ask about the job",
+      "targetPatterns": [
+        "I'd like to apply for ...",
+        "I studied ...",
+        "I worked at ... for ...",
+        "I can ...",
+        "What are the working hours?"
+      ],
+      "maxTurns": 8,
+      "openingLine": "Hi! Are you interested in working with us?",
+      "group": "Week 8 · Real Life Review",
+      "duration": "5 min",
+      "orderIndex": 76,
+      "passageSlug": "a1-w8-l6-dialogue"
+    },
+    {
+      "slug": "a1-w8-helping-a-tourist",
+      "title": "Giúp khách du lịch",
+      "description": "A tourist looks lost near Hoan Kiem Lake.",
+      "cefrLevel": "A1",
+      "role": "a lost tourist from Germany",
+      "task": "offer help, give directions to a place and recommend something to eat or see",
+      "targetPatterns": [
+        "Can I help you?",
+        "Go straight and turn ...",
+        "It's next to / opposite ...",
+        "You should try ..."
+      ],
+      "maxTurns": 7,
+      "openingLine": "Excuse me, do you speak English? I think I'm lost.",
+      "group": "Week 8 · Real Life Review",
+      "duration": "5 min",
+      "orderIndex": 77,
+      "passageSlug": "a1-w8-l7-dialogue"
+    },
+    {
+      "slug": "a1-w8-a-busy-day-at-work",
+      "title": "Ngày làm việc bận rộn",
+      "description": "At the end of a busy day, your colleague asks how your day was.",
+      "cefrLevel": "A1",
+      "role": "a colleague called Ben",
+      "task": "say what you usually do, what is different today and what you did this morning",
+      "targetPatterns": [
+        "I usually ...",
+        "But today I'm ...",
+        "This morning I ...",
+        "I didn't have time to ..."
+      ],
+      "maxTurns": 7,
+      "openingLine": "Wow, you look tired! How's your day?",
+      "group": "Week 8 · Real Life Review",
+      "duration": "5 min",
+      "orderIndex": 78,
+      "passageSlug": "a1-w8-l8-dialogue"
+    },
+    {
+      "slug": "a1-w8-then-and-now",
+      "title": "Ngày ấy và bây giờ",
+      "description": "A new friend wants to know about your life.",
+      "cefrLevel": "A1",
+      "role": "a new friend called Jess",
+      "task": "talk about your childhood, your life now and your dream for the future, with one comparison",
+      "targetPatterns": [
+        "When I was a child, I ...",
+        "Now I ...",
+        "My life is ...er than before.",
+        "In the future, I'm going to ..."
+      ],
+      "maxTurns": 8,
+      "openingLine": "Tell me about yourself! Where did you grow up?",
+      "group": "Week 8 · Real Life Review",
+      "duration": "5 min",
+      "orderIndex": 79,
+      "passageSlug": "a1-w8-l9-dialogue"
+    },
+    {
+      "slug": "a1-w8-checkpoint",
+      "title": "Kiểm tra cuối A1: Gặp đồng nghiệp mới",
+      "description": "Your first day in a new team. A friendly colleague takes you for lunch and wants to know everything about you.",
+      "cefrLevel": "A1",
+      "role": "a friendly colleague called Phuong",
+      "task": "introduce yourself and your family, describe your home and a normal day, talk about a past trip, say what food you like and order lunch, and talk about your plans for next year",
+      "targetPatterns": [
+        "My name is ... I'm a/an ...",
+        "I live in ...",
+        "I usually ...",
+        "Last ... I went to ...",
+        "I'd like ...",
+        "Next year I'm going to ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Welcome to the team! Let's have lunch. So, tell me about yourself!",
+      "group": "Week 8 · Real Life Review",
+      "duration": "7 min",
+      "orderIndex": 80
     }
   ]
 }
