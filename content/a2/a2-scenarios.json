@@ -419,7 +419,8 @@
       "openingLine": "Thanks for coming. So, tell me about your experience.",
       "group": "A2 · Week 3 · Work",
       "duration": "8 min",
-      "orderIndex": 121
+      "orderIndex": 121,
+      "passageSlug": "a2-w3-l1-dialogue"
     },
     {
       "slug": "a2-w3-your-experience",
@@ -438,7 +439,8 @@
       "openingLine": "Hi, it's Amy from TechJobs. You've used Excel for many years, right?",
       "group": "A2 · Week 3 · Work",
       "duration": "8 min",
-      "orderIndex": 122
+      "orderIndex": 122,
+      "passageSlug": "a2-w3-l2-dialogue"
     },
     {
       "slug": "a2-w3-first-day-at-work",
@@ -457,7 +459,8 @@
       "openingLine": "Welcome! Let me show you around. Any questions so far?",
       "group": "A2 · Week 3 · Work",
       "duration": "8 min",
-      "orderIndex": 123
+      "orderIndex": 123,
+      "passageSlug": "a2-w3-l3-dialogue"
     },
     {
       "slug": "a2-w3-progress-update",
@@ -476,7 +479,8 @@
       "openingLine": "Morning, everyone. Let's start. What's your update?",
       "group": "A2 · Week 3 · Work",
       "duration": "8 min",
-      "orderIndex": 124
+      "orderIndex": 124,
+      "passageSlug": "a2-w3-l4-dialogue"
     },
     {
       "slug": "a2-w3-complaining-about-a-delay",
@@ -495,7 +499,8 @@
       "openingLine": "Good morning, OfficePlus. How can I help you?",
       "group": "A2 · Week 3 · Work",
       "duration": "8 min",
-      "orderIndex": 125
+      "orderIndex": 125,
+      "passageSlug": "a2-w3-l5-dialogue"
     },
     {
       "slug": "a2-w3-renewing-documents",
@@ -514,7 +519,8 @@
       "openingLine": "Next, please. What can I do for you?",
       "group": "A2 · Week 3 · Work",
       "duration": "8 min",
-      "orderIndex": 126
+      "orderIndex": 126,
+      "passageSlug": "a2-w3-l6-dialogue"
     },
     {
       "slug": "a2-w3-opening-a-bank-account",
@@ -533,7 +539,8 @@
       "openingLine": "Good morning. How can I help you today?",
       "group": "A2 · Week 3 · Work",
       "duration": "8 min",
-      "orderIndex": 127
+      "orderIndex": 127,
+      "passageSlug": "a2-w3-l7-dialogue"
     },
     {
       "slug": "a2-w3-getting-to-know-a-colleague",
@@ -552,7 +559,8 @@
       "openingLine": "Hi again! We met at the training last month, remember?",
       "group": "A2 · Week 3 · Work",
       "duration": "8 min",
-      "orderIndex": 128
+      "orderIndex": 128,
+      "passageSlug": "a2-w3-l8-dialogue"
     },
     {
       "slug": "a2-w3-performance-review",
@@ -571,7 +579,8 @@
       "openingLine": "Thanks for coming. Let's talk about your last six months.",
       "group": "A2 · Week 3 · Work",
       "duration": "8 min",
-      "orderIndex": 129
+      "orderIndex": 129,
+      "passageSlug": "a2-w3-l9-dialogue"
     },
     {
       "slug": "a2-w3-checkpoint",

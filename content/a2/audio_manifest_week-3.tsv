@@ -1,0 +1,193 @@
+w3/l1-s1	Thanks for coming in, Ms Lan. Please sit down. So, tell me about your experience.	male
+w3/l1-s10	I listened, apologized and found a technician the same day. He wrote a thank-you email later.	female
+w3/l1-s11	Excellent. What's your biggest strength?	male
+w3/l1-s12	I'm patient, and I stay calm when people are upset.	female
+w3/l1-s13	And why do you want to leave your current job?	male
+w3/l1-s14	I've learned a lot there, but I want to work for an international company and use my English more.	female
+w3/l1-s15	Good. Do you have any questions for me?	male
+w3/l1-s16	Yes. What are the working hours, and is there any training for new staff?	female
+w3/l1-s2	Of course. I've worked in customer service for six years.	female
+w3/l1-s3	Where are you working now?	male
+w3/l1-s4	At a phone company. I've been there since 2021. Before that, I worked in a hotel for three years.	female
+w3/l1-s5	I see. I've looked at your CV, and there's a gap in 2020. What happened?	male
+w3/l1-s6	The hotel closed during the pandemic. I lost my job, so I did an online course in English and computer skills.	female
+w3/l1-s7	That was a good idea. Have you ever dealt with very angry customers?	male
+w3/l1-s8	Many times. Last month a man shouted at me because his internet didn't work for a week.	female
+w3/l1-s9	What did you do?	male
+w3/l11-dict	I've worked in an office for eight years.
+w3/l11-heard	I applied for it in April.
+w3/l11-into	Have you worked in customer service before?
+w3/l11-num	I've been there since 2021.
+w3/l11-stress	qualification
+w3/l12-dict	I've learned a lot there.
+w3/l12-into	Why did you leave your last job?
+w3/l2-s1	Hi, it's Amy from TechJobs. You applied for the office manager position, right?	female
+w3/l2-s10	In 2019. I moved to Hanoi because my husband got a job here.	male
+w3/l2-s11	The client really needs someone with SAP. How quickly can you learn new software?	female
+w3/l2-s12	Quite quickly. When I joined this company, I learned MISA in two weeks.	male
+w3/l2-s13	OK. I'll tell the client. They might offer you a short training course.	female
+w3/l2-s14	That would be great. I'm happy to learn.	male
+w3/l2-s2	Yes, that's right. Thanks for calling.	male
+w3/l2-s3	I'm just checking a few things. You've used Excel for many years, right?	female
+w3/l2-s4	Yes. I've used it every day since I started my current job in 2019.	male
+w3/l2-s5	Great. And your CV says you've used a program called SAP. How long have you used it?	female
+w3/l2-s6	Actually, I haven't used SAP. I think that's a mistake. I've used a similar program called MISA.	male
+w3/l2-s7	Oh, I see. Thanks for being honest. Have you ever managed a team?	female
+w3/l2-s8	Yes. I was in charge of four people at my last company for two years.	male
+w3/l2-s9	When did you leave that company?	female
+w3/l21-dict	I've used it every day since April.
+w3/l21-heard	I've worked on it for a year.
+w3/l21-into	How long have you used Excel?
+w3/l21-num	I have led a team of three junior testers.
+w3/l22-dict	I learned it in two weeks.
+w3/l22-into	Have you ever used Photoshop?
+w3/l3-s1	Welcome to the team! I'm Huong, the office manager. Let me show you around.	female
+w3/l3-s10	No. I've checked my phone and my personal email, but there's nothing.	male
+w3/l3-s11	Hmm. The IT guy, Tuan, has gone to a meeting. Let me call him.	female
+w3/l3-s12	Thanks. What should I do in the meantime?	male
+w3/l3-s13	You can read the staff handbook. There's a paper copy on your desk.	female
+w3/l3-s14	OK. Are there any rules I should know about?	male
+w3/l3-s15	Just two big ones. Don't eat at your desk, and always lock your computer when you leave it.	female
+w3/l3-s16	Got it. Thanks, Huong.	male
+w3/l3-s2	Thank you. I'm Khanh. Nice to meet you.	male
+w3/l3-s3	This is the marketing department, and that's the meeting room. Have you got your badge yet?	female
+w3/l3-s4	Yes, I got it at the reception desk when I arrived.	male
+w3/l3-s5	Good. The canteen is on the third floor. Lunch is from twelve to one.	female
+w3/l3-s6	Is the canteen free for staff?	male
+w3/l3-s7	Lunch costs thirty thousand dong. Coffee and tea are free.	female
+w3/l3-s8	Great. Can I ask something? My laptop is here, but I can't log in.	male
+w3/l3-s9	Has IT sent you a password yet?	female
+w3/l31-dict	Has IT set up my account yet?
+w3/l31-into	Is there a canteen in this building?
+w3/l31-num	Ask the office manager on extension one oh four.
+w3/l32-dict	Lunch costs thirty thousand dong.
+w3/l32-into	Where can I get my badge?
+w3/l33-into	Could you show me the printer?
+w3/l4-s1	Morning, everyone. Let's start. Hoa, what's your update?	male
+w3/l4-s10	I think so. But I need help from the bank's IT team. I emailed them on Monday, and they haven't answered.	male
+w3/l4-s11	I'll call their manager after this meeting. What about the user guide, Hoa?	male
+w3/l4-s12	We're two days behind. Duc has been ill since Tuesday, and he was writing it.	female
+w3/l4-s13	OK. Can you take over his part?	male
+w3/l4-s14	Yes, I'll start tomorrow. We can finish it by Friday.	female
+w3/l4-s15	Good. So we're mostly on track. Thanks, everyone.	male
+w3/l4-s2	Yesterday I finished the new homepage design and sent it to the client.	female
+w3/l4-s3	Great. Have they replied yet?	male
+w3/l4-s4	Not yet. I'll call them this afternoon if I don't hear anything.	female
+w3/l4-s5	OK. Minh, what about you?	male
+w3/l4-s6	I've fixed four bugs so far this week. But the payment page is still a problem.	male
+w3/l4-s7	What's the issue?	male
+w3/l4-s8	Some customers can't pay by card. I found the problem yesterday, but I haven't fixed it yet.	male
+w3/l4-s9	That's our top priority. Can you finish it today?	male
+w3/l41-dict	I finished it at about eight.
+w3/l41-heard	I've sent it to the client.
+w3/l41-num	I've fixed four bugs so far this week.
+w3/l41-stress	priority
+w3/l42-dict	We're two days behind on it.
+w3/l42-num	On Wednesday we tested the app with ten real users.
+w3/l5-s1	Good morning, OfficePlus. How can I help you?	female
+w3/l5-s10	I understand, but our new staff have sat on old chairs for two weeks. It isn't OK.	male
+w3/l5-s11	Of course. I can deliver ten chairs tomorrow and the other ten on Friday.	female
+w3/l5-s12	OK. Can you also give us a discount for the delay?	male
+w3/l5-s13	I'll need to ask my manager. Can I put you through to her?	female
+w3/l5-s14	Yes, please. And can you send me an email to confirm the delivery dates?	male
+w3/l5-s15	Certainly. You'll get it within an hour.	female
+w3/l5-s2	Hi, this is Mai from Sunrise Travel. I'm calling about an order of office chairs.	male
+w3/l5-s3	Can I have your order number, please?	female
+w3/l5-s4	Yes, it's OP 4472. We ordered twenty chairs on the fifth of May.	male
+w3/l5-s5	Let me check. Hold on, please. Yes, I can see it. They were for delivery on the nineteenth.	female
+w3/l5-s6	That's right. But it's the second of June now, and they still haven't arrived.	male
+w3/l5-s7	I'm very sorry. There's been a problem at our factory.	female
+w3/l5-s8	I've called twice and sent three emails since then. Nobody has replied.	male
+w3/l5-s9	I apologize for that. We had a lot of staff off sick last week.	female
+w3/l51-dict	We ordered them on the fifth.
+w3/l51-heard	They still haven't arrived.
+w3/l51-into	Could you deliver them by Friday?
+w3/l51-num	We ordered twenty chairs on the fifth of May.
+w3/l52-dict	Can I put you through to her?
+w3/l52-into	When will they arrive?
+w3/l52-num	I would also like a discount of ten percent.
+w3/l6-s1	Next, please. What can I do for you?	male
+w3/l6-s10	Sorry, I didn't see it. Is there a photocopy shop near here?	female
+w3/l6-s11	Yes, there's one across the street, next to the bank. It opens at eight.	male
+w3/l6-s12	OK. Can I keep my place in the queue?	female
+w3/l6-s13	I'll keep your form here. Come back to this counter, and you don't need a new number.	male
+w3/l6-s14	Thank you so much. How long does it take to get the new passport?	female
+w3/l6-s15	About eight working days. We'll send you a message when it's ready.	male
+w3/l6-s2	Hello. I'd like to renew my passport. It expired last month.	female
+w3/l6-s3	OK. Have you filled in the application form?	male
+w3/l6-s4	Yes, I did it online yesterday. Here's the printout.	female
+w3/l6-s5	Thank you. Do you have your old passport, your ID card and two photos?	male
+w3/l6-s6	I've brought my old passport and the photos. And here's my ID card.	female
+w3/l6-s7	I also need a photocopy of your ID card. Have you brought one?	male
+w3/l6-s8	Oh no. I haven't. Nobody told me that.	female
+w3/l6-s9	It's on the website, in the list of documents.	male
+w3/l61-dict	It expired at the end of April.
+w3/l61-into	Do I need a photo?
+w3/l61-num	About eight working days.
+w3/l61-stress	certificate
+w3/l62-dict	I've brought a copy of it.
+w3/l62-num	The fee is two hundred thousand dong.
+w3/l7-s1	Good morning. How can I help you today?	female
+w3/l7-s10	Yes. Is there a monthly fee?	male
+w3/l7-s11	Ha, yes. It's free if you get your salary here. Otherwise it's eleven thousand dong a month.	female
+w3/l7-s12	Great. And when can I get my card?	male
+w3/l7-s13	Today. You choose a PIN on this machine. Never tell anyone your PIN.	female
+w3/l7-s14	Can I also use the app for transfers?	male
+w3/l7-s15	Yes. Download it, log in with your phone number, and you can transfer money at any time.	female
+w3/l7-s2	Hi. I'd like to open an account. I've just started a new job, and they pay salaries into this bank.	male
+w3/l7-s3	Of course. Can I see your ID card, please?	female
+w3/l7-s4	Here you are.	male
+w3/l7-s5	Thank you. The address on your card is in Thai Binh, but on the form you wrote an address in Hanoi.	female
+w3/l7-s6	Yes, I moved to Hanoi in January. I haven't changed my ID card yet.	male
+w3/l7-s7	That's OK. How long have you lived at the Hanoi address?	female
+w3/l7-s8	Since January, so about five months. I can show you my rental contract.	male
+w3/l7-s9	Perfect. That's enough. Any questions for me?	female
+w3/l71-dict	I'd like to open an account.
+w3/l71-into	Is there a monthly fee?
+w3/l71-num	The minimum balance is fifty thousand dong.
+w3/l72-dict	I moved to Hanoi in January.
+w3/l72-num	You can withdraw up to two million a day.
+w3/l73-num	Otherwise it's eleven thousand dong a month.
+w3/l74-num	Five point five percent interest a year.
+w3/l8-s1	Hi again! We met at the training last month, remember?	female
+w3/l8-s10	Ha! I've been here since March. Before that I sold cars for a Japanese company.	male
+w3/l8-s11	Really? So you know a lot about cars.	female
+w3/l8-s12	Yes, but I don't have one. I ride a motorbike, like everyone else.	male
+w3/l8-s13	Do you get on well with your team?	female
+w3/l8-s14	Very well. They're very easy-going. We have lunch together every Friday.	male
+w3/l8-s15	Nice. Maybe our teams can have lunch together one day.	female
+w3/l8-s2	Yes, of course! Sorry, can you remind me of your name?	male
+w3/l8-s3	Ngoc Anh. Don't worry, I forget names all the time too.	female
+w3/l8-s4	Thanks. I'm Long, from the sales team. How long have you worked here?	male
+w3/l8-s5	Four years. I joined in 2020, just before the pandemic.	female
+w3/l8-s6	Have you always been in finance?	male
+w3/l8-s7	No. I used to work in a bank. I was a cashier for three years. Then I moved to an office job.	female
+w3/l8-s8	Do you miss the bank?	male
+w3/l8-s9	Not really. I used to stand all day. Now I sit all day, which isn't great either!	female
+w3/l81-dict	Can you remind me of your name?
+w3/l81-heard	I joined in April.
+w3/l81-into	Sorry, what was your name again?
+w3/l81-num	I joined in 2020, just before the pandemic.
+w3/l82-dict	I used to work in a bank.
+w3/l82-into	Have you always worked in marketing?
+w3/l82-num	She has trained more than thirty new employees.
+w3/l9-s1	Thanks for coming, Trang. Let's talk about your last six months. What have you achieved?	male
+w3/l9-s10	I'd like to lead a small project on my own. And I want to finish the data course.	female
+w3/l9-s11	I think that's possible. We're starting a new project in September. I'll consider you for it.	male
+w3/l9-s12	That would be great. Can I also ask about a pay rise?	female
+w3/l9-s13	Salaries are reviewed in December. If the new project goes well, I'll support you.	male
+w3/l9-s2	I've completed three projects for our biggest client, and I've trained two new team members.	female
+w3/l9-s3	Yes, the client has sent very good feedback about you. Well done.	male
+w3/l9-s4	Thank you. I've also started an online course in data analysis.	female
+w3/l9-s5	Good. Now, there was one problem. In April you missed the deadline for the sales report.	male
+w3/l9-s6	Yes, I remember. The data from the regional offices arrived four days late, and I didn't tell you early enough.	female
+w3/l9-s7	That's the important part. What have you changed since then?	male
+w3/l9-s8	Now I check the data on the first day, and I tell you immediately if something is missing. I haven't missed a deadline since then.	female
+w3/l9-s9	That's right. I've noticed that. So, what are your goals for the next six months?	male
+w3/l91-dict	I've achieved all my targets.
+w3/l91-into	What have you achieved this year?
+w3/l91-num	I've increased sales by twenty percent.
+w3/l91-stress	performance
+w3/l92-dict	I haven't missed a deadline since then.
+w3/rv1-dict	I moved here in April.
+w3/rv1-into	When did you start?

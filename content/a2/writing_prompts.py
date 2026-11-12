@@ -176,6 +176,93 @@ PROMPTS = {
                        "Have you fixed the roof yet? How is Grandma's leg? I miss your cooking, and I feel a bit homesick sometimes. "
                        "I've already booked my ticket for Tet. I'll come home on the twentieth. Let's have a video call on Sunday!",
     },
+
+    # Week 3 · Work (G18 present perfect or past simple, for / since)
+    "w3-cover-letter": {
+        "lesson": "a2-w3-l1-job-interview",
+        "title": "Viết: Email ứng tuyển",
+        "promptVi": "Viết email ứng tuyển một vị trí bạn thích: bạn đã làm việc bao lâu, ở đâu, đã làm được gì, vì sao phù hợp.",
+        "promptEn": "Write a short email to apply for a job.",
+        "frame": ["Dear ...,", "I am writing to apply for the position of ...", "I have worked as ... for ... / since ...",
+                  "Before that, I worked at ...", "I have ...", "I am ... and ...", "I look forward to hearing from you."],
+        "minSentences": 8, "maxSentences": 12,
+        "targetGrammar": ["g18-perfect-vs-past", "g17-present-perfect"],
+        "targetVocabulary": ["a2-position", "a2-experienced", "a2-skill", "a2-look-forward-to"],
+        "modelAnswer": "Dear Ms Chen, I am writing to apply for the position of customer service officer. "
+                       "I have worked in customer service for six years. I have been at VietPhone since 2021, where I answer calls and emails in English. "
+                       "Before that, I worked at a hotel in Da Nang for three years. "
+                       "I have dealt with many difficult customers, and last year I won the company's Best Service award. "
+                       "I am patient, reliable and good with computers. I have attached my CV. I look forward to hearing from you. "
+                       "Yours sincerely, Nguyen Thi Lan",
+    },
+    "w3-weekly-update": {
+        "lesson": "a2-w3-l4-progress-update",
+        "title": "Viết: Email báo cáo tiến độ tuần",
+        "promptVi": "Viết email báo cáo tiến độ cho quản lý: tuần này đã xong gì, hôm nào làm gì, việc nào chưa xong và vì sao, kế hoạch tiếp theo.",
+        "promptEn": "Write a weekly progress update to your manager.",
+        "frame": ["Hi ...,", "Here is my update for this week.", "So far I have ...", "On Tuesday I ...", "I haven't ... yet because ...",
+                  "Next week I will ...", "Best regards,"],
+        "minSentences": 8, "maxSentences": 12,
+        "targetGrammar": ["g18-perfect-vs-past"],
+        "targetVocabulary": ["a2-progress", "a2-deadline", "a2-on-track", "a2-complete"],
+        "modelAnswer": "Hi Mark, here is my update for this week. So far I have completed the new price list and sent it to all our shops. "
+                       "On Tuesday I met the designer, and we chose the photos for the summer brochure. "
+                       "On Thursday I visited two shops in Ha Dong to check the new posters. "
+                       "I haven't finished the sales report yet because the data from Da Nang arrived late. "
+                       "I will finish it on Monday morning, so we are still on track for the deadline. "
+                       "Next week I will start the plan for the Tet campaign. Best regards, Hoa",
+    },
+    "w3-complaint-supplier": {
+        "lesson": "a2-w3-l5-complaining-about-a-delay",
+        "title": "Viết: Email khiếu nại giao hàng chậm",
+        "promptVi": "Viết email khiếu nại một đơn hàng bị giao chậm: đặt khi nào, đã chờ bao lâu, đã liên hệ mấy lần, ảnh hưởng thế nào và bạn muốn gì.",
+        "promptEn": "Write an email to complain about a late delivery.",
+        "frame": ["Dear Sir or Madam,", "I am writing to complain about ...", "We ordered ... on ...", "We have waited for ...",
+                  "I have called / emailed ... times.", "This has caused ...", "Please ... by ...", "Yours faithfully,"],
+        "minSentences": 8, "maxSentences": 12,
+        "targetGrammar": ["g18-perfect-vs-past"],
+        "targetVocabulary": ["a2-complaint", "a2-delay", "a2-order-number", "a2-solution"],
+        "modelAnswer": "Dear Sir or Madam, I am writing to complain about order 5521. We ordered three printers on 2 March, and you promised delivery within one week. "
+                       "We have now waited for almost a month, and the printers still haven't arrived. "
+                       "I have called your office three times, and each time someone promised to call me back. Nobody has called. "
+                       "This has caused problems for our team, because we have had to print everything in another department. "
+                       "Please deliver the printers by Friday or give us a full refund. Yours faithfully, Pham Van Duc",
+    },
+    "w3-my-career": {
+        "lesson": "a2-w3-l8-getting-to-know-a-colleague",
+        "title": "Viết: Giới thiệu bản thân cho bản tin công ty",
+        "promptVi": "Viết đoạn giới thiệu bản thân cho bản tin nội bộ: bạn làm ở đây bao lâu, trước đây làm gì, đã làm được gì và sở thích ngoài giờ.",
+        "promptEn": "Write a short profile of yourself for the company newsletter.",
+        "frame": ["I joined ... in ...", "I have worked in ... since / for ...", "Before that, I used to ...", "Since I joined, I have ...",
+                  "Outside work, I ...", "My advice for new colleagues is ..."],
+        "minSentences": 8, "maxSentences": 12,
+        "targetGrammar": ["g18-perfect-vs-past", "g16-used-to"],
+        "targetVocabulary": ["a2-join", "a2-role", "a2-background", "a2-teammate"],
+        "modelAnswer": "Hi everyone! I'm Long, and I joined the sales team in March. Before that, I used to sell cars for a Japanese company for four years. "
+                       "I have a background in marketing, because I studied it at university. "
+                       "Since I joined, I have visited more than forty customers and signed two big contracts. "
+                       "My teammates have helped me a lot, especially with our new software. "
+                       "Outside work, I play badminton three times a week, and I have just started learning the guitar. "
+                       "My advice for new colleagues is simple: have lunch with people from other teams.",
+    },
+    "w3-self-review": {
+        "lesson": "a2-w3-l9-performance-review",
+        "title": "Viết: Tự đánh giá công việc",
+        "promptVi": "Viết bản tự đánh giá trước buổi review: đã đạt được gì trong sáu tháng, một khó khăn đã xảy ra và bạn đã thay đổi gì, mục tiêu sắp tới.",
+        "promptEn": "Write a short self-review for your performance review.",
+        "frame": ["In the last six months, I have ...", "I have also ...", "In ..., I ...", "Since then, I have ...",
+                  "My goals for the next six months are ...", "I would like support with ..."],
+        "minSentences": 8, "maxSentences": 12,
+        "targetGrammar": ["g18-perfect-vs-past"],
+        "targetVocabulary": ["a2-achieve", "a2-improve", "a2-target", "a2-feedback"],
+        "modelAnswer": "In the last six months, I have completed three projects and trained two new team members. "
+                       "I have also improved my English, and I now write all client emails myself. "
+                       "In April, I missed the deadline for the sales report because I didn't check the data early enough. "
+                       "Since then, I have changed how I work, and I haven't missed a deadline. "
+                       "The client has given us very good feedback, and they have renewed their contract. "
+                       "My goals for the next six months are to lead a small project and finish my data course. "
+                       "I would like support with presentation skills.",
+    },
 }
 
 
