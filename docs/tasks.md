@@ -2318,6 +2318,8 @@ Requirements:
 - `DICTATION` and `GAP_FILL` accept `connectedSpeech: true`: feedback shows the written form and the spoken form (e.g. *going to* → /ˈɡʌnə/) and the sound card for the rule.
 - Sound cards for the A2 rules (weak forms, linking, elision, contractions) in `a2-sounds.json`.
 
+Status: done. New phoneme kind `CONNECTED` (rule card; examples are phrases written → spoken). `content/a2/build_sounds.py` → `a2-sounds.json`: 7 cards `weak`, `linking`, `jw-link`, `contract`, `elision`, `gonna`, `h-drop` (Vietnamese "how to say it" and typical mistakes, 40 example phrases, audio in `audio_manifest_sounds.tsv`, the audio says the spoken form). DICTATION / LISTEN_GAP_FILL accept `payload.connectedSpeech = {spokenIpa, rule, noteVi}` (validated on import); the feedback shows "Viết … / Nói /…/", the note and a link to the rule card. Kit helpers `connected_dictation` / `connected_gap_fill` (tag `sound:<rule>`; mistake labels added). `/pronunciation` lists the cards under "Nói nối và nói nhanh (A2)"; the card page and lesson sound chips show them as rules. Checked with a temporary A2 lesson (removed).
+
 ## 27. Milestone 26 - A2 Content
 
 ### Task D11 - A2 Vocabulary

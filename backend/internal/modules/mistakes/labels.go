@@ -52,6 +52,23 @@ func SkillLabel(tag string, grammarTitles map[string]string) string {
 			return "Phát âm đuôi -ed"
 		case "clusters":
 			return "Cụm phụ âm cuối"
+		case "final-consonants":
+			return "Âm cuối"
+		// Connected-speech rules (A2 sound cards, Task 85).
+		case "linking":
+			return "Nối âm"
+		case "weak":
+			return "Từ đọc yếu"
+		case "contract":
+			return "Dạng rút gọn"
+		case "elision":
+			return "Nuốt âm"
+		case "gonna":
+			return "gonna / wanna / gotta"
+		case "h-drop":
+			return "Bỏ âm /h/ khi nói nhanh"
+		case "jw-link":
+			return "Nối âm /j/ và /w/"
 		}
 		if a, b, pair := strings.Cut(rest, "-"); pair && a != "" && b != "" {
 			return "Phân biệt /" + a + "/ và /" + b + "/"

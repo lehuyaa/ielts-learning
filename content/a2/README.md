@@ -9,7 +9,7 @@ checkpoint; weeks 4 and 8 are review weeks with 20-item checkpoints).
 | File | What it is |
 |---|---|
 | `build_grammar.py` → `a2-grammar.json` | G15-G24 theory cards (Task D12). Tense slugs used by the dashboard: `g15-past-continuous`, `g16-used-to`, `g17-present-perfect`, `g18-perfect-vs-past`, `g22-first-conditional` |
-| `build_sounds.py` → `a2-sounds.json` | Connected-speech sound cards: weak forms, linking, elision, contractions (Task 85) |
+| `build_sounds.py` → `a2-sounds.json` | 7 connected-speech cards (kind CONNECTED): `weak`, `linking`, `jw-link`, `contract`, `elision`, `gonna`, `h-drop` (Task 85); `audio_manifest_sounds.tsv` |
 | `build_scenarios.py` → `a2-scenarios.json` | 72 + 8 role-plays, `cefrLevel` A2, 10 turns (Task D13) |
 | `build_weekN.py` → `week-N.json` | One builder per week (Tasks D14-D17, D22-D25) |
 | `writing_prompts.py` | A2 writing prompts (8-12 sentences) |
@@ -32,6 +32,19 @@ finish(lessons, {"slug": "a2-week-1", "title": "Week 1 · Past and Stories", "tr
 `writing_prompts` resolves to this folder's file (the builder's folder comes
 first on `sys.path`). Topic `orderIndex` restarts at 1: weeks are ordered inside
 the A2 band level, after all of A1.
+
+## Connected-speech items (Task 85)
+
+`lesson_kit.connected_dictation(key, sentence, ipa, rule, note, spoken=…)` and
+`connected_gap_fill(…)` add `payload.connectedSpeech = {spokenIpa, rule, noteVi}`:
+the audio says the spoken form (e.g. "I'm gonna call you"), the learner writes
+the full sentence, and the feedback shows "Viết … / Nói /…/" with a link to the
+rule card (`rule` = a card symbol above). The skill tag is `sound:<rule>`.
+
+```python
+connected_dictation(k + "1", "I'm going to call you later.", "/aɪm ˈɡʌnə ˈkɔːl ju ˈleɪtər/", "gonna",
+                    "gonna = going to; viết đầy đủ khi chép.", spoken="I'm gonna call you later.")
+```
 
 ## Workflow
 

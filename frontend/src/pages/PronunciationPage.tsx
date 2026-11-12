@@ -35,6 +35,7 @@ export function PronunciationPage() {
   const vowels = items.filter((item) => item.kind === "VOWEL");
   const diphthongs = items.filter((item) => item.kind === "DIPHTHONG");
   const otherConsonants = items.filter((item) => item.kind === "CONSONANT" && !paired.has(item.symbol));
+  const rules = items.filter((item) => item.kind === "CONNECTED");
   // Weakest sounds (Task 72): practised enough to trust, lowest accuracy first.
   const weakest = items
     .filter((item) => item.progress.practised && item.progress.attempts >= 3 && item.progress.accuracy < 80)
@@ -137,7 +138,31 @@ export function PronunciationPage() {
             </div>
           </ChartSection>
 
-          {current ? <Preview item={current} /> : null}
+          {current && current.kind !== "CONNECTED" ? <Preview item={current} /> : null}
+
+          {rules.length > 0 ? (
+            <ChartSection title="Nói nối và nói nhanh (A2)" subtitle="Người bản xứ không đọc từng từ riêng lẻ">
+              <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+                {rules.map((rule) => (
+                  <Link
+                    className="flex items-center justify-between gap-3 rounded-2xl border bg-white p-3 transition-colors hover:border-primary/40"
+                    key={rule.symbol}
+                    to={phonemePath(rule.symbol)}
+                  >
+                    <span className="min-w-0">
+                      <span className="block font-semibold">{rule.nameVi}</span>
+                      {rule.exampleWord ? (
+                        <span className="flex flex-wrap items-baseline gap-1.5 text-xs text-muted-foreground">
+                          {rule.exampleWord.word} → <IpaText ipa={rule.exampleWord.ipa} linked={false} />
+                        </span>
+                      ) : null}
+                    </span>
+                    <ArrowRight className="size-4 shrink-0 text-primary" />
+                  </Link>
+                ))}
+              </div>
+            </ChartSection>
+          ) : null}
 
           {(query.data?.practiceTopics ?? []).map((topic) => (
             <Link

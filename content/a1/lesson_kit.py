@@ -163,6 +163,24 @@ def dictation(key, sentence, explanation="", tag="listening:dictation"):
               {"accepted": [sentence]}, explanation, tag)
 
 
+def connected_dictation(key, sentence, ipa, rule, note="", spoken=None):
+    """A connected-speech dictation (A2, Task 85): the audio says `spoken`
+    (e.g. "I'm gonna call you"), the learner writes the full `sentence`, and
+    the feedback shows the spoken form `ipa` and links the rule card."""
+    payload = {"audioUrl": audio(f"{key}-dict", spoken or sentence), "wordCount": len(sentence.split()),
+               "connectedSpeech": {"spokenIpa": ipa, "rule": rule, "noteVi": note}}
+    return ex("DICTATION", "Nghe và chép lại câu (viết dạng đầy đủ)", payload,
+              {"accepted": [sentence]}, note, f"sound:{rule}")
+
+
+def connected_gap_fill(key, spoken, text, blanks, ipa, rule, note=""):
+    """A connected-speech gap fill (Task 85): blanks are the words that
+    disappear or join in fast speech (weak forms, contractions…)."""
+    payload = {"audioUrl": audio(f"{key}-gap", spoken), "text": text,
+               "connectedSpeech": {"spokenIpa": ipa, "rule": rule, "noteVi": note}}
+    return ex("LISTEN_GAP_FILL", "Nghe và điền từ còn thiếu", payload, {"blanks": blanks}, note, f"sound:{rule}")
+
+
 def gap_fill(key, spoken, text, blanks, explanation="", tag="listening:gap-fill"):
     return ex("LISTEN_GAP_FILL", "Nghe và điền từ còn thiếu",
               {"audioUrl": audio(f"{key}-gap", spoken), "text": text},

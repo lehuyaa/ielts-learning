@@ -1,4 +1,5 @@
-export type PhonemeKind = 'VOWEL' | 'DIPHTHONG' | 'CONSONANT'
+/** CONNECTED: a connected-speech rule card (A2, Task 85); its examples are phrases. */
+export type PhonemeKind = 'VOWEL' | 'DIPHTHONG' | 'CONSONANT' | 'CONNECTED'
 
 export type PhonemeWord = { word: string; ipa: string; audioUrl?: string }
 

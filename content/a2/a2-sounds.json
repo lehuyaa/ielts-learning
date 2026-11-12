@@ -1,0 +1,292 @@
+{
+  "version": 1,
+  "courseSlug": "foundation-english",
+  "cefrLevel": "A2",
+  "phonemes": [
+    {
+      "symbol": "weak",
+      "kind": "CONNECTED",
+      "nameVi": "Từ đọc yếu (weak forms)",
+      "exampleWords": [
+        {
+          "word": "a cup of tea",
+          "ipa": "/ə ˈkʌp əv ˈtiː/",
+          "audioUrl": "/audio/a2/sounds/weak-a-cup-of-tea.m4a"
+        },
+        {
+          "word": "fish and chips",
+          "ipa": "/ˈfɪʃ ən ˈtʃɪps/",
+          "audioUrl": "/audio/a2/sounds/weak-fish-and-chips.m4a"
+        },
+        {
+          "word": "I was at home",
+          "ipa": "/aɪ wəz ət ˈhoʊm/",
+          "audioUrl": "/audio/a2/sounds/weak-i-was-at-home.m4a"
+        },
+        {
+          "word": "I can swim",
+          "ipa": "/aɪ kən ˈswɪm/",
+          "audioUrl": "/audio/a2/sounds/weak-i-can-swim.m4a"
+        },
+        {
+          "word": "going to work",
+          "ipa": "/ˈɡoʊɪŋ tə ˈwɜːrk/",
+          "audioUrl": "/audio/a2/sounds/weak-going-to-work.m4a"
+        },
+        {
+          "word": "a gift for you",
+          "ipa": "/ə ˈɡɪft fər juː/",
+          "audioUrl": "/audio/a2/sounds/weak-a-gift-for-you.m4a"
+        }
+      ],
+      "minimalPairs": [],
+      "mouthVi": "Các từ chức năng như to, for, of, and, at, can, was, have, them khi không được nhấn sẽ đọc rất nhanh và nguyên âm biến thành /ə/: to → /tə/, for → /fər/, of → /əv/, and → /ən/, can → /kən/, was → /wəz/. Từ mang nghĩa (danh từ, động từ chính, tính từ) vẫn được nhấn rõ.",
+      "mistakesVi": "Người Việt hay đọc rõ từng từ ('tu', 'pho', 'end') nên câu nghe cứng, và khi nghe người bản xứ thì không nhận ra 'of', 'to', 'for' vì chúng gần như biến mất. Hãy nghe trọng âm: phần nhấn là ý chính.",
+      "audioUrl": "/audio/a2/sounds/weak-a-cup-of-tea.m4a",
+      "orderIndex": 101
+    },
+    {
+      "symbol": "linking",
+      "kind": "CONNECTED",
+      "nameVi": "Nối âm (phụ âm + nguyên âm)",
+      "exampleWords": [
+        {
+          "word": "turn it off",
+          "ipa": "/ˌtɜːrnɪˈtɔːf/",
+          "audioUrl": "/audio/a2/sounds/linking-turn-it-off.m4a"
+        },
+        {
+          "word": "an apple",
+          "ipa": "/əˈnæpl/",
+          "audioUrl": "/audio/a2/sounds/linking-an-apple.m4a"
+        },
+        {
+          "word": "pick it up",
+          "ipa": "/ˌpɪkɪˈtʌp/",
+          "audioUrl": "/audio/a2/sounds/linking-pick-it-up.m4a"
+        },
+        {
+          "word": "look at it",
+          "ipa": "/ˈlʊkətɪt/",
+          "audioUrl": "/audio/a2/sounds/linking-look-at-it.m4a"
+        },
+        {
+          "word": "get out",
+          "ipa": "/ɡeˈtaʊt/",
+          "audioUrl": "/audio/a2/sounds/linking-get-out.m4a"
+        },
+        {
+          "word": "an hour ago",
+          "ipa": "/əˈnaʊər əˈɡoʊ/",
+          "audioUrl": "/audio/a2/sounds/linking-an-hour-ago.m4a"
+        }
+      ],
+      "minimalPairs": [],
+      "mouthVi": "Khi một từ kết thúc bằng phụ âm và từ sau bắt đầu bằng nguyên âm, phụ âm được 'kéo' sang từ sau: turn it off nghe như 'tur-ni-toff', an apple như 'a-napple'. Nói cả cụm liền một hơi, không ngắt giữa các từ.",
+      "mistakesVi": "Người Việt hay tách từng từ và thêm khoảng nghỉ ('turn... it... off'), hoặc nuốt mất phụ âm cuối. Khi nghe, cụm nối liền dễ bị tưởng là một từ lạ: 'pick it up' nghe như 'pi-ki-tup'.",
+      "audioUrl": "/audio/a2/sounds/linking-turn-it-off.m4a",
+      "orderIndex": 102
+    },
+    {
+      "symbol": "jw-link",
+      "kind": "CONNECTED",
+      "nameVi": "Nối /j/ và /w/ giữa hai nguyên âm",
+      "exampleWords": [
+        {
+          "word": "I am",
+          "ipa": "/aɪ jæm/",
+          "audioUrl": "/audio/a2/sounds/jw-link-i-am.m4a"
+        },
+        {
+          "word": "she is",
+          "ipa": "/ʃiː jɪz/",
+          "audioUrl": "/audio/a2/sounds/jw-link-she-is.m4a"
+        },
+        {
+          "word": "go out",
+          "ipa": "/ɡoʊ waʊt/",
+          "audioUrl": "/audio/a2/sounds/jw-link-go-out.m4a"
+        },
+        {
+          "word": "do it",
+          "ipa": "/duː wɪt/",
+          "audioUrl": "/audio/a2/sounds/jw-link-do-it.m4a"
+        },
+        {
+          "word": "two eggs",
+          "ipa": "/tuː weɡz/",
+          "audioUrl": "/audio/a2/sounds/jw-link-two-eggs.m4a"
+        },
+        {
+          "word": "the end",
+          "ipa": "/ðiː jend/",
+          "audioUrl": "/audio/a2/sounds/jw-link-the-end.m4a"
+        }
+      ],
+      "minimalPairs": [],
+      "mouthVi": "Hai nguyên âm đứng cạnh nhau được nối bằng một âm lướt: sau /iː/ /aɪ/ /eɪ/ /ɔɪ/ thêm /j/ nhẹ (I am → /aɪ jæm/), sau /uː/ /oʊ/ /aʊ/ thêm /w/ nhẹ (go out → /ɡoʊ waʊt/). Âm lướt này giúp câu trôi, không bị ngắt.",
+      "mistakesVi": "Người Việt hay ngắt hẳn giữa hai nguyên âm hoặc chèn âm tắc ('go | out'). Không cần cố phát âm to /j/ /w/, chỉ cần nói liền là tự nhiên có.",
+      "audioUrl": "/audio/a2/sounds/jw-link-i-am.m4a",
+      "orderIndex": 103
+    },
+    {
+      "symbol": "contract",
+      "kind": "CONNECTED",
+      "nameVi": "Dạng rút gọn (contractions)",
+      "exampleWords": [
+        {
+          "word": "I've finished",
+          "ipa": "/aɪv ˈfɪnɪʃt/",
+          "audioUrl": "/audio/a2/sounds/contract-i-ve-finished.m4a"
+        },
+        {
+          "word": "she's been there",
+          "ipa": "/ʃiːz ˈbɪn ðer/",
+          "audioUrl": "/audio/a2/sounds/contract-she-s-been-there.m4a"
+        },
+        {
+          "word": "he hasn't called",
+          "ipa": "/hi ˈhæznt ˈkɔːld/",
+          "audioUrl": "/audio/a2/sounds/contract-he-hasn-t-called.m4a"
+        },
+        {
+          "word": "I won't be late",
+          "ipa": "/aɪ ˈwoʊnt bi ˈleɪt/",
+          "audioUrl": "/audio/a2/sounds/contract-i-won-t-be-late.m4a"
+        },
+        {
+          "word": "I'd like that",
+          "ipa": "/aɪd ˈlaɪk ðæt/",
+          "audioUrl": "/audio/a2/sounds/contract-i-d-like-that.m4a"
+        },
+        {
+          "word": "they're coming",
+          "ipa": "/ðer ˈkʌmɪŋ/",
+          "audioUrl": "/audio/a2/sounds/contract-they-re-coming.m4a"
+        }
+      ],
+      "minimalPairs": [],
+      "mouthVi": "Khi nói, người bản xứ hầu như luôn rút gọn: I have → I've /aɪv/, she has → she's /ʃiːz/, has not → hasn't /ˈhæznt/, will not → won't /woʊnt/, I would → I'd /aɪd/, they are → they're /ðer/. Phần rút gọn chỉ còn một phụ âm nhỏ nên phải nghe kỹ âm cuối của chủ ngữ.",
+      "mistakesVi": "Người Việt hay bỏ sót 've, 's, 'd khi nghe (I've finished nghe thành I finished) và nhầm won't /woʊnt/ với want /wɑːnt/. Hiện tại hoàn thành ở A2 gần như luôn ở dạng rút gọn: I've, she's, we haven't.",
+      "audioUrl": "/audio/a2/sounds/contract-i-ve-finished.m4a",
+      "orderIndex": 104
+    },
+    {
+      "symbol": "elision",
+      "kind": "CONNECTED",
+      "nameVi": "Nuốt âm (elision)",
+      "exampleWords": [
+        {
+          "word": "next day",
+          "ipa": "/ˈneks deɪ/",
+          "audioUrl": "/audio/a2/sounds/elision-next-day.m4a"
+        },
+        {
+          "word": "last night",
+          "ipa": "/ˈlæs naɪt/",
+          "audioUrl": "/audio/a2/sounds/elision-last-night.m4a"
+        },
+        {
+          "word": "sandwich",
+          "ipa": "/ˈsænwɪtʃ/",
+          "audioUrl": "/audio/a2/sounds/elision-sandwich.m4a"
+        },
+        {
+          "word": "handbag",
+          "ipa": "/ˈhænbæɡ/",
+          "audioUrl": "/audio/a2/sounds/elision-handbag.m4a"
+        },
+        {
+          "word": "I don't know",
+          "ipa": "/aɪ ˈdoʊn noʊ/",
+          "audioUrl": "/audio/a2/sounds/elision-i-don-t-know.m4a"
+        },
+        {
+          "word": "must be",
+          "ipa": "/ˈmʌs bi/",
+          "audioUrl": "/audio/a2/sounds/elision-must-be.m4a"
+        }
+      ],
+      "minimalPairs": [],
+      "mouthVi": "Khi /t/ hoặc /d/ nằm giữa hai phụ âm, người bản xứ thường bỏ hẳn nó: next day → /ˈneks deɪ/, last night → /ˈlæs naɪt/, sandwich → /ˈsænwɪtʃ/, I don't know → /aɪ ˈdoʊn noʊ/. Cụm vẫn được hiểu nhờ ngữ cảnh.",
+      "mistakesVi": "Khi nghe, người Việt hay tìm âm /t/ /d/ không có ở đó và tưởng là từ khác ('las night'). Khi nói, đọc đủ cũng không sai, nhưng hiểu quy tắc này giúp nghe nhanh hơn rất nhiều.",
+      "audioUrl": "/audio/a2/sounds/elision-next-day.m4a",
+      "orderIndex": 105
+    },
+    {
+      "symbol": "gonna",
+      "kind": "CONNECTED",
+      "nameVi": "gonna, wanna, gotta",
+      "exampleWords": [
+        {
+          "word": "going to → gonna",
+          "ipa": "/ˈɡʌnə/",
+          "audioUrl": "/audio/a2/sounds/gonna-i-m-gonna-call-you-later.m4a"
+        },
+        {
+          "word": "want to → wanna",
+          "ipa": "/ˈwɑːnə/",
+          "audioUrl": "/audio/a2/sounds/gonna-do-you-wanna-come.m4a"
+        },
+        {
+          "word": "got to → gotta",
+          "ipa": "/ˈɡɑːtə/",
+          "audioUrl": "/audio/a2/sounds/gonna-i-gotta-go-now.m4a"
+        },
+        {
+          "word": "let me → lemme",
+          "ipa": "/ˈlemi/",
+          "audioUrl": "/audio/a2/sounds/gonna-lemme-see.m4a"
+        },
+        {
+          "word": "give me → gimme",
+          "ipa": "/ˈɡɪmi/",
+          "audioUrl": "/audio/a2/sounds/gonna-gimme-a-minute.m4a"
+        }
+      ],
+      "minimalPairs": [],
+      "mouthVi": "Trong lời nói thân mật: going to → gonna /ˈɡʌnə/, want to → wanna /ˈwɑːnə/, got to → gotta /ˈɡɑːtə/, let me → lemme /ˈlemi/, give me → gimme /ˈɡɪmi/. Đây là cách nói, không phải cách viết: khi viết (kể cả trong bài tập chép chính tả) hãy viết đầy đủ going to, want to.",
+      "mistakesVi": "Người học hay không nhận ra gonna = going to nên bỏ lỡ cả ý tương lai của câu. Ở A2 bạn chỉ cần nghe hiểu; tự nói gonna / wanna là tùy, nhưng đừng viết chúng trong email công việc.",
+      "audioUrl": "/audio/a2/sounds/gonna-i-m-gonna-call-you-later.m4a",
+      "orderIndex": 106
+    },
+    {
+      "symbol": "h-drop",
+      "kind": "CONNECTED",
+      "nameVi": "Bỏ /h/ ở từ đọc yếu",
+      "exampleWords": [
+        {
+          "word": "tell him",
+          "ipa": "/ˈtelɪm/",
+          "audioUrl": "/audio/a2/sounds/h-drop-tell-him.m4a"
+        },
+        {
+          "word": "ask her",
+          "ipa": "/ˈæskər/",
+          "audioUrl": "/audio/a2/sounds/h-drop-ask-her.m4a"
+        },
+        {
+          "word": "what's his name?",
+          "ipa": "/ˈwʌts ɪz ˈneɪm/",
+          "audioUrl": "/audio/a2/sounds/h-drop-what-s-his-name.m4a"
+        },
+        {
+          "word": "has he called?",
+          "ipa": "/ˈhæzi ˈkɔːld/",
+          "audioUrl": "/audio/a2/sounds/h-drop-has-he-called.m4a"
+        },
+        {
+          "word": "I've met her",
+          "ipa": "/aɪv ˈmetər/",
+          "audioUrl": "/audio/a2/sounds/h-drop-i-ve-met-her.m4a"
+        }
+      ],
+      "minimalPairs": [],
+      "mouthVi": "Trong câu nói nhanh, /h/ của he, him, her, his, have, has thường biến mất khi từ đó không được nhấn, rồi nối với từ trước: tell him → /ˈtelɪm/, ask her → /ˈæskər/, has he? → /ˈhæzi/. Ở đầu câu hoặc khi nhấn mạnh thì /h/ vẫn đọc rõ.",
+      "mistakesVi": "Người Việt nghe 'tell him' thành 'tell 'em' hoặc 'telling', và không nhận ra 'has he'. Hãy nghĩ tới him / her / his khi nghe một âm /ɪm/ /ər/ /ɪz/ nối sau động từ.",
+      "audioUrl": "/audio/a2/sounds/h-drop-tell-him.m4a",
+      "orderIndex": 107
+    }
+  ],
+  "topics": []
+}

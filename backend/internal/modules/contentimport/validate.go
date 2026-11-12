@@ -166,6 +166,8 @@ func validateExercise(exercise ExerciseInput) []string {
 		return append(errs, "answer: "+err.Error())
 	}
 
+	errs = append(errs, validateConnectedSpeech(exerciseType, exercise.Payload)...)
+
 	var canonical any
 	switch exerciseType {
 	case models.ExerciseMultipleChoice, models.ExerciseListenPickImage, models.ExerciseMinimalPair,
@@ -457,7 +459,7 @@ func validatePhoneme(phoneme PhonemeInput) []string {
 		errs = append(errs, "symbol is required (max 10 bytes)")
 	}
 	switch models.PhonemeKind(phoneme.Kind) {
-	case models.PhonemeVowel, models.PhonemeDiphthong:
+	case models.PhonemeVowel, models.PhonemeDiphthong, models.PhonemeConnected:
 		if phoneme.Voiced != nil {
 			errs = append(errs, "voiced is only for consonants")
 		}
@@ -466,7 +468,7 @@ func validatePhoneme(phoneme PhonemeInput) []string {
 			errs = append(errs, "voiced is required for consonants")
 		}
 	default:
-		errs = append(errs, fmt.Sprintf("kind %q must be VOWEL, DIPHTHONG or CONSONANT", phoneme.Kind))
+		errs = append(errs, fmt.Sprintf("kind %q must be VOWEL, DIPHTHONG, CONSONANT or CONNECTED", phoneme.Kind))
 	}
 	if strings.TrimSpace(phoneme.MouthVI) == "" {
 		errs = append(errs, "mouthVi is required")
@@ -635,6 +637,38 @@ func validateScenario(scenario ScenarioInput) []string {
 	}
 	if scenario.MaxTurns < 0 || scenario.MaxTurns > 30 {
 		errs = append(errs, "maxTurns must be between 1 and 30")
+	}
+	return errs
+}
+
+// validateConnectedSpeech checks the optional payload.connectedSpeech of a
+// DICTATION or LISTEN_GAP_FILL item (Task 85): how the sentence is really
+// said (spokenIpa) and the rule card that explains it (rule = its symbol).
+func validateConnectedSpeech(exerciseType models.ExerciseType, payload json.RawMessage) []string {
+	var fields struct {
+		ConnectedSpeech json.RawMessage `json:"connectedSpeech"`
+	}
+	_ = json.Unmarshal(payload, &fields)
+	if len(fields.ConnectedSpeech) == 0 || string(fields.ConnectedSpeech) == "null" {
+		return nil
+	}
+	if exerciseType != models.ExerciseDictation && exerciseType != models.ExerciseListenGapFill {
+		return []string{"payload.connectedSpeech is only for DICTATION and LISTEN_GAP_FILL"}
+	}
+	var speech struct {
+		SpokenIPA string `json:"spokenIpa"`
+		Rule      string `json:"rule"`
+		NoteVI    string `json:"noteVi"`
+	}
+	if err := json.Unmarshal(fields.ConnectedSpeech, &speech); err != nil {
+		return []string{"payload.connectedSpeech must be {spokenIpa, rule, noteVi}"}
+	}
+	var errs []string
+	if strings.TrimSpace(speech.SpokenIPA) == "" {
+		errs = append(errs, "payload.connectedSpeech.spokenIpa is required")
+	}
+	if strings.TrimSpace(speech.Rule) == "" || len(speech.Rule) > 10 {
+		errs = append(errs, "payload.connectedSpeech.rule must be a sound card symbol (max 10 bytes)")
 	}
 	return errs
 }

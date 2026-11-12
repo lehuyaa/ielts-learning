@@ -22,6 +22,12 @@ func TestValidatePhoneme(t *testing.T) {
 		t.Fatal("vowel with voiced flag accepted")
 	}
 
+	rule := valid
+	rule.Symbol, rule.Kind, rule.Voiced, rule.MinimalPairs = "gonna", "CONNECTED", nil, nil
+	if errs := validatePhoneme(rule); len(errs) != 0 {
+		t.Fatalf("connected-speech card rejected: %v", errs)
+	}
+
 	consonant := valid
 	consonant.Voiced = nil
 	consonant.ExampleWords = json.RawMessage(`[]`)
