@@ -28,4 +28,7 @@ export type FoundationSummary = {
   checklist: FoundationGoal[]
   goalsDone: number
   nextLesson: { id: number; title: string; topicTitle: string } | null
+  /** Level tabs (Task 83); current = level of the next lesson. */
+  levels: { level: string; title: string; current: boolean; lessons: number }[]
+  studyTime: { minutes: number; targetMinHours: number; targetMaxHours: number }
 }

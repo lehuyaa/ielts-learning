@@ -11,6 +11,26 @@ type SummaryResponse struct {
 	Checklist  []Goal         `json:"checklist"`
 	GoalsDone  int            `json:"goalsDone"`
 	NextLesson *LessonLink    `json:"nextLesson"`
+	// Levels are the tabs of the dashboard (Task 83); Current is the level of
+	// the learner's next lesson in the course.
+	Levels    []LevelTab `json:"levels"`
+	StudyTime StudyTime  `json:"studyTime"`
+}
+
+type LevelTab struct {
+	Level   string `json:"level"`
+	Title   string `json:"title"`
+	Current bool   `json:"current"`
+	// Lessons is the number of published situation lessons (0 = coming soon).
+	Lessons int `json:"lessons"`
+}
+
+// StudyTime is the estimated time spent on the level against the Cambridge
+// guided-learning hours for it (spec §2.5).
+type StudyTime struct {
+	Minutes        int `json:"minutes"`
+	TargetMinHours int `json:"targetMinHours"`
+	TargetMaxHours int `json:"targetMaxHours"`
 }
 
 type LessonsSummary struct {

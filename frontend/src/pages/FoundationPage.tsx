@@ -1,10 +1,11 @@
-import { useQuery } from "@tanstack/react-query";
+import { keepPreviousData, useQuery } from "@tanstack/react-query";
 import {
   ArrowRight,
   AudioLines,
   BookOpen,
   CheckCircle2,
   Circle,
+  Clock,
   Ear,
   Flag,
   Flame,
@@ -14,6 +15,7 @@ import {
   Puzzle,
   type LucideIcon,
 } from "lucide-react";
+import { useState } from "react";
 import { Link } from "react-router-dom";
 
 import { getApiErrorMessage } from "@/api/api";
@@ -35,19 +37,29 @@ const skillIcons: Record<FoundationSkill["key"], LucideIcon> = {
   SPEAKING: MessageCircle,
 };
 
-/** A1 dashboard (Task 76): checklist of spec §1, skills, lessons, streak. */
+/** Foundation dashboard (Tasks 76, 83): one tab per CEFR level with its
+ * checklist, skills, lessons, study time and streak. */
 export function FoundationPage() {
-  const query = useQuery({ queryKey: ["foundation", "A1"], queryFn: () => getFoundationSummary("A1") });
+  // "" = the level of the learner's next lesson (chosen by the API).
+  const [level, setLevel] = useState("");
+  const query = useQuery({
+    queryKey: ["foundation", level],
+    queryFn: () => getFoundationSummary(level),
+    placeholderData: keepPreviousData,
+  });
   const data = query.data;
+  const shown = data?.level ?? (level || "A1");
 
   return (
     <div className="mx-auto max-w-5xl space-y-6 py-2">
       <header className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <h1 className="flex items-center gap-2 text-2xl font-bold tracking-normal">
-            <GraduationCap className="size-6 text-primary" /> {data?.title ?? "A1 Foundation"}
+            <GraduationCap className="size-6 text-primary" /> {data?.title ?? "Foundation English"}
           </h1>
-          <p className="mt-1 text-sm text-muted-foreground">Tiến độ của bạn tới trình độ A1: 5 mục tiêu, 7 kỹ năng.</p>
+          <p className="mt-1 text-sm text-muted-foreground">
+            Tiến độ của bạn tới trình độ {shown}: {data?.checklist.length ?? 0} mục tiêu, 7 kỹ năng.
+          </p>
         </div>
         {data?.nextLesson ? (
           <Button asChild>
@@ -58,14 +70,42 @@ export function FoundationPage() {
         ) : null}
       </header>
 
+      {data && data.levels.length > 1 ? (
+        <div className="flex gap-2" role="tablist" aria-label="Cấp độ">
+          {data.levels.map((tab) => (
+            <button
+              aria-selected={tab.level === shown}
+              className={cn(
+                "cursor-pointer rounded-full border px-4 py-1.5 text-sm font-semibold transition-colors",
+                tab.level === shown ? "border-primary bg-primary text-primary-foreground" : "bg-white hover:border-primary/40",
+              )}
+              key={tab.level}
+              onClick={() => setLevel(tab.level)}
+              role="tab"
+              type="button"
+            >
+              {tab.level}
+              {tab.current ? <span className="ml-1.5 text-xs font-normal opacity-80">· đang học</span> : null}
+              {tab.lessons === 0 ? <span className="ml-1.5 text-xs font-normal opacity-80">· sắp có</span> : null}
+            </button>
+          ))}
+        </div>
+      ) : null}
+
       {query.isLoading ? <Skeleton className="h-96 rounded-3xl" /> : null}
       {query.error ? (
-        <ErrorState description={getApiErrorMessage(query.error, "Không tải được tiến độ.")} onRetry={() => void query.refetch()} title="Không tải được tiến độ A1" />
+        <ErrorState description={getApiErrorMessage(query.error, "Không tải được tiến độ.")} onRetry={() => void query.refetch()} title="Không tải được tiến độ" />
       ) : null}
 
       {data ? (
         <>
-          <section className="grid gap-3 sm:grid-cols-3">
+          {data.lessons.total === 0 ? (
+            <p className="rounded-2xl border border-dashed bg-white p-4 text-sm text-muted-foreground">
+              Nội dung {data.level} đang được soạn. Các mục tiêu bên dưới sẽ được tính khi bài học {data.level} có trên lộ trình.
+            </p>
+          ) : null}
+
+          <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             <Stat icon={Flag} label="Bài tình huống" value={`${data.lessons.completed}/${data.lessons.target}`} note="Mỗi bài là một tình huống" />
             <Stat
               icon={CheckCircle2}
@@ -73,12 +113,18 @@ export function FoundationPage() {
               value={`${data.lessons.checkpointsPassed}/${data.lessons.checkpointsTotal}`}
               note="Qua bài kiểm tra để mở tuần sau"
             />
+            <Stat
+              icon={Clock}
+              label="Thời gian học (ước tính)"
+              value={formatHours(data.studyTime.minutes)}
+              note={`Mục tiêu ${data.studyTime.targetMinHours}–${data.studyTime.targetMaxHours} giờ cho ${data.level}`}
+            />
             <Stat icon={Flame} label="Chuỗi ngày học" value={`${data.streak.current} ngày`} note={`Dài nhất ${data.streak.longest} ngày`} />
           </section>
 
           <section className="rounded-3xl border bg-white p-5 shadow-sm sm:p-6">
             <div className="mb-4 flex flex-wrap items-baseline justify-between gap-2">
-              <h2 className="text-lg font-bold">Đạt A1 khi bạn có thể…</h2>
+              <h2 className="text-lg font-bold">Đạt {data.level} khi bạn có thể…</h2>
               <span className="text-sm font-semibold text-muted-foreground">
                 {data.goalsDone}/{data.checklist.length} mục tiêu
               </span>
@@ -163,4 +209,11 @@ function SkillCard({ skill }: { skill: FoundationSkill }) {
       <p className="mt-2 text-xs text-muted-foreground">{skill.detail}</p>
     </Link>
   );
+}
+
+function formatHours(minutes: number) {
+  if (minutes < 60) return `${minutes} phút`;
+  const hours = Math.floor(minutes / 60);
+  const rest = minutes % 60;
+  return rest ? `${hours} giờ ${rest} phút` : `${hours} giờ`;
 }

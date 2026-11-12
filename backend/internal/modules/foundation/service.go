@@ -9,6 +9,7 @@ import (
 	"fmt"
 	"math"
 	"strings"
+	"time"
 
 	"gorm.io/gorm"
 
@@ -36,6 +37,9 @@ var introScenarios = []string{"a1-w1-introducing-yourself", "a1-w1-describing-yo
 var tenseTags = map[string]bool{
 	"grammar:g1-to-be": true, "grammar:g3-present-simple": true, "grammar:g4-present-continuous": true,
 	"grammar:g8-past-simple": true, "grammar:g9-future": true,
+	// A2 tense points (spec §2.4; slugs used by the A2 grammar bundle).
+	"grammar:g15-past-continuous": true, "grammar:g16-used-to": true,
+	"grammar:g17-present-perfect": true, "grammar:g18-perfect-vs-past": true, "grammar:g22-first-conditional": true,
 }
 
 type Service struct {
@@ -61,12 +65,16 @@ type activityRow struct {
 }
 
 func (s Service) Summary(userID uint, level string) (SummaryResponse, error) {
+	tabs, current, err := s.levelTabs(userID)
+	if err != nil {
+		return SummaryResponse{}, err
+	}
 	level = strings.ToUpper(strings.TrimSpace(level))
 	if level == "" {
-		level = "A1"
+		level = current
 	}
 	var band models.BandLevel
-	err := s.db.Joins("JOIN courses c ON c.id = band_levels.course_id").
+	err = s.db.Joins("JOIN courses c ON c.id = band_levels.course_id").
 		Where("c.slug = ? AND band_levels.cefr_level = ?", CourseSlug, level).Take(&band).Error
 	if errors.Is(err, gorm.ErrRecordNotFound) {
 		return SummaryResponse{}, ErrLevelNotFound
@@ -84,7 +92,13 @@ func (s Service) Summary(userID uint, level string) (SummaryResponse, error) {
 	if err != nil {
 		return SummaryResponse{}, err
 	}
-	response := SummaryResponse{Level: level, Title: band.Title, Streak: StreakSummary{Current: user.CurrentStreak, Longest: user.LongestStreak}}
+	response := SummaryResponse{Level: level, Title: band.Title, Levels: tabs,
+		Streak: StreakSummary{Current: user.CurrentStreak, Longest: user.LongestStreak}}
+	minutes, err := s.studyMinutes(userID, band.ID)
+	if err != nil {
+		return SummaryResponse{}, err
+	}
+	response.StudyTime = StudyTime{Minutes: minutes, TargetMinHours: 90, TargetMaxHours: 100}
 	for _, lesson := range lessons {
 		completed := lesson.Status != nil && *lesson.Status == string(models.LessonStatusCompleted)
 		if lesson.Checkpoint {
@@ -112,8 +126,8 @@ func (s Service) Summary(userID uint, level string) (SummaryResponse, error) {
 	}
 	response.Skills = skills
 
-	if level == "A1" {
-		goals, err := s.checklist(userID, response.Lessons, sounds, skills)
+	if level == "A1" || level == "A2" {
+		goals, err := s.checklist(userID, level, band.ID, response.Lessons, sounds, skills)
 		if err != nil {
 			return SummaryResponse{}, err
 		}
@@ -266,7 +280,10 @@ func (s Service) skills(userID, bandID uint, level string) ([]Skill, soundStats,
 	return skills, sounds, nil
 }
 
-func (s Service) checklist(userID uint, lessons LessonsSummary, sounds soundStats, skills []Skill) ([]Goal, error) {
+func (s Service) checklist(userID uint, level string, bandID uint, lessons LessonsSummary, sounds soundStats, skills []Skill) ([]Goal, error) {
+	if level == "A2" {
+		return s.checklistA2(userID, bandID, lessons, skills)
+	}
 	// 1. Introduce yourself, work, family, routine: the matching role-plays done.
 	var introDone int64
 	if err := s.db.Raw(`SELECT COUNT(DISTINCT sc.slug) FROM ai_conversation_sessions se
@@ -288,7 +305,7 @@ func (s Service) checklist(userID uint, lessons LessonsSummary, sounds soundStat
 	comprehension.Value /= 2
 
 	// 5. A 5-7 sentence paragraph with no tense mistakes.
-	paragraphs, err := s.cleanParagraphs(userID)
+	paragraphs, err := s.cleanParagraphs(userID, 5)
 	if err != nil {
 		return nil, err
 	}
@@ -302,7 +319,7 @@ func (s Service) checklist(userID uint, lessons LessonsSummary, sounds soundStat
 			Hint:   "Làm hoạt động \"Nói chuyện với AI\" trong các bài này.", Link: "/ai-conversation",
 		},
 		{
-			Key: "situations", Title: fmt.Sprintf("Xử lý %d tình huống hằng ngày (công sở, mua sắm, đi lại, sức khỏe, điện thoại, nhà cửa, giải trí)", lessons.Target),
+			Key: "situations", Title: fmt.Sprintf("Xử lý %d tình huống hằng ngày (công sở, mua sắm, đi lại, sức khỏe, điện thoại, nhà cửa, giải trí)", plannedSituations(lessons.Target)),
 			Done: lessons.Target > 0 && lessons.Completed >= lessons.Target, Progress: percent(lessons.Completed, lessons.Target),
 			Detail: fmt.Sprintf("Đã xong %d/%d bài tình huống", lessons.Completed, lessons.Target),
 			Hint:   "Học tiếp lộ trình, mỗi bài là một tình huống.", Link: "/roadmap",
@@ -330,9 +347,9 @@ func (s Service) checklist(userID uint, lessons LessonsSummary, sounds soundStat
 	return goals, nil
 }
 
-// cleanParagraphs counts completed writing submissions of 5+ sentences whose
-// first AI report found no tense mistake.
-func (s Service) cleanParagraphs(userID uint) (int, error) {
+// cleanParagraphs counts completed writing submissions of minSentences+
+// sentences whose first AI report found no tense mistake.
+func (s Service) cleanParagraphs(userID uint, minSentences int) (int, error) {
 	var rows []models.WritingSubmission
 	if err := s.db.Select("id", "text", "report_json").
 		Where("user_id = ? AND status = ?", userID, models.WritingCompleted).Find(&rows).Error; err != nil {
@@ -340,7 +357,7 @@ func (s Service) cleanParagraphs(userID uint) (int, error) {
 	}
 	count := 0
 	for _, row := range rows {
-		if sentences(row.Text) < 5 {
+		if sentences(row.Text) < minSentences {
 			continue
 		}
 		var report struct {
@@ -385,4 +402,216 @@ func average(sum, count int) int {
 		return 0
 	}
 	return int(math.Round(float64(sum) / float64(count)))
+}
+
+// levelTabs lists the course's CEFR levels and picks the current one: the
+// level of the learner's first unfinished situation lesson (Task 83).
+func (s Service) levelTabs(userID uint) ([]LevelTab, string, error) {
+	var rows []struct {
+		Level   string
+		Title   string
+		Lessons int
+		Open    int
+	}
+	err := s.db.Raw(`SELECT bl.cefr_level AS level, bl.title,
+			COUNT(l.id) AS lessons,
+			COUNT(CASE WHEN l.id IS NOT NULL AND (p.status IS NULL OR p.status <> ?) THEN 1 END) AS open
+		FROM band_levels bl
+		JOIN courses c ON c.id = bl.course_id
+		LEFT JOIN topics t ON t.band_level_id = bl.id AND t.track = ? AND t.deleted_at IS NULL
+		LEFT JOIN lessons l ON l.topic_id = t.id AND l.is_published = ? AND l.deleted_at IS NULL
+		LEFT JOIN user_lesson_progresses p ON p.lesson_id = l.id AND p.user_id = ?
+		WHERE c.slug = ? AND bl.cefr_level IS NOT NULL AND bl.deleted_at IS NULL
+		GROUP BY bl.id, bl.cefr_level, bl.title, bl.order_index, bl.band_score
+		ORDER BY bl.order_index, bl.band_score`,
+		models.LessonStatusCompleted, models.TopicTrackCore, true, userID, CourseSlug).Scan(&rows).Error
+	if err != nil {
+		return nil, "", fmt.Errorf("find levels: %w", err)
+	}
+	tabs := make([]LevelTab, 0, len(rows))
+	current := ""
+	for _, row := range rows {
+		tabs = append(tabs, LevelTab{Level: row.Level, Title: row.Title, Lessons: row.Lessons})
+		if current == "" && row.Open > 0 {
+			current = row.Level
+		}
+	}
+	if current == "" && len(rows) > 0 {
+		current = rows[0].Level
+		for _, row := range rows {
+			if row.Lessons > 0 {
+				current = row.Level // every level done: the last one with lessons
+			}
+		}
+	}
+	if current == "" {
+		current = "A1"
+	}
+	for i := range tabs {
+		tabs[i].Current = tabs[i].Level == current
+	}
+	return tabs, current, nil
+}
+
+// studyMinutes estimates the time spent on a level (Task 83): answers in its
+// lessons grouped into sittings (a gap up to 5 minutes counts as study, a
+// longer gap starts a new sitting worth 1 minute), plus finished AI
+// role-plays (up to 20 minutes each) and completed writings (10 minutes).
+func (s Service) studyMinutes(userID, bandID uint) (int, error) {
+	var times []time.Time
+	err := s.db.Raw(`SELECT ans.answered_at FROM user_exercise_answers ans
+		JOIN exercises e ON e.id = ans.exercise_id
+		JOIN lesson_activities a ON a.id = e.activity_id
+		JOIN lessons l ON l.id = a.lesson_id
+		JOIN topics t ON t.id = l.topic_id
+		WHERE ans.user_id = ? AND t.band_level_id = ?
+		ORDER BY ans.answered_at`, userID, bandID).Scan(&times).Error
+	if err != nil {
+		return 0, fmt.Errorf("study time: %w", err)
+	}
+	seconds := sittingSeconds(times)
+
+	var speaking struct{ Seconds float64 }
+	err = s.db.Raw(`SELECT COALESCE(SUM(LEAST(TIMESTAMPDIFF(SECOND, se.started_at, se.finished_at), 1200)), 0) AS seconds
+		FROM ai_conversation_sessions se
+		JOIN lesson_activities a ON a.id = se.activity_id
+		JOIN lessons l ON l.id = a.lesson_id
+		JOIN topics t ON t.id = l.topic_id
+		WHERE se.user_id = ? AND se.status = ? AND se.finished_at IS NOT NULL AND t.band_level_id = ?`,
+		userID, models.SessionFinished, bandID).Scan(&speaking).Error
+	if err != nil {
+		return 0, fmt.Errorf("speaking time: %w", err)
+	}
+	var writings int64
+	err = s.db.Raw(`SELECT COUNT(*) FROM writing_submissions w
+		JOIN lesson_activities a ON a.id = w.activity_id
+		JOIN lessons l ON l.id = a.lesson_id
+		JOIN topics t ON t.id = l.topic_id
+		WHERE w.user_id = ? AND w.status = ? AND t.band_level_id = ?`,
+		userID, models.WritingCompleted, bandID).Scan(&writings).Error
+	if err != nil {
+		return 0, fmt.Errorf("writing time: %w", err)
+	}
+	return int(math.Round((seconds+speaking.Seconds)/60)) + int(writings)*10, nil
+}
+
+// sittingSeconds adds the gaps between answers up to 5 minutes; a longer
+// gap starts a new sitting, which counts 1 minute for its first answer.
+func sittingSeconds(times []time.Time) float64 {
+	const maxGap = 5 * time.Minute
+	total := 0.0
+	for i, at := range times {
+		if i == 0 || at.Sub(times[i-1]) > maxGap {
+			total += 60
+			continue
+		}
+		total += at.Sub(times[i-1]).Seconds()
+	}
+	return total
+}
+
+// checklistA2 is the "A2 reached" checklist of spec §1.1.
+func (s Service) checklistA2(userID, bandID uint, lessons LessonsSummary, skills []Skill) ([]Goal, error) {
+	roleplays := func(pattern string) (done, total int64, err error) {
+		if err = s.db.Raw(`SELECT COUNT(*) FROM ai_conversation_scenarios WHERE slug LIKE ?`, pattern).
+			Scan(&total).Error; err != nil {
+			return
+		}
+		err = s.db.Raw(`SELECT COUNT(DISTINCT sc.slug) FROM ai_conversation_sessions se
+			JOIN ai_conversation_scenarios sc ON sc.id = se.scenario_id
+			WHERE se.user_id = ? AND se.status = ? AND se.task_completed = ? AND sc.slug LIKE ?`,
+			userID, models.SessionFinished, true, pattern).Scan(&done).Error
+		return
+	}
+	pastDone, pastTotal, err := roleplays("a2-w1-%")
+	if err != nil {
+		return nil, fmt.Errorf("past role-plays: %w", err)
+	}
+	expDone2, expTotal2, err := roleplays("a2-w2-%")
+	if err != nil {
+		return nil, fmt.Errorf("experience role-plays: %w", err)
+	}
+	expDone3, expTotal3, err := roleplays("a2-w3-%")
+	if err != nil {
+		return nil, fmt.Errorf("work role-plays: %w", err)
+	}
+	expDone, expTotal := expDone2+expDone3, expTotal2+expTotal3
+
+	var comprehension Skill
+	for _, skill := range skills {
+		if skill.Key == "LISTENING" || skill.Key == "READING" {
+			comprehension.Done += skill.Done
+			comprehension.Total += skill.Total
+			comprehension.Value += skill.Value
+		}
+	}
+	comprehension.Value /= 2
+
+	// Connected speech: PRONUNCIATION activities of the level passed.
+	var sounds struct{ Done, Total int }
+	err = s.db.Raw(`SELECT COUNT(*) AS total, COUNT(p.passed_at) AS done
+		FROM lesson_activities a
+		JOIN lessons l ON l.id = a.lesson_id AND l.is_published = ? AND l.deleted_at IS NULL
+		JOIN topics t ON t.id = l.topic_id AND t.deleted_at IS NULL
+		LEFT JOIN user_activity_progresses p ON p.activity_id = a.id AND p.user_id = ?
+		WHERE t.band_level_id = ? AND t.track = ? AND a.type = ?`,
+		true, userID, bandID, models.TopicTrackCore, models.ActivityPronunciation).Scan(&sounds).Error
+	if err != nil {
+		return nil, fmt.Errorf("connected speech: %w", err)
+	}
+
+	paragraphs, err := s.cleanParagraphs(userID, 8)
+	if err != nil {
+		return nil, err
+	}
+
+	target := func(total int64) int { return max(int(total), 1) }
+	return []Goal{
+		{
+			Key: "past", Title: "Kể chuyện đã xảy ra và điều từng đúng trước đây (tuổi thơ, công việc cũ, kỳ nghỉ, sự cố nhỏ)",
+			Done: pastTotal > 0 && pastDone >= pastTotal, Progress: percent(int(pastDone), target(pastTotal)),
+			Detail: fmt.Sprintf("Hoàn thành %d/%d hội thoại kể chuyện của tuần 1", pastDone, pastTotal),
+			Hint:   "Làm hoạt động \"Nói chuyện với AI\" ở tuần 1 A2.", Link: "/ai-conversation",
+		},
+		{
+			Key: "experience", Title: "Nói về kinh nghiệm và tin mới (Have you ever…? I've just…), ví dụ khi phỏng vấn hoặc họp nhanh",
+			Done: expTotal > 0 && expDone >= expTotal, Progress: percent(int(expDone), target(expTotal)),
+			Detail: fmt.Sprintf("Hoàn thành %d/%d hội thoại của tuần 2 và 3", expDone, expTotal),
+			Hint:   "Luyện nói với AI ở các bài kinh nghiệm và công việc.", Link: "/ai-conversation",
+		},
+		{
+			Key: "situations", Title: fmt.Sprintf("Xử lý %d tình huống ở nhà, nơi làm việc, dịch vụ và đời sống, kể cả khi có sự cố", plannedSituations(lessons.Target)),
+			Done: lessons.Target > 0 && lessons.Completed >= lessons.Target, Progress: percent(lessons.Completed, lessons.Target),
+			Detail: fmt.Sprintf("Đã xong %d/%d bài tình huống", lessons.Completed, lessons.Target),
+			Hint:   "Học tiếp lộ trình A2.", Link: "/roadmap",
+		},
+		{
+			Key: "comprehension", Title: "Theo kịp hội thoại tốc độ gần tự nhiên (1-2 phút) và văn bản 150-250 từ",
+			Done:     comprehension.Total > 0 && comprehension.Done >= comprehension.Total && comprehension.Value >= scoreGood,
+			Progress: percent(comprehension.Done, max(comprehension.Total, 1)),
+			Detail:   fmt.Sprintf("Đạt %d/%d hoạt động nghe và đọc · điểm trung bình %d", comprehension.Done, comprehension.Total, comprehension.Value),
+			Hint:     "Làm hết phần Nghe và Đọc của mỗi bài.", Link: "/roadmap",
+		},
+		{
+			Key: "connected-speech", Title: "Nghe ra nối âm, dạng rút gọn, từ đọc yếu và gonna / wanna",
+			Done: sounds.Total > 0 && sounds.Done >= sounds.Total, Progress: percent(sounds.Done, max(sounds.Total, 1)),
+			Detail: fmt.Sprintf("Đạt %d/%d hoạt động phát âm của A2", sounds.Done, sounds.Total),
+			Hint:   "Làm phần Phát âm ở đầu mỗi bài A2.", Link: "/roadmap",
+		},
+		{
+			Key: "writing", Title: "Viết email hoặc câu chuyện 8-10 câu, dùng đúng quá khứ, hiện tại hoàn thành và tương lai",
+			Done: paragraphs >= paragraphTarget, Progress: percent(paragraphs, paragraphTarget),
+			Detail: fmt.Sprintf("%d/%d bài viết từ 8 câu không có lỗi thì", paragraphs, paragraphTarget),
+			Hint:   "Làm hoạt động Viết trong bài A2.", Link: "/roadmap",
+		},
+	}, nil
+}
+
+// plannedSituations is the number of situations in the goal's title: the
+// published lessons, or the 72 of the syllabus while none are published.
+func plannedSituations(target int) int {
+	if target == 0 {
+		return 72
+	}
+	return target
 }

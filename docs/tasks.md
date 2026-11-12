@@ -2297,6 +2297,8 @@ Requirements:
 - `/foundation` gets A1 / A2 tabs (default: the level of the next lesson); `GET /foundation/summary?level=A2` returns the same shape with A2 targets.
 - "A2 reached" checklist from spec §1.1; study hours (sum of time in lessons) against the 90-100 h target.
 
+Status: done. `GET /foundation/summary` without `level` returns the learner's current level (first level with an unfinished situation lesson) and adds `levels` (tabs: level, title, current, lessons) and `studyTime` (estimated minutes vs 90-100 h). Study time = answers in the level's lessons grouped into sittings (gaps up to 5 min count, a new sitting counts 1 min) + finished role-plays of the level (≤ 20 min each) + completed writings (10 min each). A2 checklist (6 goals, spec §1.1): past-story role-plays (`a2-w1-*`), experience/work role-plays (`a2-w2-*`, `a2-w3-*`), situations, listening + reading, A2 pronunciation activities (connected speech), 3 writings of 8+ sentences without tense mistakes (A2 tense slugs `g15-past-continuous`, `g16-used-to`, `g17-present-perfect`, `g18-perfect-vs-past`, `g22-first-conditional` — use these in the A2 grammar bundle). `/foundation` shows A1 / A2 tabs ("đang học", "sắp có"), a study-time card and a note while a level has no lessons; the sidebar item is now "Foundation".
+
 ## 26. Milestone 25 - A2 Content Tools
 
 ### Task 84 - Content Kit for A2
