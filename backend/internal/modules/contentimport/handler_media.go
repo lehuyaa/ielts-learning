@@ -27,6 +27,7 @@ const (
 // @Produce json
 // @Security BearerAuth
 // @Param file formData file true "Audio file"
+// @Param cefrLevel formData string false "Passage level (default A1)"
 // @Param title formData string false "Passage title"
 // @Param slug formData string false "Passage slug (default: from the title)"
 // @Param genre formData string false "DIALOGUE, MONOLOGUE, ..."
@@ -46,7 +47,7 @@ func (h Handler) Transcribe(c *gin.Context) {
 		return
 	}
 	draft, err := h.service.Transcribe(c.Request.Context(), fileHeader.Filename, data,
-		c.PostForm("title"), c.PostForm("slug"), c.PostForm("genre"), c.PostForm("source"))
+		c.PostForm("title"), c.PostForm("slug"), c.PostForm("genre"), c.PostForm("source"), c.PostForm("cefrLevel"))
 	if err != nil {
 		writeMediaError(c, err)
 		return

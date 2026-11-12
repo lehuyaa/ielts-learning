@@ -1,6 +1,8 @@
 package lessonactivity
 
 import (
+	"ielts-learning/backend/internal/shared/cefr"
+
 	"errors"
 	"fmt"
 	"time"
@@ -483,10 +485,10 @@ func (r Repository) LevelOfActivity(activityID uint) string {
 		JOIN topics t ON t.id = l.topic_id
 		JOIN band_levels bl ON bl.id = t.band_level_id
 		WHERE a.id = ?`, activityID).Scan(&level)
-	if level == nil || *level == "" {
-		return "A1"
+	if level == nil {
+		return cefr.Default
 	}
-	return *level
+	return cefr.Normalize(*level)
 }
 
 // ---------------------------------------------------------------------------

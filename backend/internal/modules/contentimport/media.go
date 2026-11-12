@@ -1,6 +1,8 @@
 package contentimport
 
 import (
+	"ielts-learning/backend/internal/shared/cefr"
+
 	"context"
 	"encoding/json"
 	"errors"
@@ -57,7 +59,7 @@ var audioExtensions = map[string]bool{".mp3": true, ".m4a": true, ".wav": true, 
 
 // Transcribe stores the recording and asks Whisper for the text with segment
 // times; the result is a draft, nothing is written to the database.
-func (s Service) Transcribe(ctx context.Context, filename string, data []byte, title string, slug string, genre string, source string) (PassageDraft, error) {
+func (s Service) Transcribe(ctx context.Context, filename string, data []byte, title string, slug string, genre string, source string, cefrLevel string) (PassageDraft, error) {
 	if s.ai == nil || !s.ai.Configured() {
 		return PassageDraft{}, ErrAIUnavailable
 	}
@@ -102,7 +104,7 @@ func (s Service) Transcribe(ctx context.Context, filename string, data []byte, t
 	return PassageDraft{
 		PassageInput: PassageInput{
 			Slug:      slug,
-			CEFRLevel: "A1",
+			CEFRLevel: cefr.Normalize(cefrLevel),
 			Genre:     defaultString(genre, string(models.GenreDialogue)),
 			Title:     defaultString(title, slug),
 			BodyText:  strings.Join(lines, "\n"),
@@ -123,7 +125,7 @@ func (s Service) SavePassage(input PassageInput, cefrLevel string) (lessonactivi
 	var card lessonactivity.PassageCard
 	created := false
 	err := s.repository.Transaction(func(tx Repository) error {
-		bundle := Bundle{CEFRLevel: defaultString(cefrLevel, "A1"), Passages: []PassageInput{input}}
+		bundle := Bundle{CEFRLevel: cefr.Normalize(cefrLevel), Passages: []PassageInput{input}}
 		if _, err := s.applyPassages(tx, bundle, true, &result); err != nil {
 			return err
 		}

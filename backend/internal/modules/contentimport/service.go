@@ -191,14 +191,14 @@ func (s Service) apply(repo Repository, band models.BandLevel, bundle Bundle, kn
 			}
 		}
 
-		if err := s.applyLessons(repo, topic, exists, topicInput, knownVocabulary, &links, commit, result); err != nil {
+		if err := s.applyLessons(repo, band.BandScore, topic, exists, topicInput, knownVocabulary, &links, commit, result); err != nil {
 			return err
 		}
 	}
 	return nil
 }
 
-func (s Service) applyLessons(repo Repository, topic models.Topic, topicExists bool, topicInput TopicInput, knownVocabulary map[string]bool, links *contentLinks, commit bool, result *ImportResult) error {
+func (s Service) applyLessons(repo Repository, bandScore float64, topic models.Topic, topicExists bool, topicInput TopicInput, knownVocabulary map[string]bool, links *contentLinks, commit bool, result *ImportResult) error {
 	lessonSlugs := map[string]bool{}
 	for lessonIndex, lessonInput := range topicInput.Lessons {
 		path := topicInput.Slug + "/" + lessonInput.Slug
@@ -223,7 +223,8 @@ func (s Service) applyLessons(repo Repository, topic models.Topic, topicExists b
 		}
 		result.Summary.Lessons++
 
-		bandMin, bandMax := 1.0, 1.5
+		// The lesson's level range follows its band level (A1 1.0-1.5, A2 2.0-2.5…).
+		bandMin, bandMax := bandScore, bandScore+0.5
 		lesson.TopicID = topic.ID
 		lesson.Slug = lessonInput.Slug
 		lesson.Title = lessonInput.Title

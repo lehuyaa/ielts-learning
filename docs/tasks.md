@@ -2288,6 +2288,8 @@ Requirements:
 - Checkpoints accept `itemCount` 20 for review weeks.
 - Unit tests for the A1/A2 rules.
 
+Status: done. New `internal/shared/cefr`: `Normalize`, `MaxSentenceWords` (A1 12, A2 15, B1 20) and `WritingRubric` per level. AI practice uses the level of the grammar point, otherwise the level of the lesson the learner studied last (`practice.learnerLevel`), and the matching sentence limit. Writing grading and rewrite checks list the grammar points of the learner's level and below (from `grammar_points`) and add the level rubric (A2: 8-12 sentences, tense consistency, linking words). Lesson-level fallbacks use `cefr.Default`. Content import sets a lesson's band range from its band level (A2 → 2.0-2.5, was fixed 1.0-1.5); Whisper passage drafts and PDF extraction take `cefrLevel` (default A1). Writing prompts already accept any `minSentences`/`maxSentences`, and checkpoints any `itemCount` (20 for review weeks).
+
 ### Task 83 - Foundation Dashboard per Level
 
 Requirements:

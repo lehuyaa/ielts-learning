@@ -1,6 +1,8 @@
 package lessonactivity
 
 import (
+	"ielts-learning/backend/internal/shared/cefr"
+
 	"context"
 	"errors"
 	"fmt"
@@ -115,22 +117,41 @@ var writingSchema = ai.Schema{
 	},
 }
 
-const writingRules = `Rules:
+const writingRulesTemplate = `Rules:
 - Only mark real errors: grammar, spelling, wrong word, missing article, capital letters for "I", names and sentence starts. Do not rewrite correct sentences into "better" ones; at this level simple correct English is good English.
 - "wrong" must be copied exactly from the learner text (the smallest span that shows the error, usually 1-4 words) and appear in text order. "correct" is what should replace exactly that span.
-- skillTag: "grammar:<slug>" using one of these slugs when it fits: g1-to-be, g2-nouns-articles, g3-present-simple, g4-present-continuous, g5-there-is-prepositions, g6-adjectives-comparison, g7-can-must-should, g8-past-simple, g9-future; otherwise "spelling", "vocab:word-choice", "capitalization" or "punctuation".
+- skillTag: "grammar:<slug>" using one of these slugs when it fits: %s; otherwise "spelling", "vocab:word-choice", "capitalization" or "punctuation".
 - explanationVi: one short sentence in Vietnamese, quoting English words in single quotes.
 - correctedText: the learner text with only the mistakes fixed.
 - scores 1-10: taskAchievement (answers the prompt, enough sentences), grammar, vocabulary (uses the target words), coherence (clear order, linking words).
 - usedTargets: the target grammar slugs and vocabulary words the learner used correctly.
+- Level: %s
 - feedbackVi: 1-2 encouraging sentences in Vietnamese: one strength and the most important thing to fix.`
+
+// defaultGrammarSlugs is used when the grammar points cannot be loaded.
+var defaultGrammarSlugs = []string{"g1-to-be", "g2-nouns-articles", "g3-present-simple", "g4-present-continuous",
+	"g5-there-is-prepositions", "g6-adjectives-comparison", "g7-can-must-should", "g8-past-simple", "g9-future"}
+
+// writingRules fills the rules with the grammar points of the learner's
+// level and the levels before it, and the level's rubric (Task 82).
+func (g *AIGrader) writingRules(level string) string {
+	slugs := defaultGrammarSlugs
+	if g != nil && g.db != nil {
+		var found []string
+		if err := g.db.Model(&models.GrammarPoint{}).Where("cefr_level <= ?", cefr.Normalize(level)).
+			Order("cefr_level ASC, order_index ASC").Pluck("slug", &found).Error; err == nil && len(found) > 0 {
+			slugs = found
+		}
+	}
+	return fmt.Sprintf(writingRulesTemplate, strings.Join(slugs, ", "), cefr.WritingRubric(level))
+}
 
 // GradeWriting asks the AI to grade a text for a WRITING activity.
 func (g *AIGrader) GradeWriting(ctx context.Context, userID uint, content WritingContent, level string, text string) (WritingReport, error) {
 	user := fmt.Sprintf("Task (Vietnamese): %s\nTask (English): %s\nSentence frames: %s\nLength: %d-%d sentences\nTarget grammar: %s\nTarget words: %s\n\nLearner text:\n%s",
 		content.PromptVI, content.PromptEN, strings.Join(content.Frame, " | "), content.MinSentences, content.MaxSentences,
 		strings.Join(content.TargetGrammar, ", "), strings.Join(targetWords(content.TargetVocabulary), ", "), text)
-	system := "You grade short texts written by a Vietnamese adult learning English at CEFR " + level + ".\n" + writingRules
+	system := "You grade short texts written by a Vietnamese adult learning English at CEFR " + level + ".\n" + g.writingRules(level)
 	return g.callWriting(ctx, userID, system, user, text)
 }
 
@@ -143,7 +164,7 @@ func (g *AIGrader) CheckRewrite(ctx context.Context, userID uint, content Writin
 	user := fmt.Sprintf("Task: %s\nMistakes found in the first version: %s\n\nRewritten text:\n%s",
 		content.PromptEN, strings.Join(listed, "; "), rewrite)
 	system := "A Vietnamese adult learning English at CEFR " + level + " rewrote their text after feedback. " +
-		"Report only the mistakes that are still in the rewritten text (an empty list when it is correct); new correct sentences are fine.\n" + writingRules
+		"Report only the mistakes that are still in the rewritten text (an empty list when it is correct); new correct sentences are fine.\n" + g.writingRules(level)
 	return g.callWriting(ctx, userID, system, user, rewrite)
 }
 

@@ -1,6 +1,8 @@
 package lessonactivity
 
 import (
+	"ielts-learning/backend/internal/shared/cefr"
+
 	"context"
 	"crypto/sha256"
 	"encoding/hex"
@@ -259,10 +261,10 @@ func (g *AIGrader) levelOf(exerciseID uint) string {
 		JOIN topics t ON t.id = l.topic_id
 		JOIN band_levels bl ON bl.id = t.band_level_id
 		WHERE e.id = ?`, exerciseID).Scan(&level)
-	if level == nil || *level == "" {
-		return "A1"
+	if level == nil {
+		return cefr.Default
 	}
-	return *level
+	return cefr.Normalize(*level)
 }
 
 func transformInstructionEN(instruction string) string {

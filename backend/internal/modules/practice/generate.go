@@ -1,6 +1,8 @@
 package practice
 
 import (
+	"ielts-learning/backend/internal/shared/cefr"
+
 	"context"
 	"encoding/json"
 	"fmt"
@@ -82,10 +84,7 @@ type focus struct {
 }
 
 func (s Service) generateWithAI(ctx context.Context, f focus) ([]Item, error) {
-	maxWords := 12
-	if f.Level != "A1" {
-		maxWords = 15
-	}
+	maxWords := cefr.MaxSentenceWords(f.Level)
 	var user strings.Builder
 	fmt.Fprintf(&user, "Weakness: %s (skill tag %s)\n", f.Title, f.Tag)
 	if f.Details != "" {
