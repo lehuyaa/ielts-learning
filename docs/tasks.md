@@ -2277,6 +2277,8 @@ Acceptance criteria:
 
 - A user who has not passed the A1 Week 8 checkpoint sees A2 Week 1 locked; after passing it, A2 Week 1 lesson 1 opens.
 
+Status: done. `go run ./cmd/seed -only-foundation` also creates band level A2 "A2 Elementary" (`band_score` 2.0, order 2; `seedFoundationLevel`, matched by `cefr_level`). The week chain already runs over bands in course order (`weekgate.trackTopics`), so A2 Week 1 waits for the A1 Week 8 checkpoint, and that checkpoint unlocks A2 Week 1 lesson 1. New: `weekgate.WeekLockReason` gives "Hoàn thành A1 để mở A2." as the lesson lock reason when the previous week is in another level; `GET /roadmap` band levels return `lockedReason` (same text, or "Nội dung cấp này đang được soạn." when the previous level is done but the level has no open lessons), shown under the level on the roadmap. Checked with a temporary A2 test bundle (locked → unlocked after the A1 final checkpoint).
+
 ### Task 82 - Remove A1 Hard-Coding
 
 Requirements:

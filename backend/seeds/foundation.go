@@ -80,6 +80,10 @@ func RunFoundation(db *gorm.DB) error {
 			return err
 		}
 
+		if err := seedFoundationLevel(tx, course.ID, a2Level); err != nil {
+			return err
+		}
+
 		lessons, err := seedFoundationTopicsAndLessons(tx, band, file.Topics)
 		if err != nil {
 			return err
@@ -295,5 +299,54 @@ func seedFoundationQuiz(db *gorm.DB, lessons []models.Lesson) error {
 		}
 	}
 
+	return nil
+}
+
+// foundationLevel is a CEFR level after A1 (Task 81). Its weeks and
+// vocabulary come from content bundles; the seed only creates the level.
+type foundationLevel struct {
+	CEFR        string
+	BandScore   float64
+	Title       string
+	Description string
+	OrderIndex  int
+}
+
+var a2Level = foundationLevel{
+	CEFR:        "A2",
+	BandScore:   2.0,
+	Title:       "A2 Elementary",
+	Description: "Nói về quá khứ, kinh nghiệm và kế hoạch; xử lý 72 tình huống ở nhà, nơi làm việc và dịch vụ; nghe hội thoại tốc độ gần tự nhiên. Mở sau bài kiểm tra cuối A1.",
+	OrderIndex:  2,
+}
+
+// seedFoundationLevel creates or updates one CEFR band level of the course,
+// matched by its CEFR level (IDs and progress are kept).
+func seedFoundationLevel(db *gorm.DB, courseID uint, level foundationLevel) error {
+	cefr := level.CEFR
+	minScore, maxScore := level.BandScore, level.BandScore+0.5
+	statusLabel := "Next"
+	var band models.BandLevel
+	err := db.Where("course_id = ? AND cefr_level = ?", courseID, cefr).First(&band).Error
+	if err != nil && !errors.Is(err, gorm.ErrRecordNotFound) {
+		return fmt.Errorf("find %s band: %w", cefr, err)
+	}
+	if band.ID == 0 {
+		band = models.BandLevel{
+			CourseID: courseID, BandScore: level.BandScore, CEFRLevel: &cefr, MinScore: &minScore, MaxScore: &maxScore,
+			Title: level.Title, Description: level.Description, StatusLabel: &statusLabel, OrderIndex: level.OrderIndex,
+		}
+		if err := db.Create(&band).Error; err != nil {
+			return fmt.Errorf("create %s band: %w", cefr, err)
+		}
+		return nil
+	}
+	values := map[string]any{
+		"band_score": level.BandScore, "min_score": minScore, "max_score": maxScore,
+		"title": level.Title, "description": level.Description, "order_index": level.OrderIndex,
+	}
+	if err := db.Model(&band).Updates(values).Error; err != nil {
+		return fmt.Errorf("update %s band: %w", cefr, err)
+	}
 	return nil
 }

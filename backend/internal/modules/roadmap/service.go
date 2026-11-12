@@ -4,6 +4,7 @@ import (
 	"errors"
 
 	"ielts-learning/backend/internal/models"
+	"ielts-learning/backend/internal/modules/weekgate"
 )
 
 var ErrUserNotFound = errors.New("user not found")
@@ -95,7 +96,7 @@ func (s Service) toResponse(
 	previousCompletedByTrack := make(map[models.TopicTrack]bool)
 
 	bandResponses := make([]BandLevelResponse, 0, len(bands))
-	for _, band := range bands {
+	for bandIndex, band := range bands {
 		bandTopics := topicsByBand[band.ID]
 		topicResponses := make([]TopicResponse, 0, len(bandTopics))
 		bandCompletedTopics := 0
@@ -173,6 +174,9 @@ func (s Service) toResponse(
 			TotalTopics:        len(bandTopics),
 			Topics:             topicResponses,
 		})
+		if previous := bandIndex - 1; previous >= 0 {
+			bandResponses[len(bandResponses)-1].LockedReason = levelLockedReason(bandResponses[previous], bandResponses[len(bandResponses)-1])
+		}
 	}
 
 	return Response{
@@ -295,4 +299,17 @@ func weekTestOutLesson(topic models.Topic, lessons []LessonResponse, checkpoints
 	}
 	id := last.ID
 	return &id
+}
+
+// levelLockedReason explains a locked CEFR level: finish the previous level
+// first, or its lessons are not published yet (Task 81).
+func levelLockedReason(previous, band BandLevelResponse) *string {
+	if band.CEFRLevel == nil || band.Status != models.LessonStatusLocked {
+		return nil
+	}
+	reason := "Nội dung cấp này đang được soạn."
+	if previous.CEFRLevel != nil && previous.Status != models.LessonStatusCompleted {
+		reason = weekgate.LevelLockedReason(*previous.CEFRLevel, *band.CEFRLevel)
+	}
+	return &reason
 }

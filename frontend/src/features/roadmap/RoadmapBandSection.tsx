@@ -28,6 +28,7 @@ export function RoadmapBandSection({ band, isLast }: RoadmapBandSectionProps) {
         status={bandStatusLabel(band.status)}
         statusVariant={band.status}
         topicCount={band.topicCount}
+        lockedReason={band.lockedReason ?? null}
       />
 
       {coreTopics.length > 0 ? (
@@ -83,6 +84,7 @@ type BandNodeProps = {
   status: string;
   statusVariant: RoadmapLessonStatus;
   topicCount: number;
+  lockedReason: string | null;
 };
 
 function BandNode({
@@ -92,6 +94,7 @@ function BandNode({
   status,
   statusVariant,
   topicCount,
+  lockedReason,
 }: BandNodeProps) {
   const isLocked = statusVariant === "locked";
   const isComplete = statusVariant === "completed";
@@ -128,7 +131,7 @@ function BandNode({
             {cefrLevel ? title : `Band ${band}`}
           </h2>
           <p className="text-xs text-muted-foreground">
-            {isLocked ? "Complete previous band" : `${topicCount} topics`}
+            {isLocked ? (lockedReason ?? "Complete previous band") : `${topicCount} topics`}
           </p>
         </div>
 

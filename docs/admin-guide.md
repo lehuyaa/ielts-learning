@@ -229,3 +229,10 @@ Role-play scenarios:
 
 Lesson audio: `content/a1/generate_lesson_audio.sh` (macOS) writes
 `frontend/public/audio/a1/**.m4a` from `audio_manifest_*.tsv`.
+
+A2 level (Task 81):
+
+- Run `go run ./cmd/seed -only-foundation` once more: it adds the "A2 Elementary"
+  level (empty until the A2 bundles are imported). A2 Week 1 opens when the learner
+  passes the A1 Week 8 checkpoint (the A1 final test); the roadmap shows
+  "Hoàn thành A1 để mở A2." until then.

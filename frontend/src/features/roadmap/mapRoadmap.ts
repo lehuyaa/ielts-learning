@@ -54,6 +54,7 @@ function mapBand(band: RoadmapBandLevel): RoadmapBand {
       0,
     ),
     topicCount: band.totalTopics,
+    lockedReason: band.lockedReason ?? null,
     topics: band.topics.map(mapTopic),
   };
 }

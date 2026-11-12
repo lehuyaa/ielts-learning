@@ -121,3 +121,35 @@ func CheckpointLessons(db *gorm.DB, lessonIDs []uint) (map[uint]bool, error) {
 	}
 	return result, nil
 }
+
+// LevelLockedReason is shown when a level's first week waits for the
+// previous level's final checkpoint (Task 81).
+func LevelLockedReason(previous, level string) string {
+	return fmt.Sprintf("Hoàn thành %s để mở %s.", previous, level)
+}
+
+// WeekLockReason says why a week's first lesson is locked: the previous
+// week's checkpoint, or the previous level's final test when that week
+// belongs to another level.
+func WeekLockReason(db *gorm.DB, topic models.Topic) (string, error) {
+	topics, index, err := trackTopics(db, topic.ID)
+	if err != nil || index <= 0 {
+		return LockedReason, err
+	}
+	previous := topics[index-1]
+	if previous.BandLevelID == topics[index].BandLevelID {
+		return LockedReason, nil
+	}
+	var bands []models.BandLevel
+	if err := db.Where("id IN ?", []uint{previous.BandLevelID, topics[index].BandLevelID}).Find(&bands).Error; err != nil {
+		return LockedReason, fmt.Errorf("find band levels: %w", err)
+	}
+	names := map[uint]string{}
+	for _, band := range bands {
+		names[band.ID] = band.Title
+		if band.CEFRLevel != nil {
+			names[band.ID] = *band.CEFRLevel
+		}
+	}
+	return LevelLockedReason(names[previous.BandLevelID], names[topics[index].BandLevelID]), nil
+}

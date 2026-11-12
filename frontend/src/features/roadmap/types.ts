@@ -38,6 +38,7 @@ export type RoadmapBand = {
   lessonCount: number;
   topicCount: number;
   topics: RoadmapTopic[];
+  lockedReason?: string | null;
 };
 
 export type RoadmapViewModel = {

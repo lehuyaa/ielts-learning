@@ -115,3 +115,8 @@ func (r Repository) PreviousWeekDone(userID uint, topic models.Topic) (bool, err
 func (r Repository) CheckpointLessons(lessonIDs []uint) (map[uint]bool, error) {
 	return weekgate.CheckpointLessons(r.db, lessonIDs)
 }
+
+// WeekLockReason says why the topic's first lesson is locked (Task 81).
+func (r Repository) WeekLockReason(topic models.Topic) (string, error) {
+	return weekgate.WeekLockReason(r.db, topic)
+}
