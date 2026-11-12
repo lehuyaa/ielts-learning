@@ -1,0 +1,64 @@
+## a2-plans-weather-and-nature | Plans, Weather & Nature | Lên kế hoạch, gợi ý, dự báo thời tiết, đặt tour và môi trường | cloud-sun | green
+### Making Plans
+arrange|verb|sắp xếp|to plan and organize something|I've arranged a meeting for Monday.|Tôi đã sắp xếp một cuộc họp vào thứ Hai.
+plan ahead|phrase|lên kế hoạch trước|to make plans for the future|It's better to plan ahead for Tet.|Tốt hơn là lên kế hoạch trước cho Tết.
+probably|adverb|có lẽ|almost certainly|We'll probably go to the beach.|Có lẽ chúng tôi sẽ đi biển.
+definitely|adverb|chắc chắn|certainly, without doubt|I'll definitely be there.|Tôi chắc chắn sẽ có mặt.
+might|modal|có thể (không chắc)|used to say something is possible|It might rain later.|Lát nữa trời có thể mưa.
+as soon as|conjunction|ngay khi|immediately when|I'll call you as soon as I arrive.|Tôi sẽ gọi bạn ngay khi tôi đến.
+unless|conjunction|trừ khi|if not|We'll go unless it rains.|Chúng ta sẽ đi trừ khi trời mưa.
+in advance|phrase|trước (thời hạn)|before the time something happens|Book your tickets in advance.|Hãy đặt vé trước.
+itinerary|noun|lịch trình chuyến đi|a plan of a journey|Here is the itinerary for our trip.|Đây là lịch trình chuyến đi của chúng ta.
+postpone|verb|hoãn lại|to move an event to a later time|They postponed the match because of rain.|Họ hoãn trận đấu vì trời mưa.
+make it|phrase|đến được, kịp|to be able to come|Sorry, I can't make it tonight.|Xin lỗi, tối nay tôi không đến được.
+### Suggestions & Invitations
+suggest|verb|gợi ý, đề xuất|to give an idea for someone to think about|I suggest we take a taxi.|Tôi đề nghị chúng ta đi taxi.
+how about|phrase|thế còn... thì sao|used to make a suggestion|How about going to the cinema?|Đi xem phim thì sao?
+why don't we|phrase|sao chúng ta không...|used to suggest doing something together|Why don't we eat out tonight?|Sao tối nay chúng ta không đi ăn ngoài?
+shall|modal|nhé (đề nghị)|used to offer or suggest something|Shall I open the window?|Tôi mở cửa sổ nhé?
+fancy|verb|muốn, thích (thân mật)|to want to do or have something|Do you fancy a coffee?|Bạn có muốn uống cà phê không?
+accept|verb|chấp nhận, nhận lời|to say yes to an invitation or offer|I accepted his invitation.|Tôi đã nhận lời mời của anh ấy.
+refuse|verb|từ chối|to say no|She refused to come with us.|Cô ấy từ chối đi cùng chúng tôi.
+instead of|preposition|thay vì|in place of|Let's walk instead of taking the bus.|Hãy đi bộ thay vì đi xe buýt.
+it depends|phrase|còn tùy|used to say the answer is not fixed|It depends on the weather.|Còn tùy thời tiết.
+up to you|phrase|tùy bạn|you can decide|Where shall we eat? It's up to you.|Ăn ở đâu nhỉ? Tùy bạn.
+either|determiner|một trong hai, cái nào cũng được|one or the other of two|We can meet on either day.|Chúng ta có thể gặp vào ngày nào cũng được.
+### Weather & Forecasts
+forecast|noun|dự báo (thời tiết)|a statement about what the weather will be|The forecast says it will be sunny.|Dự báo nói trời sẽ nắng.
+storm|noun|cơn bão|very bad weather with strong wind and rain|There was a big storm last night.|Tối qua có một cơn bão lớn.
+thunder|noun|sấm|the loud noise in a storm|The thunder woke me up.|Tiếng sấm làm tôi thức giấc.
+lightning|noun|chớp, sét|the bright light in the sky in a storm|Lightning hit the tree.|Sét đánh vào cái cây.
+humid|adjective|nồng ẩm|hot and wet in the air|Hanoi is very humid in summer.|Mùa hè Hà Nội rất nồm ẩm.
+typhoon|noun|bão nhiệt đới|a very strong storm in the Pacific area|A typhoon is coming to central Vietnam.|Một cơn bão đang đổ bộ vào miền Trung.
+flood|noun|lũ lụt|a lot of water covering land that is usually dry|The flood closed many roads.|Lũ lụt làm nhiều con đường bị đóng.
+mild|adjective|ôn hòa, dễ chịu|not too hot or cold|The weather is mild in spring.|Mùa xuân thời tiết dễ chịu.
+freezing|adjective|lạnh cóng|very cold|It's freezing outside!|Bên ngoài lạnh cóng!
+heat|noun|cái nóng|high temperature|I can't stand the heat.|Tôi không chịu nổi cái nóng.
+clear|adjective|quang đãng|without clouds|The sky is clear tonight.|Tối nay trời quang.
+### Booking a Tour
+tour guide|noun|hướng dẫn viên du lịch|a person who shows tourists around|Our tour guide was very funny.|Hướng dẫn viên của chúng tôi rất vui tính.
+day trip|noun|chuyến đi trong ngày|a trip where you come back on the same day|We took a day trip to Ninh Binh.|Chúng tôi đi Ninh Bình trong ngày.
+pick-up point|noun|điểm đón|the place where a bus collects you|The pick-up point is in front of the hotel.|Điểm đón ở trước khách sạn.
+per person|phrase|mỗi người|for each person|The tour costs 800,000 dong per person.|Tour giá 800.000 đồng mỗi người.
+group|noun|nhóm, đoàn|a number of people together|We joined a small group tour.|Chúng tôi tham gia một tour đoàn nhỏ.
+private|adjective|riêng|only for one person or group|We booked a private tour.|Chúng tôi đặt một tour riêng.
+cruise|noun|du thuyền|a holiday on a big boat|We went on a cruise in Ha Long Bay.|Chúng tôi đi du thuyền trên vịnh Hạ Long.
+transport|noun|phương tiện đi lại|cars, buses and trains|Is transport included in the price?|Giá đã bao gồm phương tiện đi lại chưa?
+departure time|noun|giờ khởi hành|the time when something leaves|The departure time is 7:30.|Giờ khởi hành là 7:30.
+duration|noun|thời lượng|how long something lasts|The duration of the tour is four hours.|Tour kéo dài bốn tiếng.
+fully booked|phrase|kín chỗ|with no places left|Sorry, Saturday is fully booked.|Xin lỗi, thứ Bảy đã kín chỗ.
+confirm|verb|xác nhận|to say that something is definitely true or planned|Can you confirm the booking by email?|Bạn xác nhận đặt chỗ qua email được không?
+### Nature & the Environment
+environment|noun|môi trường|the air, water and land around us|We must protect the environment.|Chúng ta phải bảo vệ môi trường.
+pollution|noun|ô nhiễm|dirty air, water or land|Air pollution is bad in big cities.|Ô nhiễm không khí ở thành phố lớn rất nặng.
+protect|verb|bảo vệ|to keep safe from harm|Sunscreen protects your skin.|Kem chống nắng bảo vệ da bạn.
+rubbish|noun|rác|things you throw away|Don't leave rubbish on the beach.|Đừng vứt rác trên bãi biển.
+plastic|noun|nhựa|a light material made from oil|Try to use less plastic.|Hãy cố dùng ít đồ nhựa hơn.
+waterfall|noun|thác nước|water falling from a high place|We swam under the waterfall.|Chúng tôi bơi dưới thác nước.
+valley|noun|thung lũng|low land between hills|There is a village in the valley.|Có một ngôi làng trong thung lũng.
+cave|noun|hang động|a big hole in a mountain or under the ground|Phong Nha has amazing caves.|Phong Nha có những hang động tuyệt đẹp.
+national park|noun|vườn quốc gia|a large area of nature protected by the government|Cuc Phuong is a national park.|Cúc Phương là một vườn quốc gia.
+wildlife|noun|động vật hoang dã|animals living in nature|The park has a lot of wildlife.|Công viên có nhiều động vật hoang dã.
+climate|noun|khí hậu|the usual weather in a place|The climate in Da Lat is cool.|Khí hậu ở Đà Lạt mát mẻ.
+sunset|noun|hoàng hôn|the time when the sun goes down|We watched the sunset from the hill.|Chúng tôi ngắm hoàng hôn từ trên đồi.
+sunrise|noun|bình minh|the time when the sun comes up|We got up early to see the sunrise.|Chúng tôi dậy sớm để ngắm bình minh.

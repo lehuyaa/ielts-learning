@@ -301,15 +301,31 @@ func weekTestOutLesson(topic models.Topic, lessons []LessonResponse, checkpoints
 	return &id
 }
 
-// levelLockedReason explains a locked CEFR level: finish the previous level
-// first, or its lessons are not published yet (Task 81).
+// levelLockedReason explains why a CEFR level's weekly lessons (its CORE
+// path) are closed: the previous level is not finished, or the weeks are not
+// published yet (Task 81). Its vocabulary topics are always open (Task D11),
+// so the level itself may be unlocked while its weeks are not.
 func levelLockedReason(previous, band BandLevelResponse) *string {
-	if band.CEFRLevel == nil || band.Status != models.LessonStatusLocked {
+	if band.CEFRLevel == nil {
 		return nil
 	}
-	reason := "Nội dung cấp này đang được soạn."
-	if previous.CEFRLevel != nil && previous.Status != models.LessonStatusCompleted {
-		reason = weekgate.LevelLockedReason(*previous.CEFRLevel, *band.CEFRLevel)
+	var firstWeek *TopicResponse
+	for i := range band.Topics {
+		if band.Topics[i].Track == models.TopicTrackCore && len(band.Topics[i].Lessons) > 0 {
+			firstWeek = &band.Topics[i]
+			break
+		}
 	}
+	if firstWeek == nil {
+		reason := "Bài học theo tuần của cấp này đang được soạn."
+		if band.Status == models.LessonStatusLocked {
+			reason = "Nội dung cấp này đang được soạn."
+		}
+		return &reason
+	}
+	if firstWeek.Lessons[0].Status != models.LessonStatusLocked || previous.CEFRLevel == nil {
+		return nil
+	}
+	reason := weekgate.LevelLockedReason(*previous.CEFRLevel, *band.CEFRLevel)
 	return &reason
 }

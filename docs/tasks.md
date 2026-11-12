@@ -2326,6 +2326,8 @@ Status: done. New phoneme kind `CONNECTED` (rule card; examples are phrases writ
 
 - CEFR-J Wordlist A2 entries, grouped into theme topics (track `VOCABULARY`, slugs `a2-…`), with IPA, Vietnamese meaning, definition, example + translation, audio — same pipeline as D1-D4.
 
+Status: done. `content/a2-vocabulary/`: 875 new words and phrases (none repeated from A1) in 13 topics / 72 lessons that follow the A2 weeks, incl. phrasal verbs and make/do/take/get collocations; `build_a2.py` rejects A1 words, duplicates, missing IPA and examples over 15 words or without the word. `-only-foundation` now also seeds the A2 vocabulary topics and lessons (`backend/seeds/data/foundation_a2.json`) and their quizzes after the Excel import. A2 vocabulary topics are always open; the roadmap's A2 level shows why its weeks are still closed ("Hoàn thành A1 để mở A2." / "Bài học theo tuần của cấp này đang được soạn.").
+
 ### Task D12 - A2 Grammar and Sounds Bundles
 
 - `a2-grammar.json`: G15-G24 theory cards and practice banks. `a2-sounds.json`: A2 sound rules and minimal pairs.

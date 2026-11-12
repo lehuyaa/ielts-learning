@@ -1,0 +1,77 @@
+## a2-money-and-services | Money, Documents & Services | Ngân hàng, giấy tờ, báo mất đồ, bảo hiểm, chăm sóc khách hàng và sửa chữa | landmark | sky
+### At the Bank
+account|noun|tài khoản|an arrangement to keep your money in a bank|I want to open a bank account.|Tôi muốn mở một tài khoản ngân hàng.
+balance|noun|số dư|the amount of money in your account|Can I check my balance?|Tôi kiểm tra số dư được không?
+withdraw|verb|rút (tiền)|to take money out of your account|I withdrew two million dong from the ATM.|Tôi rút hai triệu đồng từ cây ATM.
+deposit|verb|gửi (tiền vào tài khoản)|to put money into your account|I deposit some money every month.|Tháng nào tôi cũng gửi một ít tiền vào tài khoản.
+transfer|verb|chuyển khoản|to move money from one account to another|Please transfer the money by Friday.|Vui lòng chuyển khoản trước thứ Sáu.
+ATM|noun|cây rút tiền ATM|a machine where you get money from your account|Is there an ATM near here?|Gần đây có cây ATM không?
+PIN|noun|mã PIN|a secret number for your bank card|Never tell anyone your PIN.|Đừng bao giờ nói mã PIN cho ai.
+loan|noun|khoản vay|money you borrow from a bank|We got a loan to buy a house.|Chúng tôi vay tiền để mua nhà.
+borrow|verb|mượn, vay|to take something and give it back later|Can I borrow your umbrella?|Tôi mượn ô của bạn được không?
+interest|noun|lãi suất, tiền lãi|extra money you pay or get on a loan or savings|The interest rate is six percent.|Lãi suất là sáu phần trăm.
+savings|noun|tiền tiết kiệm|money you keep for the future|I used my savings to buy a car.|Tôi dùng tiền tiết kiệm để mua xe.
+fee|noun|phí|money you pay for a service|There is no fee for this card.|Thẻ này không mất phí.
+signature|noun|chữ ký|your name written in your own special way|Please put your signature here.|Vui lòng ký tên ở đây.
+### Documents & Forms
+document|noun|giấy tờ, tài liệu|an official paper with information|Bring all your documents to the office.|Hãy mang đầy đủ giấy tờ đến văn phòng.
+ID card|noun|căn cước, chứng minh thư|a card that shows who you are|Can I see your ID card, please?|Cho tôi xem căn cước của anh được không?
+driver's license|noun|bằng lái xe|a document that says you can drive|My driver's license expires next month.|Bằng lái của tôi hết hạn tháng sau.
+expire|verb|hết hạn|to stop being valid after a date|My passport expired last week.|Hộ chiếu của tôi hết hạn tuần trước.
+renew|verb|gia hạn|to make a document valid for more time|I need to renew my visa.|Tôi cần gia hạn thị thực.
+valid|adjective|còn hiệu lực|that can be used officially|Your ticket is valid for one month.|Vé của bạn có giá trị một tháng.
+certificate|noun|giấy chứng nhận|an official paper that says something is true|Bring your birth certificate.|Hãy mang theo giấy khai sinh.
+apply for|phrasal verb|xin, làm đơn xin|to ask officially for something|I applied for a new passport.|Tôi đã làm đơn xin hộ chiếu mới.
+date of birth|noun|ngày sinh|the day you were born|Write your date of birth here.|Ghi ngày sinh của bạn ở đây.
+official|adjective|chính thức|from the government or a person in charge|You need an official letter from your company.|Bạn cần một thư chính thức từ công ty.
+photocopy|noun|bản photo|a paper copy made by a machine|Please bring a photocopy of your passport.|Vui lòng mang theo bản photo hộ chiếu.
+appointment slip|noun|phiếu hẹn|a small paper that shows the time of your appointment|Show your appointment slip at the door.|Hãy xuất trình phiếu hẹn ở cửa.
+counter|noun|quầy|a long table where you are served in an office or shop|Please go to counter number 4.|Vui lòng đến quầy số 4.
+### Crime & Reporting a Problem
+police station|noun|đồn công an|the office where the police work|We went to the police station to report it.|Chúng tôi đến đồn công an để trình báo.
+thief|noun|kẻ trộm|a person who steals|The thief ran away with my bag.|Tên trộm chạy mất cùng túi của tôi.
+crime|noun|tội phạm, tội ác|an action that is against the law|Crime is low in this area.|Khu này ít tội phạm.
+wallet|noun|ví (tiền)|a small case for money and cards|I lost my wallet on the train.|Tôi làm mất ví trên tàu.
+purse|noun|ví (nữ)|a small bag for money, used by women|Her purse was in her handbag.|Ví của cô ấy ở trong túi xách.
+rob|verb|cướp|to steal from a person or place|Two men robbed the shop last night.|Tối qua hai người đàn ông đã cướp cửa hàng.
+in a hurry|phrase|vội vàng|quickly because you do not have much time|He left in a hurry.|Anh ta vội vã rời đi.
+statement|noun|lời khai, bản tường trình|something you say or write officially|The police took my statement.|Công an đã lấy lời khai của tôi.
+by mistake|phrase|nhầm|without meaning to|I took his bag by mistake.|Tôi cầm nhầm túi của anh ấy.
+lock|verb|khóa|to close something with a key|Did you lock the car?|Bạn đã khóa xe chưa?
+stolen|adjective|bị đánh cắp|taken by a thief|I want to report a stolen phone.|Tôi muốn trình báo điện thoại bị mất cắp.
+### Insurance & Claims
+insurance|noun|bảo hiểm|an agreement where a company pays you if something bad happens|Do you have travel insurance?|Bạn có bảo hiểm du lịch không?
+claim|noun|yêu cầu bồi thường|an official request for money from insurance|I made a claim for my broken laptop.|Tôi làm hồ sơ bồi thường cho chiếc laptop bị hỏng.
+damage|noun|hư hỏng, thiệt hại|harm that makes something broken|The storm caused a lot of damage.|Cơn bão gây nhiều thiệt hại.
+cover|verb|chi trả (bảo hiểm)|(insurance) to pay for something|Does the insurance cover lost luggage?|Bảo hiểm có chi trả hành lý thất lạc không?
+receipt|noun|hóa đơn, biên lai|a paper that shows you paid for something|Keep the receipt for the claim.|Hãy giữ hóa đơn để làm hồ sơ bồi thường.
+proof|noun|bằng chứng|something that shows a thing is true|Do you have proof of the date?|Bạn có bằng chứng về ngày tháng không?
+policy|noun|hợp đồng bảo hiểm|an insurance agreement|What is your policy number?|Số hợp đồng bảo hiểm của bạn là gì?
+refund|noun|tiền hoàn lại|money you get back|I asked for a refund.|Tôi đã yêu cầu hoàn tiền.
+pay back|phrasal verb|trả lại (tiền)|to return money you borrowed|I'll pay you back tomorrow.|Mai tôi sẽ trả lại bạn.
+amount|noun|số lượng, số tiền|how much of something there is|The total amount is five million dong.|Tổng số tiền là năm triệu đồng.
+### Customer Service
+customer service|noun|dịch vụ khách hàng|the part of a company that helps customers|I called customer service about my order.|Tôi gọi dịch vụ khách hàng về đơn hàng của mình.
+complaint|noun|lời phàn nàn, khiếu nại|a statement that something is wrong|I want to make a complaint.|Tôi muốn khiếu nại.
+apologize|verb|xin lỗi|to say sorry|The manager apologized for the delay.|Quản lý đã xin lỗi vì sự chậm trễ.
+order number|noun|mã đơn hàng|the number of your order|Can you give me your order number?|Bạn cho tôi mã đơn hàng được không?
+replace|verb|thay thế, đổi|to give a new one for a broken one|They replaced my broken phone.|Họ đã đổi điện thoại hỏng cho tôi.
+exchange|verb|đổi (hàng)|to give something and get something else|Can I exchange this shirt for a bigger size?|Tôi đổi áo này lấy cỡ lớn hơn được không?
+faulty|adjective|bị lỗi|not working correctly|The charger is faulty.|Cục sạc bị lỗi.
+satisfied|adjective|hài lòng|happy because you got what you wanted|Are you satisfied with our service?|Bạn có hài lòng với dịch vụ của chúng tôi không?
+follow up|phrasal verb|theo dõi, liên hệ lại|to do more about something later|I'm calling to follow up on my complaint.|Tôi gọi để hỏi tiếp về khiếu nại của mình.
+hold on|phrasal verb|chờ máy, đợi một chút|to wait for a short time, often on the phone|Hold on, please. I'll check.|Vui lòng chờ máy. Tôi sẽ kiểm tra.
+put through|phrasal verb|nối máy|to connect someone on the phone|I'll put you through to the manager.|Tôi sẽ nối máy cho bạn gặp quản lý.
+solution|noun|giải pháp|a way to solve a problem|We need a quick solution.|Chúng ta cần một giải pháp nhanh.
+### Repairs & Repair Shops
+repair|verb|sửa chữa|to fix something that is broken|How long will it take to repair?|Sửa mất bao lâu?
+repair shop|noun|tiệm sửa chữa|a shop where things are fixed|I took my laptop to a repair shop.|Tôi mang laptop đến tiệm sửa chữa.
+screen|noun|màn hình|the flat part of a phone or computer that shows pictures|The screen is cracked.|Màn hình bị nứt.
+battery|noun|pin|a thing that gives power to a phone or car|My phone battery dies very quickly.|Pin điện thoại của tôi hết rất nhanh.
+charger|noun|sạc|a thing that puts power into a battery|I forgot my phone charger.|Tôi quên cục sạc điện thoại.
+cracked|adjective|bị nứt|with a thin line on the surface|My phone screen is cracked.|Màn hình điện thoại của tôi bị nứt.
+warranty|noun|bảo hành|a promise to repair something for free for a time|The phone is still under warranty.|Điện thoại vẫn còn bảo hành.
+estimate|noun|giá ước tính|a guess of how much something will cost|Can you give me an estimate?|Anh báo giá ước tính được không?
+mechanic|noun|thợ máy|a person who repairs cars and bikes|The mechanic checked my motorbike.|Thợ máy đã kiểm tra xe máy của tôi.
+tire|noun|lốp xe|the rubber ring around a wheel|I have a flat tire.|Xe tôi bị xẹp lốp.
+break down|phrasal verb|bị hỏng (máy, xe)|(a machine or car) to stop working|My car broke down on the way to work.|Xe tôi bị hỏng trên đường đi làm.

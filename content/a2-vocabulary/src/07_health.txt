@@ -1,0 +1,75 @@
+## a2-health-and-fitness | Health, Doctors & Fitness | Triệu chứng, đi khám, nha sĩ, nhà thuốc, chấn thương và tập gym | heart-pulse | red
+### Symptoms
+symptom|noun|triệu chứng|a sign that you are ill|What are your symptoms?|Bạn có những triệu chứng gì?
+sore throat|noun|đau họng|pain in your throat|I have a sore throat and a cough.|Tôi bị đau họng và ho.
+runny nose|noun|sổ mũi|a nose that has liquid coming out|My son has a runny nose.|Con trai tôi bị sổ mũi.
+flu|noun|cúm|an illness like a bad cold, with fever|I had the flu last week.|Tuần trước tôi bị cúm.
+temperature|noun|nhiệt độ, sốt|how hot your body is; a fever|She has a high temperature.|Cô ấy bị sốt cao.
+dizzy|adjective|chóng mặt|feeling that everything is turning around you|I feel dizzy when I stand up.|Tôi thấy chóng mặt khi đứng dậy.
+sneeze|verb|hắt hơi|to blow air out of your nose suddenly|Flowers make me sneeze.|Hoa làm tôi hắt hơi.
+rash|noun|phát ban|red spots on the skin|I have a rash on my arm.|Tôi bị phát ban trên tay.
+allergy|noun|dị ứng|a reaction of your body to certain food or things|Do you have any allergies?|Bạn có bị dị ứng gì không?
+backache|noun|đau lưng|a pain in your back|I get a backache from sitting all day.|Tôi bị đau lưng vì ngồi cả ngày.
+toothache|noun|đau răng|a pain in your tooth|I have a terrible toothache.|Tôi bị đau răng kinh khủng.
+throw up|phrasal verb|nôn|to bring food up from your stomach through your mouth|He threw up after dinner.|Anh ấy bị nôn sau bữa tối.
+since yesterday|phrase|từ hôm qua|from yesterday until now|I've had a headache since yesterday.|Tôi bị đau đầu từ hôm qua.
+### At the Doctor's
+check-up|noun|khám sức khỏe tổng quát|a medical examination to check you are healthy|I have a check-up once a year.|Tôi khám sức khỏe mỗi năm một lần.
+examine|verb|khám|to look at someone's body carefully|The doctor examined my throat.|Bác sĩ khám họng cho tôi.
+blood test|noun|xét nghiệm máu|a check of your blood for illness|You need a blood test.|Bạn cần xét nghiệm máu.
+X-ray|noun|chụp X-quang|a photo of the inside of your body|The X-ray shows a broken bone.|Phim X-quang cho thấy xương bị gãy.
+patient|noun|bệnh nhân|a person who gets medical care|The doctor has many patients today.|Hôm nay bác sĩ có nhiều bệnh nhân.
+clinic|noun|phòng khám|a place where you see a doctor|The clinic opens at eight.|Phòng khám mở cửa lúc tám giờ.
+serious|adjective|nghiêm trọng|bad or dangerous|Don't worry. It's not serious.|Đừng lo. Không nghiêm trọng đâu.
+recover|verb|hồi phục|to become healthy again|It took two weeks to recover.|Mất hai tuần để hồi phục.
+get better|phrase|khỏe lại, khá hơn|to become less ill|I hope you get better soon.|Mong bạn sớm khỏe lại.
+follow-up|noun|tái khám|a second visit to check on progress|Come back for a follow-up next week.|Tuần sau quay lại tái khám nhé.
+blood pressure|noun|huyết áp|the force of blood moving in your body|The nurse checked my blood pressure.|Y tá đo huyết áp cho tôi.
+emergency|noun|trường hợp khẩn cấp|a sudden dangerous situation|In an emergency, call 115.|Trong trường hợp khẩn cấp, gọi 115.
+ambulance|noun|xe cứu thương|a vehicle that takes ill people to hospital|We called an ambulance.|Chúng tôi đã gọi xe cứu thương.
+### At the Pharmacy
+prescription|noun|đơn thuốc|a paper from a doctor saying what medicine you need|You need a prescription for this medicine.|Bạn cần đơn thuốc để mua thuốc này.
+pharmacist|noun|dược sĩ|a person who prepares and sells medicine|Ask the pharmacist for advice.|Hãy hỏi dược sĩ để được tư vấn.
+tablet|noun|viên nén|a small hard piece of medicine|Take two tablets after meals.|Uống hai viên sau bữa ăn.
+pill|noun|viên thuốc|a small round piece of medicine|Did you take your pills today?|Hôm nay bạn uống thuốc chưa?
+dose|noun|liều lượng|the amount of medicine you take at one time|Don't take more than the dose on the box.|Đừng uống quá liều ghi trên hộp.
+side effect|noun|tác dụng phụ|an unwanted result of a medicine|This medicine can make you sleepy. It's a side effect.|Thuốc này có thể gây buồn ngủ. Đó là tác dụng phụ.
+painkiller|noun|thuốc giảm đau|medicine that stops pain|Take a painkiller for your headache.|Hãy uống thuốc giảm đau cho cơn đau đầu.
+plaster|noun|băng dán cá nhân|a small piece of material to cover a cut|I put a plaster on my finger.|Tôi dán băng cá nhân lên ngón tay.
+cough syrup|noun|siro ho|liquid medicine for a cough|This cough syrup tastes terrible.|Siro ho này có vị kinh khủng.
+twice a day|phrase|hai lần một ngày|two times every day|Take this medicine twice a day.|Uống thuốc này hai lần một ngày.
+on an empty stomach|phrase|lúc bụng đói|before eating anything|Don't take it on an empty stomach.|Đừng uống lúc bụng đói.
+### At the Dentist
+dentist|noun|nha sĩ|a doctor for teeth|I go to the dentist every six months.|Tôi đi nha sĩ sáu tháng một lần.
+filling|noun|trám răng|material put into a hole in a tooth|I need a filling.|Tôi cần trám răng.
+gum|noun|lợi (nướu)|the pink part of your mouth around your teeth|My gums hurt when I brush.|Lợi tôi đau khi đánh răng.
+toothpaste|noun|kem đánh răng|a cream you use to clean your teeth|We need more toothpaste.|Chúng ta cần thêm kem đánh răng.
+pull out|phrasal verb|nhổ (răng)|to take something out by pulling|The dentist pulled out my bad tooth.|Nha sĩ đã nhổ chiếc răng sâu của tôi.
+sensitive|adjective|ê buốt, nhạy cảm|easily hurt by cold or hot things|My teeth are sensitive to cold drinks.|Răng tôi bị ê khi uống đồ lạnh.
+injection|noun|mũi tiêm|putting medicine into the body with a needle|The injection didn't hurt.|Mũi tiêm không đau.
+rinse|verb|súc, tráng|to wash with water|Rinse your mouth, please.|Vui lòng súc miệng.
+### Injuries & First Aid
+injury|noun|chấn thương|damage to the body in an accident|He has a knee injury.|Anh ấy bị chấn thương đầu gối.
+injured|adjective|bị thương|hurt in an accident|Two people were injured.|Hai người bị thương.
+bleed|verb|chảy máu|to lose blood|My nose is bleeding.|Mũi tôi đang chảy máu.
+bruise|noun|vết bầm|a dark mark on your skin after you hit it|I have a big bruise on my leg.|Chân tôi có vết bầm lớn.
+sprain|verb|bong gân|to hurt a joint by turning it suddenly|I sprained my ankle playing football.|Tôi bị bong gân mắt cá chân khi đá bóng.
+ankle|noun|mắt cá chân|the part between your foot and leg|My ankle is swollen.|Mắt cá chân tôi bị sưng.
+wrist|noun|cổ tay|the part between your hand and arm|She broke her wrist.|Cô ấy bị gãy cổ tay.
+swollen|adjective|bị sưng|bigger than normal because of injury|My finger is red and swollen.|Ngón tay tôi bị đỏ và sưng.
+bandage|noun|băng gạc|a long piece of cloth to cover an injury|The nurse put a bandage on my arm.|Y tá băng tay cho tôi.
+first aid|noun|sơ cứu|simple help for someone who is hurt|Do you know first aid?|Bạn có biết sơ cứu không?
+### Fitness & Healthy Living
+work out|phrasal verb|tập luyện|to do exercise to stay fit|I work out three times a week.|Tôi tập luyện ba lần một tuần.
+fit|adjective|cân đối, khỏe mạnh|healthy and strong from exercise|She is very fit.|Cô ấy rất khỏe mạnh.
+membership|noun|thẻ hội viên|being a member of a club|A gym membership costs 500,000 dong a month.|Thẻ tập gym giá 500.000 đồng một tháng.
+personal trainer|noun|huấn luyện viên cá nhân|a person who teaches you exercise one-to-one|My personal trainer is very strict.|Huấn luyện viên cá nhân của tôi rất nghiêm khắc.
+muscle|noun|cơ bắp|the parts of your body that help you move|My muscles hurt after the gym.|Cơ bắp tôi đau sau buổi tập gym.
+stretch|verb|giãn cơ|to make your body long to warm up|Stretch before you run.|Giãn cơ trước khi chạy.
+diet|noun|chế độ ăn|the food you usually eat|A healthy diet has lots of vegetables.|Chế độ ăn lành mạnh có nhiều rau.
+lose weight|phrase|giảm cân|to become thinner|I want to lose five kilos.|Tôi muốn giảm năm cân.
+put on weight|phrase|tăng cân|to become heavier|I put on weight during the holidays.|Tôi tăng cân trong kỳ nghỉ.
+stress|noun|căng thẳng|a feeling of worry because of problems|Exercise helps me reduce stress.|Tập thể dục giúp tôi giảm căng thẳng.
+balanced|adjective|cân bằng|with the right amount of each thing|Try to eat a balanced diet.|Hãy cố ăn uống cân bằng.
+yoga|noun|yoga|exercises for the body and mind|I do yoga every morning.|Tôi tập yoga mỗi sáng.
+get in shape|phrase|lấy lại vóc dáng|to become fit|I'm running to get in shape.|Tôi chạy bộ để lấy lại vóc dáng.

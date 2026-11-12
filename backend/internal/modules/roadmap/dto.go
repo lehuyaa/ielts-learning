@@ -39,8 +39,9 @@ type BandLevelResponse struct {
 	TopicsCompleted    int                 `json:"topicsCompleted"`
 	TotalTopics        int                 `json:"totalTopics"`
 	Topics             []TopicResponse     `json:"topics"`
-	// LockedReason is set on a locked CEFR level (Task 81): the previous
-	// level to finish, or that its content is not published yet.
+	// LockedReason says why a CEFR level's weekly lessons are closed (Task 81):
+	// the previous level to finish, or that they are not published yet. The
+	// level's vocabulary topics stay open (Task D11).
 	LockedReason *string `json:"lockedReason"`
 }
 

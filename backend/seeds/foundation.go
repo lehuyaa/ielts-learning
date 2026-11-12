@@ -18,6 +18,12 @@ import (
 //go:embed data/foundation_a1.json
 var foundationA1JSON []byte
 
+// foundationA2JSON lists the A2 vocabulary topics and lessons (Task D11),
+// generated with content/a2-vocabulary/a2_vocabulary_import.xlsx.
+//
+//go:embed data/foundation_a2.json
+var foundationA2JSON []byte
+
 const (
 	foundationQuizQuestionsPerLesson = 5
 	foundationLessonXPReward         = 30
@@ -57,16 +63,19 @@ const (
 	legacyA1BandScore = 3.0
 )
 
-// RunFoundation seeds the Foundation English (CEFR) course with its A1 level
-// and A1 vocabulary library (topics + lessons), without touching demo users or
-// progress. It is idempotent: run it once before importing the A1 vocabulary
-// Excel file, and again after the import to (re)build each lesson's quiz from
-// its imported words. It also moves the A1 band level created by older
+// RunFoundation seeds the Foundation English (CEFR) course with its A1 and A2
+// levels and their vocabulary libraries (topics + lessons), without touching
+// demo users or progress. It is idempotent: run it once before importing the
+// vocabulary Excel files, and again after each import to (re)build each
+// lesson's quiz from its imported words. It also moves the A1 band level created by older
 // versions of this seed out of the IELTS course, keeping its IDs and progress.
 func RunFoundation(db *gorm.DB) error {
-	var file foundationFile
+	var file, a2File foundationFile
 	if err := json.Unmarshal(foundationA1JSON, &file); err != nil {
 		return fmt.Errorf("parse foundation data: %w", err)
+	}
+	if err := json.Unmarshal(foundationA2JSON, &a2File); err != nil {
+		return fmt.Errorf("parse foundation A2 data: %w", err)
 	}
 
 	return db.Transaction(func(tx *gorm.DB) error {
@@ -80,7 +89,8 @@ func RunFoundation(db *gorm.DB) error {
 			return err
 		}
 
-		if err := seedFoundationLevel(tx, course.ID, a2Level); err != nil {
+		a2Band, err := seedFoundationLevel(tx, course.ID, a2Level)
+		if err != nil {
 			return err
 		}
 
@@ -88,6 +98,11 @@ func RunFoundation(db *gorm.DB) error {
 		if err != nil {
 			return err
 		}
+		a2Lessons, err := seedFoundationTopicsAndLessons(tx, a2Band, a2File.Topics)
+		if err != nil {
+			return err
+		}
+		lessons = append(lessons, a2Lessons...)
 
 		if err := seedFoundationQuiz(tx, lessons); err != nil {
 			return err
@@ -302,8 +317,8 @@ func seedFoundationQuiz(db *gorm.DB, lessons []models.Lesson) error {
 	return nil
 }
 
-// foundationLevel is a CEFR level after A1 (Task 81). Its weeks and
-// vocabulary come from content bundles; the seed only creates the level.
+// foundationLevel is a CEFR level after A1 (Task 81). Its weeks come from
+// content bundles; its vocabulary topics from foundation_a2.json (Task D11).
 type foundationLevel struct {
 	CEFR        string
 	BandScore   float64
@@ -322,14 +337,14 @@ var a2Level = foundationLevel{
 
 // seedFoundationLevel creates or updates one CEFR band level of the course,
 // matched by its CEFR level (IDs and progress are kept).
-func seedFoundationLevel(db *gorm.DB, courseID uint, level foundationLevel) error {
+func seedFoundationLevel(db *gorm.DB, courseID uint, level foundationLevel) (models.BandLevel, error) {
 	cefr := level.CEFR
 	minScore, maxScore := level.BandScore, level.BandScore+0.5
 	statusLabel := "Next"
 	var band models.BandLevel
 	err := db.Where("course_id = ? AND cefr_level = ?", courseID, cefr).First(&band).Error
 	if err != nil && !errors.Is(err, gorm.ErrRecordNotFound) {
-		return fmt.Errorf("find %s band: %w", cefr, err)
+		return band, fmt.Errorf("find %s band: %w", cefr, err)
 	}
 	if band.ID == 0 {
 		band = models.BandLevel{
@@ -337,16 +352,19 @@ func seedFoundationLevel(db *gorm.DB, courseID uint, level foundationLevel) erro
 			Title: level.Title, Description: level.Description, StatusLabel: &statusLabel, OrderIndex: level.OrderIndex,
 		}
 		if err := db.Create(&band).Error; err != nil {
-			return fmt.Errorf("create %s band: %w", cefr, err)
+			return band, fmt.Errorf("create %s band: %w", cefr, err)
 		}
-		return nil
+		return band, nil
 	}
 	values := map[string]any{
 		"band_score": level.BandScore, "min_score": minScore, "max_score": maxScore,
 		"title": level.Title, "description": level.Description, "order_index": level.OrderIndex,
 	}
 	if err := db.Model(&band).Updates(values).Error; err != nil {
-		return fmt.Errorf("update %s band: %w", cefr, err)
+		return band, fmt.Errorf("update %s band: %w", cefr, err)
 	}
-	return nil
+	if err := db.First(&band, band.ID).Error; err != nil {
+		return band, fmt.Errorf("reload %s band: %w", cefr, err)
+	}
+	return band, nil
 }

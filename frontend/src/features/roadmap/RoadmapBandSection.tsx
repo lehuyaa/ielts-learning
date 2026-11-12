@@ -133,6 +133,13 @@ function BandNode({
           <p className="text-xs text-muted-foreground">
             {isLocked ? (lockedReason ?? "Complete previous band") : `${topicCount} topics`}
           </p>
+          {!isLocked && lockedReason ? (
+            // The level is open (its vocabulary topics are) but its weeks are not.
+            <p className="mt-0.5 flex items-center gap-1 text-xs text-muted-foreground">
+              <Lock className="size-3" aria-hidden="true" />
+              {lockedReason}
+            </p>
+          ) : null}
         </div>
 
         <span
