@@ -819,7 +819,8 @@
       "openingLine": "OK, the trolley is full. Do we really need all this?",
       "group": "A2 · Week 5 · Home and Food",
       "duration": "8 min",
-      "orderIndex": 141
+      "orderIndex": 141,
+      "passageSlug": "a2-w5-l1-dialogue"
     },
     {
       "slug": "a2-w5-following-a-recipe",
@@ -838,7 +839,8 @@
       "openingLine": "OK, the recipe is open. What do we do first?",
       "group": "A2 · Week 5 · Home and Food",
       "duration": "8 min",
-      "orderIndex": 142
+      "orderIndex": 142,
+      "passageSlug": "a2-w5-l2-dialogue"
     },
     {
       "slug": "a2-w5-at-the-market",
@@ -857,7 +859,8 @@
       "openingLine": "Fresh mangoes, very sweet! One kilo for you?",
       "group": "A2 · Week 5 · Home and Food",
       "duration": "8 min",
-      "orderIndex": 143
+      "orderIndex": 143,
+      "passageSlug": "a2-w5-l3-dialogue"
     },
     {
       "slug": "a2-w5-ordering-food-online",
@@ -876,7 +879,8 @@
       "openingLine": "Hello, Pho 24 online. How can I help?",
       "group": "A2 · Week 5 · Home and Food",
       "duration": "8 min",
-      "orderIndex": 144
+      "orderIndex": 144,
+      "passageSlug": "a2-w5-l4-dialogue"
     },
     {
       "slug": "a2-w5-renting-a-flat",
@@ -895,7 +899,8 @@
       "openingLine": "Come in! So, this is the flat. What do you think?",
       "group": "A2 · Week 5 · Home and Food",
       "duration": "8 min",
-      "orderIndex": 145
+      "orderIndex": 145,
+      "passageSlug": "a2-w5-l5-dialogue"
     },
     {
       "slug": "a2-w5-asking-for-repairs",
@@ -914,7 +919,8 @@
       "openingLine": "Hello? Is everything OK with the flat?",
       "group": "A2 · Week 5 · Home and Food",
       "duration": "8 min",
-      "orderIndex": 146
+      "orderIndex": 146,
+      "passageSlug": "a2-w5-l6-dialogue"
     },
     {
       "slug": "a2-w5-moving-house",
@@ -933,7 +939,8 @@
       "openingLine": "Good morning, QuickMove. When do you want to move?",
       "group": "A2 · Week 5 · Home and Food",
       "duration": "8 min",
-      "orderIndex": 147
+      "orderIndex": 147,
+      "passageSlug": "a2-w5-l7-dialogue"
     },
     {
       "slug": "a2-w5-planning-a-party",
@@ -952,7 +959,8 @@
       "openingLine": "So, twenty people are coming to Hoa's party. What should we buy?",
       "group": "A2 · Week 5 · Home and Food",
       "duration": "8 min",
-      "orderIndex": 148
+      "orderIndex": 148,
+      "passageSlug": "a2-w5-l8-dialogue"
     },
     {
       "slug": "a2-w5-asking-a-neighbour",
@@ -971,7 +979,8 @@
       "openingLine": "Oh, hello! What can I do for you?",
       "group": "A2 · Week 5 · Home and Food",
       "duration": "8 min",
-      "orderIndex": 149
+      "orderIndex": 149,
+      "passageSlug": "a2-w5-l9-dialogue"
     },
     {
       "slug": "a2-w5-checkpoint",
