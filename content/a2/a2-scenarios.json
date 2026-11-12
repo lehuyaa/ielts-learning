@@ -1019,7 +1019,8 @@
       "openingLine": "Welcome to the company. Let me explain a few rules.",
       "group": "A2 · Week 6 · Rules, Health and Services",
       "duration": "8 min",
-      "orderIndex": 151
+      "orderIndex": 151,
+      "passageSlug": "a2-w6-l1-dialogue"
     },
     {
       "slug": "a2-w6-joining-a-gym",
@@ -1038,7 +1039,8 @@
       "openingLine": "Hi! Are you interested in joining?",
       "group": "A2 · Week 6 · Rules, Health and Services",
       "duration": "8 min",
-      "orderIndex": 152
+      "orderIndex": 152,
+      "passageSlug": "a2-w6-l2-dialogue"
     },
     {
       "slug": "a2-w6-doctors-follow-up",
@@ -1057,7 +1059,8 @@
       "openingLine": "Hello again. How are you feeling this week?",
       "group": "A2 · Week 6 · Rules, Health and Services",
       "duration": "8 min",
-      "orderIndex": 153
+      "orderIndex": 153,
+      "passageSlug": "a2-w6-l3-dialogue"
     },
     {
       "slug": "a2-w6-at-the-dentist",
@@ -1076,7 +1079,8 @@
       "openingLine": "Good morning, Smile Dental. Do you have an appointment?",
       "group": "A2 · Week 6 · Rules, Health and Services",
       "duration": "8 min",
-      "orderIndex": 154
+      "orderIndex": 154,
+      "passageSlug": "a2-w6-l4-dialogue"
     },
     {
       "slug": "a2-w6-pharmacy-advice",
@@ -1095,7 +1099,8 @@
       "openingLine": "Hello. What can I get for you?",
       "group": "A2 · Week 6 · Rules, Health and Services",
       "duration": "8 min",
-      "orderIndex": 155
+      "orderIndex": 155,
+      "passageSlug": "a2-w6-l5-dialogue"
     },
     {
       "slug": "a2-w6-building-rules",
@@ -1114,7 +1119,8 @@
       "openingLine": "Excuse me. Is the red motorbike by the lift yours?",
       "group": "A2 · Week 6 · Rules, Health and Services",
       "duration": "8 min",
-      "orderIndex": 156
+      "orderIndex": 156,
+      "passageSlug": "a2-w6-l6-dialogue"
     },
     {
       "slug": "a2-w6-at-the-repair-shop",
@@ -1133,7 +1139,8 @@
       "openingLine": "Hi. What's wrong with your phone?",
       "group": "A2 · Week 6 · Rules, Health and Services",
       "duration": "8 min",
-      "orderIndex": 157
+      "orderIndex": 157,
+      "passageSlug": "a2-w6-l7-dialogue"
     },
     {
       "slug": "a2-w6-parent-teacher-meeting",
@@ -1152,7 +1159,8 @@
       "openingLine": "Thank you for coming. Your son is a lovely boy, but...",
       "group": "A2 · Week 6 · Rules, Health and Services",
       "duration": "8 min",
-      "orderIndex": 158
+      "orderIndex": 158,
+      "passageSlug": "a2-w6-l8-dialogue"
     },
     {
       "slug": "a2-w6-visa-appointment",
@@ -1171,7 +1179,8 @@
       "openingLine": "Good morning. What is the purpose of your visit?",
       "group": "A2 · Week 6 · Rules, Health and Services",
       "duration": "8 min",
-      "orderIndex": 159
+      "orderIndex": 159,
+      "passageSlug": "a2-w6-l9-dialogue"
     },
     {
       "slug": "a2-w6-checkpoint",
