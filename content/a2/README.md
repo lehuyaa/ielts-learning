@@ -1,0 +1,48 @@
+# A2 Lesson Content (Foundation English)
+
+A2 is built with the same kit as A1 (`content/a1/lesson_kit.py`), with
+`level="A2"`: slugs `a2-…`, audio in `frontend/public/audio/a2/`, bundles with
+`"cefrLevel": "A2"`, and every exercise sentence at most 15 words (the build
+stops otherwise). Syllabus: `docs/foundation-spec.md` §2.4 (8 weeks × 9 lessons +
+checkpoint; weeks 4 and 8 are review weeks with 20-item checkpoints).
+
+| File | What it is |
+|---|---|
+| `build_grammar.py` → `a2-grammar.json` | G15-G24 theory cards (Task D12). Tense slugs used by the dashboard: `g15-past-continuous`, `g16-used-to`, `g17-present-perfect`, `g18-perfect-vs-past`, `g22-first-conditional` |
+| `build_sounds.py` → `a2-sounds.json` | Connected-speech sound cards: weak forms, linking, elision, contractions (Task 85) |
+| `build_scenarios.py` → `a2-scenarios.json` | 72 + 8 role-plays, `cefrLevel` A2, 10 turns (Task D13) |
+| `build_weekN.py` → `week-N.json` | One builder per week (Tasks D14-D17, D22-D25) |
+| `writing_prompts.py` | A2 writing prompts (8-12 sentences) |
+| `check_import.py` | Checks the A2 bundles and audio (shared with A1) |
+| `generate_lesson_audio.sh` | A2 audio at 170 words/min (shared script) |
+
+## Writing a week builder
+
+```python
+import os, sys
+sys.path.insert(1, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "a1"))
+from lesson_kit import *  # noqa: F401,F403
+from lesson_kit import audio, finish, lesson, start_week
+
+start_week(1, dialogue_voices={...}, reading_genres={...}, level="A2")
+# … lessons exactly as in content/a1/build_week5.py …
+finish(lessons, {"slug": "a2-week-1", "title": "Week 1 · Past and Stories", "track": "CORE", "orderIndex": 1, …}, ROLE_PLAYS)
+```
+
+`writing_prompts` resolves to this folder's file (the builder's folder comes
+first on `sys.path`). Topic `orderIndex` restarts at 1: weeks are ordered inside
+the A2 band level, after all of A1.
+
+## Workflow
+
+```bash
+cd content/a2
+python3 build_grammar.py && python3 build_sounds.py && python3 build_scenarios.py
+python3 build_week1.py --vocab ../a2-vocabulary/out/a2_rows.json
+./generate_lesson_audio.sh
+python3 check_import.py --email you@example.com
+```
+
+Import order (Admin → Import Lessons): `a2-grammar.json`, `a2-sounds.json`,
+`a2-scenarios.json`, `week-1.json` …, then `a2-scenarios.json` again.
+The A2 level must exist: run `go run ./cmd/seed -only-foundation` (Task 81).

@@ -1,11 +1,11 @@
-"""Checks that every A1 bundle is imported and every lesson audio file exists.
+"""Checks that every bundle of a level is imported and every lesson audio file exists.
 
 For each bundle it calls the import *preview* (nothing is written) and reports
 what an import would still create: anything to CREATE means that file (or part
 of it) is not imported yet. It also lists warnings (e.g. a scenario without its
 model dialogue, an unknown vocabulary slug) and missing .m4a files.
 
-Usage (from content/a1, backend running):
+Usage (from the level's folder — content/a1, content/a2 —, backend running):
     python3 check_import.py --email you@example.com
     python3 check_import.py --email you@example.com --api http://localhost:8081/api/v1
 The password is asked for (or set CHECK_PASSWORD). The account must be an admin.
@@ -23,9 +23,11 @@ import uuid
 
 # Import order (docs/admin-guide.md): grammar and sounds first, scenarios
 # before and again after the weeks (to link each scenario to its dialogue).
-# Every built week-N.json is checked (weeks 1-8), in week order.
+# The level is the folder name (a1, a2…); every built week-N.json is checked,
+# in week order.
+LEVEL = os.path.basename(os.getcwd()).lower()
 WEEKS = sorted(glob.glob("week-*.json"), key=lambda name: int(re.sub(r"\D", "", name) or 0))
-BUNDLES = ["a1-grammar.json", "a1-sounds.json", "a1-scenarios.json"] + (WEEKS or ["week-1.json"])
+BUNDLES = [f"{LEVEL}-grammar.json", f"{LEVEL}-sounds.json", f"{LEVEL}-scenarios.json"] + (WEEKS or ["week-1.json"])
 AUDIO_ROOT = os.path.join("..", "..", "frontend", "public")
 
 
@@ -65,7 +67,7 @@ def missing_audio():
         with open(name, encoding="utf-8") as handle:
             for line in handle:
                 path = line.split("\t", 1)[0].strip()
-                if path and not os.path.exists(os.path.join(AUDIO_ROOT, "audio", "a1", f"{path}.m4a")):
+                if path and not os.path.exists(os.path.join(AUDIO_ROOT, "audio", LEVEL, f"{path}.m4a")):
                     missing.append(f"{name}: {path}.m4a")
     return missing
 
@@ -109,7 +111,7 @@ def main():
         for message in warnings[:10]:
             print(f"    warning: {message}")
         if any("model dialogue" in message for message in warnings):
-            print("    → import the week bundles, then a1-scenarios.json again")
+            print(f"    → import the week bundles, then {LEVEL}-scenarios.json again")
 
     audio = missing_audio()
     if audio:

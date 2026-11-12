@@ -2309,6 +2309,8 @@ Requirements:
 - `content/a2/` with `build_grammar.py`, `build_sounds.py`, `build_scenarios.py`, `build_weekN.py`, `check_import.py` (A2 bundle list).
 - `generate_lesson_audio.sh` accepts the content folder and speaking rate.
 
+Status: done. `lesson_kit.start_week(…, level="A2")` sets the slug prefix (`a2-w1-l1-dialogue`), the audio folder (`/audio/a2/…`), the bundle's `cefrLevel` and the passage source; `finish` stops the build when an exercise sentence (FILL / TRANSFORM sentence, REORDER / ERROR_CORRECTION tokens, DICTATION answer) is longer than `MAX_WORDS` (A2 15; A1 is not enforced). A1 weeks 1-8 rebuild byte-identical. `content/a2/`: README (builder template, workflow, import order, A2 tense slugs), `writing_prompts.py` (own PROMPTS, A1's `writing_activity`), `check_import.py` and `generate_lesson_audio.sh` (wrappers). The shared `check_import.py` takes the level from the folder name; `generate_lesson_audio.sh [folder]` writes to `audio/<folder>` at 150 words/min for a1 and 170 (≈ 0.95) for a2. The A2 `build_grammar.py`, `build_sounds.py`, `build_scenarios.py` and week builders come with Tasks 85, D12-D17.
+
 ### Task 85 - Connected-Speech Exercises
 
 Requirements:

@@ -1,9 +1,16 @@
-"""Shared helpers for the A1 week builders (build_week1.py, build_week2.py…).
+"""Shared helpers for the week builders of every level (content/a1, content/a2…).
 
-A week builder calls start_week(n, …), sets the current lesson with
+A week builder calls start_week(n, …, level="A1"), sets the current lesson with
 lesson("l1") while it writes each lesson, and ends with finish(…), which adds
 the AI role-plays, the optional writing tasks and the checkpoint pool, checks
 vocabulary slugs and writes week-N.json and audio_manifest_week-N.tsv.
+
+Levels (Task 84): the level sets the slug prefix ("a2-w1-l1-dialogue"), the
+audio folder (/audio/a2/…), the bundle's cefrLevel and the longest sentence an
+exercise may use (MAX_WORDS; checked for A2 and above). Builders of another
+level live in their own folder (content/a2) and import this file with
+sys.path.insert(1, "../a1"); `writing_prompts` is then that folder's own file,
+because the builder's folder comes first on sys.path.
 """
 import copy
 import json
@@ -14,8 +21,12 @@ import sys
 from writing_prompts import PROMPTS, writing_activity
 
 AUDIO_ROOT = "/audio/a1"
+LEVEL = "A1"
+PREFIX = "a1"      # slug prefix of the level
 WEEK = "w1"
 WEEK_NUMBER = 1
+# Longest sentence (words) in an exercise, per level (spec §2.4).
+MAX_WORDS = {"A1": 12, "A2": 15, "B1": 20}
 k = ""             # key of the lesson being written ("l1"…, "rv")
 audio_lines = {}   # audio key -> (text spoken, voice or "")
 passages = []      # listening/reading texts (docs/foundation-spec.md §3.3)
@@ -27,10 +38,12 @@ READING_GENRES = {}
 VOICE = {"F": "female", "M": "male"}
 
 
-def start_week(number, dialogue_voices, reading_genres):
-    """Resets the builder for week `number`."""
-    global WEEK, WEEK_NUMBER
+def start_week(number, dialogue_voices, reading_genres, level="A1"):
+    """Resets the builder for week `number` of `level`."""
+    global WEEK, WEEK_NUMBER, LEVEL, PREFIX, AUDIO_ROOT
     WEEK, WEEK_NUMBER = f"w{number}", number
+    LEVEL, PREFIX = level.upper(), level.lower()
+    AUDIO_ROOT = f"/audio/{PREFIX}"
     audio_lines.clear()
     passages.clear()
     DIALOGUE_VOICES.clear()
@@ -197,10 +210,10 @@ def listening(key, title, lines, exercises, extra_dictation=2):
         gender = genders[(ord(speaker) - ord("A")) % len(genders)]
         segments.append({"index": index, "speaker": speaker, "text": text,
                          "audioUrl": audio(f"{key}-s{index + 1}", text, VOICE[gender])})
-    slug = f"a1-{WEEK}-{key}-dialogue"
+    slug = f"{PREFIX}-{WEEK}-{key}-dialogue"
     passages.append({"slug": slug, "genre": "DIALOGUE", "title": title,
                      "bodyText": "\n".join(f"{s}: {t}" for s, t in lines), "segments": segments,
-                     "source": f"generated (A1 Week {WEEK_NUMBER})"})
+                     "source": f"generated ({LEVEL} Week {WEEK_NUMBER})"})
 
     dictated = {e["answer"]["accepted"][0] for e in exercises if e["type"] == "DICTATION"}
     added = 0
@@ -221,9 +234,9 @@ def listening(key, title, lines, exercises, extra_dictation=2):
 
 def reading(title, text, exercises):
     key = k  # the lesson being written (set with lesson())
-    slug = f"a1-{WEEK}-{key}-reading"
+    slug = f"{PREFIX}-{WEEK}-{key}-reading"
     passages.append({"slug": slug, "genre": READING_GENRES.get(key, "MESSAGE"), "title": title,
-                     "bodyText": text, "source": f"generated (A1 Week {WEEK_NUMBER})"})
+                     "bodyText": text, "source": f"generated ({LEVEL} Week {WEEK_NUMBER})"})
     return {"slug": "reading", "type": "READING", "title": title,
             "instructionsVi": "Đọc đoạn văn (chạm vào từ để xem nghĩa), rồi trả lời câu hỏi.", "isRequired": False,
             "passageSlug": slug, "content": {"tapToTranslate": True}, "exercises": exercises}
@@ -298,7 +311,7 @@ def finish(lessons, topic, role_plays, writing_keys=None):
     bundle = {
         "version": 1,
         "courseSlug": "foundation-english",
-        "cefrLevel": "A1",
+        "cefrLevel": LEVEL,
         "passages": passages,
         "topics": [dict(topic, lessons=lessons)],
     }
@@ -315,6 +328,10 @@ def finish(lessons, topic, role_plays, writing_keys=None):
         if missing:
             sys.exit("unknown vocabulary slugs: " + ", ".join(missing))
 
+    long_sentences = too_long_sentences(lessons)
+    if long_sentences and LEVEL != "A1":
+        sys.exit(f"sentences longer than {MAX_WORDS.get(LEVEL)} words for {LEVEL}:\n  " + "\n  ".join(long_sentences))
+
     with open(f"week-{WEEK_NUMBER}.json", "w", encoding="utf-8") as fh:
         json.dump(bundle, fh, ensure_ascii=False, indent=2)
     with open(f"audio_manifest_week-{WEEK_NUMBER}.tsv", "w", encoding="utf-8") as fh:
@@ -325,3 +342,25 @@ def finish(lessons, topic, role_plays, writing_keys=None):
     print(f"passages={len(passages)} lessons={len(lessons)} activities={sum(len(l['activities']) for l in lessons)} "
           f"exercises={count} audio={len(audio_lines)}")
     return bundle
+
+
+def too_long_sentences(lessons):
+    """Exercise sentences longer than the level allows (Task 84): FILL /
+    TRANSFORM sentences, REORDER tokens, ERROR_CORRECTION tokens and the
+    expected answers of DICTATION. Listening / reading passages are not
+    checked: real texts may have longer sentences."""
+    limit = MAX_WORDS.get(LEVEL, 25)
+    found = []
+    for item in lessons:
+        for activity in item["activities"]:
+            for exercise in activity.get("exercises", []):
+                payload, answer = exercise["payload"], exercise["answer"]
+                texts = [payload.get("sentence", ""), " ".join(payload.get("tokens", []))]
+                if exercise["type"] == "DICTATION":
+                    texts += answer.get("accepted", [])
+                for text in texts:
+                    for sentence in re.split(r"(?<=[.!?])\s+", text):
+                        words = re.findall(r"[\w'’-]+", sentence)
+                        if len(words) > limit:
+                            found.append(f"{item['slug']}: {sentence}")
+    return found

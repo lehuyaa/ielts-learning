@@ -499,9 +499,10 @@ PROMPTS = {
 }
 
 
-def writing_activity(key, required=False):
-    """A WRITING activity for one prompt (spec §4.1)."""
-    prompt = PROMPTS[key]
+def writing_activity(key, required=False, prompts=None):
+    """A WRITING activity for one prompt (spec §4.1). prompts: another
+    level's PROMPTS (content/a2 passes its own)."""
+    prompt = (prompts or PROMPTS)[key]
     content = {field: prompt[field] for field in (
         "promptVi", "promptEn", "frame", "minSentences", "maxSentences",
         "targetGrammar", "targetVocabulary", "modelAnswer")}

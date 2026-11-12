@@ -1,15 +1,25 @@
 #!/usr/bin/env bash
-# Generates audio for A1 lesson content (dialogues, dictation, sounds) with
-# macOS text-to-speech, from every audio_manifest_*.tsv in this folder.
-# Run on a Mac from this folder:   ./generate_lesson_audio.sh
+# Generates audio for lesson content (dialogues, dictation, sounds) with
+# macOS text-to-speech, from every audio_manifest_*.tsv in a content folder.
+# Run on a Mac:   ./generate_lesson_audio.sh            (this folder, A1)
+#                 ./generate_lesson_audio.sh ../a2      (another level's folder)
+# The folder name is the level: files go to frontend/public/audio/<folder>/ and
+# the speaking rate defaults to 150 words/min for a1 (slow, clear) and 170 for
+# a2 (about 0.95 of natural speed, spec §2.4); 180 for later levels.
 # Options: VOICE=Samantha MALE_VOICE=Daniel FEMALE_VOICE=Samantha RATE=150 FORCE=1 ./generate_lesson_audio.sh
 # A manifest line is "path<TAB>text" or "path<TAB>text<TAB>voice"; voice is
 # "male" / "female" (dialogue speakers) or a macOS voice name. List installed
 # voices with:  say -v '?' | grep en_
 set -euo pipefail
-cd "$(dirname "$0")"
+cd "${1:-$(dirname "$0")}"
 
-OUT="../../frontend/public/audio/a1"
+LEVEL_DIR="$(basename "$(pwd)")"
+OUT="../../frontend/public/audio/$LEVEL_DIR"
+case "$LEVEL_DIR" in
+  a1) DEFAULT_RATE=150 ;;
+  a2) DEFAULT_RATE=170 ;;
+  *) DEFAULT_RATE=180 ;;
+esac
 VOICE="${VOICE:-Samantha}"
 
 # Installed voice names (e.g. "Samantha", "Evan (Enhanced)").
@@ -24,8 +34,8 @@ pick_voice() {
 }
 MALE_VOICE="$(pick_voice "${MALE_VOICE:-}" "Evan (Enhanced)" "Nathan (Enhanced)" "Tom (Enhanced)" "Aaron" "Alex" "Daniel" "Ralph" "Fred")"
 FEMALE_VOICE="$(pick_voice "${FEMALE_VOICE:-}" "Ava (Premium)" "Zoe (Premium)" "Samantha (Enhanced)" "Samantha" "Kathy")"
-echo "Voices: default=$VOICE, male=$MALE_VOICE, female=$FEMALE_VOICE"
-RATE="${RATE:-150}"
+echo "Voices: default=$VOICE, male=$MALE_VOICE, female=$FEMALE_VOICE · rate: ${RATE:-$DEFAULT_RATE} words/min · folder: $LEVEL_DIR"
+RATE="${RATE:-$DEFAULT_RATE}"
 FORCE="${FORCE:-0}"
 
 count=0
