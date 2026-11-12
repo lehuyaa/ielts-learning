@@ -219,7 +219,8 @@
       "openingLine": "Have you ever been abroad? I just love travelling.",
       "group": "A2 · Week 2 · Experiences",
       "duration": "8 min",
-      "orderIndex": 111
+      "orderIndex": 111,
+      "passageSlug": "a2-w2-l1-dialogue"
     },
     {
       "slug": "a2-w2-sharing-news",
@@ -238,7 +239,8 @@
       "openingLine": "Hi! Cousin Nam says you've quit your job. Is it true?",
       "group": "A2 · Week 2 · Experiences",
       "duration": "8 min",
-      "orderIndex": 112
+      "orderIndex": 112,
+      "passageSlug": "a2-w2-l2-dialogue"
     },
     {
       "slug": "a2-w2-food-you-have-tried",
@@ -257,7 +259,8 @@
       "openingLine": "Wow, so much food! What have you tried here before?",
       "group": "A2 · Week 2 · Experiences",
       "duration": "8 min",
-      "orderIndex": 113
+      "orderIndex": 113,
+      "passageSlug": "a2-w2-l3-dialogue"
     },
     {
       "slug": "a2-w2-films-and-books",
@@ -276,7 +279,8 @@
       "openingLine": "Movie night! What shall we watch? Have you seen Dune?",
       "group": "A2 · Week 2 · Experiences",
       "duration": "8 min",
-      "orderIndex": 114
+      "orderIndex": 114,
+      "passageSlug": "a2-w2-l4-dialogue"
     },
     {
       "slug": "a2-w2-checking-before-a-trip",
@@ -295,7 +299,8 @@
       "openingLine": "OK, let's check the list. Have you printed the tickets yet?",
       "group": "A2 · Week 2 · Experiences",
       "duration": "8 min",
-      "orderIndex": 115
+      "orderIndex": 115,
+      "passageSlug": "a2-w2-l5-dialogue"
     },
     {
       "slug": "a2-w2-visiting-a-new-home",
@@ -314,7 +319,8 @@
       "openingLine": "Welcome to my new flat! Come in. Oh, what's that?",
       "group": "A2 · Week 2 · Experiences",
       "duration": "8 min",
-      "orderIndex": 116
+      "orderIndex": 116,
+      "passageSlug": "a2-w2-l6-dialogue"
     },
     {
       "slug": "a2-w2-hotel-problems",
@@ -333,7 +339,8 @@
       "openingLine": "Good afternoon. Welcome to Riverside Hotel. Do you have a booking?",
       "group": "A2 · Week 2 · Experiences",
       "duration": "8 min",
-      "orderIndex": 117
+      "orderIndex": 117,
+      "passageSlug": "a2-w2-l7-dialogue"
     },
     {
       "slug": "a2-w2-lost-luggage",
@@ -352,7 +359,8 @@
       "openingLine": "Hello. Is there a problem with your luggage?",
       "group": "A2 · Week 2 · Experiences",
       "duration": "8 min",
-      "orderIndex": 118
+      "orderIndex": 118,
+      "passageSlug": "a2-w2-l8-dialogue"
     },
     {
       "slug": "a2-w2-video-call-with-family",
@@ -371,7 +379,8 @@
       "openingLine": "Hello? Hello? Can you hear me? The picture is frozen!",
       "group": "A2 · Week 2 · Experiences",
       "duration": "8 min",
-      "orderIndex": 119
+      "orderIndex": 119,
+      "passageSlug": "a2-w2-l9-dialogue"
     },
     {
       "slug": "a2-w2-checkpoint",

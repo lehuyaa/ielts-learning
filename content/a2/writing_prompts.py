@@ -93,6 +93,89 @@ PROMPTS = {
                        "In the end, we sang without music for the rest of the evening. It was the best part of the party. "
                        "Now my family asks me to sing in the dark every year.",
     },
+
+    # Week 2 · Experiences (G17 present perfect: ever / never, just / already / yet)
+    "w2-travel-experiences": {
+        "lesson": "a2-w2-l1-travel-experiences",
+        "title": "Viết: Những nơi tôi đã đến",
+        "promptVi": "Viết về kinh nghiệm du lịch của bạn: những nơi đã đến, những việc chưa bao giờ làm, và một chuyến đi cụ thể (khi nào, làm gì).",
+        "promptEn": "Write about places you have been to and things you have never done, with details of one trip.",
+        "frame": ["I've been to ...", "I've never ...", "The best place I've visited is ...", "I went there in ...",
+                  "We ... and ...", "I'd like to go to ... because I've never ..."],
+        "minSentences": 8, "maxSentences": 12,
+        "targetGrammar": ["g17-present-perfect", "g8-past-simple"],
+        "targetVocabulary": ["a2-experience", "a2-abroad", "a2-destination", "a2-explore"],
+        "modelAnswer": "I haven't travelled abroad much, but I've been to many places in Vietnam. I've been to Sa Pa, Hue and Phu Quoc. "
+                       "I've never seen snow, and I've never flown on a long flight. The best place I've visited is Ha Giang. "
+                       "I went there in 2022 with my brother. We rented motorbikes and rode through the mountains for four days. "
+                       "We stayed with a local family and ate dinner with them every evening. It was cold, but the views were amazing. "
+                       "Next year I'd like to go to Japan because I've never seen cherry blossoms.",
+    },
+    "w2-big-news": {
+        "lesson": "a2-w2-l2-sharing-news",
+        "title": "Viết: Tin nhắn báo tin vui",
+        "promptVi": "Viết tin nhắn cho bạn bè hoặc gia đình kể một tin mới của bạn (việc mới, nhà mới, khóa học…): việc gì vừa xảy ra, đã làm gì, chưa làm gì.",
+        "promptEn": "Write a message to share some news: what has just happened, what you have already done and what you haven't done yet.",
+        "frame": ["Guess what! I've just ...", "It happened ...", "I've already ...", "I haven't ... yet.",
+                  "I'm so ...", "Let's ... to celebrate!"],
+        "minSentences": 8, "maxSentences": 12,
+        "targetGrammar": ["g17-present-perfect", "g8-past-simple"],
+        "targetVocabulary": ["a2-recently", "a2-delighted", "a2-promotion", "a2-congratulations"],
+        "modelAnswer": "Hi everyone! Guess what? I've just passed my IELTS exam! I got the results this morning, and my score is 6.5. "
+                       "I've studied for this exam for almost a year, so I'm delighted. I've already told my parents, and my mum cried a little. "
+                       "I haven't told my manager yet, because she is on holiday. Now I can apply for the master's course in Australia. "
+                       "I've already downloaded the application form, but I haven't filled it in yet. "
+                       "Let's have dinner on Saturday to celebrate! I'll pay this time.",
+    },
+    "w2-film-review": {
+        "lesson": "a2-w2-l4-films-and-books",
+        "title": "Viết: Giới thiệu một bộ phim hoặc cuốn sách",
+        "promptVi": "Viết một bài đánh giá ngắn về một bộ phim hoặc cuốn sách bạn đã xem / đọc: nội dung, nhân vật, điều bạn thích và không thích, có nên xem không.",
+        "promptEn": "Write a short review of a film or book you have seen or read.",
+        "frame": ["I've just watched / read ...", "It's a ... about ...", "The main character is ...", "I liked ... because ...",
+                  "I didn't like ...", "Have you seen / read it yet? I recommend it to ..."],
+        "minSentences": 8, "maxSentences": 12,
+        "targetGrammar": ["g17-present-perfect", "g8-past-simple"],
+        "targetVocabulary": ["a2-plot", "a2-character", "a2-ending", "a2-recommend"],
+        "modelAnswer": "I've just watched the Korean series Crash Landing on You. It's a love story about a rich South Korean woman and a North Korean soldier. "
+                       "One day, she has an accident and lands in North Korea. The main character is funny, brave and very stubborn. "
+                       "I liked the plot because it was different from other love stories. The actors were excellent, and the music was beautiful. "
+                       "I didn't like the ending very much, because it was too fast. I've watched all sixteen episodes in two weeks! "
+                       "Have you seen it yet? I recommend it to anyone who likes romantic comedies.",
+    },
+    "w2-hotel-complaint": {
+        "lesson": "a2-w2-l7-hotel-problems",
+        "title": "Viết: Email phàn nàn với khách sạn",
+        "promptVi": "Viết email cho quản lý khách sạn về những vấn đề trong kỳ nghỉ: chuyện gì đã xảy ra, điều gì tốt, bạn muốn khách sạn làm gì.",
+        "promptEn": "Write an email to a hotel manager about problems during your stay.",
+        "frame": ["Dear Manager,", "I stayed at your hotel from ... to ...", "When we arrived, ...", "The ... has / hasn't ...",
+                  "However, ... was excellent.", "Could you ...?", "Yours faithfully,"],
+        "minSentences": 8, "maxSentences": 12,
+        "targetGrammar": ["g17-present-perfect", "g15-past-continuous"],
+        "targetVocabulary": ["a2-complain", "a2-reservation", "a2-facilities", "a2-receptionist"],
+        "modelAnswer": "Dear Manager, I stayed at your hotel from 10 to 12 May with my family. I am writing to tell you about some problems. "
+                       "When we arrived, our room wasn't ready, and we waited for two hours. "
+                       "On the first night, the people next door were singing until two in the morning. We called reception, but nothing changed. "
+                       "Also, I have checked my bank account, and you have charged me twice for breakfast. "
+                       "However, the receptionist was very kind, and the pool was excellent. "
+                       "Could you check the payment and send me a refund? Yours faithfully, Le Van Nam",
+    },
+    "w2-message-home": {
+        "lesson": "a2-w2-l9-video-call-with-family",
+        "title": "Viết: Tin nhắn gửi gia đình",
+        "promptVi": "Viết tin nhắn cho gia đình khi bạn đang ở xa: tuần này bạn đã làm gì, chưa làm được gì, hỏi thăm mọi người và kế hoạch về nhà.",
+        "promptEn": "Write a message to your family about your week and your plans to visit.",
+        "frame": ["Hi Mum and Dad!", "This week I've ...", "Yesterday I ...", "I haven't ... yet, but ...",
+                  "Have you ... yet?", "I miss ...", "I'll come home ..."],
+        "minSentences": 8, "maxSentences": 12,
+        "targetGrammar": ["g17-present-perfect", "g8-past-simple"],
+        "targetVocabulary": ["a2-homesick", "a2-lately", "a2-keep-in-touch", "a2-video-call"],
+        "modelAnswer": "Hi Mum and Dad! Sorry I haven't called lately. This week has been very busy. I've finished my training, and I've started my first real project. "
+                       "Yesterday I went to a Vietnamese market and bought some fish sauce, so I can cook at home now. "
+                       "I haven't made many friends yet, but my flatmate is very kind. "
+                       "Have you fixed the roof yet? How is Grandma's leg? I miss your cooking, and I feel a bit homesick sometimes. "
+                       "I've already booked my ticket for Tet. I'll come home on the twentieth. Let's have a video call on Sunday!",
+    },
 }
 
 
