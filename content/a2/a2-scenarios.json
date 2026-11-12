@@ -1219,7 +1219,8 @@
       "openingLine": "Sa Pa this weekend! But did you see the weather forecast?",
       "group": "A2 · Week 7 · Plans and People",
       "duration": "8 min",
-      "orderIndex": 161
+      "orderIndex": 161,
+      "passageSlug": "a2-w7-l1-dialogue"
     },
     {
       "slug": "a2-w7-making-suggestions",
@@ -1238,7 +1239,8 @@
       "openingLine": "Any ideas for our team day? We can't agree!",
       "group": "A2 · Week 7 · Plans and People",
       "duration": "8 min",
-      "orderIndex": 162
+      "orderIndex": 162,
+      "passageSlug": "a2-w7-l2-dialogue"
     },
     {
       "slug": "a2-w7-weather-and-plans",
@@ -1257,7 +1259,8 @@
       "openingLine": "Have you seen the forecast? Thunderstorms tomorrow afternoon!",
       "group": "A2 · Week 7 · Plans and People",
       "duration": "8 min",
-      "orderIndex": 163
+      "orderIndex": 163,
+      "passageSlug": "a2-w7-l3-dialogue"
     },
     {
       "slug": "a2-w7-booking-a-tour",
@@ -1276,7 +1279,8 @@
       "openingLine": "Hello! Where would you like to go?",
       "group": "A2 · Week 7 · Plans and People",
       "duration": "8 min",
-      "orderIndex": 164
+      "orderIndex": 164,
+      "passageSlug": "a2-w7-l4-dialogue"
     },
     {
       "slug": "a2-w7-describing-people",
@@ -1295,7 +1299,8 @@
       "openingLine": "Hello. Can I help you find someone?",
       "group": "A2 · Week 7 · Plans and People",
       "duration": "8 min",
-      "orderIndex": 165
+      "orderIndex": 165,
+      "passageSlug": "a2-w7-l5-dialogue"
     },
     {
       "slug": "a2-w7-recommending-places",
@@ -1314,7 +1319,8 @@
       "openingLine": "Hi! I have one day here. What should I see?",
       "group": "A2 · Week 7 · Plans and People",
       "duration": "8 min",
-      "orderIndex": 166
+      "orderIndex": 166,
+      "passageSlug": "a2-w7-l6-dialogue"
     },
     {
       "slug": "a2-w7-introducing-your-team",
@@ -1333,7 +1339,8 @@
       "openingLine": "Hi! I'm the new manager. Can you tell me about the team?",
       "group": "A2 · Week 7 · Plans and People",
       "duration": "8 min",
-      "orderIndex": 167
+      "orderIndex": 167,
+      "passageSlug": "a2-w7-l7-dialogue"
     },
     {
       "slug": "a2-w7-explaining-how-something-works",
@@ -1352,7 +1359,8 @@
       "openingLine": "How does this new system work? Nothing happens!",
       "group": "A2 · Week 7 · Plans and People",
       "duration": "8 min",
-      "orderIndex": 168
+      "orderIndex": 168,
+      "passageSlug": "a2-w7-l8-dialogue"
     },
     {
       "slug": "a2-w7-online-meeting-problems",
@@ -1371,7 +1379,8 @@
       "openingLine": "Hello? I can see you, but I can't hear anything.",
       "group": "A2 · Week 7 · Plans and People",
       "duration": "8 min",
-      "orderIndex": 169
+      "orderIndex": 169,
+      "passageSlug": "a2-w7-l9-dialogue"
     },
     {
       "slug": "a2-w7-checkpoint",

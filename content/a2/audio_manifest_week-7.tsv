@@ -1,0 +1,178 @@
+w7/l1-s1	Sa Pa this weekend! But did you see the weather forecast?	male
+w7/l1-s10	Yes. If we wait, it'll be full. It's a holiday weekend.	female
+w7/l1-s11	OK, I'll book it tonight. What if the bus is cancelled because of the storm?	male
+w7/l1-s12	Then we'll postpone the trip. We can go next weekend instead.	female
+w7/l1-s13	Fine. And when we get to the homestay, I want to try the famous hot pot.	male
+w7/l1-s14	Me too. Let's ask the owner as soon as we arrive.	female
+w7/l1-s2	Yes. It says there might be a storm on Saturday afternoon.	female
+w7/l1-s3	Hmm. So what's our plan B?	male
+w7/l1-s4	If it rains on Saturday, we'll visit the market and the museum in town. They're both indoors.	female
+w7/l1-s5	Good idea. And the trekking?	male
+w7/l1-s6	We'll do it on Sunday morning, unless the paths are too muddy.	female
+w7/l1-s7	What time does the bus arrive?	male
+w7/l1-s8	At six in the morning. As soon as we arrive, we'll leave our bags at the homestay and have breakfast.	female
+w7/l1-s9	Should we book the homestay now?	male
+w7/l11-into	Shall we take the train?
+w7/l11-num	At six in the morning.
+w7/l11-stress	itinerary
+w7/l11-stress-s	We're leaving on Saturday, not Sunday.
+w7/l12-num	The temperature can drop ten degrees in an hour.
+w7/l12-stress-s	I booked the train, not the bus.
+w7/l2-s1	Any ideas for our team day? Half of us want the beach, and half want the city.	female
+w7/l2-s10	I like it. If it rains, the cooking class will be indoors anyway.	female
+w7/l2-s11	OK, I'm happy with that. Shall we vote?	female
+w7/l2-s12	Good idea. Let's send a poll to the team today.	female
+w7/l2-s13	And if most people say yes, I'll call the resort tomorrow.	male
+w7/l2-s2	How about Ba Vi? It's not the beach or the city, but it's close.	male
+w7/l2-s3	Ba Vi? What can we do there?	female
+w7/l2-s4	There's a national park, a lake and some farms. If we go there, we'll only need an hour on the bus.	male
+w7/l2-s5	That's true. The beach is three hours away.	female
+w7/l2-s6	But some people want to swim. Is there anywhere to swim in Ba Vi?	female
+w7/l2-s7	There's a resort with a big pool. If we book early, we'll get a group price.	male
+w7/l2-s8	And what about the people who don't like nature?	female
+w7/l2-s9	Why don't we have a cooking class at a farm? Everyone can do that.	male
+w7/l21-heard	Why don't we go on Friday?
+w7/l21-into	How about a picnic?
+w7/l21-num	It'll cost four hundred and fifty thousand dong per person.
+w7/l21-stress-s	I'd prefer the beach, not the city.
+w7/l3-s1	Have you seen the forecast? Thunderstorms tomorrow afternoon!	female
+w7/l3-s10	Then we won't go. Unless it's only a light shower. Let's check the sky at five thirty.	female
+w7/l3-s11	Deal. I'll pick you up as soon as I'm ready.	female
+w7/l3-s12	Don't be late! And when we come down, let's have pho at that place near the lake.	female
+w7/l3-s13	That sounds perfect.	female
+w7/l3-s14	And if the weather is good all day, we could visit the waterfall in the afternoon too.	female
+w7/l3-s15	Let's decide when we see the sky. I'll bring my camera, just in case.	female
+w7/l3-s2	Oh no. We planned to climb Ham Lon mountain at eleven.	female
+w7/l3-s3	If we start at eleven, we'll be on the top when the storm comes. That's dangerous.	female
+w7/l3-s4	What if we leave earlier? If we start at six, we'll be back down by twelve.	female
+w7/l3-s5	Six! That's early. But it might be the best idea.	female
+w7/l3-s6	And it won't be so hot. It's been very humid this week.	female
+w7/l3-s7	True. What should we bring?	female
+w7/l3-s8	Plenty of water, some snacks and raincoats. The forecast might be wrong.	female
+w7/l3-s9	OK. And if it's raining when we wake up?	female
+w7/l31-into	Shall we go tomorrow?
+w7/l31-num	If we start at six, we'll be back down by twelve.
+w7/l31-stress	temperature
+w7/l31-stress-s	The storm is in the afternoon, not the morning.
+w7/l32-stress-s	Let's leave at five, not seven.
+w7/l4-s1	Hello! Where would you like to go?	male
+w7/l4-s10	And what time does it leave?	female
+w7/l4-s11	The bus picks you up at seven thirty at your hotel. You'll be back at six.	male
+w7/l4-s12	Is there a tour which is shorter? My mother is coming, and she gets tired.	female
+w7/l4-s13	There's a half-day option which skips the bike ride. It ends at two.	male
+w7/l4-s14	Perfect. Two people for the half-day Tam Coc tour on Saturday, please.	female
+w7/l4-s15	Great. I'll confirm it by email in a few minutes.	male
+w7/l4-s2	Hi. I'd like to book the Ninh Binh day trip for Saturday. The one which visits Trang An.	female
+w7/l4-s3	I'm sorry, Saturday is fully booked. It's a very popular tour.	male
+w7/l4-s4	Oh no. Is there another tour which goes to Ninh Binh?	female
+w7/l4-s5	There's the Tam Coc tour. It's a boat trip through rice fields, and then you cycle to a pagoda where you can see the whole valley.	male
+w7/l4-s6	That sounds nice. What's included?	female
+w7/l4-s7	Transport, a guide who speaks English, the boat ticket and lunch.	male
+w7/l4-s8	How much is it per person?	female
+w7/l4-s9	Nine hundred thousand. If you book today, I'll give you ten percent off.	male
+w7/l41-heard	It's a tour which includes lunch.
+w7/l41-num	Nine hundred thousand.
+w7/l41-stress	included
+w7/l41-stress-s	The boat tour, not the bus tour.
+w7/l42-num	It ends at two.
+w7/l43-num	The half-day tour is six hundred and fifty thousand.
+w7/l5-s1	Hello. Can I help you find someone?	female
+w7/l5-s10	Maybe! She has a red jacket, but I can't see the suitcase.	male
+w7/l5-s11	I can make an announcement if you like. What's her name?	female
+w7/l5-s12	Karen White. Oh wait, the woman who's in the red jacket is waving at me. She's seen my sign with her name!	male
+w7/l5-s13	Great. She found you first.	female
+w7/l5-s14	Thank you for your help! I'll go and say hello.	male
+w7/l5-s15	You're welcome. The taxis which go to the city are outside exit B.	female
+w7/l5-s2	Yes, please. I'm meeting a visitor from Australia, but I've never met her. Her flight landed twenty minutes ago.	male
+w7/l5-s3	What does she look like?	female
+w7/l5-s4	Her colleague says she's a woman who's in her fifties, quite tall, with short grey hair.	male
+w7/l5-s5	There are a lot of people here. Do you know what she's wearing?	female
+w7/l5-s6	A red jacket, I think. And she has a big green suitcase.	male
+w7/l5-s7	Hmm. Is that her? The woman who's standing near the café?	female
+w7/l5-s8	No, that woman has long blond hair. Mine has short hair.	male
+w7/l5-s9	What about the lady who's talking to the taxi driver?	female
+w7/l51-heard	I'm looking for a man who's wearing a cap.
+w7/l51-num	Her flight landed twenty minutes ago.
+w7/l51-stress	appearance
+w7/l51-stress-s	The woman in the red coat, not the blue one.
+w7/l52-stress-s	She has short hair, not long.
+w7/l6-s1	Hi! I have one day in Hanoi. What should I see? But I don't really like crowded places.	female
+w7/l6-s10	The Old Quarter is very busy at night, so I'd recommend a café where you can watch the sunset over West Lake.	male
+w7/l6-s11	Is it far?	female
+w7/l6-s12	About fifteen minutes by taxi. If you take a motorbike taxi, it'll be quicker.	male
+w7/l6-s13	Thank you so much. You've planned my whole day!	female
+w7/l6-s2	OK. If you like quiet places, you'll love the Temple of Literature in the early morning. It opens at eight.	male
+w7/l6-s3	Is it busy?	female
+w7/l6-s4	After ten, there are lots of school groups. If you go at eight, it'll be peaceful.	male
+w7/l6-s5	Great. What about lunch?	female
+w7/l6-s6	There's a small restaurant near the temple where they make the best bun cha. It's a place which only locals know.	male
+w7/l6-s7	Perfect. And in the afternoon?	female
+w7/l6-s8	Have you heard of the Women's Museum? It's a museum which tells the stories of Vietnamese women. It's never crowded.	male
+w7/l6-s9	That sounds interesting. And the evening?	female
+w7/l61-heard	There's a cafe where you can see the lake.
+w7/l61-num	About fifteen minutes by taxi.
+w7/l61-stress	recommend
+w7/l61-stress-s	Go in the morning, not the afternoon.
+w7/l7-s1	Hi! I'm Mark, the new manager. Can you tell me about the team?	male
+w7/l7-s10	That's Linh, who joined last month. She answers customer emails. She's working from home because her son is ill.	female
+w7/l7-s11	Who should I talk to if I have questions about our clients?	male
+w7/l7-s12	Hoa. She's the person who knows every client personally.	female
+w7/l7-s13	Thanks, Thu. That's really helpful.	male
+w7/l7-s14	You're welcome. If you like, I'll set up a video call with Tuan and Linh this afternoon.	female
+w7/l7-s15	Great idea. As soon as they're free, let's do it.	male
+w7/l7-s2	Of course. Welcome! I'm Thu. I'm the person who plans our marketing campaigns.	female
+w7/l7-s3	Nice to meet you, Thu. Who's that?	male
+w7/l7-s4	That's Hoa, who's in charge of sales. She's been here the longest, since 2018.	female
+w7/l7-s5	And the man with the headphones?	male
+w7/l7-s6	That's Nam. He designs everything which customers see: the website, the app and the posters.	female
+w7/l7-s7	Great. I was told there are six people. Where are the others?	male
+w7/l7-s8	Two people are working from home today. Tuan is the one who looks after our data. He's very quiet but brilliant.	female
+w7/l7-s9	And the sixth person?	male
+w7/l71-heard	This is Hoa, who's in charge of sales.
+w7/l71-into	Have you met everyone yet?
+w7/l71-num	She's been here the longest, since 2018.
+w7/l71-stress	colleague
+w7/l71-stress-s	Nam does the design, not the coding.
+w7/l72-num	He has won two design awards.
+w7/l8-s1	How does this new system work? I pressed the button, but nothing happens!	male
+w7/l8-s10	Use the grey cable that's on the table. When you plug it in, your screen will appear automatically.	female
+w7/l8-s11	Great, it works! And the microphone?	male
+w7/l8-s12	It's the round thing in the middle of the table. When the light is blue, people online can hear you.	female
+w7/l8-s13	Thanks. I'll write this down for the others.	male
+w7/l8-s2	Let me show you. First, there's a switch on the wall which turns on the whole system.	female
+w7/l8-s3	Oh, I didn't see that. OK, it's on.	male
+w7/l8-s4	Now, this is the remote. The green button is the one which turns on the screen. Hold it for three seconds.	female
+w7/l8-s5	Still nothing. The screen is black.	male
+w7/l8-s6	Hmm. If the screen doesn't turn on, the remote might need charging. Is the small light red?	female
+w7/l8-s7	Yes, it's red.	male
+w7/l8-s8	That's the problem. There's a cable which charges it, in the drawer under the table.	female
+w7/l8-s9	Found it. And how do I connect my laptop?	male
+w7/l81-into	Press the button on the left.
+w7/l81-num	Hold it for three seconds.
+w7/l81-stress	remote control
+w7/l81-stress-s	Press the green button, not the red one.
+w7/l82-num	Call IT on extension three hundred.
+w7/l82-stress-s	Hold it for three seconds.
+w7/l9-s1	Hello? I can see you, but I can't hear anything.	male
+w7/l9-s10	Done. Have you got it?	female
+w7/l9-s11	Yes, I'm opening it now. Which slide are we on?	male
+w7/l9-s12	Slide three, the one which shows the new prices.	female
+w7/l9-s13	OK. And if the sound gets worse?	male
+w7/l9-s14	If it gets worse, I'll call you on your mobile, and we can continue by phone.	female
+w7/l9-s15	Perfect. Let's continue.	male
+w7/l9-s16	Thank you. So, on slide three you can see the prices which will start in January.	female
+w7/l9-s17	They're higher than this year. Can you explain why?	male
+w7/l9-s2	Hello, Mr Lee? Can you hear me now?	female
+w7/l9-s3	Yes, now I can. What happened?	male
+w7/l9-s4	Sorry, my microphone was on mute. OK, let me share my screen. Can you see the presentation?	female
+w7/l9-s5	No, I can only see a black screen.	male
+w7/l9-s6	Hmm. If I share the whole desktop, it might work. Is that better?	female
+w7/l9-s7	Still black. And now your voice is cutting out.	male
+w7/l9-s8	The connection in our office is bad today. Here's an idea. I'll send you the file which has the slides, and you can open it yourself.	female
+w7/l9-s9	Good idea. Send it to my email.	male
+w7/l91-dict	If it doesn't work, I'll call you.
+w7/l91-into	Can you see my screen?
+w7/l91-num	Slide three, the one which shows the new prices.
+w7/l91-stress-s	I can see you, but I can't hear you.
+w7/l92-into	What can you see?
+w7/rv1-stress-s	I said Tuesday, not Thursday.
