@@ -204,6 +204,8 @@ Grammar points:
   gives a warning and the activity imports without theory.
 - Learners see theory and mastery at `/grammar` and `/grammar/:slug`
   (API `GET /api/v1/grammar-points`, module `backend/internal/modules/grammar/`).
+- A2: import `content/a2/a2-grammar.json` (G15-G24, built by
+  `content/a2/build_grammar.py`) before the A2 week bundles.
 
 Pronunciation scoring (Azure Speech or OpenAI):
 

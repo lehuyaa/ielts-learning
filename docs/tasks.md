@@ -2332,6 +2332,8 @@ Status: done. `content/a2-vocabulary/`: 875 new words and phrases (none repeated
 
 - `a2-grammar.json`: G15-G24 theory cards and practice banks. `a2-sounds.json`: A2 sound rules and minimal pairs.
 
+Status: done. `content/a2/build_grammar.py` → `a2-grammar.json`: 10 theory cards G15-G24 (`g15-past-continuous`, `g16-used-to` with the A2 irregular verbs, `g17-present-perfect`, `g18-perfect-vs-past`, `g19-quantifiers`, `g20-obligation-possibility`, `g21-verb-ing-to`, `g22-first-conditional`, `g23-relative-clauses`, `g24-comparison-adverbs`), each with a Vietnamese summary, formula, 5 examples and 5 typical Vietnamese-learner mistakes; `orderIndex` 15-24 after A1; the build checks slugs and the 15-word limit. As in A1, each point's practice bank is written in the week builders (exercises tagged `grammar:<slug>`, D14-D25). Sounds: the connected-speech rule cards are `a2-sounds.json` (Task 85); the A2 sound focuses (/ɔː/–/ɑː/, /ʃ/–/tʃ/, clusters, schwa) use the 40 A1 sound cards and their minimal pairs in the week lessons.
+
 ### Task D13 - A2 Scenarios
 
 - 72 situation scenarios + 8 checkpoint scenarios (`cefrLevel = A2`, `maxTurns = 10`), each with a small problem to solve.

@@ -8,13 +8,20 @@ checkpoint; weeks 4 and 8 are review weeks with 20-item checkpoints).
 
 | File | What it is |
 |---|---|
-| `build_grammar.py` → `a2-grammar.json` | G15-G24 theory cards (Task D12). Tense slugs used by the dashboard: `g15-past-continuous`, `g16-used-to`, `g17-present-perfect`, `g18-perfect-vs-past`, `g22-first-conditional` |
+| `build_grammar.py` → `a2-grammar.json` | G15-G24 theory cards (Task D12): `g15-past-continuous`, `g16-used-to`, `g17-present-perfect`, `g18-perfect-vs-past`, `g19-quantifiers`, `g20-obligation-possibility`, `g21-verb-ing-to`, `g22-first-conditional`, `g23-relative-clauses`, `g24-comparison-adverbs`. g15-g18 and g22 count as tense points on the dashboard. The practice bank of each point is in the week builders (exercises tagged `grammar:<slug>`) |
 | `build_sounds.py` → `a2-sounds.json` | 7 connected-speech cards (kind CONNECTED): `weak`, `linking`, `jw-link`, `contract`, `elision`, `gonna`, `h-drop` (Task 85); `audio_manifest_sounds.tsv` |
 | `build_scenarios.py` → `a2-scenarios.json` | 72 + 8 role-plays, `cefrLevel` A2, 10 turns (Task D13) |
 | `build_weekN.py` → `week-N.json` | One builder per week (Tasks D14-D17, D22-D25) |
 | `writing_prompts.py` | A2 writing prompts (8-12 sentences) |
 | `check_import.py` | Checks the A2 bundles and audio (shared with A1) |
 | `generate_lesson_audio.sh` | A2 audio at 170 words/min (shared script) |
+
+## Import order
+
+1. `go run ./cmd/seed -only-foundation` (creates the A2 level), then the A2 vocabulary
+   Excel file (`content/a2-vocabulary`).
+2. `a2-grammar.json`, then `a2-sounds.json`.
+3. Week bundles and scenarios, as in A1.
 
 ## Writing a week builder
 
