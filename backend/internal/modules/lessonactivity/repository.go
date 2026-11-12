@@ -283,6 +283,12 @@ func (r Repository) NextLesson(lesson models.Lesson) (models.Lesson, bool, error
 	return nextLesson, true, nil
 }
 
+// CompletedLevel returns the CEFR level the lesson closes when it is the
+// level's final checkpoint (Task 86).
+func (r Repository) CompletedLevel(lesson models.Lesson) (string, bool, error) {
+	return weekgate.CompletedLevel(r.db, lesson)
+}
+
 // UnlockNextLesson creates an UNLOCKED progress row for the next lesson,
 // mirroring what a passed quiz does.
 func (r Repository) UnlockNextLesson(userID uint, lesson models.Lesson, now time.Time) error {

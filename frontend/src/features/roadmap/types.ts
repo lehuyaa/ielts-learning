@@ -39,6 +39,8 @@ export type RoadmapBand = {
   topicCount: number;
   topics: RoadmapTopic[];
   lockedReason?: string | null;
+  /** ISO date when the level's final checkpoint was passed (Task 86). */
+  completedAt?: string | null;
 };
 
 export type RoadmapViewModel = {

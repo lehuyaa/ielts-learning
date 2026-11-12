@@ -226,6 +226,8 @@ export type CompleteActivityResponse = {
     passedRequired: number
     totalRequired: number
     justCompleted: boolean
+    /** CEFR level finished by this lesson — its final checkpoint (Task 86). */
+    completedLevel?: string | null
     score: number | null
     xpAwarded: number
   }

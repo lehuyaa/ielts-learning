@@ -6,6 +6,14 @@ export type DashboardSummaryResponse = {
   xp: DashboardXP
   reviewDue: DashboardReviewDue
   recentActivity: DashboardRecentActivity[]
+  /** CEFR levels whose final checkpoint is passed (Task 86). */
+  completedLevels?: DashboardCompletedLevel[]
+}
+
+export type DashboardCompletedLevel = {
+  level: string
+  title: string
+  completedAt: string
 }
 
 export type DashboardUserSummary = {

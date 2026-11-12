@@ -251,3 +251,5 @@ A2 level (Task 81):
   level (empty until the A2 bundles are imported). A2 Week 1 opens when the learner
   passes the A1 Week 8 checkpoint (the A1 final test); the roadmap shows
   "Hoàn thành A1 để mở A2." until then.
+- Passing a level's final checkpoint (Week 8 of A1 or A2) marks the level done: a
+  badge with the date on the dashboard and on the roadmap (Task 86).

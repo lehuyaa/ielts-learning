@@ -2,6 +2,7 @@ package roadmap
 
 import (
 	"errors"
+	"time"
 
 	"ielts-learning/backend/internal/models"
 	"ielts-learning/backend/internal/modules/weekgate"
@@ -174,6 +175,7 @@ func (s Service) toResponse(
 			TotalTopics:        len(bandTopics),
 			Topics:             topicResponses,
 		})
+		bandResponses[len(bandResponses)-1].CompletedAt = levelCompletedAt(bandResponses[len(bandResponses)-1], progressByLesson)
 		if previous := bandIndex - 1; previous >= 0 {
 			bandResponses[len(bandResponses)-1].LockedReason = levelLockedReason(bandResponses[previous], bandResponses[len(bandResponses)-1])
 		}
@@ -328,4 +330,29 @@ func levelLockedReason(previous, band BandLevelResponse) *string {
 	}
 	reason := weekgate.LevelLockedReason(*previous.CEFRLevel, *band.CEFRLevel)
 	return &reason
+}
+
+// levelCompletedAt is when a CEFR level's final checkpoint (the last lesson of
+// its last week) was passed, or nil while it is not (Task 86).
+func levelCompletedAt(band BandLevelResponse, progressByLesson map[uint]models.UserLessonProgress) *time.Time {
+	if band.CEFRLevel == nil {
+		return nil
+	}
+	for i := len(band.Topics) - 1; i >= 0; i-- {
+		topic := band.Topics[i]
+		if topic.Track != models.TopicTrackCore || len(topic.Lessons) == 0 {
+			continue
+		}
+		final := topic.Lessons[len(topic.Lessons)-1]
+		if final.Status != models.LessonStatusCompleted {
+			return nil
+		}
+		progress := progressByLesson[final.ID]
+		at := progress.UpdatedAt
+		if progress.CompletedAt != nil {
+			at = *progress.CompletedAt
+		}
+		return &at
+	}
+	return nil
 }

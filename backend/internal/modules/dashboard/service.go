@@ -7,6 +7,7 @@ import (
 	"time"
 
 	"ielts-learning/backend/internal/models"
+	"ielts-learning/backend/internal/modules/weekgate"
 	xpmodule "ielts-learning/backend/internal/modules/xp"
 )
 
@@ -61,6 +62,11 @@ func (s Service) GetSummary(userID uint) (SummaryResponse, error) {
 		return SummaryResponse{}, err
 	}
 
+	levelCompletions, err := s.repository.FindLevelCompletions(user)
+	if err != nil {
+		return SummaryResponse{}, err
+	}
+
 	return SummaryResponse{
 		User: UserSummaryResponse{
 			ID:            user.ID,
@@ -71,12 +77,13 @@ func (s Service) GetSummary(userID uint) (SummaryResponse, error) {
 			CurrentBand:   user.CurrentBand,
 			CurrentStreak: user.CurrentStreak,
 		},
-		TodayProgress:  toTodayProgress(todayDate, todayActivity, foundTodayActivity),
-		LearningStats:  toLearningStats(totalWordsLearned, lessonsCompleted, masteredWords),
-		TargetBand:     toTargetBand(user),
-		XP:             toXP(user),
-		ReviewDue:      ReviewDueResponse{Count: reviewDueCount},
-		RecentActivity: toRecentActivity(recentXPEvents),
+		TodayProgress:   toTodayProgress(todayDate, todayActivity, foundTodayActivity),
+		LearningStats:   toLearningStats(totalWordsLearned, lessonsCompleted, masteredWords),
+		TargetBand:      toTargetBand(user),
+		XP:              toXP(user),
+		ReviewDue:       ReviewDueResponse{Count: reviewDueCount},
+		RecentActivity:  toRecentActivity(recentXPEvents),
+		CompletedLevels: toCompletedLevels(levelCompletions),
 	}, nil
 }
 
@@ -266,4 +273,16 @@ func levelTitle(level int) string {
 	default:
 		return "Starter"
 	}
+}
+
+func toCompletedLevels(completions []weekgate.LevelCompletion) []CompletedLevelResponse {
+	result := make([]CompletedLevelResponse, 0, len(completions))
+	for _, completion := range completions {
+		result = append(result, CompletedLevelResponse{
+			Level:       completion.Level,
+			Title:       completion.Title,
+			CompletedAt: completion.CompletedAt,
+		})
+	}
+	return result
 }

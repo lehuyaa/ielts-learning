@@ -6,6 +6,7 @@ package weekgate
 import (
 	"errors"
 	"fmt"
+	"time"
 
 	"gorm.io/gorm"
 
@@ -152,4 +153,86 @@ func WeekLockReason(db *gorm.DB, topic models.Topic) (string, error) {
 		}
 	}
 	return LevelLockedReason(names[previous.BandLevelID], names[topics[index].BandLevelID]), nil
+}
+
+// LevelCompletion is a CEFR level whose final checkpoint — the last lesson of
+// its last week — the learner has passed (Task 86).
+type LevelCompletion struct {
+	BandLevelID uint
+	Level       string
+	Title       string
+	CompletedAt time.Time
+}
+
+// levelFinalLesson is the last published lesson of the band's last CORE topic.
+func levelFinalLesson(db *gorm.DB, bandLevelID uint) (models.Lesson, bool, error) {
+	var topics []models.Topic
+	if err := db.Where("band_level_id = ? AND track = ?", bandLevelID, models.TopicTrackCore).
+		Order("order_index DESC, id DESC").Find(&topics).Error; err != nil {
+		return models.Lesson{}, false, fmt.Errorf("find level weeks: %w", err)
+	}
+	for _, topic := range topics {
+		last, found, err := lastLesson(db, topic.ID)
+		if err != nil || found {
+			return last, found, err
+		}
+	}
+	return models.Lesson{}, false, nil
+}
+
+// CompletedLevel returns the CEFR level that the lesson closes when it is the
+// level's final checkpoint.
+func CompletedLevel(db *gorm.DB, lesson models.Lesson) (string, bool, error) {
+	var topic models.Topic
+	if err := db.Preload("BandLevel").Take(&topic, lesson.TopicID).Error; err != nil {
+		return "", false, fmt.Errorf("find topic: %w", err)
+	}
+	if topic.Track != models.TopicTrackCore || topic.BandLevel.CEFRLevel == nil {
+		return "", false, nil
+	}
+	final, found, err := levelFinalLesson(db, topic.BandLevelID)
+	if err != nil || !found || final.ID != lesson.ID {
+		return "", false, err
+	}
+	return *topic.BandLevel.CEFRLevel, true, nil
+}
+
+// LevelCompletions lists the CEFR levels of a course the learner has
+// finished, in roadmap order.
+func LevelCompletions(db *gorm.DB, userID, courseID uint) ([]LevelCompletion, error) {
+	var bands []models.BandLevel
+	if err := db.Where("course_id = ? AND cefr_level IS NOT NULL", courseID).
+		Order("order_index ASC, band_score ASC, id ASC").Find(&bands).Error; err != nil {
+		return nil, fmt.Errorf("find band levels: %w", err)
+	}
+	result := []LevelCompletion{}
+	for _, band := range bands {
+		final, found, err := levelFinalLesson(db, band.ID)
+		if err != nil {
+			return nil, err
+		}
+		if !found {
+			continue
+		}
+		var progress models.UserLessonProgress
+		err = db.Where("user_id = ? AND lesson_id = ? AND status = ?", userID, final.ID, models.LessonStatusCompleted).
+			Take(&progress).Error
+		if errors.Is(err, gorm.ErrRecordNotFound) {
+			continue
+		}
+		if err != nil {
+			return nil, fmt.Errorf("find lesson progress: %w", err)
+		}
+		result = append(result, LevelCompletion{
+			BandLevelID: band.ID, Level: *band.CEFRLevel, Title: band.Title, CompletedAt: completedAt(progress),
+		})
+	}
+	return result, nil
+}
+
+func completedAt(progress models.UserLessonProgress) time.Time {
+	if progress.CompletedAt != nil {
+		return *progress.CompletedAt
+	}
+	return progress.UpdatedAt
 }

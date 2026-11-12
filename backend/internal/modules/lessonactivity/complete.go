@@ -261,6 +261,13 @@ func (s Service) updateLessonProgress(tx Repository, userID uint, ctx lessonCont
 		if err := tx.UnlockNextLesson(userID, ctx.lesson, now); err != nil {
 			return LessonResult{}, 0, err
 		}
+		level, found, err := tx.CompletedLevel(ctx.lesson)
+		if err != nil {
+			return LessonResult{}, 0, err
+		}
+		if found {
+			result.CompletedLevel = &level
+		}
 	}
 
 	result.Status = lessonProgress.Status

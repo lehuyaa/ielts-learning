@@ -2,6 +2,7 @@ package roadmap
 
 import (
 	"testing"
+	"time"
 
 	"ielts-learning/backend/internal/models"
 )
@@ -42,5 +43,26 @@ func TestLevelLockedReason(t *testing.T) {
 	band.Topics[1].Lessons[0].Status = models.LessonStatusUnlocked
 	if levelLockedReason(previous, band) != nil {
 		t.Fatal("an open first week has no reason")
+	}
+}
+
+func TestLevelCompletedAt(t *testing.T) {
+	a1 := "A1"
+	done := time.Date(2026, 11, 12, 8, 0, 0, 0, time.UTC)
+	week1 := TopicResponse{Track: models.TopicTrackCore, Lessons: []LessonResponse{{ID: 1, Status: models.LessonStatusCompleted}, {ID: 2, Status: models.LessonStatusCompleted}}}
+	week2 := TopicResponse{Track: models.TopicTrackCore, Lessons: []LessonResponse{{ID: 3, Status: models.LessonStatusUnlocked}, {ID: 4, Status: models.LessonStatusLocked}}}
+	vocab := TopicResponse{Track: models.TopicTrackVocabulary, Lessons: []LessonResponse{{ID: 5, Status: models.LessonStatusUnlocked}}}
+	progress := map[uint]models.UserLessonProgress{4: {CompletedAt: &done}}
+
+	band := BandLevelResponse{CEFRLevel: &a1, Topics: []TopicResponse{week1, week2, vocab}}
+	if levelCompletedAt(band, progress) != nil {
+		t.Fatal("the last week's checkpoint is not passed yet")
+	}
+	band.Topics[1].Lessons[1].Status = models.LessonStatusCompleted
+	if got := levelCompletedAt(band, progress); got == nil || !got.Equal(done) {
+		t.Fatalf("passed final checkpoint: got %v", got)
+	}
+	if levelCompletedAt(BandLevelResponse{Topics: band.Topics}, progress) != nil {
+		t.Fatal("a band without a CEFR level is never completed")
 	}
 }

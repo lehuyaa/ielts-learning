@@ -355,7 +355,11 @@ function ActivityResult({
       <div className="rounded-3xl border bg-white p-8 text-center shadow-sm">
         <PartyPopper className="mx-auto mb-3 size-12 text-amber-500" />
         <h2 className="text-2xl font-bold tracking-normal">Hoàn thành bài học!</h2>
-        {completion.activity.type === "CHECKPOINT" ? (
+        {lesson.completedLevel ? (
+          <p className="mt-1 font-semibold text-emerald-700">
+            Chúc mừng! Bạn đã hoàn thành cấp {lesson.completedLevel} — huy hiệu đã có trên trang tổng quan và lộ trình.
+          </p>
+        ) : completion.activity.type === "CHECKPOINT" ? (
           <p className="mt-1 font-semibold text-emerald-700">Bạn đã qua kiểm tra cuối tuần — tuần tiếp theo đã mở.</p>
         ) : null}
         <p className="mt-2 text-muted-foreground">

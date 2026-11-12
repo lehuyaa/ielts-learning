@@ -152,8 +152,11 @@ type LessonResult struct {
 	TotalRequired  int                 `json:"totalRequired"`
 	// JustCompleted is true only for the activity that finished the lesson.
 	JustCompleted bool `json:"justCompleted"`
-	Score         *int `json:"score"`
-	XPAwarded     int  `json:"xpAwarded"`
+	// CompletedLevel is the CEFR level this lesson finished: it was the
+	// level's final checkpoint (Task 86).
+	CompletedLevel *string `json:"completedLevel"`
+	Score          *int    `json:"score"`
+	XPAwarded      int     `json:"xpAwarded"`
 }
 
 // GrammarPointCard is a grammar theory card (also used by the grammar module).

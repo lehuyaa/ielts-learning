@@ -1,4 +1,4 @@
-import { BookOpen, CheckCircle2, Lock } from "lucide-react";
+import { Award, BookOpen, CheckCircle2, Lock } from "lucide-react";
 
 import { RoadmapTopicCard } from "@/features/roadmap/RoadmapTopicCard";
 import type {
@@ -25,8 +25,9 @@ export function RoadmapBandSection({ band, isLast }: RoadmapBandSectionProps) {
         band={band.band}
         cefrLevel={band.cefrLevel ?? null}
         title={band.title}
-        status={bandStatusLabel(band.status)}
-        statusVariant={band.status}
+        status={band.completedAt ? "Đã hoàn thành" : bandStatusLabel(band.status)}
+        statusVariant={band.completedAt ? "completed" : band.status}
+        completedAt={band.completedAt ?? null}
         topicCount={band.topicCount}
         lockedReason={band.lockedReason ?? null}
       />
@@ -85,6 +86,7 @@ type BandNodeProps = {
   statusVariant: RoadmapLessonStatus;
   topicCount: number;
   lockedReason: string | null;
+  completedAt: string | null;
 };
 
 function BandNode({
@@ -95,6 +97,7 @@ function BandNode({
   statusVariant,
   topicCount,
   lockedReason,
+  completedAt,
 }: BandNodeProps) {
   const isLocked = statusVariant === "locked";
   const isComplete = statusVariant === "completed";
@@ -133,6 +136,13 @@ function BandNode({
           <p className="text-xs text-muted-foreground">
             {isLocked ? (lockedReason ?? "Complete previous band") : `${topicCount} topics`}
           </p>
+          {completedAt ? (
+            // The level's final checkpoint is passed (Task 86).
+            <p className="mt-0.5 flex items-center gap-1 text-xs font-semibold text-emerald-700">
+              <Award className="size-3.5" aria-hidden="true" />
+              Hoàn thành {cefrLevel ?? `Band ${band}`} ngày {formatCompletedDate(completedAt)}
+            </p>
+          ) : null}
           {!isLocked && lockedReason ? (
             // The level is open (its vocabulary topics are) but its weeks are not.
             <p className="mt-0.5 flex items-center gap-1 text-xs text-muted-foreground">
@@ -153,6 +163,14 @@ function BandNode({
       </div>
     </div>
   );
+}
+
+function formatCompletedDate(iso: string) {
+  return new Date(iso).toLocaleDateString("vi-VN", {
+    day: "2-digit",
+    month: "2-digit",
+    year: "numeric",
+  });
 }
 
 function ConnectorDots({ isActive }: { isActive: boolean }) {

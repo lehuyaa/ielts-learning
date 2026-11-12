@@ -2354,6 +2354,8 @@ Requirements:
 
 - Passing the last checkpoint of a level marks it done on the dashboard (badge + date) and the roadmap (A1 and A2).
 
+Status: done. A level is done when its final checkpoint — the last lesson of its last CORE week (A1 Week 8, A2 Week 8) — is completed; nothing new is stored. `weekgate.CompletedLevel` / `LevelCompletions` find it; `GET /roadmap` returns `completedAt` on each CEFR band (the roadmap header shows "Đã hoàn thành" and "Hoàn thành A2 ngày dd/mm/yyyy"), `GET /dashboard/summary` returns `completedLevels` [{level, title, completedAt}] (a badge per level under the greeting), and completing the final checkpoint returns `lesson.completedLevel` so the result screen congratulates the learner. Checked end to end for A1 and A2 (the mid-A2 test does not count).
+
 ### Task 87 - A1 Extension and A2 QA and Study Run
 
 Checklist:

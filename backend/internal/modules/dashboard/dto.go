@@ -10,6 +10,15 @@ type SummaryResponse struct {
 	XP             XPResponse               `json:"xp"`
 	ReviewDue      ReviewDueResponse        `json:"reviewDue"`
 	RecentActivity []RecentActivityResponse `json:"recentActivity"`
+	// CompletedLevels are the CEFR levels of the active course whose final
+	// checkpoint the learner has passed (Task 86).
+	CompletedLevels []CompletedLevelResponse `json:"completedLevels"`
+}
+
+type CompletedLevelResponse struct {
+	Level       string    `json:"level"`
+	Title       string    `json:"title"`
+	CompletedAt time.Time `json:"completedAt"`
 }
 
 type UserSummaryResponse struct {

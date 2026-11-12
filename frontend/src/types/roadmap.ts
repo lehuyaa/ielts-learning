@@ -70,6 +70,8 @@ export type RoadmapBandLevel = {
   topics: RoadmapTopic[]
   /** Why a CEFR level is locked, e.g. "Hoàn thành A1 để mở A2." (Task 81). */
   lockedReason?: string | null
+  /** When the level's final checkpoint was passed (Task 86). */
+  completedAt?: string | null
 }
 
 export type RoadmapResponse = {

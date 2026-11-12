@@ -1,6 +1,10 @@
 package roadmap
 
-import "ielts-learning/backend/internal/models"
+import (
+	"time"
+
+	"ielts-learning/backend/internal/models"
+)
 
 type Response struct {
 	Course     CourseResponse      `json:"course"`
@@ -43,6 +47,9 @@ type BandLevelResponse struct {
 	// the previous level to finish, or that they are not published yet. The
 	// level's vocabulary topics stay open (Task D11).
 	LockedReason *string `json:"lockedReason"`
+	// CompletedAt is when the learner passed the level's final checkpoint —
+	// the last lesson of its last week (Task 86).
+	CompletedAt *time.Time `json:"completedAt"`
 }
 
 type TopicResponse struct {
