@@ -1,0 +1,193 @@
+w4/l1-s1	Good afternoon. What's the problem?	male
+w4/l1-s10	It's a white iPhone with a green case. There's a crack in the top corner of the screen.	female
+w4/l1-s11	Do you know the serial number?	male
+w4/l1-s12	No, I don't. But the box is at home, and I think the number is on it. I can bring it tomorrow.	female
+w4/l1-s13	Good. Have you blocked your SIM card yet?	male
+w4/l1-s14	Yes, I've already called the phone company. And I've changed my email password.	female
+w4/l1-s15	Well done. Have you called your bank?	male
+w4/l1-s16	Not yet. I'll do it now. Thank you.	female
+w4/l1-s2	Someone stole my phone about an hour ago.	female
+w4/l1-s3	I'm sorry to hear that. Where did it happen?	male
+w4/l1-s4	On the number 32 bus. It was very crowded. I was standing near the door, and I was looking at my map.	female
+w4/l1-s5	Then what happened?	male
+w4/l1-s6	The bus stopped, and a young man pushed past me. When I looked down, my phone wasn't in my hand anymore.	female
+w4/l1-s7	Did you see his face?	male
+w4/l1-s8	Not really. He was wearing a black cap and a grey jacket. He got off very quickly.	female
+w4/l1-s9	Can you describe the phone?	male
+w4/l11-dict	I've already called the phone company.
+w4/l11-mp	caught
+w4/l12-mp	Don
+w4/l12-num	Police have received more than one hundred and twenty reports.
+w4/l13-mp	stalk
+w4/l2-s1	Hello, SafeTravel Insurance. Do you want to make a claim?	female
+w4/l2-s10	In 2022, in Singapore. It cost about twenty million dong.	male
+w4/l2-s11	Do you have the receipt?	female
+w4/l2-s12	That's the problem. I've lost it. I've looked everywhere.	male
+w4/l2-s13	Did you pay by card?	female
+w4/l2-s14	Yes, I think so.	male
+w4/l2-s15	Then a bank statement is enough proof. And we need a report from a repair shop.	female
+w4/l2-s16	I've already taken it to a shop. They said the repair costs more than a new lens.	male
+w4/l2-s17	OK. Send us the shop's report and the bank statement, and we'll check your claim within ten days.	female
+w4/l2-s2	Yes, please. My camera was damaged on a trip to Ha Long last week.	male
+w4/l2-s3	I'm sorry. Can I have your policy number?	female
+w4/l2-s4	It's ST 5508 213.	male
+w4/l2-s5	Thank you. What happened exactly?	female
+w4/l2-s6	I was taking photos on the boat when a big wave hit us. I fell, and the camera dropped on the floor.	male
+w4/l2-s7	Was anyone hurt?	female
+w4/l2-s8	No, luckily. But the lens is broken, and the camera hasn't turned on since then.	male
+w4/l2-s9	When did you buy the camera?	female
+w4/l21-dict	I dropped it on the floor.
+w4/l21-end	dropped
+w4/l21-num	We'll check your claim within ten days.
+w4/l22-end	damaged
+w4/l22-num	Up to ten million for one item.
+w4/l23-end	reported
+w4/l3-s1	You look tanned, Hanh! Where did you go at the weekend?	female
+w4/l3-s10	The fog cleared, and we arrived at the homestay just before dark. The family cooked a huge dinner for us.	male
+w4/l3-s11	Did you do any cycling? I've heard the bike rides are great.	female
+w4/l3-s12	Yes, on Sunday we cycled through the rice fields for three hours. We were exhausted but happy.	male
+w4/l3-s13	Any advice for my trip?	female
+w4/l3-s14	Leave Hanoi early in the morning. And don't drive over the pass in the late afternoon.	male
+w4/l3-s15	Got it. Can you send me the homestay's number?	female
+w4/l3-s16	Sure. I'll send it now.	male
+w4/l3-s2	Mai Chau. Have you ever been there?	male
+w4/l3-s3	No, I haven't. But I'm going next month with my family. How was it?	female
+w4/l3-s4	Beautiful, but the first day was a bit of an adventure.	male
+w4/l3-s5	Why? What happened?	female
+w4/l3-s6	We were driving over the mountain pass when a thick fog came down. We couldn't see anything.	male
+w4/l3-s7	That sounds scary. What did you do?	female
+w4/l3-s8	We stopped at a small café and waited for an hour. The owner made us ginger tea.	male
+w4/l3-s9	Nice. And after that?	female
+w4/l31-dict	We were driving up the hill when it started to rain.
+w4/l31-heard	Have you ever been to Mai Chau?
+w4/l31-mp	walk
+w4/l31-num	We cycled through the rice fields for three hours.
+w4/l32-heard	We used to go there every summer.
+w4/l4-s1	Thank you for calling NetFast. My name is Tuan. How can I help?	male
+w4/l4-s10	So it isn't our router?	female
+w4/l4-s11	No. Our team is working on it. We think they'll fix it by Thursday.	male
+w4/l4-s12	Thursday? I work from home. I've lost two days of work already.	female
+w4/l4-s13	I understand. I can give you a free month of internet for the problem.	male
+w4/l4-s14	That's fair. Can you send me a message when it's fixed?	female
+w4/l4-s15	Of course. Is there anything else I can help you with?	male
+w4/l4-s16	No, that's all. Thank you.	female
+w4/l4-s2	Hi, Tuan. I'm calling to follow up on a complaint. I called last Tuesday.	female
+w4/l4-s3	Can I have your customer number?	male
+w4/l4-s4	It's 66 0791. The problem is our internet has been very slow for two weeks.	female
+w4/l4-s5	I can see your first call. My colleague promised a technician on Friday.	male
+w4/l4-s6	Yes, but nobody came. I stayed at home all morning and waited.	female
+w4/l4-s7	I'm very sorry about that. Have you restarted the router?	male
+w4/l4-s8	Many times. I've also changed the cable. Nothing has worked.	female
+w4/l4-s9	OK. I've just checked the system. There's a problem with the line in your street.	male
+w4/l41-dict	I haven't heard anything since then.
+w4/l41-end	promised
+w4/l41-heard	Nobody has come yet.
+w4/l42-heard	I called on the third.
+w4/l42-num	It has affected twelve customers.
+w4/l5-s1	Hello! Welcome to Bright English. How can I help you?	female
+w4/l5-s10	Oh no. I work until six, so I can't come in the daytime.	male
+w4/l5-s11	There's a Saturday morning class. Or there's a new evening class that starts next month.	female
+w4/l5-s12	When exactly does the new class start?	male
+w4/l5-s13	On the fifth of next month. It's on Tuesday and Thursday evenings.	female
+w4/l5-s14	That's perfect. How much is the tuition fee?	male
+w4/l5-s15	Four million dong for ten weeks. If you register before Friday, there's a ten percent discount.	female
+w4/l5-s16	Then I'll do the test now and register today.	male
+w4/l5-s2	Hi. I'd like to register for a speaking course.	male
+w4/l5-s3	Great. Have you studied English before?	female
+w4/l5-s4	Yes. I used to study it at school, but we only did grammar. I've studied online for about a year.	male
+w4/l5-s5	OK. Have you ever taken a level test?	female
+w4/l5-s6	No, I haven't.	male
+w4/l5-s7	You can do one here. It takes twenty minutes. Which class are you interested in?	female
+w4/l5-s8	The intermediate speaking class on Monday and Wednesday evenings.	male
+w4/l5-s9	I'm sorry, that class is fully booked. It's very popular.	female
+w4/l51-mp	course
+w4/l51-num	Four million dong for ten weeks.
+w4/l51-stress	intermediate
+w4/l51-w2i	college
+w4/l52-mp	naughty
+w4/l52-num	More than five thousand students have taken our courses.
+w4/l6-s1	Hello. Have you ever been to this clinic before?	female
+w4/l6-s10	Yes, a small white tablet for my blood pressure. I can't remember the name, sorry.	male
+w4/l6-s11	That's OK. Can you bring the box next time? How long have you taken it?	female
+w4/l6-s12	For about two years. My old doctor gave me the prescription.	male
+w4/l6-s13	Do you smoke or drink alcohol?	female
+w4/l6-s14	I used to smoke, but I stopped five years ago. I drink a little beer at weekends.	male
+w4/l6-s15	Good. Now, what's the problem today?	female
+w4/l6-s2	No, this is my first time. I've just moved to this area.	male
+w4/l6-s3	OK. I need to ask some questions about your health history. Do you have any allergies?	female
+w4/l6-s4	Yes, I'm allergic to penicillin. I've been allergic to it since I was a child.	male
+w4/l6-s5	Thank you. That's very important. Have you ever had an operation?	female
+w4/l6-s6	Yes, once. I had my appendix out in 2015.	male
+w4/l6-s7	Any other serious illnesses?	female
+w4/l6-s8	I had dengue fever three years ago. I was in hospital for a week.	male
+w4/l6-s9	Do you take any medicine regularly?	female
+w4/l61-dict	Have you ever had an operation?
+w4/l61-heard	I've had asthma since I was a child.
+w4/l61-num	I had my appendix out in 2015.
+w4/l61-stress	allergic
+w4/l62-num	For about two years.
+w4/l7-s1	Oh, I remember you! You're Nam. You became a doctor, didn't you?	female
+w4/l7-s10	Yes, I got married three years ago. We have a little daughter.	male
+w4/l7-s11	Have you been back to the school since you left?	female
+w4/l7-s12	Never, until today. Everything looks so small now!	male
+w4/l7-s13	Ha! I've taught here for thirty years, and every student says that.	female
+w4/l7-s14	Thirty years! Are you going to retire soon?	male
+w4/l7-s15	Next year. And then I'm going to travel. Maybe with your company!	female
+w4/l7-s2	Hello, Mrs Binh! No, I'm afraid not. That was my friend Quang.	male
+w4/l7-s3	Of course, sorry. You two used to sit together at the back. So what did you do after school?	female
+w4/l7-s4	I went to university in Hue and studied tourism. Then I worked as a tour guide for five years.	male
+w4/l7-s5	A tour guide! You didn't use to like speaking in front of the class.	female
+w4/l7-s6	I know! I was very shy. But I've changed a lot since then.	male
+w4/l7-s7	And what are you doing now?	female
+w4/l7-s8	I've had my own travel company since 2021. We organise tours in central Vietnam.	male
+w4/l7-s9	That's wonderful. I'm so proud of you. Are you married?	female
+w4/l71-dict	I've worked as a nurse since I left school.
+w4/l71-end	graduated
+w4/l71-heard	You used to sit at the back.
+w4/l71-mp	taught
+w4/l71-num	I've had my own travel company since 2021.
+w4/l72-num	I've taught here for thirty years.
+w4/l73-num	The cost is three hundred thousand dong per person.
+w4/l8-s1	Hello, I'm Rachel Tan from Lion Logistics. I have a meeting with Mr Quang at ten.	male
+w4/l8-s10	Of course. Have you been to Vietnam before?	female
+w4/l8-s11	Yes, I came to Ho Chi Minh City twice for work, but this is my first time in Hanoi.	male
+w4/l8-s12	When did you arrive?	female
+w4/l8-s13	Last night. I've only seen the hotel and the airport so far.	male
+w4/l8-s14	Then let me tell you about our company while we wait. We started in 2015 with five people, and since then we've grown to eighty.	female
+w4/l8-s15	That's impressive. And you've worked with Singapore companies before?	male
+w4/l8-s16	Yes, for about four years now. Here's the agenda for today's meeting.	female
+w4/l8-s2	Good morning, Ms Tan. Welcome to Delta Trading. I'm Thu, Mr Quang's assistant.	female
+w4/l8-s3	Nice to meet you. Am I too early?	male
+w4/l8-s4	No, you're right on time. I'm afraid Mr Quang is stuck in a traffic jam. There was an accident on the bridge.	female
+w4/l8-s5	Oh dear. Is he OK?	male
+w4/l8-s6	Yes, he's fine. He was driving behind the accident. He'll be here in about twenty minutes. I apologize for the delay.	female
+w4/l8-s7	Don't worry. Traffic in Hanoi is famous!	male
+w4/l8-s8	Would you like a coffee while you wait?	female
+w4/l8-s9	Yes, please. Vietnamese coffee, if possible.	male
+w4/l81-dict	Would you like a coffee while you wait?
+w4/l81-mp	hawk
+w4/l81-num	He'll be here in about twenty minutes.
+w4/l82-num	The car to the airport will pick her up at twelve thirty.
+w4/l9-s1	So, Nhi, how's your year going? Tell me everything!	female
+w4/l9-s10	At first I panicked. But my teammates helped me, and in the end we finished on time.	female
+w4/l9-s11	Good team! What else has happened?	female
+w4/l9-s12	I've started running. I've done two 10K races so far.	female
+w4/l9-s13	Wow. Any plans you haven't done yet?	female
+w4/l9-s14	I haven't taken a holiday yet this year. I'm planning a trip to Japan in November.	female
+w4/l9-s15	Have you booked it yet?	female
+w4/l9-s16	Not yet. I'm waiting for cheap flights.	female
+w4/l9-s2	It's been a busy year! I've changed my job, for a start.	female
+w4/l9-s3	Really? When did that happen?	female
+w4/l9-s4	In March. I used to work in a bank, but now I'm at a software company. I do customer support.	female
+w4/l9-s5	Do you like it?	female
+w4/l9-s6	I love it. The people are friendly, and I've learned so much since I started.	female
+w4/l9-s7	Anything difficult?	female
+w4/l9-s8	Yes. In June I was working on a big project when my laptop broke and I lost a week of work.	female
+w4/l9-s9	Oh no! What did you do?	female
+w4/l91-dict	This year I've changed my job and moved to a new flat.
+w4/l91-end	changed
+w4/l91-num	I've done two 10K races so far.
+w4/l91-stress	successful
+w4/l92-dict	I was working late when I got the call.
+w4/rv1-dict	She's already left for work.
+w4/rv1-mp	caught

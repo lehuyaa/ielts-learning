@@ -263,6 +263,63 @@ PROMPTS = {
                        "My goals for the next six months are to lead a small project and finish my data course. "
                        "I would like support with presentation skills.",
     },
+
+    # Week 4 · Review 1 (G15-G18 mixed)
+    "w4-theft-report": {
+        "lesson": "a2-w4-l1-reporting-a-stolen-phone",
+        "title": "Viết: Tường trình mất đồ",
+        "promptVi": "Viết bản tường trình ngắn cho công an về việc bạn bị mất đồ: ở đâu, lúc đó đang làm gì, chuyện gì xảy ra, đồ trông thế nào, bạn đã làm gì sau đó.",
+        "promptEn": "Write a short report for the police about something that was stolen.",
+        "frame": ["On ... at about ..., I was ...ing ...", "Suddenly, ...", "The man was wearing ...", "My ... is ...", "Since then, I have ...", "I haven't ... yet."],
+        "minSentences": 8, "maxSentences": 12,
+        "targetGrammar": ["g15-past-continuous", "g17-present-perfect"],
+        "targetVocabulary": ["a2-stolen", "a2-thief", "a2-statement", "a2-crowded"],
+        "modelAnswer": "On Monday 3 June at about 6 p.m., I was standing on the number 32 bus near the door. The bus was very crowded, and I was looking at a map on my phone. When the bus stopped at Kim Ma, a young man pushed past me and took my phone. He was wearing a black cap and a grey jacket, and he got off very quickly. My phone is a white iPhone 13 with a green case and a crack on the screen. Since then, I have blocked my SIM card and changed my passwords. I called my bank this morning, too. I haven't found the serial number yet, but I will bring the box tomorrow.",
+    },
+    "w4-insurance-claim": {
+        "lesson": "a2-w4-l2-an-insurance-claim",
+        "title": "Viết: Email yêu cầu bồi thường bảo hiểm",
+        "promptVi": "Viết email cho công ty bảo hiểm: chuyện gì đã xảy ra trong chuyến đi, đồ gì bị hỏng hoặc mất, bạn mua khi nào, bạn gửi kèm giấy tờ gì.",
+        "promptEn": "Write an email to your insurance company to make a claim.",
+        "frame": ["Dear Sir or Madam,", "I would like to make a claim. My policy number is ...", "I was ...ing when ...", "I bought it in ...", "It hasn't ... since then.", "I have attached ...", "Yours faithfully,"],
+        "minSentences": 8, "maxSentences": 12,
+        "targetGrammar": ["g15-past-continuous", "g18-perfect-vs-past"],
+        "targetVocabulary": ["a2-claim", "a2-damage", "a2-receipt", "a2-proof"],
+        "modelAnswer": "Dear Sir or Madam, I would like to make a claim. My policy number is ST 5508 213. On 12 May I was on a boat trip in Ha Long Bay. I was taking photos when a big wave hit the boat, and my camera fell on the floor. The lens broke, and the camera hasn't worked since then. I bought it in Singapore in 2022 for about twenty million dong. I have lost the receipt, but I have attached my bank statement and a report from a repair shop. Please let me know if you need anything else. Yours faithfully, Le Minh Tuan",
+    },
+    "w4-travel-story": {
+        "lesson": "a2-w4-l3-a-travel-story-at-work",
+        "title": "Viết: Kể một chuyến đi cho đồng nghiệp",
+        "promptVi": "Viết bài ngắn cho nhóm chat công ty kể về một chuyến đi gần đây: bạn đã từng đến đó chưa, chuyện gì xảy ra trên đường, điều bạn thích và lời khuyên.",
+        "promptEn": "Write a short post for your team chat about a recent trip, with one problem and some advice.",
+        "frame": ["Last weekend I went to ...", "I had never ... / I've been there ...", "We were ...ing when ...", "At first, ... In the end, ...", "The best part was ...", "My advice: ..."],
+        "minSentences": 8, "maxSentences": 12,
+        "targetGrammar": ["g15-past-continuous", "g17-present-perfect", "g16-used-to"],
+        "targetVocabulary": ["a2-journey", "a2-adventure", "a2-exhausted", "a2-recommend"],
+        "modelAnswer": "Hi team! Last weekend I went to Mai Chau with my family. I've been to many places in the north, but this was my first time there. We were driving over the mountain pass when a thick fog came down, so we had to stop. At first, I was worried, but a kind woman gave us tea at her café. In the end, we arrived at our homestay just before dark. On Sunday we cycled through the rice fields for three hours. We were exhausted but very happy. My advice: leave Hanoi early, and bring a warm jacket.",
+    },
+    "w4-reunion-message": {
+        "lesson": "a2-w4-l7-a-school-reunion",
+        "title": "Viết: Tin nhắn gửi bạn cũ",
+        "promptVi": "Viết tin nhắn cho một người bạn cũ đã lâu không gặp: nhắc lại một kỷ niệm hồi xưa, kể bạn đã làm gì từ khi ra trường, hỏi thăm và rủ gặp.",
+        "promptEn": "Write a message to an old friend you haven't seen for years.",
+        "frame": ["Hi ...! It's been ... years!", "Do you remember when we used to ...?", "After school, I ...", "I've worked / lived ... since ...", "Have you ...?", "Let's meet ..."],
+        "minSentences": 8, "maxSentences": 12,
+        "targetGrammar": ["g16-used-to", "g18-perfect-vs-past"],
+        "targetVocabulary": ["a2-lose-touch", "a2-keep-in-touch", "a2-at-that-time", "a2-recently"],
+        "modelAnswer": "Hi Quang! It's been ten years since we left school. Do you remember when we used to sit at the back and draw pictures in maths? Mrs Binh was always angry with us! After school, I went to university in Hue and studied tourism. I have had my own travel company since 2021. I got married three years ago, and we have a little daughter. Hoa told me you have become a doctor. Congratulations! Are you still in Hanoi? Let's meet at the reunion on 15 June and keep in touch this time.",
+    },
+    "w4-my-year": {
+        "lesson": "a2-w4-l9-my-year-so-far",
+        "title": "Viết: Một năm của tôi",
+        "promptVi": "Viết về năm nay của bạn: đã làm được gì, một khó khăn đã xảy ra và cách bạn giải quyết, điều chưa làm được và kế hoạch.",
+        "promptEn": "Write about your year so far: what you have done, a problem you had and your plans.",
+        "frame": ["This year I have ...", "In ..., I ...", "I was ...ing when ...", "At first, ... but in the end ...", "I haven't ... yet.", "Before the end of the year, I'm going to ..."],
+        "minSentences": 8, "maxSentences": 12,
+        "targetGrammar": ["g18-perfect-vs-past", "g15-past-continuous", "g17-present-perfect"],
+        "targetVocabulary": ["a2-achieve", "a2-effort", "a2-proud", "a2-finally"],
+        "modelAnswer": "This year has been busy but good. I have changed my job, and I have started running. In March I joined a software company as a customer support officer. In June I was working on a big project when my laptop suddenly broke. At first I panicked, but my teammates helped me, and in the end we finished on time. I've run two 10K races so far, and I'm proud of that. I haven't saved enough money for my trip to Japan yet. Before the end of the year, I'm going to cook at home more and book my flights.",
+    },
 }
 
 

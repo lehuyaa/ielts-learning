@@ -619,7 +619,8 @@
       "openingLine": "Good afternoon. What's the problem?",
       "group": "A2 · Week 4 · Review 1",
       "duration": "8 min",
-      "orderIndex": 131
+      "orderIndex": 131,
+      "passageSlug": "a2-w4-l1-dialogue"
     },
     {
       "slug": "a2-w4-an-insurance-claim",
@@ -638,7 +639,8 @@
       "openingLine": "Hello, SafeTravel Insurance. Do you want to make a claim?",
       "group": "A2 · Week 4 · Review 1",
       "duration": "8 min",
-      "orderIndex": 132
+      "orderIndex": 132,
+      "passageSlug": "a2-w4-l2-dialogue"
     },
     {
       "slug": "a2-w4-a-travel-story-at-work",
@@ -657,7 +659,8 @@
       "openingLine": "You look tanned! Where did you go at the weekend?",
       "group": "A2 · Week 4 · Review 1",
       "duration": "8 min",
-      "orderIndex": 133
+      "orderIndex": 133,
+      "passageSlug": "a2-w4-l3-dialogue"
     },
     {
       "slug": "a2-w4-customer-service-follow-up",
@@ -676,7 +679,8 @@
       "openingLine": "Thank you for calling NetFast. How can I help?",
       "group": "A2 · Week 4 · Review 1",
       "duration": "8 min",
-      "orderIndex": 134
+      "orderIndex": 134,
+      "passageSlug": "a2-w4-l4-dialogue"
     },
     {
       "slug": "a2-w4-applying-for-a-course",
@@ -695,7 +699,8 @@
       "openingLine": "Hello! Welcome to Bright English. How can I help you?",
       "group": "A2 · Week 4 · Review 1",
       "duration": "8 min",
-      "orderIndex": 135
+      "orderIndex": 135,
+      "passageSlug": "a2-w4-l5-dialogue"
     },
     {
       "slug": "a2-w4-medical-history",
@@ -714,7 +719,8 @@
       "openingLine": "Hello. Have you ever been to this clinic before?",
       "group": "A2 · Week 4 · Review 1",
       "duration": "8 min",
-      "orderIndex": 136
+      "orderIndex": 136,
+      "passageSlug": "a2-w4-l6-dialogue"
     },
     {
       "slug": "a2-w4-a-school-reunion",
@@ -733,7 +739,8 @@
       "openingLine": "Oh, I remember you! You became a doctor, didn't you?",
       "group": "A2 · Week 4 · Review 1",
       "duration": "8 min",
-      "orderIndex": 137
+      "orderIndex": 137,
+      "passageSlug": "a2-w4-l7-dialogue"
     },
     {
       "slug": "a2-w4-introducing-a-guest",
@@ -752,7 +759,8 @@
       "openingLine": "Hello, I'm Rachel Tan. I have a meeting with Mr Quang at ten.",
       "group": "A2 · Week 4 · Review 1",
       "duration": "8 min",
-      "orderIndex": 138
+      "orderIndex": 138,
+      "passageSlug": "a2-w4-l8-dialogue"
     },
     {
       "slug": "a2-w4-my-year-so-far",
@@ -771,7 +779,8 @@
       "openingLine": "So, how's your year going? Tell me everything!",
       "group": "A2 · Week 4 · Review 1",
       "duration": "8 min",
-      "orderIndex": 139
+      "orderIndex": 139,
+      "passageSlug": "a2-w4-l9-dialogue"
     },
     {
       "slug": "a2-w4-checkpoint",
