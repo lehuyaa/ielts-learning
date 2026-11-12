@@ -33,6 +33,14 @@ passages = []      # listening/reading texts (docs/foundation-spec.md §3.3)
 DIALOGUE_VOICES = {}
 READING_GENRES = {}
 
+# Instructions of the AI role-play activity, per level (A2 scenarios have a
+# problem to solve, Task D13).
+ROLE_PLAY_INSTRUCTIONS = {
+    "A1": "Đóng vai trong tình huống của bài. AI nói chậm, câu ngắn; bí thì bấm Gợi ý. Kết thúc để xem báo cáo.",
+    "A2": "Đóng vai trong tình huống của bài. Sẽ có một trục trặc nhỏ: bạn tự xử lý bằng tiếng Anh. "
+          "Bí thì bấm Gợi ý. Kết thúc để xem báo cáo.",
+}
+
 # Speaker voices: generate_lesson_audio.sh maps "female" / "male" to an
 # installed macOS voice (FEMALE_VOICE / MALE_VOICE, or the best one found).
 VOICE = {"F": "female", "M": "male"}
@@ -291,7 +299,7 @@ def finish(lessons, topic, role_plays, writing_keys=None):
                 activity["instructionsVi"] = "Nghe câu mẫu rồi bấm nói và đọc to theo. AI chấm phát âm từng từ (cần độ chính xác từ 70)."
         item["activities"].append({
             "slug": "speaking", "type": "SPEAKING", "title": "Nói chuyện với AI",
-            "instructionsVi": "Đóng vai trong tình huống của bài. AI nói chậm, câu ngắn; bí thì bấm Gợi ý. Kết thúc để xem báo cáo.",
+            "instructionsVi": ROLE_PLAY_INSTRUCTIONS.get(LEVEL, ROLE_PLAY_INSTRUCTIONS["A2"]),
             "scenarioSlug": scenario, "content": {"hintsAllowed": True},
             "isRequired": False, "passScore": 60, "xpReward": 20, "exercises": [],
         })
@@ -336,8 +344,9 @@ def finish(lessons, topic, role_plays, writing_keys=None):
 
     # Validate vocabulary slugs against the A1 vocabulary list when available.
     if "--vocab" in sys.argv:
-        vocab_path = sys.argv[sys.argv.index("--vocab") + 1]
-        known = {row["slug"] for row in json.load(open(vocab_path, encoding="utf-8"))}
+        # One rows file, or several separated by commas (A2 lessons use A1 and A2 words).
+        vocab_paths = sys.argv[sys.argv.index("--vocab") + 1].split(",")
+        known = {row["slug"] for path in vocab_paths for row in json.load(open(path, encoding="utf-8"))}
         used = {slug for item in lessons for activity in item["activities"]
                 for slug in activity.get("content", {}).get("vocabularySlugs", [])}
         used |= {slug for item in lessons for activity in item["activities"]

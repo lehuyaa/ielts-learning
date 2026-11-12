@@ -2344,6 +2344,8 @@ Status: done. `content/a2/build_scenarios.py` → `a2-scenarios.json`: 72 situat
 
 - One task per week (D14-D17 = weeks 1-4, D22-D25 = weeks 5-8): 9 lessons + checkpoint, writing prompts, audio manifest; import and `check_import.py` clean. Weeks 4 and 8 are review weeks with 20-item checkpoints.
 
+Status: Week 1 done (D14). `content/a2/build_week1.py` → `week-1.json`: Past and Stories, 9 lessons of about 75 minutes + checkpoint (G15 past continuous + when / while, G16 used to and the A2 irregular verbs, spiral review of G8 past simple), 18 passages (dialogues of 180-210 words ≈ 65-75 s, each with an inference question and weak was / were or used to dictation; texts of 150-175 words incl. an email, a review, a notice and a profile), 426 exercises (every expected answer checked against the grader), 5 writing prompts `w1-*` (8-12 sentences, model answers of about 100 words) and the 9 + 1 role-plays linked (`BUILT_WEEKS = {1}`). New passage genres REVIEW, AD and RULES (spec §2.4 A2 texts). `lesson_kit`: A2 role-play instructions mention the problem to solve; `--vocab` takes several rows files separated by commas.
+
 ## 28. Milestone 27 - A2 Completion
 
 ### Task 86 - Level Completion

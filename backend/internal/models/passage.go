@@ -20,6 +20,10 @@ const (
 	GenreArticle   PassageGenre = "ARTICLE"
 	GenreProfile   PassageGenre = "PROFILE"
 	GenreMonologue PassageGenre = "MONOLOGUE"
+	// A2 reading texts (spec §2.4, Task D14): reviews, adverts and rules.
+	GenreReview PassageGenre = "REVIEW"
+	GenreAd     PassageGenre = "AD"
+	GenreRules  PassageGenre = "RULES"
 )
 
 // Passage is a text and/or recording used by LISTENING and READING

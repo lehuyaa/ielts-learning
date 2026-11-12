@@ -284,7 +284,7 @@ Phoneme set: American English as transcribed in our vocabulary data (Oxford NAmE
 id uint pk
 slug varchar(150) unique
 cefr_level varchar(5)
-genre varchar(30)                       DIALOGUE | MESSAGE | EMAIL | NOTICE | MENU | SCHEDULE | ARTICLE | PROFILE | MONOLOGUE
+genre varchar(30)                       DIALOGUE | MESSAGE | EMAIL | NOTICE | MENU | SCHEDULE | ARTICLE | PROFILE | MONOLOGUE | REVIEW | AD | RULES
 title varchar(255)
 body_text text                          full transcript / reading text
 audio_url varchar(500) null

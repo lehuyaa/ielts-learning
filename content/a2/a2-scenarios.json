@@ -20,7 +20,8 @@
       "openingLine": "So where did you grow up? Was it a big city?",
       "group": "A2 · Week 1 · Past and Stories",
       "duration": "8 min",
-      "orderIndex": 101
+      "orderIndex": 101,
+      "passageSlug": "a2-w1-l1-dialogue"
     },
     {
       "slug": "a2-w1-telling-what-happened",
@@ -39,7 +40,8 @@
       "openingLine": "You're very late today. Did you oversleep?",
       "group": "A2 · Week 1 · Past and Stories",
       "duration": "8 min",
-      "orderIndex": 102
+      "orderIndex": 102,
+      "passageSlug": "a2-w1-l2-dialogue"
     },
     {
       "slug": "a2-w1-describing-a-holiday",
@@ -58,7 +60,8 @@
       "openingLine": "Welcome back! How was your holiday?",
       "group": "A2 · Week 1 · Past and Stories",
       "duration": "8 min",
-      "orderIndex": 103
+      "orderIndex": 103,
+      "passageSlug": "a2-w1-l3-dialogue"
     },
     {
       "slug": "a2-w1-lost-property",
@@ -77,7 +80,8 @@
       "openingLine": "Good morning. Lost property. What did you lose?",
       "group": "A2 · Week 1 · Past and Stories",
       "duration": "8 min",
-      "orderIndex": 104
+      "orderIndex": 104,
+      "passageSlug": "a2-w1-l4-dialogue"
     },
     {
       "slug": "a2-w1-your-last-job",
@@ -96,7 +100,8 @@
       "openingLine": "Tell me about your last job. What did you do there?",
       "group": "A2 · Week 1 · Past and Stories",
       "duration": "8 min",
-      "orderIndex": 105
+      "orderIndex": 105,
+      "passageSlug": "a2-w1-l5-dialogue"
     },
     {
       "slug": "a2-w1-life-events",
@@ -115,7 +120,8 @@
       "openingLine": "Look at this photo! Is this your graduation in 2015?",
       "group": "A2 · Week 1 · Past and Stories",
       "duration": "8 min",
-      "orderIndex": 106
+      "orderIndex": 106,
+      "passageSlug": "a2-w1-l6-dialogue"
     },
     {
       "slug": "a2-w1-a-funny-story",
@@ -134,7 +140,8 @@
       "openingLine": "OK, your turn! Tell us something funny that happened to you.",
       "group": "A2 · Week 1 · Past and Stories",
       "duration": "8 min",
-      "orderIndex": 107
+      "orderIndex": 107,
+      "passageSlug": "a2-w1-l7-dialogue"
     },
     {
       "slug": "a2-w1-witness-report",
@@ -153,7 +160,8 @@
       "openingLine": "Excuse me, did you see the accident? What happened?",
       "group": "A2 · Week 1 · Past and Stories",
       "duration": "8 min",
-      "orderIndex": 108
+      "orderIndex": 108,
+      "passageSlug": "a2-w1-l8-dialogue"
     },
     {
       "slug": "a2-w1-catching-up",
@@ -172,7 +180,8 @@
       "openingLine": "Oh my god, is that you? It's been ten years!",
       "group": "A2 · Week 1 · Past and Stories",
       "duration": "8 min",
-      "orderIndex": 109
+      "orderIndex": 109,
+      "passageSlug": "a2-w1-l9-dialogue"
     },
     {
       "slug": "a2-w1-checkpoint",

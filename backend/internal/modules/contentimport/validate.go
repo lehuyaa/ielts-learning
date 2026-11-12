@@ -517,6 +517,7 @@ var passageGenres = map[string]bool{
 	string(models.GenreDialogue): true, string(models.GenreMessage): true, string(models.GenreEmail): true,
 	string(models.GenreNotice): true, string(models.GenreMenu): true, string(models.GenreSchedule): true,
 	string(models.GenreArticle): true, string(models.GenreProfile): true, string(models.GenreMonologue): true,
+	string(models.GenreReview): true, string(models.GenreAd): true, string(models.GenreRules): true,
 }
 
 type passageSegment struct {
@@ -535,7 +536,7 @@ type glossaryEntry struct {
 func validatePassage(passage PassageInput) []string {
 	errs := validateSlug(passage.Slug)
 	if !passageGenres[passage.Genre] {
-		errs = append(errs, fmt.Sprintf("genre %q must be one of DIALOGUE, MESSAGE, EMAIL, NOTICE, MENU, SCHEDULE, ARTICLE, PROFILE, MONOLOGUE", passage.Genre))
+		errs = append(errs, fmt.Sprintf("genre %q must be one of DIALOGUE, MESSAGE, EMAIL, NOTICE, MENU, SCHEDULE, ARTICLE, PROFILE, MONOLOGUE, REVIEW, AD, RULES", passage.Genre))
 	}
 	if strings.TrimSpace(passage.Title) == "" {
 		errs = append(errs, "title is required")

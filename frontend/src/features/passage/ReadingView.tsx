@@ -15,6 +15,9 @@ const genreLabel: Record<PassageGenre, string> = {
   ARTICLE: "Bài viết",
   PROFILE: "Hồ sơ",
   MONOLOGUE: "Bài nói",
+  REVIEW: "Bài đánh giá",
+  AD: "Quảng cáo",
+  RULES: "Nội quy",
 };
 
 /** A READING passage with tap-to-translate words. */

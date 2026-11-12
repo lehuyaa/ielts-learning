@@ -40,6 +40,24 @@ finish(lessons, {"slug": "a2-week-1", "title": "Week 1 · Past and Stories", "tr
 first on `sys.path`). Topic `orderIndex` restarts at 1: weeks are ordered inside
 the A2 band level, after all of A1.
 
+## Week builders (Tasks D14-D17, D22-D25)
+
+`build_week1.py` is the model for the other weeks: lessons of about 75 minutes
+(`estimatedMinutes`), 12 words each (A2 words plus A1 review words), one grammar
+point with a spiral review item, a 60-75 s dialogue (180-210 words) with an
+inference question and connected-speech items, a 150-180-word text, 5 writing
+prompts a week (8-12 sentences, in `writing_prompts.py`) and the week's
+role-plays (`ROLE_PLAYS`, then add the week to `BUILT_WEEKS` in
+`build_scenarios.py`). Gap fills use `{{1}}` blanks with `{"1": ["answer"]}`.
+
+```bash
+python3 build_week1.py --vocab ../a1-vocabulary/out/a1_rows.json,../a2-vocabulary/out/a2_rows.json
+python3 build_scenarios.py
+./generate_lesson_audio.sh            # audio for every audio_manifest_*.tsv here
+```
+
+Reading genres for A2 include `REVIEW`, `AD` and `RULES`.
+
 ## Connected-speech items (Task 85)
 
 `lesson_kit.connected_dictation(key, sentence, ipa, rule, note, spoken=…)` and
