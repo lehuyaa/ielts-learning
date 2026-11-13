@@ -283,6 +283,22 @@ var contractions = map[string]string{
 	"shouldn't": "should not", "mustn't": "must not", "let's": "let us",
 }
 
+// informalWords are spellings learners type for what they hear: forms
+// written without the apostrophe (only those that are not other words, so not
+// its / were / well / ill) and the spoken gonna / wanna / gotta, which
+// dictation teaches to recognise (Task 87).
+var informalWords = map[string]string{
+	"im": "i am", "youre": "you are", "theyre": "they are",
+	"ive": "i have", "youve": "you have", "weve": "we have", "theyve": "they have",
+	"thats": "that is", "whats": "what is", "theres": "there is", "wheres": "where is",
+	"dont": "do not", "doesnt": "does not", "didnt": "did not",
+	"isnt": "is not", "arent": "are not", "wasnt": "was not", "werent": "were not",
+	"havent": "have not", "hasnt": "has not", "hadnt": "had not",
+	"wouldnt": "would not", "cant": "cannot", "couldnt": "could not",
+	"shouldnt": "should not", "mustnt": "must not",
+	"gonna": "going to", "wanna": "want to", "gotta": "got to",
+}
+
 func normalizeText(value string) string {
 	text := strings.ToLower(value)
 	text = strings.NewReplacer("’", "'", "‘", "'", "“", `"`, "”", `"`).Replace(text)
@@ -296,6 +312,13 @@ func normalizeText(value string) string {
 		}
 		return word
 	})
+	words := strings.Fields(text)
+	for i, word := range words {
+		if expanded, ok := informalWords[word]; ok {
+			words[i] = expanded
+		}
+	}
+	text = strings.Join(words, " ")
 	text = strings.ReplaceAll(text, "can not", "cannot")
 	return whitespacePattern.ReplaceAllString(strings.TrimSpace(text), " ")
 }

@@ -505,6 +505,7 @@ Applied to typed answers and accepted answers before comparing:
 1. trim, collapse whitespace, lower-case;
 2. curly quotes/apostrophes → straight; strip final `. ! ?`;
 3. expand contractions both ways (`I'm` ≡ `I am`, `don't` ≡ `do not`, `can't` ≡ `cannot`, `it's` ≡ `it is`, …);
+   forms typed without the apostrophe count too when they are not other words (`im`, `dont`, `cant`, … but not `its`, `were`, `well`, `ill`), and the spoken `gonna / wanna / gotta` ≡ `going to / want to / got to` (Task 87);
 4. numbers: `nine` ≡ `9` for `LISTEN_NUMBERS` and gap-fills; times `7.30` ≡ `7:30` ≡ `seven thirty`.
 
 Dictation score_ratio = 1 − (word edit distance / reference word count), floored at 0; ≥ 0.9 counts as correct.

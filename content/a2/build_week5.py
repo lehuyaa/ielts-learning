@@ -285,7 +285,7 @@ lessons.append(a2_lesson(
         pronunciation("to đọc yếu /tə/", "to không nhấn đọc /tə/: I want to order → /aɪ ˈwɑːntə ˈɔːrdər/ (nghe như 'wanna'), "
                       "I'd like to change → /aɪd ˈlaɪktə tʃeɪndʒ/. Khi viết vẫn viết đủ 'want to'.", ["weak", "gonna"], [
             weak(k + "1", "I'd like to change my order.", "/aɪd ˈlaɪktə tʃeɪndʒ maɪ ˈɔːrdər/", "to → /tə/."),
-            connected_dictation(k + "2", "I want to order some noodles.", "/aɪ ˈwɑːnə ˈɔːrdər səm ˈnuːdəlz/", "gonna", "want to nói nhanh → 'wanna' /ˈwɑːnə/; viết đầy đủ want to."),
+            connected_dictation(k + "2", "I want to order some noodles.", "/aɪ ˈwɑːnə ˈɔːrdər səm ˈnuːdəlz/", "gonna", "want to nói nhanh → 'wanna' /ˈwɑːnə/; trong bài viết dùng want to."),
             connected_gap_fill(k + "1", "We need to call the restaurant.", "We need {{1}} call the restaurant.", {"1": ["to"]},
                                "/wi ˈniːtə kɔːl ðə ˈrestərɑːnt/", "weak", "need to → /ˈniːtə/."),
             stress(k + "1", "restaurant", ["res", "tau", "rant"], 0, "RES-tau-rant: nhấn âm đầu.", STRESS),

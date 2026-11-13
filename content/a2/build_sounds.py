@@ -105,7 +105,7 @@ CARDS = [
         "symbol": "gonna", "nameVi": "gonna, wanna, gotta",
         "mouthVi": "Trong lời nói thân mật: going to → gonna /ˈɡʌnə/, want to → wanna /ˈwɑːnə/, got to → gotta /ˈɡɑːtə/, "
                    "let me → lemme /ˈlemi/, give me → gimme /ˈɡɪmi/. Đây là cách nói, không phải cách viết: "
-                   "khi viết (kể cả trong bài tập chép chính tả) hãy viết đầy đủ going to, want to.",
+                   "khi viết email hay bài viết hãy viết đầy đủ going to, want to. Trong bài chép chính tả, viết gonna / wanna vẫn được chấm đúng.",
         "mistakesVi": "Người học hay không nhận ra gonna = going to nên bỏ lỡ cả ý tương lai của câu. Ở A2 bạn chỉ cần "
                       "nghe hiểu; tự nói gonna / wanna là tùy, nhưng đừng viết chúng trong email công việc.",
         "examples": [

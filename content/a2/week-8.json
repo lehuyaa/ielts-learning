@@ -2444,7 +2444,7 @@
               "slug": "sounds",
               "type": "PRONUNCIATION",
               "title": "gonna, wanna (chỉ cần nghe hiểu)",
-              "instructionsVi": "Người bán nói nhanh: I'm gonna give you a good price = I'm going to…; Do you wanna try it? = want to. Bạn chỉ cần nghe hiểu; khi viết hãy viết đầy đủ going to / want to.",
+              "instructionsVi": "Người bán nói nhanh: I'm gonna give you a good price = I'm going to…; Do you wanna try it? = want to. Bạn chỉ cần nghe hiểu; chép chính tả viết going to hay gonna đều đúng, còn trong bài viết hãy dùng going to / want to.",
               "content": {
                 "phonemes": [
                   "gonna"
@@ -2460,7 +2460,7 @@
                     "connectedSpeech": {
                       "spokenIpa": "/aɪm ˈɡʌnə ɡɪv jə ə ɡʊd praɪs/",
                       "rule": "gonna",
-                      "noteVi": "gonna = going to. Viết đầy đủ."
+                      "noteVi": "gonna = going to. Trong bài viết hãy dùng going to."
                     }
                   },
                   "answer": {
@@ -2468,7 +2468,7 @@
                       "I'm going to give you a good price."
                     ]
                   },
-                  "explanationVi": "gonna = going to. Viết đầy đủ.",
+                  "explanationVi": "gonna = going to. Trong bài viết hãy dùng going to.",
                   "skillTag": "sound:gonna"
                 },
                 {
@@ -6992,7 +6992,7 @@
                     "connectedSpeech": {
                       "spokenIpa": "/aɪm ˈɡʌnə steɪ hɪr fər ə fjuː jɪrz/",
                       "rule": "gonna",
-                      "noteVi": "gonna = going to (viết đầy đủ)."
+                      "noteVi": "gonna = going to (trong bài viết dùng going to)."
                     }
                   },
                   "answer": {
@@ -7000,7 +7000,7 @@
                       "I'm going to stay here for a few years."
                     ]
                   },
-                  "explanationVi": "gonna = going to (viết đầy đủ).",
+                  "explanationVi": "gonna = going to (trong bài viết dùng going to).",
                   "skillTag": "sound:gonna"
                 },
                 {
@@ -8666,7 +8666,7 @@
                     "connectedSpeech": {
                       "spokenIpa": "/aɪ ˈwɑːnə ˈɔːrdər səm ˈnuːdəlz/",
                       "rule": "gonna",
-                      "noteVi": "want to nói nhanh → 'wanna' /ˈwɑːnə/; viết đầy đủ want to."
+                      "noteVi": "want to nói nhanh → 'wanna' /ˈwɑːnə/; trong bài viết dùng want to."
                     }
                   },
                   "answer": {
@@ -8674,7 +8674,7 @@
                       "I want to order some noodles."
                     ]
                   },
-                  "explanationVi": "want to nói nhanh → 'wanna' /ˈwɑːnə/; viết đầy đủ want to.",
+                  "explanationVi": "want to nói nhanh → 'wanna' /ˈwɑːnə/; trong bài viết dùng want to.",
                   "skillTag": "sound:gonna"
                 },
                 {
@@ -14795,7 +14795,7 @@
                     "connectedSpeech": {
                       "spokenIpa": "/aɪm ˈɡʌnə ɡɪv jə ə ɡʊd praɪs/",
                       "rule": "gonna",
-                      "noteVi": "gonna = going to. Viết đầy đủ."
+                      "noteVi": "gonna = going to. Trong bài viết hãy dùng going to."
                     }
                   },
                   "answer": {
@@ -14803,7 +14803,7 @@
                       "I'm going to give you a good price."
                     ]
                   },
-                  "explanationVi": "gonna = going to. Viết đầy đủ.",
+                  "explanationVi": "gonna = going to. Trong bài viết hãy dùng going to.",
                   "skillTag": "sound:gonna"
                 },
                 {
@@ -16408,7 +16408,7 @@
                     "connectedSpeech": {
                       "spokenIpa": "/aɪm ˈɡʌnə steɪ hɪr fər ə fjuː jɪrz/",
                       "rule": "gonna",
-                      "noteVi": "gonna = going to (viết đầy đủ)."
+                      "noteVi": "gonna = going to (trong bài viết dùng going to)."
                     }
                   },
                   "answer": {
@@ -16416,7 +16416,7 @@
                       "I'm going to stay here for a few years."
                     ]
                   },
-                  "explanationVi": "gonna = going to (viết đầy đủ).",
+                  "explanationVi": "gonna = going to (trong bài viết dùng going to).",
                   "skillTag": "sound:gonna"
                 },
                 {

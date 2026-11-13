@@ -202,8 +202,8 @@ lessons.append(a2_lesson(
     "Mua xe máy cũ: hỏi tình trạng xe, chỉ ra lỗi nhỏ, mặc cả giá. Ngữ pháp: too / enough; ôn hiện tại hoàn thành (How long have you had it?) và câu điều kiện.",
     [
         pronunciation("gonna, wanna (chỉ cần nghe hiểu)", "Người bán nói nhanh: I'm gonna give you a good price = I'm going to…; Do you wanna try it? = want to. "
-                      "Bạn chỉ cần nghe hiểu; khi viết hãy viết đầy đủ going to / want to.", ["gonna"], [
-            connected_dictation(k + "1", "I'm going to give you a good price.", "/aɪm ˈɡʌnə ɡɪv jə ə ɡʊd praɪs/", "gonna", "gonna = going to. Viết đầy đủ.", spoken="I'm gonna give you a good price."),
+                      "Bạn chỉ cần nghe hiểu; chép chính tả viết going to hay gonna đều đúng, còn trong bài viết hãy dùng going to / want to.", ["gonna"], [
+            connected_dictation(k + "1", "I'm going to give you a good price.", "/aɪm ˈɡʌnə ɡɪv jə ə ɡʊd praɪs/", "gonna", "gonna = going to. Trong bài viết hãy dùng going to.", spoken="I'm gonna give you a good price."),
             connected_dictation(k + "2", "Do you want to try it?", "/də jə ˈwɑːnə traɪ ɪt/", "gonna", "wanna = want to.", spoken="Do you wanna try it?"),
             heard(k + "1", "You've got to check the brakes.", ["You've got to check the brakes.", "You've got the brakes.", "You go to check the brakes."], 0, "got to → 'gotta' /ˈɡɑːtə/ = phải.", "sound:gonna"),
             stress(k + "1", "negotiate", ["ne", "go", "ti", "ate"], 1, "ne-GO-ti-ate: nhấn âm thứ hai.", STRESS),
@@ -622,7 +622,7 @@ lessons.append(a2_lesson(
         pronunciation("Ôn tập âm A2", "Tổng hợp: /ə/ yếu, was/were, I've/hasn't, nối âm, /j/ /w/, nuốt âm, gonna/wanna (nghe hiểu).", ["ə", "weak", "contract", "linking", "jw-link", "elision"], [
             connected_dictation(k + "1", "I used to live in a small town.", "/aɪ ˈjuːstə lɪ vɪ nə smɔːl taʊn/", "linking", "used to → /ˈjuːstə/; live in a → nối liền."),
             connected_dictation(k + "2", "Life has changed a lot since then.", "/laɪf həz tʃeɪndʒ də lɑːt sɪns ðen/", "elision", "changed a → /tʃeɪndʒ də/."),
-            connected_dictation(k + "3", "I'm going to stay here for a few years.", "/aɪm ˈɡʌnə steɪ hɪr fər ə fjuː jɪrz/", "gonna", "gonna = going to (viết đầy đủ).", spoken="I'm gonna stay here for a few years."),
+            connected_dictation(k + "3", "I'm going to stay here for a few years.", "/aɪm ˈɡʌnə steɪ hɪr fər ə fjuː jɪrz/", "gonna", "gonna = going to (trong bài viết dùng going to).", spoken="I'm gonna stay here for a few years."),
             stress(k + "1", "technology", ["tech", "nol", "o", "gy"], 1, "tech-NOL-o-gy: nhấn âm thứ hai.", STRESS),
         ]),
         vocabulary("Ngày ấy và bây giờ", ["a2-in-the-past", "a2-these-days", "a2-decade", "a2-recently", "a2-at-that-time", "a2-since",

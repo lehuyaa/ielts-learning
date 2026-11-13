@@ -100,13 +100,17 @@ func TestGrade(t *testing.T) {
 
 func TestNormalizeText(t *testing.T) {
 	cases := map[string]string{
-		"  Hello,   WORLD!  ":  "hello world",
-		"I'm fine.":            "i am fine",
-		"It's  a   cat .":      "it is a cat",
-		"We can't go":          "we cannot go",
-		"We can not go":        "we cannot go",
-		"Huy's laptop":         "huy's laptop",
-		"Where’s the station?": "where is the station",
+		"  Hello,   WORLD!  ":    "hello world",
+		"I'm fine.":              "i am fine",
+		"It's  a   cat .":        "it is a cat",
+		"We can't go":            "we cannot go",
+		"We can not go":          "we cannot go",
+		"Huy's laptop":           "huy's laptop",
+		"Where’s the station?":   "where is the station",
+		"Im going home":          "i am going home",
+		"I'm gonna call you":     "i am going to call you",
+		"Do you wanna try it?":   "do you want to try it",
+		"Its time, we were well": "its time we were well",
 	}
 	for input, want := range cases {
 		if got := normalizeText(input); got != want {
