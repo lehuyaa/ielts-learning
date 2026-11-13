@@ -2362,3 +2362,90 @@ Checklist:
 
 - Every lesson of A1 weeks 5-8 and A2 can be completed end-to-end; fast-track tests and connected-speech feedback are correct.
 - Full study run by the learner; content fixes logged and applied.
+
+# Part 4 - B1 Intermediate (Bridge to IELTS)
+
+Goal of Part 4: B1 in 16 weeks (about 190-200 hours, Cambridge guided learning hours 350-400 from zero), with about 1,400 new words and phrases and grammar G25-G39, so the learner can move on to the IELTS course (B1 ≈ IELTS 4.0-5.0). Everyday situations stay the core; IELTS task shapes (long texts with True / False / Not Given and matching headings, the long turn, the opinion essay) come in step by step. Spec: `docs/foundation-spec.md` §1.2, §2.5, §2.6. Same conventions as Parts 2-3; B1 content prefix `b1-`, built in `content/b1/` with the shared `lesson_kit.py`. Start after Task 87.
+
+## 29. Milestone 28 - B1 Level in the Engine
+
+### Task 88 - B1 Band Level
+
+Requirements:
+
+- Seed the "B1 Intermediate" band level (`cefr_level = B1`, `band_score = 3.0`) in the Foundation course; B1 Week 1 opens when the A2 final test is passed; vocabulary topics always open.
+- `cefr` package: B1 writing rubric (paragraphs, range of tenses, linking words, opinions with reasons, word count); content import sets B1 lessons' band range (3.0-3.5).
+- `lesson_kit.py`: B1 role-play instructions (12 turns, follow-up why / how, one polite disagreement), sentence limit 20, B1 passage length checks.
+
+### Task 89 - Long Turn (IELTS Speaking Part 2 Shape)
+
+Requirements:
+
+- New exercise type `LONG_TURN`: topic card (title, 3-4 prompts, optional useful phrases), 60 s preparation timer, recording of 1-2 minutes.
+- Backend transcribes the recording and returns AI feedback (JSON schema): fluency and coherence, vocabulary, grammar, pronunciation (word level), speaking time, a corrected version of 2-3 sentences, Vietnamese comments; mistakes go to the mistake log. Counts against the AI quota.
+- Can be used inside a SPEAKING activity and in the week 8 and 16 checkpoints; content import validates it.
+
+### Task 90 - Paragraph Writing and Essays
+
+Requirements:
+
+- Writing prompts accept `minWords` / `maxWords` and an optional paragraph plan (e.g. introduction, body 1, body 2, conclusion) shown as the frame; the editor shows a live word count and paragraph count.
+- B1 grading adds paragraphing and coherence; the feedback marks which paragraph each mistake is in.
+
+### Task 91 - Longer Passages and IELTS-Style Question Sets
+
+Requirements:
+
+- Passage limits per level in content validation (B1: dialogues up to about 450 words, texts up to 400 words); monologue genres for listening (ANNOUNCEMENT, TALK, PODCAST, VOICEMAIL).
+- Reading view numbers paragraphs (A, B, C…) for matching headings; True / False / Not Given items show the three fixed options and a short explanation of "Not Given".
+- Listening audio at rate 1.0 for B1.
+
+## 30. Milestone 29 - B1 Content Tools
+
+### Task 92 - Content Kit for B1
+
+Requirements:
+
+- `lesson_kit` helpers for TFNG sets, matching headings, note completion, long-turn cards and essay prompts; `review_pool` shared by all levels (used for weeks 4, 8, 12, 16).
+- Check scripts (passage lengths, error-correction preview, answer self-check) take the level's limits.
+
+## 31. Milestone 30 - B1 Content
+
+### Task D26 - B1 Vocabulary
+
+Requirements:
+
+- About 1,400 entries in about 16 topics: about 1,100 B1 words not in A1-A2 and about 300 phrasal verbs and collocations; IPA, Vietnamese meaning, example of at most 20 words, audio manifest; same checks as the A2 builder.
+
+### Task D27 - B1 Grammar and Sounds Bundles
+
+Requirements:
+
+- Theory cards G25-G39 (Vietnamese summary, formula, 5 examples, 5 typical Vietnamese-learner mistakes); `b1-sounds.json` with the B1 sound rules (weak forms of had / would / been, stress shift in word families, compound and phrasal verb stress, chunking, intonation for feelings).
+
+### Task D28 - B1 Scenarios
+
+Requirements:
+
+- 144 situation role-plays + 16 checkpoints, `cefrLevel` B1, 12 learner turns (14 for weeks 8 and 16), each with a problem or a point of disagreement; long-turn topic cards for weeks 8-16.
+
+### Task D29-D44 - B1 Weeks 1-16
+
+Requirements:
+
+- One task per week (D29 = Week 1 … D44 = Week 16) following §2.6: 9 lessons of about 75 minutes + checkpoint, 18 passages, 5 writing prompts, role-plays linked; weeks 4, 8, 12 and 16 are review weeks (20-item checkpoints; week 8 = mid-B1 test, week 16 = end-of-B1 test).
+
+## 32. Milestone 31 - B1 Completion
+
+### Task 93 - Hand-Off to IELTS
+
+Requirements:
+
+- After the end-of-B1 test: a result page with the level badge, an estimated IELTS range from the B1 tests and long turns, and a button that switches the active course to the IELTS roadmap at the matching band.
+
+### Task 94 - B1 QA and Study Run
+
+Checklist:
+
+- Every B1 lesson can be completed end-to-end; long-turn and essay feedback are useful and within the AI quota; IELTS-style sets are graded correctly.
+- Full study run by the learner; content fixes logged and applied.

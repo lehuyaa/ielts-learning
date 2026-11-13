@@ -1,6 +1,6 @@
 # Foundation English Spec (CEFR A1 → B2)
 
-Status: A1 done (Milestones 13-21, Tasks 49-77). A1 extended to 8 weeks and A2 (8 weeks) drafted in §1.1, §2.3-§2.5 (Part 3: Milestones 22-27, Tasks 78-87). B1-B2 reuse the same model with new content.
+Status: A1 done (Milestones 13-21, Tasks 49-77). A1 extended to 8 weeks and A2 (8 weeks) in §1.1, §2.3-§2.5 (Part 3: Milestones 22-27, Tasks 78-87). B1 (16 weeks, bridge to IELTS) drafted in §1.2, §2.6 (Part 4: Milestones 28-31, Tasks 88-94). B2 reuses the same model with new content.
 
 This spec is the source of truth for Part 2 of `docs/tasks.md`. Table and endpoint summaries are mirrored in `docs/database-v2.md` §14 and `docs/api-v2.md` §23. Coding rules from `AGENTS.md` still apply (module pattern, React Query, axios only, validation contracts on both sides, Swagger after endpoint changes).
 
@@ -30,6 +30,19 @@ After A2 the learner can:
 - follow everyday conversations at a natural but clear speed (1-2 minutes) and texts of 150-250 words (emails, ads, rules, reviews);
 - recognise connected speech: weak forms, contractions, linking and *gonna / wanna* when listening;
 - write an 8-10 sentence email or story (80-120 words) with past, present perfect and future forms used correctly.
+
+### 1.2 B1 goals
+
+B1 is the bridge from everyday English to the IELTS course (B1 ≈ IELTS 4.0-5.0). After B1 the learner can:
+
+- tell detailed stories and explain how things have changed (narrative tenses, present perfect continuous);
+- describe processes, products and rules (passives), guess and speculate (*it must be…*), talk about imaginary and past situations (second and third conditionals, *wish*);
+- report what other people said and asked;
+- handle 108 more situations at work, in services, travel, money and the community, and give and defend an opinion in a discussion;
+- follow conversations and short talks of 2-3 minutes at normal speed, and texts of 250-400 words, including IELTS-style question sets (True / False / Not Given, matching headings, sentence and note completion);
+- speak for 1-2 minutes on a topic card after one minute of preparation (IELTS Speaking Part 2 shape);
+- write a 120-150 word email or letter in paragraphs, and a 150-180 word opinion essay with an introduction, two body paragraphs and a conclusion (IELTS Writing Task 2 shape);
+- know about 3,300 words and phrases in total (about 1,400 new in B1, of which about 300 are phrasal verbs and collocations).
 
 ---
 
@@ -133,18 +146,67 @@ Rules:
 
 ### 2.5 Study time and fast track
 
-Target hours follow Cambridge guided learning hours: A1 about 90-100 hours from zero, A2 about 180-200 hours from zero (90-100 more after A1).
+Target hours follow Cambridge guided learning hours: A1 about 90-100 hours from zero, A2 about 180-200 hours from zero (90-100 more after A1), B1 about 350-400 hours from zero (about 180-200 more after A2).
 
 | Level | Lessons | One content week | Weeks at 2 h/day, 6 days |
 |---|---|---|---|
 | A1 | 72 + 8 checkpoints | 9 × ~55 min + checkpoint + flashcard/mistake review ≈ 11-12 h | ~8 weeks (~95 h) |
 | A2 | 72 + 8 checkpoints | 9 × ~75 min + checkpoint + review ≈ 14 h | ~8-9 weeks at 2 h every day (~110 h) |
+| B1 | 144 + 16 checkpoints | 9 × ~75 min + checkpoint + review ≈ 12-13 h | ~16 weeks (~190-200 h) |
 
 Weeks are content units, not calendar weeks: the app never blocks by date. Progress is gated by mastery, so a fast learner moves on sooner:
 
 - Vocabulary: spaced repetition already spreads known words out (an "Easy" card comes back after days, then weeks).
 - Skip a lesson ("Tôi biết rồi"): a 6-item quick test drawn from the lesson's exercises; ≥ 90 marks the lesson done (XP for the test only) and unlocks the next one. Wrong items go to the mistake log.
 - Skip a week: the week's checkpoint can be taken from the first day of the week; ≥ 85 (instead of 70) completes every lesson of the week and unlocks the next week. One early attempt per day.
+
+### 2.6 B1 syllabus
+
+16 weeks × 9 situation lessons + 1 checkpoint per week = 160 CORE lessons in band level B1 (`band_score = 3.0`, `cefr_level = B1`, title "B1 Intermediate"), plus VOCABULARY topics with the B1 word list. Slugs are prefixed `b1-`; grammar points continue the numbering (G25…G39). Four blocks of four weeks; the last week of each block is a review week (weeks 4, 8, 12, 16). Week 8 ends with the mid-B1 test and week 16 with the end-of-B1 test.
+
+Direction: everyday situations stay the core, and IELTS task shapes come in step by step — longer texts and essays in blocks 1-2, IELTS-style question sets and the long turn from block 3 (week 9).
+
+Differences from A2 inside a lesson:
+
+| Part | A2 | B1 |
+|---|---|---|
+| `VOCABULARY` | 10-14 words | 8-10 entries, incl. 2-3 phrasal verbs or collocations and one word family (*decide – decision – decisive*) |
+| `GRAMMAR` | one point + one review item | one point + two review items from earlier levels (spiral); sentences up to 20 words |
+| `LISTENING` | dialogue 60-120 s, rate 0.95 | dialogue 2-3 min at rate 1.0; from week 5 every other lesson is a monologue (announcement, talk, podcast, voicemail); 5-7 questions incl. one inference and one note / form completion; from week 9 IELTS-style sets |
+| `READING`* | 150-250 words | blocks 1-2: 250-300 words; blocks 3-4: 300-400 words (article, report, blog, review, guide); from week 9 one IELTS-style set per text: True / False / Not Given, matching headings, sentence completion (no more than two words) |
+| `WRITING`* | 8-12 sentences / 80-120 words | blocks 1-2: email, letter or story of 120-150 words in 2-3 paragraphs; blocks 3-4: opinion paragraph, then essay of 150-180 words (introduction, two body paragraphs, conclusion) |
+| `SPEAKING` | role-play, 10 learner turns, a problem to solve | role-play with 12 learner turns (B1 rules in §6.1); the partner asks *why / how* follow-ups and disagrees once; from week 9 one `LONG_TURN` per week: topic card, 1 min preparation, 1-2 min talk, AI feedback |
+| Time per lesson | about 75 min | about 75 min |
+| Checkpoint | 12 items (20 in review weeks), role-play 10 turns | 12 items (20 in review weeks), role-play 12 turns (14 in weeks 8 and 16); weeks 8 and 16 add a long turn |
+
+| Week | Grammar points | Situations (lessons) | Sounds and connected speech |
+|---|---|---|---|
+| 1 · Life Stories | G25 narrative tenses: past perfect with past simple and past continuous (*had already left when…*) | Your background · A turning point in your life · A memorable day · Meeting someone at a conference · Telling a story at dinner · Explaining why you were late · A misunderstanding with a friend · Family history · Comparing generations | weak *had* /əd/, contractions *I'd, she'd* · rhythm in long sentences |
+| 2 · Plans and Arrangements | G26 future forms: *will / going to /* present continuous / present simple for timetables, *will* for promises and offers | Planning a business trip · Making arrangements by phone · Timetables and connections · Organising a team event · Changing a booking · Predicting traffic and weather · New Year resolutions · Planning a wedding · Rescheduling an appointment | *'ll* and *going to* /ɡənə/ in fast speech · intonation of offers and promises |
+| 3 · Changes and Habits | G27 present perfect continuous (*I've been waiting for…*), with *for / since*, vs present perfect simple | Learning a new skill · Getting fit · Explaining a long wait · How the neighbourhood has changed · Your career path · Renovating a flat · Complaining about noise · Back after a long trip · Tracking a project | weak *been* /bɪn/ · *-ing* endings in fast speech |
+| 4 · Review 1 | G25-G27 mixed, longer texts | Reporting an accident · Why I changed jobs · Planning a reunion · A travel diary · Explaining a delay to a client · Telling a doctor about a long problem · A podcast interview · A life update email · My last six months | review of weeks 1-3 · word stress in long words |
+| 5 · Work and Study | G28 passive: present and past simple, *by* + agent | How a product is made · Company history · Office procedures · Applying for a scholarship · Enrolling on a course · A factory tour · Explaining an exam system · Reporting a broken machine · An award ceremony | word families and stress shift (*PHOtograph – phoTOgraphy*) |
+| 6 · Technology | G29 passive with present perfect, *will* and modals (*has been sent, can be done*) + *have something done* | Calling tech support · Getting your phone repaired · Online security · A smart home · Comparing apps · A product launch · Returning an online order · Video meeting etiquette · Getting your car serviced | compound noun stress (*SMARTphone, PASSword*) · weak *been, be* in passives |
+| 7 · Problems and Possibilities | G30 modals of deduction (*must / might / can't be*) · G31 second conditional (*If I had…, I would…*) | Guessing what's wrong · A missing parcel · What would you do? · Lifestyle advice · At the hospital · A strange noise at night · If I were you… · Winning the lottery · Choosing health insurance | *must've, might've, can't have* · *'d* = *would* /əd/ |
+| 8 · Review 2 | G25-G31 mixed; mid-B1 test | A product complaint call · A B1 job interview · Planning a charity event · A medical emergency · A news report · Choosing between two job offers · Moving to a new city · A tech problem in a presentation · Halfway: what I've learned | review of weeks 5-7 · chunking and pausing |
+| 9 · Travel and Culture | G32 reported statements (*said / told*, tense backshift, *here → there*) | What the guide said · Reporting a conversation · Cultural differences · Travel advice from locals · A tour that went wrong · Festivals around the world · Complaining about a hotel · Asking for local recommendations · Passing on a message | thought groups in long sentences · linking in reported speech |
+| 10 · News and Media | G33 reported questions and commands (*asked if…, told me to…*) · G34 non-defining relative clauses and *whose* | Talking about the news · Reporting a job interview · Instructions from your manager · Social media habits · A celebrity story · Spotting fake news · Describing a documentary · A survey interview · Summarising an article | intonation in reported questions · pauses around non-defining clauses |
+| 11 · Environment and City Life | G35 phrasal verbs: separable and inseparable (*turn it off, look after*) | Recycling at home · Saving energy · Air pollution · Volunteering · Public transport problems · Extreme weather · Cleaning up the neighbourhood · Green products · A community meeting | stress in phrasal verbs (*pick it UP*) · linking verb + particle |
+| 12 · Review 3 | G25-G35 mixed | Reporting a theft to the police · A complaint to the city council · A travel blog · Interviewing a volunteer · Retelling a news story · Planning an eco trip · A cultural exchange evening · Guiding a tourist group · Looking back at the last three months | review of weeks 9-11 |
+| 13 · Money and Choices | G36 third conditional (*If I had known…, I would have…*) and *should have* | Making a budget · A bad purchase · A problem with the bank · Saving for a goal · Asking for a pay rise · A missed opportunity · An online scam · An insurance claim · Comparing loans | *would've, should've, shouldn't have* in fast speech |
+| 14 · Society and Education | G37 *wish / if only* (present and past) · G38 *used to / be used to / get used to* | Education systems · Living abroad · Work-life balance · Getting used to a new job · Things people regret · Housing problems · Childcare · Working from home · City or countryside? | intonation for feelings (regret, surprise, relief) |
+| 15 · Opinions and Arguments | G39 linking for argument and contrast (*although, however, despite, whereas, on the other hand, in addition, as a result*) | Debating a proposal · A balanced opinion · A town hall meeting · Arguing for a change at work · Children and screens · A panel discussion · Persuading a friend · Responding to criticism · Planning a for-and-against essay | contrastive stress in arguments · rhythm of linking words |
+| 16 · Review 4 | G25-G39 review; end-of-B1 test | A promotion interview · A short presentation · A difficult customer · Planning a long trip · A debate night · Saying goodbye to a mentor · Learning from a mistake · Advising a new learner · My English journey | review of B1 sounds |
+
+Rules:
+
+- B1 Week 1 unlocks when the A2 Week 8 checkpoint is passed (same `weekgate` rule across levels). B1 VOCABULARY topics are always open. Passing the B1 Week 16 checkpoint completes B1 (Task 86) and suggests the IELTS course (Task 93).
+- Weeks 4, 8, 12 and 16 are review weeks: their checkpoints draw 20 items from the weeks since the previous review.
+- Vocabulary: about 1,400 entries — about 1,100 single words at B1 that are not in A1 or A2, and about 300 phrasal verbs and collocations — in about 16 VOCABULARY topics.
+- Exercises reuse the A1-A2 types (§5); sentences may be up to 20 words. True / False / Not Given is a `MULTIPLE_CHOICE` with the three fixed options; matching headings is one `MULTIPLE_CHOICE` per paragraph with the heading list as options; sentence and note completion use `LISTEN_GAP_FILL` / gap fill on the text.
+- New exercise type `LONG_TURN` (speaking, Task 89): a topic card with 3-4 prompts, 60 s preparation, 1-2 min recording, transcript plus AI feedback on fluency and coherence, vocabulary, grammar and pronunciation (word level), with the mistakes added to the mistake log.
+- Role-play scenarios: 144 + 16 checkpoint scenarios with `cefrLevel = B1`, 12 learner turns (`maxTurns = 12`, 14 for the week 8 and 16 checkpoints).
+- Writing prompts use `minWords` / `maxWords` (120-150, then 150-180) and paragraphs, graded with the B1 rubric (§6.3, Task 90).
 
 ---
 
@@ -468,7 +530,7 @@ Useful patterns for this lesson: {targetPatterns}.
 Rules for {level}:
 A1: max 10 words per sentence, only A1 words, one question per turn, speak slowly and clearly.
 A2: max 15 words per sentence, A1-A2 words, one or two questions per turn.
-B1: natural sentences, everyday idioms allowed, ask follow-up "why/how" questions.
+B1: max 20 words per sentence, natural everyday English and common idioms, ask follow-up "why/how" questions, disagree politely once and let the learner defend their view.
 B2: natural speed and vocabulary, challenge the learner's opinions politely.
 
 Always:
@@ -675,6 +737,7 @@ UI language: instructions and feedback in Vietnamese, content in English.
 
 - Azure free tier (5 audio hours/month) is enough for one learner; confirm before Task 71.
 - Whether CHECKPOINT failures should re-lock the following week or only block it (current rule: only block).
-- A2 syllabus drafted in §2.4; B1-B2 syllabi are not yet defined.
+- A2 syllabus in §2.4; B1 syllabus drafted in §2.6 (16 weeks, bridge to IELTS); B2 is not yet defined.
+- Long-turn pronunciation feedback is word-level only (OpenAI scoring); fluency is judged from the transcript and the speaking time.
 - A2 Week 1 locked until A1 is finished (current rule); the fast track (§2.5) is the way to go faster.
 - With OpenAI pronunciation scoring (word-level only), A2 connected-speech items are checked by listening exercises, not by recording.
