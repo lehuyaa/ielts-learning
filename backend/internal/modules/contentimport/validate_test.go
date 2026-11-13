@@ -145,3 +145,20 @@ func TestPassageLengthWarning(t *testing.T) {
 		t.Fatal("420 words is too long for B1 reading")
 	}
 }
+
+func TestNotesCompletion(t *testing.T) {
+	notes := ExerciseInput{Type: "LISTEN_GAP_FILL", Prompt: "Complete the notes", SkillTag: "listening",
+		Payload: []byte(`{"format":"NOTES","maxWords":2,"text":"Tour starts at: {{1}}\nMeet at: the {{2}}"}`),
+		Answer:  []byte(`{"blanks":{"1":["9.30","9:30"],"2":["main gate"]}}`)}
+	if errs := ValidateExercise(notes); len(errs) != 0 {
+		t.Fatalf("valid notes without audio: %v", errs)
+	}
+	notes.Answer = []byte(`{"blanks":{"1":["at half past nine"],"2":["gate"]}}`)
+	if errs := ValidateExercise(notes); len(errs) != 1 {
+		t.Fatalf("three words is too many: %v", errs)
+	}
+	plain := ExerciseInput{Type: "LISTEN_GAP_FILL", Prompt: "Listen", Payload: []byte(`{"text":"I {{1}} here."}`), Answer: []byte(`{"blanks":{"1":["live"]}}`)}
+	if errs := ValidateExercise(plain); len(errs) != 1 {
+		t.Fatalf("a normal gap fill still needs its audio: %v", errs)
+	}
+}

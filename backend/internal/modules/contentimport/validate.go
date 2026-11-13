@@ -270,7 +270,27 @@ func validateExercise(exercise ExerciseInput) []string {
 		if len(blanks) == 0 {
 			errs = append(errs, "payload.text needs blanks like {{1}}")
 		}
-		if payload.AudioURL == "" {
+		notes := struct {
+			Format   string `json:"format"`
+			MaxWords int    `json:"maxWords"`
+		}{}
+		_ = json.Unmarshal(exercise.Payload, &notes)
+		switch {
+		case notes.Format == "NOTES":
+			// Note / sentence completion on the activity's passage (Task 92).
+			if notes.MaxWords < 1 || notes.MaxWords > 3 {
+				errs = append(errs, "NOTES needs payload.maxWords 1-3")
+			}
+			for key, answers := range answer.Blanks {
+				for _, accepted := range answers {
+					if notes.MaxWords > 0 && len(strings.Fields(accepted)) > notes.MaxWords {
+						errs = append(errs, fmt.Sprintf("answer.blanks.%s %q has more than %d words", key, accepted, notes.MaxWords))
+					}
+				}
+			}
+		case notes.Format != "":
+			errs = append(errs, fmt.Sprintf("payload.format %q must be NOTES", notes.Format))
+		case payload.AudioURL == "":
 			errs = append(errs, "payload.audioUrl is required")
 		}
 		first := map[string]string{}

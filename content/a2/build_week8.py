@@ -685,21 +685,7 @@ lessons.append(a2_lesson(
     ]))
 
 
-def review_pool(weeks):
-    """Self-contained grammar and sound items of weeks 5-7 for the end-of-A2
-    test (this week's items are added by finish())."""
-    items = []
-    for week in weeks:
-        path = os.path.join(os.path.dirname(os.path.abspath(__file__)), f"week-{week}.json")
-        bundle = json.load(open(path, encoding="utf-8"))
-        for item in bundle["topics"][0]["lessons"]:
-            for activity in item["activities"]:
-                if activity["type"] not in ("GRAMMAR", "PRONUNCIATION"):
-                    continue
-                for exercise in activity["exercises"]:
-                    if exercise.get("skillTag", "") not in ("reading", "listening", ""):
-                        items.append(exercise)
-    return items
+# review_pool(weeks) comes from lesson_kit (shared by review weeks, Task 92).
 
 
 # Checkpoint lesson: end-of-A2 test (weeks 5-8) --------------------------------------------------------------

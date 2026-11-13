@@ -499,10 +499,32 @@ PROMPTS = {
 }
 
 
+def paragraph_plan(*steps):
+    """A B1 paragraph plan (Task 90): steps of (title, hintVi, [frames])."""
+    return [{"title": title, "hintVi": hint, "frame": list(frames)} for title, hint, frames in steps]
+
+
+def check_word_prompt(key, prompt):
+    """A word-count prompt's model answer must fit its own rules (Task 92):
+    minWords-maxWords words and, with a plan, one line per paragraph."""
+    import re
+    import sys
+    model = prompt.get("modelAnswer", "")
+    words = len(re.findall(r"[\w'’-]+", model))
+    if not prompt["minWords"] <= words <= prompt["maxWords"]:
+        sys.exit(f"writing prompt {key}: model answer has {words} words (expected {prompt['minWords']}-{prompt['maxWords']})")
+    plan = prompt.get("paragraphPlan") or []
+    paragraphs = [line for line in model.split("\n") if line.strip()]
+    if plan and len(paragraphs) != len(plan):
+        sys.exit(f"writing prompt {key}: model answer has {len(paragraphs)} paragraphs, the plan {len(plan)}")
+
+
 def writing_activity(key, required=False, prompts=None):
     """A WRITING activity for one prompt (spec §4.1). prompts: another
     level's PROMPTS (content/a2 passes its own)."""
     prompt = (prompts or PROMPTS)[key]
+    if prompt.get("minWords"):
+        check_word_prompt(key, prompt)
     # Sentence prompts (A1-A2) or word-count prompts with a paragraph plan
     # (B1, Task 90): only the fields the prompt has.
     content = {field: prompt[field] for field in (

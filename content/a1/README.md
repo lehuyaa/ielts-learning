@@ -22,6 +22,7 @@ Skill lessons for the A1 level, imported at `/admin/content/import`
 | `week-8.json` | Generated bundle: 18 passages, 1 topic, 9 situation lessons + A1 final test (20 items), 69 activities, 304 exercises |
 | `audio_manifest_week-N.tsv` | Sentences/words to synthesise (`path<TAB>text[<TAB>voice]`) |
 | `check_import.py` | Checks that every bundle is imported (import preview: nothing left to create, no warnings) and every audio file exists |
+| `check_week.py` | Checks a built `week-N.json` against its level before importing (any level: `python3 ../a1/check_week.py week-3.json`): passage lengths, long sentences, every error-correction item with its fix, TFNG / heading / notes items, long turns, writing prompts |
 | `generate_lesson_audio.sh` | Creates the `.m4a` files with macOS text-to-speech |
 
 ## Workflow
@@ -200,3 +201,19 @@ CMU dictionary converted to our Oxford NAmE style; every minimal pair is checked
 to differ in exactly the two sounds it teaches (the script stops otherwise), and
 `IPA_OVERRIDES` fixes words CMU gets wrong for this style. Minimal-pair audio
 uses neutral file names (`sounds/mp-…`) so the answer is not visible in the URL.
+
+## Kit helpers for B1 (Task 92)
+
+`lesson_kit.py` serves every level. Besides the A1-A2 helpers it has:
+
+| Helper | Gives |
+|---|---|
+| `tfng(statement, True / False / None, explanation, tag="reading")` | True / False / Not Given item (`MULTIPLE_CHOICE`, `format: TFNG`) |
+| `headings(correct, distractors, explanations=None, seed=0)` | One matching-heading item per paragraph (A = `correct[0]`…), the same shuffled list i, ii, iii… with 1-3 distractors; `reading()` then letters the paragraphs (one paragraph per line of text) and stops when a paragraph is missing |
+| `note_completion(text, blanks, explanation, tag="listening", max_words=2)` | Note / sentence completion on the activity's passage (`LISTEN_GAP_FILL`, `format: NOTES`, no own audio); every answer within `max_words`. Tag `reading` for a text |
+| `listening(key, title, lines, exercises, genre="TALK")` | A monologue (ANNOUNCEMENT, TALK, PODCAST, VOICEMAIL, MONOLOGUE): slug `…-listening`, no speaker labels; B1 listening plays at 0.85 / 1.0 |
+| `long_turn(title, prompts, prompt_vi, phrases=())` and `long_turn_activity(card)` | A topic card (`LONG_TURN`) and the SPEAKING activity holding it; add a card to a review checkpoint's exercises too (it is always given) |
+| `review_pool(weeks)` | The grammar and sound items of earlier weeks for a review week's test (A2 weeks 4 and 8 use it) |
+| `writing_prompts.paragraph_plan((title, hintVi, [frames]), …)` | A B1 paragraph plan; a prompt with `minWords` / `maxWords` has its model answer checked (length, one line per paragraph of the plan) |
+
+Limits per level (`MAX_WORDS`, `PASSAGE_WORDS`, `LISTENING_SPEEDS`) are checked when a week is built and again by `check_week.py`.

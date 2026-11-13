@@ -545,6 +545,8 @@ function GapFillExercise({ exercise, result, onChange }: ExerciseRendererProps) 
   const answered = result?.answer as { blanks?: Record<string, string> } | undefined;
   const shown = answered?.blanks ?? values;
   const parts = text.split(blankPattern);
+  const notes = str(exercise.payload, "format") === "NOTES";
+  const maxWords = Number((exercise.payload as { maxWords?: number }).maxWords ?? 0);
 
   function update(blank: string, value: string) {
     const next = { ...values, [blank]: value };
@@ -555,12 +557,20 @@ function GapFillExercise({ exercise, result, onChange }: ExerciseRendererProps) 
   return (
     <div>
       <ExerciseAudio exercise={exercise} />
-      <p className="rounded-2xl bg-muted/50 p-4 text-center text-lg leading-loose">
+      {notes && maxWords > 0 ? (
+        <p className="mb-2 text-center text-sm font-semibold text-muted-foreground">
+          Không quá {maxWords} từ mỗi chỗ trống (số viết bằng chữ số được tính là một từ)
+        </p>
+      ) : null}
+      <p className={cn("rounded-2xl bg-muted/50 p-4 text-lg leading-loose", notes ? "whitespace-pre-line text-left" : "text-center")}>
         {parts.map((part, i) =>
           i % 2 === 1 ? (
             <input
               aria-label={`Chỗ trống ${part}`}
-              className="mx-1 w-28 rounded-lg border-2 border-border bg-white px-2 py-1 text-center font-semibold outline-none focus:border-primary disabled:bg-muted"
+              className={cn(
+                "mx-1 rounded-lg border-2 border-border bg-white px-2 py-1 text-center font-semibold outline-none focus:border-primary disabled:bg-muted",
+                notes ? "w-44" : "w-28",
+              )}
               disabled={Boolean(result)}
               key={i}
               onChange={(event) => update(part, event.target.value)}

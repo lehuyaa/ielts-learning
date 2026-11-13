@@ -14,6 +14,7 @@ because the builder's folder comes first on sys.path.
 """
 import copy
 import json
+import os
 import random
 import re
 import sys
@@ -33,6 +34,8 @@ MAX_WORDS = {"A1": 12, "A2": 15, "B1": 20}
 PASSAGE_WORDS = {"A2": ((170, 260), (150, 250)), "B1": ((300, 450), (250, 400))}
 # Player speeds of listening passages: B1 audio is at natural speed (Task 91).
 LISTENING_SPEEDS = {"B1": [0.85, 1.0]}
+# Passage genres that are recordings (spec §2.6); the others are texts.
+LISTENING_GENRES = {"DIALOGUE", "MONOLOGUE", "ANNOUNCEMENT", "TALK", "PODCAST", "VOICEMAIL"}
 k = ""             # key of the lesson being written ("l1"…, "rv")
 audio_lines = {}   # audio key -> (text spoken, voice or "")
 passages = []      # listening/reading texts (docs/foundation-spec.md §3.3)
@@ -208,6 +211,90 @@ def numbers(key, spoken, prompt, fmt, accepted, explanation="", tag="listening:n
               {"accepted": accepted}, explanation, tag)
 
 
+# IELTS-style items (B1, Tasks 91-92) -----------------------------------------
+
+TFNG = {True: "T", False: "F", None: "NG"}
+
+
+def tfng(statement, answer, explanation="", tag="reading"):
+    """True / False / Not Given: answer True, False or None (not given)."""
+    options = [{"id": "T", "text": "True"}, {"id": "F", "text": "False"}, {"id": "NG", "text": "Not Given"}]
+    return ex("MULTIPLE_CHOICE", statement, {"format": "TFNG", "options": options},
+              {"correct": TFNG[answer]}, explanation, tag)
+
+
+ROMAN = ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii"]
+
+
+def headings(correct, distractors, explanations=None, tag="reading", seed=0):
+    """Matching headings: correct[0] is paragraph A's heading, correct[1]
+    B's… plus 1-3 distractors. Every item shows the same list (shuffled once,
+    numbered i, ii, iii…); one item per paragraph."""
+    if not 1 <= len(distractors) <= 3 or len(correct) + len(distractors) > len(ROMAN):
+        sys.exit("headings: give 1-3 distractors and at most 8 headings in all")
+    pool = list(correct) + list(distractors)
+    random.Random(seed).shuffle(pool)
+    options = [{"id": ROMAN[i], "text": text} for i, text in enumerate(pool)]
+    items = []
+    for index, heading in enumerate(correct):
+        letter = chr(ord("A") + index)
+        note = explanations[index] if explanations else ""
+        items.append(ex("MULTIPLE_CHOICE", f"Choose the best heading for paragraph {letter}.",
+                        {"format": "HEADING", "paragraph": letter, "options": options},
+                        {"correct": ROMAN[pool.index(heading)]}, note, tag))
+    return items
+
+
+def note_completion(text, blanks, explanation="", tag="listening", max_words=2):
+    """Note / sentence completion on the activity's passage (no own audio):
+    text with {{1}} blanks, blanks {"1": ["answer", …]}; every answer has at
+    most max_words words ("NO MORE THAN TWO WORDS"). Tag "listening" or
+    "reading" keeps it out of checkpoint pools (it needs its passage)."""
+    for key, answers in blanks.items():
+        for answer in answers:
+            if len(answer.split()) > max_words:
+                sys.exit(f"note_completion: {answer!r} has more than {max_words} words")
+    prompt = "Nghe và hoàn thành ghi chú" if tag.startswith("listening") else "Hoàn thành theo bài đọc"
+    return ex("LISTEN_GAP_FILL", prompt, {"format": "NOTES", "maxWords": max_words, "text": text},
+              {"blanks": blanks}, explanation, tag)
+
+
+def long_turn(title, prompts, prompt_vi, phrases=(), prep=60, min_seconds=60, max_seconds=120, min_score=60):
+    """A long turn (IELTS Speaking Part 2 shape, Task 89): a topic card."""
+    if not 2 <= len(prompts) <= 5:
+        sys.exit(f"long_turn {title!r}: give 2-5 prompts")
+    payload = {"title": title, "prompts": list(prompts), "prepSeconds": prep,
+               "minSeconds": min_seconds, "maxSeconds": max_seconds}
+    if phrases:
+        payload["phrases"] = list(phrases)
+    return ex("LONG_TURN", prompt_vi, payload, {"minScore": min_score}, "", "speaking:long-turn")
+
+
+def long_turn_activity(card, required=False):
+    """A SPEAKING activity holding one long-turn card."""
+    return {"slug": "long-turn", "type": "SPEAKING", "title": "Nói 1-2 phút",
+            "instructionsVi": "Đọc thẻ đề, chuẩn bị 1 phút rồi nói 1-2 phút. AI nhận xét độ trôi chảy, từ vựng, ngữ pháp và phát âm.",
+            "isRequired": required, "passScore": 60, "xpReward": 20, "exercises": [card]}
+
+
+def review_pool(weeks, folder=None):
+    """Self-contained grammar and sound items of earlier weeks for a review
+    week's test (A2 weeks 4 and 8, B1 weeks 4, 8, 12 and 16; this week's
+    items are added by finish()). Reads week-N.json from the builder's folder."""
+    folder = folder or os.path.dirname(os.path.abspath(sys.argv[0]))
+    items = []
+    for week in weeks:
+        bundle = json.load(open(os.path.join(folder, f"week-{week}.json"), encoding="utf-8"))
+        for item in bundle["topics"][0]["lessons"]:
+            for activity in item["activities"]:
+                if activity["type"] not in ("GRAMMAR", "PRONUNCIATION"):
+                    continue
+                for exercise in activity["exercises"]:
+                    if exercise.get("skillTag", "") not in ("reading", "listening", ""):
+                        items.append(exercise)
+    return items
+
+
 def speak(text, ipa=""):
     payload = {"text": text}
     if ipa:
@@ -234,19 +321,31 @@ def grammar(title, instructions, point, exercises):
             "content": {"grammarPointSlug": point, "showTheory": True}, "exercises": exercises}
 
 
-def listening(key, title, lines, exercises, extra_dictation=2):
+def listening(key, title, lines, exercises, extra_dictation=2, genre="DIALOGUE"):
     """lines: [(speaker, text), ...]. Each line is its own audio file (one
     passage segment), so the player can replay sentence by sentence. Adds
-    dictation items from short dialogue lines."""
+    dictation items from short dialogue lines.
+
+    genre: DIALOGUE, or a monologue (ANNOUNCEMENT, TALK, PODCAST, VOICEMAIL,
+    MONOLOGUE; Task 92) — one speaker, no "A:" labels in the text."""
+    if genre not in LISTENING_GENRES:
+        sys.exit(f"{key}: {genre} is not a listening genre")
     genders = DIALOGUE_VOICES.get(key, "FM")
     segments = []
     for index, (speaker, text) in enumerate(lines):
         gender = genders[(ord(speaker) - ord("A")) % len(genders)]
         segments.append({"index": index, "speaker": speaker, "text": text,
                          "audioUrl": audio(f"{key}-s{index + 1}", text, VOICE[gender])})
-    slug = f"{PREFIX}-{WEEK}-{key}-dialogue"
-    passages.append({"slug": slug, "genre": "DIALOGUE", "title": title,
-                     "bodyText": "\n".join(f"{s}: {t}" for s, t in lines), "segments": segments,
+    if genre == "DIALOGUE":
+        slug = f"{PREFIX}-{WEEK}-{key}-dialogue"
+        body = "\n".join(f"{s}: {t}" for s, t in lines)
+    else:
+        slug = f"{PREFIX}-{WEEK}-{key}-listening"
+        body = "\n".join(t for _, t in lines)
+        for segment in segments:
+            segment["speaker"] = ""
+    passages.append({"slug": slug, "genre": genre, "title": title,
+                     "bodyText": body, "segments": segments,
                      "source": f"generated ({LEVEL} Week {WEEK_NUMBER})"})
 
     dictated = {e["answer"]["accepted"][0] for e in exercises if e["type"] == "DICTATION"}
@@ -260,20 +359,31 @@ def listening(key, title, lines, exercises, extra_dictation=2):
                             {"accepted": [segment["text"]]}, "", "listening:dictation"))
         added += 1
 
+    what = "hội thoại" if genre == "DIALOGUE" else "bài nói"
     return {"slug": "listening", "type": "LISTENING", "title": title,
-            "instructionsVi": "Nghe hội thoại (có thể nghe chậm và nghe lại từng câu), rồi trả lời câu hỏi.",
+            "instructionsVi": f"Nghe {what} (có thể nghe chậm và nghe lại từng câu), rồi trả lời câu hỏi.",
             "passageSlug": slug, "content": {"speeds": LISTENING_SPEEDS.get(LEVEL, [0.75, 1.0]), "transcript": "AFTER_ANSWER"},
             "exercises": exercises}
 
 
 def reading(title, text, exercises):
+    """A reading text. Paragraphs are lines of text; when an exercise is a
+    matching-heading item, the paragraphs are lettered A, B, C… (Task 91)."""
     key = k  # the lesson being written (set with lesson())
     slug = f"{PREFIX}-{WEEK}-{key}-reading"
     passages.append({"slug": slug, "genre": READING_GENRES.get(key, "MESSAGE"), "title": title,
                      "bodyText": text, "source": f"generated ({LEVEL} Week {WEEK_NUMBER})"})
+    content = {"tapToTranslate": True}
+    letters = [e["payload"]["paragraph"] for e in exercises if e["payload"].get("format") == "HEADING"]
+    if letters:
+        paragraphs = [line for line in text.split("\n") if line.strip()]
+        for letter in letters:
+            if ord(letter) - ord("A") >= len(paragraphs):
+                sys.exit(f"{slug}: no paragraph {letter} (the text has {len(paragraphs)})")
+        content["paragraphLabels"] = True
     return {"slug": "reading", "type": "READING", "title": title,
             "instructionsVi": "Đọc đoạn văn (chạm vào từ để xem nghĩa), rồi trả lời câu hỏi.", "isRequired": False,
-            "passageSlug": slug, "content": {"tapToTranslate": True}, "exercises": exercises}
+            "passageSlug": slug, "content": content, "exercises": exercises}
 
 
 def speaking(sentences):
@@ -406,15 +516,15 @@ def too_long_sentences(lessons):
 
 def passage_length_errors():
     """Listening and reading passages outside the level's word range
-    (PASSAGE_WORDS; Task 88). Listening passages are the ones whose slug ends
-    in "-dialogue"; review-week texts are checked the same way."""
+    (PASSAGE_WORDS; Task 88). Listening passages are the ones with a
+    listening genre; review-week texts are checked the same way."""
     if LEVEL not in PASSAGE_WORDS:
         return []
     listening_range, reading_range = PASSAGE_WORDS[LEVEL]
     found = []
     for passage in passages:
         words = len(re.findall(r"[\w'-]+", passage["bodyText"]))
-        low, high = listening_range if passage["slug"].endswith("-dialogue") else reading_range
+        low, high = listening_range if passage["genre"] in LISTENING_GENRES else reading_range
         if not low <= words <= high:
             found.append(f"{passage['slug']}: {words} words (expected {low}-{high})")
     return found

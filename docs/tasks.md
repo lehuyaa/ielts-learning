@@ -2427,6 +2427,8 @@ Requirements:
 - `lesson_kit` helpers for TFNG sets, matching headings, note completion, long-turn cards and essay prompts; `review_pool` shared by all levels (used for weeks 4, 8, 12, 16).
 - Check scripts (passage lengths, error-correction preview, answer self-check) take the level's limits.
 
+Status: done. `lesson_kit.py`: `tfng`, `headings` (one item per paragraph, one shared shuffled list i, ii, iii…; `reading()` letters the paragraphs and stops on a missing one), `note_completion` (`LISTEN_GAP_FILL` with `format: NOTES` on the activity's passage, answers within maxWords; import accepts it without its own audio), monologue `listening(…, genre=…)` (slug `-listening`, no speaker labels), `long_turn` / `long_turn_activity`, shared `review_pool` (A2 weeks 4 and 8 now use it), passage lengths checked by genre (`LISTENING_GENRES`); `writing_prompts.paragraph_plan` and the model-answer check for word-count prompts. `check_week.py` checks any built week against its level (passage lengths and seconds, long sentences, error-correction preview, TFNG / heading / notes items, long turns, writing prompts); the expected answers are graded by the import preview (`check_import.py`). Frontend: notes items are shown left-aligned with wider blanks and the word limit. All A1 and A2 bundles rebuild byte for byte; a throw-away B1 week built with every new helper passed `check_week.py`, imported without warnings and played in the browser, then was removed.
+
 ## 31. Milestone 30 - B1 Content
 
 ### Task D26 - B1 Vocabulary
