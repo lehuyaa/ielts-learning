@@ -15,7 +15,7 @@ const maxHistoryMessages = 20
 var levelRules = map[string]string{
 	"A1": "max 10 words per sentence, only A1 words, one question per turn, speak slowly and clearly.",
 	"A2": "max 15 words per sentence, A1-A2 words, one or two questions per turn.",
-	"B1": "natural sentences, everyday idioms allowed, ask follow-up \"why/how\" questions.",
+	"B1": "max 20 words per sentence, natural everyday English and common idioms, ask follow-up \"why/how\" questions, disagree politely once and let the learner defend their view.",
 	"B2": "natural speed and vocabulary, challenge the learner's opinions politely.",
 }
 

@@ -253,3 +253,7 @@ A2 level (Task 81):
   "Hoàn thành A1 để mở A2." until then.
 - Passing a level's final checkpoint (Week 8 of A1 or A2) marks the level done: a
   badge with the date on the dashboard and on the roadmap (Task 86).
+
+B1 level (Task 88): run `go run ./cmd/seed -only-foundation` again; it adds the empty
+"B1 Intermediate" level, shown as "sắp có" until the B1 bundles are imported. B1 Week 1
+opens when the A2 Week 8 checkpoint (the end-of-A2 test) is passed.

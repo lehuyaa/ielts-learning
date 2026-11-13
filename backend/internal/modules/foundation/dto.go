@@ -11,6 +11,9 @@ type SummaryResponse struct {
 	Checklist  []Goal         `json:"checklist"`
 	GoalsDone  int            `json:"goalsDone"`
 	NextLesson *LessonLink    `json:"nextLesson"`
+	// LockedReason says why the level's weeks are closed (e.g. "Hoàn thành A2
+	// để mở B1."); NextLesson is then nil (Task 88).
+	LockedReason *string `json:"lockedReason"`
 	// Levels are the tabs of the dashboard (Task 83); Current is the level of
 	// the learner's next lesson in the course.
 	Levels    []LevelTab `json:"levels"`

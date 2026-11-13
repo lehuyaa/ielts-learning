@@ -48,6 +48,20 @@ func TestBuildSystemPromptA2Problem(t *testing.T) {
 	}
 }
 
+func TestBuildSystemPromptB1(t *testing.T) {
+	level := "B1"
+	scenario := models.AIConversationScenario{
+		Title: "Debating a proposal", Role: "a colleague", Task: "agree on the new office hours",
+		Description: "Your team discusses flexible hours.", CEFRLevel: &level, MaxTurns: 12,
+	}
+	prompt := buildSystemPrompt(scenario, 1)
+	for _, want := range []string{"CEFR B1", "max 20 words per sentence", "disagree politely once"} {
+		if !strings.Contains(prompt, want) {
+			t.Errorf("prompt is missing %q:\n%s", want, prompt)
+		}
+	}
+}
+
 func TestCustomScenarioLevel(t *testing.T) {
 	if got := scenarioLevel(models.AIConversationScenario{Level: models.DifficultyBeginner}); got != "A2" {
 		t.Errorf("beginner custom scenario = %s", got)

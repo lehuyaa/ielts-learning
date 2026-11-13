@@ -14,6 +14,8 @@ import (
 	"gorm.io/gorm"
 
 	"ielts-learning/backend/internal/models"
+	"ielts-learning/backend/internal/modules/weekgate"
+	"ielts-learning/backend/internal/shared/cefr"
 )
 
 // CourseSlug is the foundation course.
@@ -98,7 +100,8 @@ func (s Service) Summary(userID uint, level string) (SummaryResponse, error) {
 	if err != nil {
 		return SummaryResponse{}, err
 	}
-	response.StudyTime = StudyTime{Minutes: minutes, TargetMinHours: 90, TargetMaxHours: 100}
+	minHours, maxHours := cefr.StudyHours(level)
+	response.StudyTime = StudyTime{Minutes: minutes, TargetMinHours: minHours, TargetMaxHours: maxHours}
 	for _, lesson := range lessons {
 		completed := lesson.Status != nil && *lesson.Status == string(models.LessonStatusCompleted)
 		if lesson.Checkpoint {
@@ -115,6 +118,11 @@ func (s Service) Summary(userID uint, level string) (SummaryResponse, error) {
 		if !completed && response.NextLesson == nil {
 			response.NextLesson = &LessonLink{ID: lesson.ID, Title: lesson.Title, TopicTitle: lesson.TopicTitle}
 		}
+	}
+	if reason, err := s.levelLockedReason(userID, band.ID); err != nil {
+		return SummaryResponse{}, err
+	} else if reason != "" {
+		response.NextLesson, response.LockedReason = nil, &reason
 	}
 	// Targets follow the imported content (Task 80): 36 situations with
 	// weeks 1-4, 72 once weeks 5-8 are imported.
@@ -614,4 +622,25 @@ func plannedSituations(target int) int {
 		return 72
 	}
 	return target
+}
+
+// levelLockedReason is why the level's first week is still closed (the
+// previous level's final test is not passed), or "" when it is open or the
+// level has no weeks yet (Task 88).
+func (s Service) levelLockedReason(userID, bandID uint) (string, error) {
+	var topic models.Topic
+	err := s.db.Where("band_level_id = ? AND track = ? AND EXISTS (SELECT 1 FROM lessons l WHERE l.topic_id = topics.id AND l.is_published = ? AND l.deleted_at IS NULL)",
+		bandID, models.TopicTrackCore, true).
+		Order("order_index ASC, id ASC").Take(&topic).Error
+	if errors.Is(err, gorm.ErrRecordNotFound) {
+		return "", nil
+	}
+	if err != nil {
+		return "", fmt.Errorf("find first week: %w", err)
+	}
+	open, err := weekgate.PreviousWeekDone(s.db, userID, topic)
+	if err != nil || open {
+		return "", err
+	}
+	return weekgate.WeekLockReason(s.db, topic)
 }

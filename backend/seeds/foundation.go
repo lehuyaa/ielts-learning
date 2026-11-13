@@ -63,8 +63,8 @@ const (
 	legacyA1BandScore = 3.0
 )
 
-// RunFoundation seeds the Foundation English (CEFR) course with its A1 and A2
-// levels and their vocabulary libraries (topics + lessons), without touching
+// RunFoundation seeds the Foundation English (CEFR) course with its A1, A2
+// and B1 levels and the A1-A2 vocabulary libraries (topics + lessons), without touching
 // demo users or progress. It is idempotent: run it once before importing the
 // vocabulary Excel files, and again after each import to (re)build each
 // lesson's quiz from its imported words. It also moves the A1 band level created by older
@@ -91,6 +91,10 @@ func RunFoundation(db *gorm.DB) error {
 
 		a2Band, err := seedFoundationLevel(tx, course.ID, a2Level)
 		if err != nil {
+			return err
+		}
+		// B1 (Task 88): the level only; its vocabulary and weeks come later (D26-D44).
+		if _, err := seedFoundationLevel(tx, course.ID, b1Level); err != nil {
 			return err
 		}
 
@@ -333,6 +337,14 @@ var a2Level = foundationLevel{
 	Title:       "A2 Elementary",
 	Description: "Nói về quá khứ, kinh nghiệm và kế hoạch; xử lý 72 tình huống ở nhà, nơi làm việc và dịch vụ; nghe hội thoại tốc độ gần tự nhiên. Mở sau bài kiểm tra cuối A1.",
 	OrderIndex:  2,
+}
+
+var b1Level = foundationLevel{
+	CEFR:        "B1",
+	BandScore:   3.0,
+	Title:       "B1 Intermediate",
+	Description: "Kể chuyện chi tiết, mô tả quy trình, suy đoán và nêu quan điểm có lý do; đọc bài 250-400 từ, nói 1-2 phút về một chủ đề và viết bài luận ngắn — cầu nối sang IELTS. Mở sau bài kiểm tra cuối A2.",
+	OrderIndex:  3,
 }
 
 // seedFoundationLevel creates or updates one CEFR band level of the course,

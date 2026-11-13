@@ -2387,6 +2387,8 @@ Requirements:
 - `cefr` package: B1 writing rubric (paragraphs, range of tenses, linking words, opinions with reasons, word count); content import sets B1 lessons' band range (3.0-3.5).
 - `lesson_kit.py`: B1 role-play instructions (12 turns, follow-up why / how, one polite disagreement), sentence limit 20, B1 passage length checks.
 
+Status: done. `go run ./cmd/seed -only-foundation` adds "B1 Intermediate" (`cefr_level` B1, `band_score` 3.0, range 3.0-3.5, order 3) without topics; until content is imported the roadmap shows "Nội dung cấp này đang được soạn." and the Foundation tab "B1 · sắp có". The weekgate rule opens B1 Week 1 after the A2 final test and imported B1 lessons get the 3.0-3.5 range (checked with a throw-away B1 bundle, then removed). Role-play rule for B1 (§6.1): max 20 words, follow-up why / how, one polite disagreement. `cefr.WritingRubric("B1")`: 2-4 paragraphs, 120-150 / 150-180 words, range of tenses, linking words, reasons for opinions; `cefr.StudyHours`: A1 and A2 90-100 h, B1 180-200 h. Foundation dashboard: study target per level, and a locked level shows its reason ("Hoàn thành A2 để mở B1.") instead of "Học tiếp" (the A2 tab had the same problem before A1 was done); the goals card is hidden while a level has no goals (B1 goals come with Task 93). `lesson_kit.py`: B1 role-play instructions, `PASSAGE_WORDS` per level (A2 listening 170-260 / reading 150-250, B1 300-450 / 250-400) checked when a week is built (all A2 weeks pass unchanged).
+
 ### Task 89 - Long Turn (IELTS Speaking Part 2 Shape)
 
 Requirements:
@@ -2451,6 +2453,7 @@ Requirements:
 
 Requirements:
 
+- B1 goals checklist on the Foundation dashboard (spec §1.2), like A1 and A2.
 - After the end-of-B1 test: a result page with the level badge, an estimated IELTS range from the B1 tests and long turns, and a button that switches the active course to the IELTS roadmap at the matching band.
 
 ### Task 94 - B1 QA and Study Run

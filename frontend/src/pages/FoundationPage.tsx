@@ -10,6 +10,7 @@ import {
   Flag,
   Flame,
   GraduationCap,
+  Lock,
   MessageCircle,
   PenLine,
   Puzzle,
@@ -58,7 +59,8 @@ export function FoundationPage() {
             <GraduationCap className="size-6 text-primary" /> {data?.title ?? "Foundation English"}
           </h1>
           <p className="mt-1 text-sm text-muted-foreground">
-            Tiến độ của bạn tới trình độ {shown}: {data?.checklist.length ?? 0} mục tiêu, 7 kỹ năng.
+            Tiến độ của bạn tới trình độ {shown}:{" "}
+            {data?.checklist.length ? `${data.checklist.length} mục tiêu, ` : ""}7 kỹ năng.
           </p>
         </div>
         {data?.nextLesson ? (
@@ -67,6 +69,10 @@ export function FoundationPage() {
               Học tiếp: {data.nextLesson.title} <ArrowRight className="size-4" />
             </Link>
           </Button>
+        ) : data?.lockedReason ? (
+          <p className="flex items-center gap-1.5 rounded-xl bg-muted px-3 py-2 text-sm font-medium text-muted-foreground">
+            <Lock className="size-4" aria-hidden="true" /> {data.lockedReason}
+          </p>
         ) : null}
       </header>
 
@@ -122,19 +128,21 @@ export function FoundationPage() {
             <Stat icon={Flame} label="Chuỗi ngày học" value={`${data.streak.current} ngày`} note={`Dài nhất ${data.streak.longest} ngày`} />
           </section>
 
-          <section className="rounded-3xl border bg-white p-5 shadow-sm sm:p-6">
-            <div className="mb-4 flex flex-wrap items-baseline justify-between gap-2">
-              <h2 className="text-lg font-bold">Đạt {data.level} khi bạn có thể…</h2>
-              <span className="text-sm font-semibold text-muted-foreground">
-                {data.goalsDone}/{data.checklist.length} mục tiêu
-              </span>
-            </div>
-            <ul className="space-y-4">
-              {data.checklist.map((goal) => (
-                <GoalRow goal={goal} key={goal.key} />
-              ))}
-            </ul>
-          </section>
+          {data.checklist.length > 0 ? (
+            <section className="rounded-3xl border bg-white p-5 shadow-sm sm:p-6">
+              <div className="mb-4 flex flex-wrap items-baseline justify-between gap-2">
+                <h2 className="text-lg font-bold">Đạt {data.level} khi bạn có thể…</h2>
+                <span className="text-sm font-semibold text-muted-foreground">
+                  {data.goalsDone}/{data.checklist.length} mục tiêu
+                </span>
+              </div>
+              <ul className="space-y-4">
+                {data.checklist.map((goal) => (
+                  <GoalRow goal={goal} key={goal.key} />
+                ))}
+              </ul>
+            </section>
+          ) : null}
 
           <section>
             <h2 className="mb-3 text-lg font-bold">Kỹ năng</h2>

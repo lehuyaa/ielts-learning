@@ -38,8 +38,22 @@ func WritingRubric(level string) string {
 	case "A2":
 		return "A2: expect 8-12 sentences (about 80-120 words) with a clear beginning and end. Check tense consistency (past simple, present perfect, going to / will) and reward linking words such as because, so, but, then, after that."
 	case "B1":
-		return "B1: expect connected paragraphs, a range of tenses and linking words, and opinions with reasons."
+		return "B1: expect 2-4 paragraphs: an email, letter or story of about 120-150 words, or an opinion essay of about 150-180 words with an introduction, body paragraphs and a conclusion. Check a range of tenses (narrative tenses, present perfect continuous, passives, conditionals), linking words (however, although, in addition, as a result, on the other hand) and that every opinion has a reason or an example. Mention it when the text is much shorter or longer than asked or is not in paragraphs."
 	default:
 		return Normalize(level) + ": expect clear, well organised text with a range of structures."
+	}
+}
+
+// StudyHours is the Cambridge guided-learning time for one level on top of
+// the previous one (spec §2.5): A1 90-100 h from zero, A2 90-100 h more,
+// B1 180-200 h more, B2 about 150-200 h more.
+func StudyHours(level string) (int, int) {
+	switch Normalize(level) {
+	case "B1":
+		return 180, 200
+	case "B2":
+		return 150, 200
+	default:
+		return 90, 100
 	}
 }

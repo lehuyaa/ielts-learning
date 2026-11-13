@@ -25,8 +25,12 @@ LEVEL = "A1"
 PREFIX = "a1"      # slug prefix of the level
 WEEK = "w1"
 WEEK_NUMBER = 1
-# Longest sentence (words) in an exercise, per level (spec §2.4).
+# Longest sentence (words) in an exercise, per level (spec §2.4, §2.6).
 MAX_WORDS = {"A1": 12, "A2": 15, "B1": 20}
+# Passage length in words (bodyText, speaker labels included), per level:
+# (listening min, max), (reading min, max) (spec §2.4, §2.6; Task 88).
+# A1 is not checked.
+PASSAGE_WORDS = {"A2": ((170, 260), (150, 250)), "B1": ((300, 450), (250, 400))}
 k = ""             # key of the lesson being written ("l1"…, "rv")
 audio_lines = {}   # audio key -> (text spoken, voice or "")
 passages = []      # listening/reading texts (docs/foundation-spec.md §3.3)
@@ -39,6 +43,8 @@ ROLE_PLAY_INSTRUCTIONS = {
     "A1": "Đóng vai trong tình huống của bài. AI nói chậm, câu ngắn; bí thì bấm Gợi ý. Kết thúc để xem báo cáo.",
     "A2": "Đóng vai trong tình huống của bài. Sẽ có một trục trặc nhỏ: bạn tự xử lý bằng tiếng Anh. "
           "Bí thì bấm Gợi ý. Kết thúc để xem báo cáo.",
+    "B1": "Đóng vai trong tình huống của bài (12 lượt). AI sẽ hỏi thêm vì sao / như thế nào và có lúc không đồng ý: "
+          "hãy giải thích và bảo vệ ý kiến của bạn. Bí thì bấm Gợi ý. Kết thúc để xem báo cáo.",
 }
 
 # Speaker voices: generate_lesson_audio.sh maps "female" / "male" to an
@@ -358,6 +364,9 @@ def finish(lessons, topic, role_plays, writing_keys=None):
     long_sentences = too_long_sentences(lessons)
     if long_sentences and LEVEL != "A1":
         sys.exit(f"sentences longer than {MAX_WORDS.get(LEVEL)} words for {LEVEL}:\n  " + "\n  ".join(long_sentences))
+    bad_lengths = passage_length_errors()
+    if bad_lengths:
+        sys.exit(f"passages outside the {LEVEL} length:\n  " + "\n  ".join(bad_lengths))
 
     with open(f"week-{WEEK_NUMBER}.json", "w", encoding="utf-8") as fh:
         json.dump(bundle, fh, ensure_ascii=False, indent=2)
@@ -390,4 +399,20 @@ def too_long_sentences(lessons):
                         words = re.findall(r"[\w'’-]+", sentence)
                         if len(words) > limit:
                             found.append(f"{item['slug']}: {sentence}")
+    return found
+
+
+def passage_length_errors():
+    """Listening and reading passages outside the level's word range
+    (PASSAGE_WORDS; Task 88). Listening passages are the ones whose slug ends
+    in "-dialogue"; review-week texts are checked the same way."""
+    if LEVEL not in PASSAGE_WORDS:
+        return []
+    listening_range, reading_range = PASSAGE_WORDS[LEVEL]
+    found = []
+    for passage in passages:
+        words = len(re.findall(r"[\w'-]+", passage["bodyText"]))
+        low, high = listening_range if passage["slug"].endswith("-dialogue") else reading_range
+        if not low <= words <= high:
+            found.append(f"{passage['slug']}: {words} words (expected {low}-{high})")
     return found
