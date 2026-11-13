@@ -2363,6 +2363,16 @@ Checklist:
 - Every lesson of A1 weeks 5-8 and A2 can be completed end-to-end; fast-track tests and connected-speech feedback are correct.
 - Full study run by the learner; content fixes logged and applied.
 
+Status: automated QA done; the learner's study run is next. Checked on a fresh database copy with new learners:
+
+- Content links (A1 weeks 5-8, A2 weeks 1-8): every vocabulary, grammar, scenario and passage slug resolves, every audio URL is in a manifest, no duplicate exercises or options, sentence limits respected (2 A1 stretch items of 13 words kept).
+- End-to-end through the API: all 160 CORE lessons from A1 Week 1 to A2 Week 8 in order, 3,143 answers all graded correct, 255 checkpoint items; each lesson stays locked until the previous one is done, each week until its checkpoint, A2 until the A1 final test; A1 and A2 are then marked done on the dashboard and roadmap (Task 86). Checkpoint role-plays were recorded as finished sessions (the AI was not called).
+- Fast track: lesson test-out (6 items; a pass completes the lesson with 10 XP and opens the next one; a fail logs the mistakes, keeps the next lesson locked and refuses a second try the same day); week test-out at 85 (week done, next week open; second early try the same day refused); all 16 weeks of A1 and A2 skipped with week tests, which also completes both levels; 72 A2 lesson test-outs passed (items drawn include connected-speech dictation, numbers, gap fill, stress and error correction).
+- Connected speech: 234 items, all 7 rule cards present. Fix: dictation typed as heard (`I'm gonna…`, `wanna`) or without apostrophes (`Im`, `dont`) was graded wrong; normalisation now accepts them (spec §5.2), and the A2 notes say gonna / wanna are fine in dictation but not in writing (`week-5.json`, `week-8.json`, `a2-sounds.json` rebuilt).
+- UI (Playwright): every exercise of 15 lessons (one per week of A1 5-8 and A2 1-8, plus the A1 final, mid-A2 and end-of-A2 tests) answered by clicking and typing: all graded correct, no page errors; an unfinished attempt resumes where it stopped; no horizontal scroll at phone width.
+
+Study run (learner): re-import `week-5.json`, `week-8.json` and `a2-sounds.json`, generate the lesson audio, then study and note anything odd (audio, a hard or unnatural sentence, an answer that should be accepted, an AI partner that drifts) with the lesson name; the fixes are logged here.
+
 # Part 4 - B1 Intermediate (Bridge to IELTS)
 
 Goal of Part 4: B1 in 16 weeks (about 190-200 hours, Cambridge guided learning hours 350-400 from zero), with about 1,400 new words and phrases and grammar G25-G39, so the learner can move on to the IELTS course (B1 ≈ IELTS 4.0-5.0). Everyday situations stay the core; IELTS task shapes (long texts with True / False / Not Given and matching headings, the long turn, the opinion essay) come in step by step. Spec: `docs/foundation-spec.md` §1.2, §2.5, §2.6. Same conventions as Parts 2-3; B1 content prefix `b1-`, built in `content/b1/` with the shared `lesson_kit.py`. Start after Task 87.
