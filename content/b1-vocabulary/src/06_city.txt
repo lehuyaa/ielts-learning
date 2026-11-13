@@ -1,0 +1,93 @@
+## b1-city-country-and-transport | City, Country & Transport | Cuộc sống thành phố và nông thôn, giao thông, lái xe và biển báo | car | slate
+### City Life
+lively|adjective|sôi động, náo nhiệt|full of energy and things happening|The old quarter is lively at night.|Phố cổ rất sôi động vào ban đêm.
+dull|adjective|buồn tẻ|boring, not interesting|The town is pleasant but a bit dull.|Thị trấn dễ chịu nhưng hơi buồn tẻ.
+nightlife|noun|cuộc sống về đêm|entertainment such as bars and clubs at night|Ho Chi Minh City has amazing nightlife.|Thành phố Hồ Chí Minh có cuộc sống về đêm tuyệt vời.
+rush hour|phrase|giờ cao điểm|the busy time when people travel to or from work|Avoid driving during rush hour.|Tránh lái xe vào giờ cao điểm.
+congestion|noun|sự tắc nghẽn|too many vehicles on the roads|The new metro should reduce congestion.|Tuyến metro mới sẽ giảm ùn tắc.
+crime rate|phrase|tỷ lệ tội phạm|the number of crimes in a place|The crime rate in this area is low.|Tỷ lệ tội phạm ở khu này thấp.
+downtown|noun|trung tâm thành phố|the main business area of a city|Our office is downtown, near the river.|Văn phòng chúng tôi ở trung tâm, gần sông.
+district|noun|quận, khu vực|an area of a city or country|We live in a quiet district of Hanoi.|Chúng tôi sống ở một quận yên tĩnh của Hà Nội.
+residential|adjective|thuộc khu dân cư|having houses rather than offices or shops|This is a residential area, so there are no factories.|Đây là khu dân cư nên không có nhà máy.
+skyscraper|noun|tòa nhà chọc trời|a very tall building|The view from the top of the skyscraper is amazing.|Tầm nhìn từ đỉnh tòa nhà chọc trời thật tuyệt.
+urban|adjective|thuộc đô thị|connected with towns and cities|Urban areas are growing very fast.|Các khu đô thị đang phát triển rất nhanh.
+stressful|adjective|căng thẳng|making you feel worried|Driving in the city center is stressful.|Lái xe ở trung tâm thành phố rất căng thẳng.
+nowhere to park|phrase|không có chỗ đỗ xe|no space to leave your car|There's nowhere to park near the market.|Gần chợ chẳng có chỗ nào đỗ xe.
+variety|noun|sự đa dạng|many different kinds of things|The city offers a variety of restaurants.|Thành phố có đủ loại nhà hàng.
+### Life in the Country
+countryside|noun|vùng nông thôn|land outside towns, with fields and trees|We drove through beautiful countryside.|Chúng tôi lái xe qua vùng quê tuyệt đẹp.
+scenery|noun|phong cảnh|the natural features of an area|The scenery in Ha Giang is breathtaking.|Phong cảnh ở Hà Giang đẹp ngỡ ngàng.
+landscape|noun|cảnh quan|everything you can see across an area of land|Rice fields are part of the landscape here.|Ruộng lúa là một phần cảnh quan ở đây.
+rural|adjective|thuộc nông thôn|connected with the countryside|Many young people leave rural areas for the cities.|Nhiều người trẻ rời nông thôn lên thành phố.
+remote|adjective|xa xôi, hẻo lánh|far from towns and other people|They live in a remote village in the mountains.|Họ sống ở một ngôi làng hẻo lánh trên núi.
+peaceful|adjective|yên bình|quiet and calm|The village is peaceful in the early morning.|Ngôi làng thật yên bình vào sáng sớm.
+fresh air|phrase|không khí trong lành|clean air outside|Let's go for a walk and get some fresh air.|Đi dạo hít thở không khí trong lành đi.
+crop|noun|cây trồng, vụ mùa|plants grown by farmers for food|Rice is the main crop in this region.|Lúa là cây trồng chính ở vùng này.
+harvest|noun|vụ thu hoạch|the time when crops are collected|The whole family helps with the harvest.|Cả gia đình cùng giúp thu hoạch.
+farming|noun|nghề nông|the job of growing crops or keeping animals|Most people here make a living from farming.|Hầu hết người dân ở đây sống bằng nghề nông.
+stream|noun|con suối|a small river|The children played in the stream.|Bọn trẻ chơi đùa dưới suối.
+woods|noun|khu rừng nhỏ|an area with many trees|We went for a walk in the woods.|Chúng tôi đi dạo trong rừng.
+footpath|noun|đường mòn đi bộ|a narrow path for people to walk on|Follow the footpath along the river.|Đi theo con đường mòn dọc sông.
+surrounded by|phrase|được bao quanh bởi|having something all around|The house is surrounded by rice fields.|Ngôi nhà được bao quanh bởi những cánh đồng lúa.
+### In Town
+town center|phrase|trung tâm thị trấn|the main part of a town|The town center is busy on weekends.|Trung tâm thị trấn đông đúc vào cuối tuần.
+fountain|noun|đài phun nước|a structure that sends water into the air|Children played around the fountain.|Trẻ em chơi đùa quanh đài phun nước.
+mosque|noun|nhà thờ Hồi giáo|a building where Muslims pray|There is a beautiful mosque in the old town.|Có một nhà thờ Hồi giáo đẹp ở phố cổ.
+packed|adjective|chật kín|very crowded|The bus was packed with students.|Xe buýt chật kín học sinh.
+canal|noun|kênh đào|a long passage of water made by people|Boats travel along the canal.|Thuyền đi dọc con kênh.
+pavement|noun|vỉa hè (Anh)|the path at the side of a road|Motorbikes are parked all over the pavement.|Xe máy đỗ kín vỉa hè.
+traffic lights|phrase|đèn giao thông|lights that tell cars when to stop and go|Turn left at the traffic lights.|Rẽ trái ở đèn giao thông.
+main road|phrase|đường chính|a large, important road|Our house is near the main road.|Nhà chúng tôi gần đường chính.
+crossroads|noun|ngã tư|a place where two roads cross|Go straight on at the crossroads.|Đi thẳng qua ngã tư.
+junction|noun|nút giao|a place where roads join|There was an accident at the junction.|Có một vụ tai nạn ở nút giao.
+round the corner|phrase|ngay góc phố|very near, just past the corner|The bakery is just round the corner.|Tiệm bánh ngay góc phố.
+ask the way|phrase|hỏi đường|to ask how to get somewhere|We were lost, so we asked the way.|Chúng tôi bị lạc nên phải hỏi đường.
+### Getting Around
+public transport|phrase|phương tiện công cộng|buses and trains for everyone to use|Public transport in the city is cheap.|Phương tiện công cộng trong thành phố rẻ.
+commuter|noun|người đi làm xa|a person who travels to work every day|The train was full of commuters.|Con tàu đầy những người đi làm.
+catch the bus|phrase|bắt xe buýt|to get on a bus to travel|I catch the bus at the corner every morning.|Sáng nào tôi cũng bắt xe buýt ở góc phố.
+miss the train|phrase|lỡ tàu|to arrive too late to get on a train|Hurry up, or we'll miss the train.|Nhanh lên kẻo lỡ tàu.
+give someone a ride|phrase|cho ai đi nhờ xe|to take someone somewhere in your car|Can you give me a ride to the station?|Bạn cho tôi đi nhờ ra ga được không?
+drop off|phrasal verb|thả ai xuống, đưa đến|to take someone to a place and leave them there|I'll drop you off at the airport.|Tôi sẽ đưa bạn ra sân bay.
+cycle lane|phrase|làn đường xe đạp|part of a road only for bicycles|The new road has a cycle lane.|Con đường mới có làn dành cho xe đạp.
+cyclist|noun|người đi xe đạp|a person who rides a bicycle|Drivers should be careful of cyclists.|Người lái xe nên cẩn thận với người đi xe đạp.
+get stuck|phrase|bị kẹt|to be unable to move|We got stuck in traffic for an hour.|Chúng tôi bị kẹt xe một tiếng.
+### Vehicles and Tickets
+fare|noun|giá vé|the money you pay to travel|Bus fares went up this year.|Giá vé xe buýt tăng năm nay.
+single ticket|phrase|vé một chiều|a ticket for a journey to a place but not back|A single ticket to Hai Phong, please.|Cho tôi một vé một chiều đi Hải Phòng.
+season ticket|phrase|vé tháng, vé dài hạn|a ticket you use many times over a period|A season ticket saves commuters money.|Vé tháng giúp người đi làm tiết kiệm tiền.
+ferry|noun|phà|a boat that carries people and vehicles|We took the ferry to Cat Ba island.|Chúng tôi đi phà ra đảo Cát Bà.
+vehicle|noun|phương tiện giao thông|a machine for carrying people, such as a car or bus|No vehicles are allowed in the walking street.|Không phương tiện nào được vào phố đi bộ.
+coach|noun|xe khách|a comfortable bus for long journeys|We took a coach from Hanoi to Hai Phong.|Chúng tôi đi xe khách từ Hà Nội đến Hải Phòng.
+lorry|noun|xe tải (Anh)|a large vehicle for carrying goods|A lorry was blocking the road.|Một chiếc xe tải đang chặn đường.
+taxi rank|phrase|bến taxi|a place where taxis wait|There's a taxi rank outside the station.|Có một bến taxi bên ngoài nhà ga.
+car park|phrase|bãi đỗ xe|an area or building where cars are parked|The car park is full.|Bãi đỗ xe đã kín chỗ.
+swerve|verb|bẻ lái đột ngột|to change direction suddenly|The driver swerved to avoid a dog.|Tài xế bẻ lái để tránh một con chó.
+### On the Road
+pedestrian|noun|người đi bộ|a person walking in the street|The street is closed to cars and open to pedestrians.|Con phố cấm ô tô và chỉ dành cho người đi bộ.
+sidewalk|noun|vỉa hè|the path at the side of a road for people to walk on|Motorbikes are often parked on the sidewalk.|Xe máy thường đỗ trên vỉa hè.
+crosswalk|noun|vạch sang đường|a marked place where people cross a road|Always cross at the crosswalk.|Luôn sang đường ở vạch dành cho người đi bộ.
+speed limit|phrase|giới hạn tốc độ|the fastest speed allowed on a road|The speed limit here is forty kilometers per hour.|Giới hạn tốc độ ở đây là bốn mươi cây số một giờ.
+road sign|phrase|biển báo giao thông|a sign giving information to drivers|I didn't see the road sign in the dark.|Tôi không thấy biển báo trong bóng tối.
+intersection|noun|ngã tư, giao lộ|a place where roads cross|Turn right at the next intersection.|Rẽ phải ở ngã tư tiếp theo.
+roundabout|noun|vòng xuyến|a circle where several roads meet|Take the second exit at the roundabout.|Đi lối ra thứ hai ở vòng xuyến.
+lane|noun|làn đường|a part of a road for one line of traffic|Stay in the right lane.|Đi đúng làn bên phải.
+overtake|verb|vượt (xe)|to go past another vehicle|Never overtake on a bend.|Đừng bao giờ vượt xe ở khúc cua.
+brake|verb|phanh|to make a vehicle go slower|I braked suddenly when a dog ran into the road.|Tôi phanh gấp khi một con chó chạy ra đường.
+crash into|phrasal verb|đâm vào|to hit something with a vehicle|A car crashed into a tree last night.|Tối qua một chiếc ô tô đâm vào cây.
+driving license|phrase|giấy phép lái xe|an official document that allows you to drive|You need a driving license to rent a car.|Bạn cần bằng lái để thuê ô tô.
+flat tire|phrase|lốp bị xẹp|a tire with no air in it|We had a flat tire on the way to Da Lat.|Trên đường đi Đà Lạt xe chúng tôi bị xẹp lốp.
+gas station|phrase|trạm xăng|a place where you buy fuel for vehicles|Let's stop at the next gas station.|Dừng ở trạm xăng tới nhé.
+### Signs and Directions
+directions|noun|chỉ đường|instructions on how to get somewhere|Can you give me directions to the museum?|Bạn chỉ đường cho tôi đến bảo tàng được không?
+signpost|noun|biển chỉ đường|a sign at the side of a road showing directions|Follow the signposts to the beach.|Đi theo biển chỉ đường ra bãi biển.
+end up|phrasal verb|cuối cùng lại (ở đâu)|to finally be in a place you did not plan|We got lost and ended up in the wrong village.|Chúng tôi lạc và cuối cùng đến nhầm làng.
+via|preposition|qua, thông qua|going through a place|We flew to London via Dubai.|Chúng tôi bay đến London quá cảnh Dubai.
+no entry|phrase|cấm vào|you are not allowed to go in here|There's a "No entry" sign on the door.|Trên cửa có biển "Cấm vào".
+keep off|phrasal verb|tránh xa, không giẫm lên|to stay away from something|Please keep off the grass.|Vui lòng không giẫm lên cỏ.
+warning|noun|lời cảnh báo|a statement that tells you about a danger|The sign gives a warning about falling rocks.|Biển báo cảnh báo về đá rơi.
+fragile|adjective|dễ vỡ|easily broken|The box says "Fragile", so be careful.|Hộp ghi "Dễ vỡ" nên hãy cẩn thận.
+sold out|phrase|bán hết|with no tickets or goods left|The concert tickets sold out in an hour.|Vé buổi hòa nhạc bán hết trong một giờ.
+in progress|phrase|đang diễn ra|happening now|Quiet, please: exam in progress.|Xin giữ trật tự: đang thi.
+mind your head|phrase|cẩn thận đụng đầu|be careful not to hit your head|Mind your head; the door is low.|Cẩn thận đụng đầu, cửa thấp đấy.
+unattended|adjective|không có người trông|not watched by anyone|Do not leave bags unattended.|Không để hành lý không người trông coi.

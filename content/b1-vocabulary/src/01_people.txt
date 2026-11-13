@@ -1,0 +1,100 @@
+## b1-people-and-relationships | People & Relationships | Tính cách, cảm xúc, gia đình, các giai đoạn cuộc đời và các mối quan hệ | users | rose
+### Describing Character
+intelligent|adjective|thông minh|good at learning and understanding things|She is very intelligent and learns new languages quickly.|Cô ấy rất thông minh và học ngoại ngữ nhanh.
+pleasant|adjective|dễ chịu|nice and enjoyable|Our new manager is a pleasant woman who always smiles.|Quản lý mới của chúng tôi là một người dễ chịu, luôn tươi cười.
+unpleasant|adjective|khó chịu|not nice or enjoyable|He made an unpleasant comment about my clothes.|Anh ta đưa ra một nhận xét khó chịu về quần áo của tôi.
+dishonest|adjective|không trung thực|not telling the truth|It was dishonest of him to keep the money.|Anh ta giữ số tiền đó là không trung thực.
+unreliable|adjective|không đáng tin cậy|that you cannot trust to do things well|The old bus service was very unreliable.|Dịch vụ xe buýt cũ rất thất thường, không đáng tin.
+anxious|adjective|lo lắng|worried and nervous about something|I always feel anxious before a job interview.|Tôi luôn thấy lo lắng trước buổi phỏng vấn xin việc.
+mature|adjective|chín chắn, trưởng thành|behaving like a sensible adult|He is only sixteen, but he is very mature.|Cậu ấy mới mười sáu tuổi nhưng rất chín chắn.
+stubborn|adjective|bướng bỉnh|not willing to change your opinion|My grandfather is too stubborn to see a doctor.|Ông tôi bướng đến mức không chịu đi khám bác sĩ.
+loyal|adjective|trung thành|always supporting a person or group|Lan has been a loyal friend for twenty years.|Lan là một người bạn trung thành suốt hai mươi năm.
+moody|adjective|thất thường, hay cáu|often changing from happy to angry or sad|Teenagers can be moody in the morning.|Tuổi mới lớn có thể hay cáu vào buổi sáng.
+optimistic|adjective|lạc quan|expecting good things to happen|I am optimistic about the result of the exam.|Tôi lạc quan về kết quả kỳ thi.
+pessimistic|adjective|bi quan|expecting bad things to happen|Don't be so pessimistic; the plan might work.|Đừng bi quan thế; kế hoạch có thể thành công mà.
+sense of humor|phrase|óc hài hước|the ability to laugh and make people laugh|My boss has a great sense of humor.|Sếp tôi có óc hài hước tuyệt vời.
+talented|adjective|có tài|having a natural ability to do something well|She is a talented singer and dancer.|Cô ấy là một ca sĩ kiêm vũ công có tài.
+### Feelings and Emotions
+emotion|noun|cảm xúc|a strong feeling such as love or anger|She found it hard to hide her emotions.|Cô ấy thấy khó giấu cảm xúc của mình.
+emotional|adjective|xúc động, dễ xúc động|showing strong feelings|The wedding was very emotional, and many people cried.|Đám cưới rất xúc động, nhiều người đã khóc.
+mood|noun|tâm trạng|the way you feel at a particular time|You seem to be in a good mood today.|Hôm nay trông bạn có vẻ đang vui.
+anger|noun|sự tức giận|a strong feeling of being angry|He couldn't hide his anger when he lost.|Anh ấy không giấu được sự tức giận khi thua.
+anxiety|noun|sự lo âu|a feeling of worry about what may happen|Exams cause a lot of anxiety for students.|Các kỳ thi gây nhiều lo âu cho học sinh.
+jealousy|noun|sự ghen tị|an unhappy feeling because someone has something you want|Jealousy can destroy a friendship.|Sự ghen tị có thể phá hỏng một tình bạn.
+pride|noun|niềm tự hào|a feeling of pleasure because of something you did|She spoke with pride about her son's success.|Cô ấy nói về thành công của con trai với niềm tự hào.
+curiosity|noun|sự tò mò|the wish to know about something|Out of curiosity, I opened the box.|Vì tò mò, tôi đã mở chiếc hộp.
+curious|adjective|tò mò|wanting to know about something|Children are curious about everything around them.|Trẻ con tò mò về mọi thứ xung quanh.
+confusion|noun|sự bối rối, nhầm lẫn|a state of not understanding something|There was some confusion about the meeting time.|Đã có chút nhầm lẫn về giờ họp.
+depressed|adjective|chán nản, trầm cảm|very unhappy for a long time|He felt depressed after he lost his job.|Anh ấy thấy chán nản sau khi mất việc.
+miserable|adjective|khổ sở, buồn bã|very unhappy|I was miserable because of the rain all week.|Tôi buồn chán vì mưa cả tuần.
+relieved|adjective|nhẹ nhõm|happy because a worry has gone|I was relieved when the test was finally over.|Tôi thấy nhẹ nhõm khi bài kiểm tra cuối cùng cũng xong.
+frustrated|adjective|bực bội, nản lòng|annoyed because you cannot do what you want|I get frustrated when my computer is slow.|Tôi bực mình khi máy tính chạy chậm.
+hopeful|adjective|đầy hy vọng|believing that something good will happen|We are hopeful that the weather will improve.|Chúng tôi hy vọng thời tiết sẽ tốt hơn.
+upset about|phrase|buồn phiền về|unhappy because something bad happened|She was upset about the comments on her photo.|Cô ấy buồn vì những bình luận về tấm ảnh của mình.
+### Family and Friends
+relatives|noun|họ hàng|people in your family|We visit our relatives in the countryside every Tet.|Tết nào chúng tôi cũng về thăm họ hàng ở quê.
+nephew|noun|cháu trai (con anh chị em)|the son of your brother or sister|My nephew starts primary school next month.|Cháu trai tôi tháng sau vào lớp một.
+niece|noun|cháu gái (con anh chị em)|the daughter of your brother or sister|I bought my niece a book for her birthday.|Tôi mua cho cháu gái một cuốn sách nhân dịp sinh nhật.
+twins|noun|cặp song sinh|two children born to the same mother at the same time|The twins look exactly the same.|Cặp song sinh trông giống hệt nhau.
+only child|phrase|con một|a child with no brothers or sisters|As an only child, I often played alone.|Là con một, tôi thường chơi một mình.
+stepfather|noun|bố dượng|the man who is married to your mother but is not your father|My stepfather taught me to ride a bike.|Bố dượng dạy tôi đi xe đạp.
+in-laws|noun|nhà chồng, nhà vợ|the parents and family of your husband or wife|We spend the weekend with my in-laws.|Chúng tôi ở với bố mẹ chồng vào cuối tuần.
+close family|phrase|gia đình ruột thịt|your parents, children, brothers and sisters|Only close family came to the ceremony.|Chỉ gia đình ruột thịt đến dự buổi lễ.
+friendship|noun|tình bạn|the relationship between friends|Our friendship started at university.|Tình bạn của chúng tôi bắt đầu từ thời đại học.
+get to know|phrase|làm quen, tìm hiểu|to learn more about a person|It takes time to get to know new colleagues.|Cần thời gian để làm quen với đồng nghiệp mới.
+fall out with|phrasal verb|giận nhau, cãi nhau với|to stop being friendly after an argument|She fell out with her best friend over money.|Cô ấy giận người bạn thân vì chuyện tiền bạc.
+make up|phrasal verb|làm lành|to become friends again after an argument|They argued, but they made up the next day.|Họ cãi nhau nhưng hôm sau đã làm lành.
+have in common|phrase|có điểm chung|to share the same interests or ideas|We have a lot in common, like music and travel.|Chúng tôi có nhiều điểm chung như âm nhạc và du lịch.
+look up to|phrasal verb|kính trọng, ngưỡng mộ|to admire and respect someone|I have always looked up to my older brother.|Tôi luôn ngưỡng mộ anh trai mình.
+### Growing Up and Life Stages
+birth|noun|sự ra đời, sinh|the time when a baby is born|Please write your date of birth here.|Vui lòng ghi ngày sinh của bạn ở đây.
+toddler|noun|trẻ mới biết đi|a young child who has just learned to walk|Toddlers need to be watched all the time.|Trẻ mới biết đi cần được trông chừng suốt.
+teens|noun|tuổi thiếu niên (13-19)|the years of your life between thirteen and nineteen|She started working in her late teens.|Cô ấy bắt đầu đi làm khi mới ngoài mười tám.
+adult|noun|người trưởng thành|a person who is fully grown|Tickets cost 50,000 dong for adults.|Vé người lớn giá 50.000 đồng.
+adulthood|noun|tuổi trưởng thành|the time of your life when you are an adult|Many habits continue into adulthood.|Nhiều thói quen kéo dài đến tuổi trưởng thành.
+middle-aged|adjective|trung niên|about 45 to 60 years old|A middle-aged man helped me with my bags.|Một người đàn ông trung niên giúp tôi mang hành lý.
+elderly|adjective|cao tuổi|old (a polite word)|We should give our seats to elderly people.|Chúng ta nên nhường ghế cho người cao tuổi.
+retirement|noun|sự nghỉ hưu|the time when you stop working because of age|My father enjoys his retirement in the garden.|Bố tôi tận hưởng thời gian nghỉ hưu bên khu vườn.
+bring up|phrasal verb|nuôi dạy|to look after a child until it is an adult|She was brought up by her grandparents.|Cô ấy được ông bà nuôi dạy.
+in your twenties|phrase|ở độ tuổi hai mươi|aged between twenty and twenty-nine|Most of my friends are in their twenties.|Hầu hết bạn tôi ở độ tuổi hai mươi.
+generation|noun|thế hệ|all the people born at about the same time|The young generation spends hours online.|Thế hệ trẻ dành hàng giờ trên mạng.
+upbringing|noun|sự nuôi dạy, giáo dục|the way you are treated and taught as a child|She had a strict upbringing.|Cô ấy được nuôi dạy rất nghiêm khắc.
+### Love and Marriage
+go out with|phrasal verb|hẹn hò với|to have a romantic relationship with someone|He has been going out with Mai for a year.|Anh ấy hẹn hò với Mai được một năm rồi.
+fall in love with|phrase|phải lòng, yêu|to start to love someone romantically|They fell in love with each other on a trip.|Họ phải lòng nhau trong một chuyến đi.
+get engaged|phrase|đính hôn|to agree to marry someone|My sister got engaged last weekend.|Chị tôi đã đính hôn cuối tuần trước.
+engagement|noun|lễ đính hôn, sự đính hôn|an agreement to marry|They had their engagement party at a restaurant.|Họ tổ chức tiệc đính hôn ở một nhà hàng.
+bride|noun|cô dâu|a woman on her wedding day|The bride wore a red ao dai.|Cô dâu mặc áo dài đỏ.
+groom|noun|chú rể|a man on his wedding day|The groom gave a short speech.|Chú rể có bài phát biểu ngắn.
+ceremony|noun|buổi lễ|a formal event for a special occasion|The wedding ceremony started at ten.|Lễ cưới bắt đầu lúc mười giờ.
+honeymoon|noun|tuần trăng mật|a holiday after a wedding|They went to Phu Quoc for their honeymoon.|Họ đi Phú Quốc hưởng tuần trăng mật.
+get divorced|phrase|ly hôn|to legally end a marriage|His parents got divorced when he was ten.|Bố mẹ anh ấy ly hôn khi anh ấy mười tuổi.
+expecting a baby|phrase|sắp có em bé|going to have a baby|They are expecting their first baby in May.|Họ sắp có con đầu lòng vào tháng Năm.
+romantic|adjective|lãng mạn|connected with love|We had a romantic dinner by the river.|Chúng tôi có bữa tối lãng mạn bên sông.
+### People Around You
+acquaintance|noun|người quen|a person you know a little but who is not a close friend|He's not a friend, just an acquaintance from work.|Anh ấy không phải bạn, chỉ là người quen ở chỗ làm.
+fiancé|noun|chồng sắp cưới|the man someone is going to marry|Let me introduce my fiancé, Minh.|Để tôi giới thiệu chồng sắp cưới của tôi, Minh.
+widow|noun|góa phụ|a woman whose husband has died|She has been a widow for ten years.|Bà ấy đã góa chồng mười năm.
+stepmother|noun|mẹ kế|the wife of your father who is not your mother|He gets on well with his stepmother.|Cậu ấy rất hợp với mẹ kế.
+half-brother|noun|anh/em cùng cha khác mẹ (hoặc ngược lại)|a brother who has only one parent the same as you|My half-brother lives in Canada.|Người anh cùng cha khác mẹ của tôi sống ở Canada.
+ancestor|noun|tổ tiên|a family member who lived a long time ago|We pray to our ancestors at Tet.|Chúng tôi thắp hương cho tổ tiên vào dịp Tết.
+adopt|verb|nhận con nuôi|to take another person's child into your family legally|They adopted a baby girl last year.|Họ nhận nuôi một bé gái năm ngoái.
+raise|verb|nuôi nấng|to look after a child until it is an adult|She raised three children on her own.|Bà ấy một mình nuôi ba người con.
+roommate|noun|bạn cùng phòng|a person you share a room or apartment with|My roommate is from Japan.|Bạn cùng phòng của tôi là người Nhật.
+wedding anniversary|phrase|kỷ niệm ngày cưới|the date of the wedding in each following year|It's our tenth wedding anniversary today.|Hôm nay là kỷ niệm mười năm ngày cưới của chúng tôi.
+propose|verb|cầu hôn|to ask someone to marry you|He proposed to her on the beach.|Anh ấy cầu hôn cô ấy trên bãi biển.
+respect|verb|tôn trọng|to have a good opinion of someone|I respect my teacher a lot.|Tôi rất tôn trọng thầy giáo của mình.
+admire|verb|ngưỡng mộ|to like and respect someone very much|I admire people who work hard.|Tôi ngưỡng mộ những người làm việc chăm chỉ.
+encourage|verb|khuyến khích, động viên|to give someone support and confidence|My parents encouraged me to study abroad.|Bố mẹ khuyến khích tôi đi du học.
+blame|verb|đổ lỗi|to say someone is responsible for something bad|Don't blame me. It wasn't my fault.|Đừng đổ lỗi cho tôi. Đó không phải lỗi của tôi.
+### Character and Appearance
+bossy|adjective|hách dịch, thích ra lệnh|always telling other people what to do|My older sister is very bossy.|Chị gái tôi rất thích ra lệnh.
+ashamed|adjective|xấu hổ|feeling bad about something you did|I was ashamed of my behavior.|Tôi thấy xấu hổ về cách cư xử của mình.
+furious|adjective|giận dữ|extremely angry|Dad was furious when I crashed the car.|Bố nổi giận khi tôi làm hỏng xe.
+thrilled|adjective|vui mừng khôn xiết|very pleased and excited|We were thrilled with the news.|Chúng tôi vô cùng vui mừng trước tin này.
+considerate|adjective|chu đáo, biết nghĩ cho người khác|kind and thinking of other people|It was considerate of you to call.|Bạn thật chu đáo khi gọi điện.
+well-built|adjective|vạm vỡ|having a strong, large body|The guard was tall and well-built.|Người bảo vệ cao lớn và vạm vỡ.
+mustache|noun|ria mép|hair that grows above a man's mouth|My grandfather has a white mustache.|Ông tôi có bộ ria mép bạc trắng.
+wrinkles|noun|nếp nhăn|lines on the skin of older people|My grandmother has wrinkles around her eyes.|Bà tôi có nếp nhăn quanh mắt.
+freckles|noun|tàn nhang|small brown spots on the skin|She has red hair and freckles.|Cô ấy có tóc đỏ và tàn nhang.
+elegant|adjective|thanh lịch|attractive and stylish|She looked elegant in her black dress.|Cô ấy trông thanh lịch trong chiếc váy đen.

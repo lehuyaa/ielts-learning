@@ -1,0 +1,96 @@
+## b1-technology-and-the-internet | Technology & the Internet | Thiết bị, máy tính, internet, phát minh và an toàn trên mạng | laptop | blue
+### Devices and Gadgets
+device|noun|thiết bị|a small machine or tool made for a special purpose|You can watch the course on any device.|Bạn có thể xem khóa học trên bất kỳ thiết bị nào.
+gadget|noun|đồ công nghệ nhỏ|a small, clever piece of equipment|My father loves buying new kitchen gadgets.|Bố tôi thích mua đồ công nghệ nhỏ cho nhà bếp.
+wireless|adjective|không dây|working without wires|I bought some wireless earphones.|Tôi đã mua tai nghe không dây.
+remote control|phrase|điều khiển từ xa|a device for controlling a TV from a distance|Where's the remote control?|Cái điều khiển ở đâu rồi?
+speaker|noun|loa|a device that the sound comes out of|These speakers are too quiet for a party.|Những chiếc loa này quá nhỏ cho một bữa tiệc.
+webcam|noun|webcam|a camera on a computer used for video calls|Turn on your webcam for the meeting.|Bật webcam lên để họp nhé.
+switch on|phrasal verb|bật|to start a machine or light|Switch on the light, please.|Bật đèn lên giúp tôi.
+unplug|verb|rút phích cắm|to take a plug out of the wall|Unplug the iron when you finish.|Rút phích bàn là khi bạn dùng xong.
+e-reader|noun|máy đọc sách điện tử|a device for reading books on a screen|I can carry a hundred books on my e-reader.|Tôi có thể mang cả trăm cuốn sách trong máy đọc sách.
+electronic|adjective|điện tử|using electricity and small computer parts|The shop sells electronic goods.|Cửa hàng bán đồ điện tử.
+user-friendly|adjective|dễ sử dụng|easy for people to use|The new app is very user-friendly.|Ứng dụng mới rất dễ sử dụng.
+instructions|noun|hướng dẫn sử dụng|information that tells you how to do something|Read the instructions before you use it.|Đọc hướng dẫn trước khi dùng.
+automatic|adjective|tự động|working by itself without a person|The doors are automatic.|Các cánh cửa là cửa tự động.
+### Using a Computer
+software|noun|phần mềm|programs used by a computer|You need to update the software.|Bạn cần cập nhật phần mềm.
+hardware|noun|phần cứng|the machine parts of a computer|The problem is with the hardware, not the program.|Vấn đề nằm ở phần cứng, không phải chương trình.
+folder|noun|thư mục|a place on a computer where files are kept|Put all the photos in one folder.|Hãy để tất cả ảnh vào một thư mục.
+click|verb|nhấp chuột|to press a button on a mouse|Click on the link to see the video.|Nhấp vào đường liên kết để xem video.
+scroll|verb|cuộn (màn hình)|to move text up or down on a screen|Scroll down to the bottom of the page.|Cuộn xuống cuối trang.
+swipe|verb|vuốt (màn hình)|to move your finger across a screen|Swipe left to see the next photo.|Vuốt sang trái để xem ảnh tiếp theo.
+copy and paste|phrase|sao chép và dán|to take text from one place and put it in another|Copy and paste the address into the email.|Sao chép và dán địa chỉ vào email.
+back up|phrasal verb|sao lưu|to make a copy of computer files|Always back up your work.|Luôn sao lưu công việc của bạn.
+backup|noun|bản sao lưu|a copy of computer files|I keep a backup on a USB drive.|Tôi giữ một bản sao lưu trong ổ USB.
+crash|verb|bị treo, sập (máy tính)|to suddenly stop working|My computer crashed and I lost my essay.|Máy tính bị treo và tôi mất bài luận.
+reboot|verb|khởi động lại|to start a computer again|Try rebooting your laptop.|Thử khởi động lại máy tính xem.
+go wrong|phrase|trục trặc|to stop working correctly|Something went wrong with the printer.|Máy in bị trục trặc gì đó.
+scan|verb|quét (tài liệu)|to copy a document into a computer|Please scan your passport and email it to me.|Vui lòng quét hộ chiếu và gửi email cho tôi.
+print out|phrasal verb|in ra|to make a paper copy of a document|Can you print out the ticket for me?|Bạn in vé ra giúp tôi được không?
+### The Internet
+browser|noun|trình duyệt|a program for looking at websites|Open the website in a different browser.|Mở trang web bằng trình duyệt khác.
+search engine|phrase|công cụ tìm kiếm|a website that helps you find information|I found the recipe with a search engine.|Tôi tìm thấy công thức nhờ công cụ tìm kiếm.
+sign up|phrasal verb|đăng ký (tài khoản)|to give your details to join something|Sign up with your email address.|Đăng ký bằng địa chỉ email của bạn.
+offline|adverb|ngoại tuyến|not connected to the internet|You can watch the videos offline.|Bạn có thể xem video khi không có mạng.
+Wi-Fi|noun|wifi|a way of connecting to the internet without wires|What's the Wi-Fi password?|Mật khẩu wifi là gì?
+bookmark|noun|dấu trang|a saved link to a website|I added the page to my bookmarks.|Tôi đã đánh dấu trang đó.
+data|noun|dữ liệu|information stored on a computer|The app collects data about your sleep.|Ứng dụng thu thập dữ liệu về giấc ngủ của bạn.
+digital|adjective|kỹ thuật số|using computer technology|Most people take digital photos now.|Giờ hầu hết mọi người chụp ảnh kỹ thuật số.
+online shopping|phrase|mua sắm trực tuyến|buying things on the internet|Online shopping saves me a lot of time.|Mua sắm trực tuyến giúp tôi tiết kiệm nhiều thời gian.
+e-book|noun|sách điện tử|a book you read on a screen|E-books are cheaper than paper books.|Sách điện tử rẻ hơn sách giấy.
+gaming|noun|chơi game điện tử|playing computer or video games|Online gaming is popular with teenagers.|Chơi game trực tuyến phổ biến với thanh thiếu niên.
+emoji|noun|biểu tượng cảm xúc|a small picture used in messages|She replied with a smiling emoji.|Cô ấy trả lời bằng một biểu tượng mặt cười.
+selfie|noun|ảnh tự sướng|a photo you take of yourself|We took a selfie in front of the lake.|Chúng tôi chụp ảnh tự sướng trước hồ.
+QR code|phrase|mã QR|a square pattern you scan with a phone|Scan the QR code to see the menu.|Quét mã QR để xem thực đơn.
+contactless|adjective|không chạm|paying by touching a card or phone on a machine|Contactless payment is quick and easy.|Thanh toán không chạm rất nhanh và tiện.
+### Staying Safe Online
+hacker|noun|tin tặc|a person who gets into computers illegally|Hackers stole the details of thousands of customers.|Tin tặc đánh cắp thông tin của hàng nghìn khách hàng.
+virus|noun|vi-rút máy tính|a program that damages computers|Don't open that file. It may have a virus.|Đừng mở tệp đó. Có thể nó có vi-rút.
+spam|noun|thư rác|unwanted emails, often advertisements|I get a lot of spam every day.|Ngày nào tôi cũng nhận nhiều thư rác.
+secure|adjective|an toàn, bảo mật|safe from attack or theft|Make sure the website is secure before you pay.|Hãy chắc chắn trang web an toàn trước khi thanh toán.
+personal information|phrase|thông tin cá nhân|facts about you such as your address|Never share your personal information with strangers.|Đừng bao giờ chia sẻ thông tin cá nhân với người lạ.
+identity theft|phrase|đánh cắp danh tính|using someone's personal details to commit crimes|Identity theft is becoming more common.|Đánh cắp danh tính ngày càng phổ biến.
+cyberbullying|noun|bắt nạt trên mạng|hurting or frightening someone online|Schools are trying to stop cyberbullying.|Các trường đang cố ngăn chặn bắt nạt trên mạng.
+log on|phrasal verb|đăng nhập|to start using a computer system|Log on with your student number.|Đăng nhập bằng mã số sinh viên.
+fake|adjective|giả|not real but made to look real|Be careful of fake websites.|Cẩn thận với các trang web giả.
+### Science and Inventions
+invent|verb|phát minh|to make something new for the first time|Who invented the telephone?|Ai đã phát minh ra điện thoại?
+invention|noun|phát minh|a new thing that someone has made|The wheel is one of the oldest inventions.|Bánh xe là một trong những phát minh lâu đời nhất.
+inventor|noun|nhà phát minh|a person who invents things|Edison was a famous inventor.|Edison là một nhà phát minh nổi tiếng.
+discover|verb|khám phá|to find something for the first time|Scientists discovered a new kind of frog.|Các nhà khoa học phát hiện một loài ếch mới.
+discovery|noun|sự khám phá|finding something new|The discovery of penicillin saved millions of lives.|Việc tìm ra penicillin đã cứu hàng triệu người.
+breakthrough|noun|bước đột phá|an important new discovery|Doctors have made a breakthrough in cancer research.|Các bác sĩ đã có bước đột phá trong nghiên cứu ung thư.
+robot|noun|người máy|a machine that can do work like a person|Robots build cars in this factory.|Người máy lắp ráp ô tô trong nhà máy này.
+artificial intelligence|phrase|trí tuệ nhân tạo|computers that can think and learn like people|Artificial intelligence can translate languages quickly.|Trí tuệ nhân tạo có thể dịch ngôn ngữ rất nhanh.
+virtual reality|phrase|thực tế ảo|computer images that make you feel you are in a real place|Virtual reality is used to train pilots.|Thực tế ảo được dùng để đào tạo phi công.
+satellite|noun|vệ tinh|a machine that goes around the earth in space|The TV signal comes from a satellite.|Tín hiệu truyền hình đến từ một vệ tinh.
+programmer|noun|lập trình viên|a person who writes computer programs|My brother works as a programmer.|Anh trai tôi làm lập trình viên.
+high-tech|adjective|công nghệ cao|using the most modern technology|They live in a high-tech house.|Họ sống trong một ngôi nhà công nghệ cao.
+outdated|adjective|lỗi thời|old and no longer useful|This phone is outdated now.|Chiếc điện thoại này giờ đã lỗi thời.
+innovation|noun|sự đổi mới, cải tiến|a new idea or way of doing something|The company is famous for innovation.|Công ty nổi tiếng về sự đổi mới.
+### Computer Actions
+double-click|verb|nhấp đúp|to press a mouse button twice quickly|Double-click the icon to open the program.|Nhấp đúp vào biểu tượng để mở chương trình.
+icon|noun|biểu tượng|a small picture on a screen|Click on the printer icon.|Nhấp vào biểu tượng máy in.
+paste|verb|dán|to put copied text into a document|Paste the link into your browser.|Dán đường liên kết vào trình duyệt.
+create|verb|tạo|to make something new|Create a new folder for your photos.|Tạo một thư mục mới cho ảnh của bạn.
+enter|verb|nhập|to type information into a computer|Enter your password and click OK.|Nhập mật khẩu và nhấp OK.
+log off|phrasal verb|đăng xuất|to stop using a computer system|Remember to log off when you finish.|Nhớ đăng xuất khi bạn dùng xong.
+operating system|phrase|hệ điều hành|the main program that controls a computer|My laptop needs a new operating system.|Máy tính xách tay của tôi cần hệ điều hành mới.
+hard drive|phrase|ổ cứng|the part of a computer that stores information|The hard drive is almost full.|Ổ cứng gần đầy rồi.
+FAQs|noun|câu hỏi thường gặp|a list of frequently asked questions|Check the FAQs before you contact us.|Xem mục câu hỏi thường gặp trước khi liên hệ.
+### Online Life
+browse|verb|lướt (web, hàng)|to look at websites or goods without a plan|I spent an hour browsing online shops.|Tôi mất một tiếng lướt các cửa hàng trực tuyến.
+surf the web|phrase|lướt web|to look at many websites|He surfs the web every evening.|Tối nào anh ấy cũng lướt web.
+go online|phrase|lên mạng|to start using the internet|I went online to check the weather.|Tôi lên mạng xem thời tiết.
+connect|verb|kết nối|to join to a network|I can't connect to the Wi-Fi.|Tôi không kết nối được wifi.
+junk mail|phrase|thư rác|unwanted emails or letters|My inbox is full of junk mail.|Hộp thư của tôi đầy thư rác.
+anti-virus software|phrase|phần mềm diệt vi-rút|a program that protects a computer from viruses|Install anti-virus software on your laptop.|Cài phần mềm diệt vi-rút trên máy tính.
+social networking site|phrase|trang mạng xã hội|a website where people share news with friends|She spends hours on social networking sites.|Cô ấy dành hàng giờ trên các trang mạng xã hội.
+video clip|phrase|đoạn video ngắn|a short video|He sent me a funny video clip.|Anh ấy gửi cho tôi một đoạn video hài.
+up-to-date|adjective|cập nhật, mới nhất|modern; with the newest information|Keep your software up-to-date.|Hãy cập nhật phần mềm thường xuyên.
+out-of-date|adjective|lỗi thời, hết hạn|old and no longer correct or useful|This map is out-of-date.|Tấm bản đồ này đã lỗi thời.
+latest|adjective|mới nhất|the newest|Have you seen the latest phone from Apple?|Bạn đã thấy chiếc điện thoại mới nhất của Apple chưa?
+develop|verb|phát triển|to make a new product|The company is developing a new app.|Công ty đang phát triển một ứng dụng mới.
+electrical|adjective|thuộc về điện|using electricity|The shop sells electrical goods.|Cửa hàng bán đồ điện.
+plug|noun|phích cắm|the part of a wire that you push into the wall|The plug doesn't fit the socket.|Phích cắm không vừa ổ điện.

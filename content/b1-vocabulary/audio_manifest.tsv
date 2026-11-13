@@ -1,0 +1,1393 @@
+b1-intelligent	intelligent
+b1-pleasant	pleasant
+b1-unpleasant	unpleasant
+b1-dishonest	dishonest
+b1-unreliable	unreliable
+b1-anxious	anxious
+b1-mature	mature
+b1-stubborn	stubborn
+b1-loyal	loyal
+b1-moody	moody
+b1-optimistic	optimistic
+b1-pessimistic	pessimistic
+b1-sense-of-humor	sense of humor
+b1-talented	talented
+b1-emotion	emotion
+b1-emotional	emotional
+b1-mood	mood
+b1-anger	anger
+b1-anxiety	anxiety
+b1-jealousy	jealousy
+b1-pride	pride
+b1-curiosity	curiosity
+b1-curious	curious
+b1-confusion	confusion
+b1-depressed	depressed
+b1-miserable	miserable
+b1-relieved	relieved
+b1-frustrated	frustrated
+b1-hopeful	hopeful
+b1-upset-about	upset about
+b1-relatives	relatives
+b1-nephew	nephew
+b1-niece	niece
+b1-twins	twins
+b1-only-child	only child
+b1-stepfather	stepfather
+b1-in-laws	in-laws
+b1-close-family	close family
+b1-friendship	friendship
+b1-get-to-know	get to know
+b1-fall-out-with	fall out with
+b1-make-up	make up
+b1-have-in-common	have in common
+b1-look-up-to	look up to
+b1-birth	birth
+b1-toddler	toddler
+b1-teens	teens
+b1-adult	adult
+b1-adulthood	adulthood
+b1-middle-aged	middle-aged
+b1-elderly	elderly
+b1-retirement	retirement
+b1-bring-up	bring up
+b1-in-your-twenties	in your twenties
+b1-generation	generation
+b1-upbringing	upbringing
+b1-go-out-with	go out with
+b1-fall-in-love-with	fall in love with
+b1-get-engaged	get engaged
+b1-engagement	engagement
+b1-bride	bride
+b1-groom	groom
+b1-ceremony	ceremony
+b1-honeymoon	honeymoon
+b1-get-divorced	get divorced
+b1-expecting-a-baby	expecting a baby
+b1-romantic	romantic
+b1-acquaintance	acquaintance
+b1-fianc	fiancé
+b1-widow	widow
+b1-stepmother	stepmother
+b1-half-brother	half-brother
+b1-ancestor	ancestor
+b1-adopt	adopt
+b1-raise	raise
+b1-roommate	roommate
+b1-wedding-anniversary	wedding anniversary
+b1-propose	propose
+b1-respect	respect
+b1-admire	admire
+b1-encourage	encourage
+b1-blame	blame
+b1-bossy	bossy
+b1-ashamed	ashamed
+b1-furious	furious
+b1-thrilled	thrilled
+b1-considerate	considerate
+b1-well-built	well-built
+b1-mustache	mustache
+b1-wrinkles	wrinkles
+b1-freckles	freckles
+b1-elegant	elegant
+b1-routine	routine
+b1-fall-asleep	fall asleep
+b1-oversleep	oversleep
+b1-have-an-early-night	have an early night
+b1-get-into-the-habit-of	get into the habit of
+b1-lie-in	lie in
+b1-nap	nap
+b1-alarm-clock	alarm clock
+b1-take-a-shower	take a shower
+b1-brush-your-teeth	brush your teeth
+b1-shave	shave
+b1-get-undressed	get undressed
+b1-fast-asleep	fast asleep
+b1-wide-awake	wide awake
+b1-get-to-sleep	get to sleep
+b1-stay-in	stay in
+b1-eat-out	eat out
+b1-spare-time	spare time
+b1-chat	chat
+b1-once-in-a-while	once in a while
+b1-commute	commute
+b1-commute-noun	commute
+b1-rush	rush
+b1-take-it-easy	take it easy
+b1-peace-and-quiet	peace and quiet
+b1-hang-around	hang around
+b1-main-meal	main meal
+b1-light-lunch	light lunch
+b1-block-of-apartments	block of apartments
+b1-outskirts	outskirts
+b1-suburb	suburb
+b1-cramped	cramped
+b1-charming	charming
+b1-cottage	cottage
+b1-cozy	cozy
+b1-utilities	utilities
+b1-top-floor	top floor
+b1-air-conditioning	air conditioning
+b1-central-heating	central heating
+b1-front-door	front door
+b1-lift	lift
+b1-fence	fence
+b1-furniture	furniture
+b1-armchair	armchair
+b1-cushion	cushion
+b1-curtains	curtains
+b1-rug	rug
+b1-blinds	blinds
+b1-basement	basement
+b1-attic	attic
+b1-staircase	staircase
+b1-ceiling	ceiling
+b1-utility-room	utility room
+b1-spare-room	spare room
+b1-chest-of-drawers	chest of drawers
+b1-kettle	kettle
+b1-freezer	freezer
+b1-cooker	cooker
+b1-tiles	tiles
+b1-wooden	wooden
+b1-plug-in	plug in
+b1-vacuum-cleaner	vacuum cleaner
+b1-washbasin	washbasin
+b1-hairdryer	hairdryer
+b1-toothbrush	toothbrush
+b1-comb	comb
+b1-duvet	duvet
+b1-sheet	sheet
+b1-ironing	ironing
+b1-mop	mop
+b1-dust	dust
+b1-take-out-the-trash	take out the trash
+b1-tidy-up	tidy up
+b1-messy	messy
+b1-untidy	untidy
+b1-spotless	spotless
+b1-filthy	filthy
+b1-spill	spill
+b1-chores	chores
+b1-hang-out-the-washing	hang out the washing
+b1-fold	fold
+b1-make-the-bed	make the bed
+b1-power-cut	power cut
+b1-fuse	fuse
+b1-crack	crack
+b1-pest	pest
+b1-get-something-fixed	get something fixed
+b1-out-of-order	out of order
+b1-noisy-neighbors	noisy neighbors
+b1-disturb	disturb
+b1-bother	bother
+b1-save-up	save up
+b1-owe	owe
+b1-debt	debt
+b1-income	income
+b1-expenses	expenses
+b1-waste-of-money	waste of money
+b1-well-off	well-off
+b1-broke	broke
+b1-affordable	affordable
+b1-pocket-money	pocket money
+b1-pricey	pricey
+b1-splash-out	splash out
+b1-wage	wage
+b1-bank-account	bank account
+b1-withdraw-money	withdraw money
+b1-interest-rate	interest rate
+b1-in-credit	in credit
+b1-overdrawn	overdrawn
+b1-mortgage	mortgage
+b1-cash-back	cash back
+b1-cash-machine	cash machine
+b1-cashpoint	cashpoint
+b1-coin	coin
+b1-currency	currency
+b1-exchange-rate	exchange rate
+b1-student-loan	student loan
+b1-bank-loan	bank loan
+b1-installment	installment
+b1-fees	fees
+b1-make-a-profit	make a profit
+b1-make-a-loss	make a loss
+b1-value	value
+b1-purchase	purchase
+b1-shopping-mall	shopping mall
+b1-department-store	department store
+b1-stall	stall
+b1-haggle	haggle
+b1-special-offer	special offer
+b1-wide-range	wide range
+b1-in-stock	in stock
+b1-out-of-stock	out of stock
+b1-loyalty-card	loyalty card
+b1-compare-prices	compare prices
+b1-window-shopping	window-shopping
+b1-shopaholic	shopaholic
+b1-shop-assistant	shop assistant
+b1-shopping-center	shopping center
+b1-street-market	street market
+b1-under-one-roof	under one roof
+b1-convenient	convenient
+b1-changing-room	changing room
+b1-add-to-basket	add to basket
+b1-i-ll-take-it	I'll take it
+b1-i-ll-leave-it	I'll leave it
+b1-fashionable	fashionable
+b1-old-fashioned	old-fashioned
+b1-stylish	stylish
+b1-casual	casual
+b1-loose	loose
+b1-tight	tight
+b1-suit	suit
+b1-match	match
+b1-designer-label	designer label
+b1-sleeve	sleeve
+b1-outfit	outfit
+b1-go-with	go with
+b1-in-fashion	in fashion
+b1-do-up	do up
+b1-undo	undo
+b1-change-into	change into
+b1-collar	collar
+b1-bracelet	bracelet
+b1-necklace	necklace
+b1-earrings	earrings
+b1-tights	tights
+b1-cotton	cotton
+b1-silk	silk
+b1-leather	leather
+b1-wool	wool
+b1-striped	striped
+b1-damaged	damaged
+b1-guarantee	guarantee
+b1-rip-off	rip off
+b1-overcharge	overcharge
+b1-scam	scam
+b1-in-good-condition	in good condition
+b1-take-back	take back
+b1-chest	chest
+b1-elbow	elbow
+b1-hip	hip
+b1-skin	skin
+b1-lungs	lungs
+b1-liver	liver
+b1-forehead	forehead
+b1-cheek	cheek
+b1-chin	chin
+b1-lips	lips
+b1-thumb	thumb
+b1-toe	toe
+b1-heel	heel
+b1-waist	waist
+b1-nod	nod
+b1-yawn	yawn
+b1-shake-hands	shake hands
+b1-fold-your-arms	fold your arms
+b1-shake-your-head	shake your head
+b1-wave	wave
+b1-hug	hug
+b1-blow-your-nose	blow your nose
+b1-burst-into-tears	burst into tears
+b1-in-tears	in tears
+b1-fall-over	fall over
+b1-ache	ache
+b1-painful	painful
+b1-sore	sore
+b1-feel-sick	feel sick
+b1-itchy	itchy
+b1-blocked-nose	blocked nose
+b1-stomachache	stomachache
+b1-faint	faint
+b1-insomnia	insomnia
+b1-illness	illness
+b1-disease	disease
+b1-infection	infection
+b1-allergic-to	allergic to
+b1-food-poisoning	food poisoning
+b1-heart-attack	heart attack
+b1-injure	injure
+b1-twist	twist
+b1-suffer-from	suffer from
+b1-infectious	infectious
+b1-break-a-leg	break a leg
+b1-cancer	cancer
+b1-obesity	obesity
+b1-gp	GP
+b1-make-an-appointment	make an appointment
+b1-emergency-room	emergency room
+b1-vaccine	vaccine
+b1-stitches	stitches
+b1-wound	wound
+b1-scar	scar
+b1-heal	heal
+b1-health-insurance	health insurance
+b1-treatment	treatment
+b1-treat	treat
+b1-cure	cure
+b1-surgeon	surgeon
+b1-operation	operation
+b1-operate-on	operate on
+b1-recover-from	recover from
+b1-get-worse	get worse
+b1-blind	blind
+b1-deaf	deaf
+b1-wheelchair	wheelchair
+b1-alive	alive
+b1-lifestyle	lifestyle
+b1-go-on-a-diet	go on a diet
+b1-fitness	fitness
+b1-in-shape	in shape
+b1-give-up-smoking	give up smoking
+b1-well-being	well-being
+b1-mental-health	mental health
+b1-mental	mental
+b1-balanced-diet	balanced diet
+b1-vitamin	vitamin
+b1-protein	protein
+b1-cut-down-on	cut down on
+b1-unhealthy	unhealthy
+b1-calorie	calorie
+b1-hydrated	hydrated
+b1-meditation	meditation
+b1-savory	savory
+b1-bland	bland
+b1-tender	tender
+b1-overcooked	overcooked
+b1-rare	rare
+b1-medium	medium
+b1-well-done	well done
+b1-greasy	greasy
+b1-stale	stale
+b1-mouth-watering	mouth-watering
+b1-creamy	creamy
+b1-juicy	juicy
+b1-taste-of	taste of
+b1-sweet-tooth	sweet tooth
+b1-tasteless	tasteless
+b1-disgusting	disgusting
+b1-roast	roast
+b1-steam	steam
+b1-heat-up	heat up
+b1-melt	melt
+b1-frying-pan	frying pan
+b1-saucepan	saucepan
+b1-barbecue	barbecue
+b1-cuisine	cuisine
+b1-homemade	homemade
+b1-herbs	herbs
+b1-spices	spices
+b1-ginger	ginger
+b1-vinegar	vinegar
+b1-grate	grate
+b1-season	season
+b1-quantity	quantity
+b1-container	container
+b1-carton	carton
+b1-bunch	bunch
+b1-loaf	loaf
+b1-dozen	dozen
+b1-spoonful	spoonful
+b1-pinch	pinch
+b1-bar-of-chocolate	bar of chocolate
+b1-organic	organic
+b1-canned	canned
+b1-expiry-date	expiry date
+b1-shellfish	shellfish
+b1-prawns	prawns
+b1-book-a-table	book a table
+b1-starter	starter
+b1-main-course	main course
+b1-dessert	dessert
+b1-side-dish	side dish
+b1-specialty	specialty
+b1-service-charge	service charge
+b1-tip	tip
+b1-napkin	napkin
+b1-tray	tray
+b1-decaf	decaf
+b1-herbal-tea	herbal tea
+b1-dine	dine
+b1-appetite	appetite
+b1-nutritious	nutritious
+b1-junk-food	junk food
+b1-vegan	vegan
+b1-skip-a-meal	skip a meal
+b1-starving	starving
+b1-street-food	street food
+b1-portion-size	portion size
+b1-fussy	fussy
+b1-ingredients	ingredients
+b1-pie	pie
+b1-chili	chili
+b1-sparkling	sparkling
+b1-smoothie	smoothie
+b1-aubergine	aubergine
+b1-broccoli	broccoli
+b1-cabbage	cabbage
+b1-cucumber	cucumber
+b1-lettuce	lettuce
+b1-spinach	spinach
+b1-mushroom	mushroom
+b1-peas	peas
+b1-pineapple	pineapple
+b1-peach	peach
+b1-coconut	coconut
+b1-salmon	salmon
+b1-crab	crab
+b1-lamb	lamb
+b1-olives	olives
+b1-lively	lively
+b1-dull	dull
+b1-nightlife	nightlife
+b1-rush-hour	rush hour
+b1-congestion	congestion
+b1-crime-rate	crime rate
+b1-downtown	downtown
+b1-district	district
+b1-residential	residential
+b1-skyscraper	skyscraper
+b1-urban	urban
+b1-stressful	stressful
+b1-nowhere-to-park	nowhere to park
+b1-variety	variety
+b1-countryside	countryside
+b1-scenery	scenery
+b1-landscape	landscape
+b1-rural	rural
+b1-remote	remote
+b1-peaceful	peaceful
+b1-fresh-air	fresh air
+b1-crop	crop
+b1-harvest	harvest
+b1-farming	farming
+b1-stream	stream
+b1-woods	woods
+b1-footpath	footpath
+b1-surrounded-by	surrounded by
+b1-town-center	town center
+b1-fountain	fountain
+b1-mosque	mosque
+b1-packed	packed
+b1-canal	canal
+b1-pavement	pavement
+b1-traffic-lights	traffic lights
+b1-main-road	main road
+b1-crossroads	crossroads
+b1-junction	junction
+b1-round-the-corner	round the corner
+b1-ask-the-way	ask the way
+b1-public-transport	public transport
+b1-commuter	commuter
+b1-catch-the-bus	catch the bus
+b1-miss-the-train	miss the train
+b1-give-someone-a-ride	give someone a ride
+b1-drop-off	drop off
+b1-cycle-lane	cycle lane
+b1-cyclist	cyclist
+b1-get-stuck	get stuck
+b1-fare	fare
+b1-single-ticket	single ticket
+b1-season-ticket	season ticket
+b1-ferry	ferry
+b1-vehicle	vehicle
+b1-coach	coach
+b1-lorry	lorry
+b1-taxi-rank	taxi rank
+b1-car-park	car park
+b1-swerve	swerve
+b1-pedestrian	pedestrian
+b1-sidewalk	sidewalk
+b1-crosswalk	crosswalk
+b1-speed-limit	speed limit
+b1-road-sign	road sign
+b1-intersection	intersection
+b1-roundabout	roundabout
+b1-lane	lane
+b1-overtake	overtake
+b1-brake	brake
+b1-crash-into	crash into
+b1-driving-license	driving license
+b1-flat-tire	flat tire
+b1-gas-station	gas station
+b1-directions	directions
+b1-signpost	signpost
+b1-end-up	end up
+b1-via	via
+b1-no-entry	no entry
+b1-keep-off	keep off
+b1-warning	warning
+b1-fragile	fragile
+b1-sold-out	sold out
+b1-in-progress	in progress
+b1-mind-your-head	mind your head
+b1-unattended	unattended
+b1-nursery-school	nursery school
+b1-high-school	high school
+b1-state-school	state school
+b1-private-school	private school
+b1-boarding-school	boarding school
+b1-curriculum	curriculum
+b1-optional	optional
+b1-semester	semester
+b1-principal	principal
+b1-discipline	discipline
+b1-punish	punish
+b1-break-the-rules	break the rules
+b1-attendance	attendance
+b1-vocational-training	vocational training
+b1-revision	revision
+b1-retake	retake
+b1-mark	mark
+b1-cheat	cheat
+b1-memorize	memorize
+b1-learn-by-heart	learn by heart
+b1-concentrate	concentrate
+b1-make-progress	make progress
+b1-fall-behind	fall behind
+b1-catch-up	catch up
+b1-keep-up-with	keep up with
+b1-drop-out	drop out
+b1-get-through	get through
+b1-do-well	do well
+b1-undergraduate	undergraduate
+b1-postgraduate	postgraduate
+b1-bachelor-s-degree	bachelor's degree
+b1-master-s-degree	master's degree
+b1-lecturer	lecturer
+b1-tutor	tutor
+b1-seminar	seminar
+b1-assignment	assignment
+b1-thesis	thesis
+b1-campus	campus
+b1-tuition-fees	tuition fees
+b1-scholarship	scholarship
+b1-research	research
+b1-do-research	do research
+b1-economics	economics
+b1-engineering	engineering
+b1-architecture	architecture
+b1-psychology	psychology
+b1-literature	literature
+b1-geography	geography
+b1-biology	biology
+b1-chemistry	chemistry
+b1-physics	physics
+b1-experiment	experiment
+b1-laboratory	laboratory
+b1-knowledge	knowledge
+b1-fluent	fluent
+b1-accent	accent
+b1-mother-tongue	mother tongue
+b1-bilingual	bilingual
+b1-translate	translate
+b1-translation	translation
+b1-synonym	synonym
+b1-syllable	syllable
+b1-punctuation	punctuation
+b1-brush-up-on	brush up on
+b1-make-yourself-understood	make yourself understood
+b1-wide-vocabulary	wide vocabulary
+b1-have-a-good-ear-for	have a good ear for
+b1-pronounce	pronounce
+b1-note-down	note down
+b1-highlight	highlight
+b1-look-something-up	look something up
+b1-topic	topic
+b1-explanation	explanation
+b1-preparation	preparation
+b1-accurate	accurate
+b1-willing	willing
+b1-vowel	vowel
+b1-consonant	consonant
+b1-prefix	prefix
+b1-suffix	suffix
+b1-phrasal-verb	phrasal verb
+b1-uncountable	uncountable
+b1-spelling	spelling
+b1-alphabet	alphabet
+b1-qualify	qualify
+b1-qualified	qualified
+b1-profession	profession
+b1-occupation	occupation
+b1-lawyer	lawyer
+b1-architect	architect
+b1-pilot	pilot
+b1-soldier	soldier
+b1-firefighter	firefighter
+b1-carpenter	carpenter
+b1-builder	builder
+b1-journalist	journalist
+b1-consultant	consultant
+b1-vet	vet
+b1-self-employed	self-employed
+b1-freelance	freelance
+b1-what-do-you-do-for-a-living	What do you do for a living?
+b1-recruit	recruit
+b1-applicant	applicant
+b1-r-sum	résumé
+b1-reference	reference
+b1-work-experience	work experience
+b1-internship	internship
+b1-trainee	trainee
+b1-permanent	permanent
+b1-temporary	temporary
+b1-employ	employ
+b1-get-a-promotion	get a promotion
+b1-resign	resign
+b1-lay-off	lay off
+b1-unemployment	unemployment
+b1-minimum-wage	minimum wage
+b1-bonus	bonus
+b1-income-tax	income tax
+b1-benefits	benefits
+b1-working-hours	working hours
+b1-flexible-hours	flexible hours
+b1-nine-to-five	nine-to-five
+b1-work-from-home	work from home
+b1-maternity-leave	maternity leave
+b1-workload	workload
+b1-rewarding	rewarding
+b1-challenging	challenging
+b1-supervisor	supervisor
+b1-report-to	report to
+b1-work-on	work on
+b1-responsible-for	responsible for
+b1-presentation	presentation
+b1-minutes	minutes
+b1-photocopier	photocopier
+b1-filing-cabinet	filing cabinet
+b1-invoice	invoice
+b1-paperwork	paperwork
+b1-open-plan	open-plan
+b1-arrangement	arrangement
+b1-headquarters	headquarters
+b1-branch	branch
+b1-firm	firm
+b1-set-up	set up
+b1-run-a-business	run a business
+b1-launch	launch
+b1-advertising	advertising
+b1-competitor	competitor
+b1-take-over	take over
+b1-expand	expand
+b1-achievement	achievement
+b1-ambition	ambition
+b1-economy	economy
+b1-economic	economic
+b1-inflation	inflation
+b1-recession	recession
+b1-profit	profit
+b1-loss	loss
+b1-invest	invest
+b1-investment	investment
+b1-export	export
+b1-import	import
+b1-percentage	percentage
+b1-increase	increase
+b1-decrease	decrease
+b1-sharply	sharply
+b1-gradually	gradually
+b1-trend	trend
+b1-figures	figures
+b1-go-up	go up
+b1-go-down	go down
+b1-slightly	slightly
+b1-percent	percent
+b1-demand	demand
+b1-former	former
+b1-athlete	athlete
+b1-athletics	athletics
+b1-boxing	boxing
+b1-court	court
+b1-pitch	pitch
+b1-stadium	stadium
+b1-goalkeeper	goalkeeper
+b1-referee	referee
+b1-keep-fit	keep fit
+b1-jogging	jogging
+b1-rock-climbing	rock climbing
+b1-sailing	sailing
+b1-scuba-diving	scuba diving
+b1-martial-arts	martial arts
+b1-competition	competition
+b1-tournament	tournament
+b1-league	league
+b1-championship	championship
+b1-champion	champion
+b1-final	final
+b1-opponent	opponent
+b1-victory	victory
+b1-defeat	defeat
+b1-score	score
+b1-supporter	supporter
+b1-spectator	spectator
+b1-medal	medal
+b1-break-a-record	break a record
+b1-amateur	amateur
+b1-outstanding	outstanding
+b1-cast	cast
+b1-scene	scene
+b1-critic	critic
+b1-biography	biography
+b1-fiction	fiction
+b1-science-fiction	science fiction
+b1-thriller	thriller
+b1-animation	animation
+b1-soundtrack	soundtrack
+b1-bestseller	bestseller
+b1-novelist	novelist
+b1-poetry	poetry
+b1-be-set-in	be set in
+b1-what-s-on	What's on?
+b1-composer	composer
+b1-orchestra	orchestra
+b1-lyrics	lyrics
+b1-tune	tune
+b1-classical-music	classical music
+b1-folk-music	folk music
+b1-instrument	instrument
+b1-perform	perform
+b1-audience	audience
+b1-stage	stage
+b1-exhibition	exhibition
+b1-gallery	gallery
+b1-sculpture	sculpture
+b1-entertaining	entertaining
+b1-celebration	celebration
+b1-fireworks	fireworks
+b1-parade	parade
+b1-custom	custom
+b1-annual	annual
+b1-gather	gather
+b1-lantern	lantern
+b1-costume	costume
+b1-dress-up	dress up
+b1-spectacular	spectacular
+b1-take-place	take place
+b1-volunteer	volunteer
+b1-pastime	pastime
+b1-captain	captain
+b1-winner	winner
+b1-race	race
+b1-tent	tent
+b1-incredible	incredible
+b1-romantic-comedy	romantic comedy
+b1-reviewer	reviewer
+b1-album	album
+b1-come-out	come out
+b1-conductor	conductor
+b1-songwriter	songwriter
+b1-violin	violin
+b1-drums	drums
+b1-traditional	traditional
+b1-accommodation	accommodation
+b1-package-holiday	package holiday
+b1-city-break	city break
+b1-adventure-holiday	adventure holiday
+b1-go-on-a-cruise	go on a cruise
+b1-seaside-resort	seaside resort
+b1-book-online	book online
+b1-travel-agent	travel agent
+b1-travel-insurance	travel insurance
+b1-backpacker	backpacker
+b1-overseas	overseas
+b1-excursion	excursion
+b1-all-inclusive	all-inclusive
+b1-hostel	hostel
+b1-homestay	homestay
+b1-resort	resort
+b1-b-b	B&B
+b1-campsite	campsite
+b1-twin-room	twin room
+b1-suite	suite
+b1-en-suite	en suite
+b1-room-service	room service
+b1-wake-up-call	wake-up call
+b1-sea-view	sea view
+b1-half-board	half board
+b1-vacancies	vacancies
+b1-reserve	reserve
+b1-check-in-desk	check-in desk
+b1-boarding-card	boarding card
+b1-departure-lounge	departure lounge
+b1-departures-board	departures board
+b1-board	board
+b1-runway	runway
+b1-cabin-crew	cabin crew
+b1-hand-luggage	hand luggage
+b1-excess-baggage	excess baggage
+b1-baggage-reclaim	baggage reclaim
+b1-terminal	terminal
+b1-duty-free	duty-free
+b1-nothing-to-declare	nothing to declare
+b1-connecting-flight	connecting flight
+b1-jet-lag	jet lag
+b1-fasten	fasten
+b1-aircraft	aircraft
+b1-take-off	take-off
+b1-landing	landing
+b1-flight-number	flight number
+b1-overhead-locker	overhead locker
+b1-on-board	on board
+b1-landing-card	landing card
+b1-delayed	delayed
+b1-go-sightseeing	go sightseeing
+b1-sights	sights
+b1-have-a-look-round	have a look round
+b1-attraction	attraction
+b1-castle	castle
+b1-cathedral	cathedral
+b1-pagoda	pagoda
+b1-monument	monument
+b1-statue	statue
+b1-magnificent	magnificent
+b1-picturesque	picturesque
+b1-breathtaking	breathtaking
+b1-touristy	touristy
+b1-unspoiled	unspoiled
+b1-off-the-beaten-track	off the beaten track
+b1-guidebook	guidebook
+b1-coast	coast
+b1-shore	shore
+b1-cliff	cliff
+b1-sandy	sandy
+b1-waves	waves
+b1-sunbathe	sunbathe
+b1-sunburn	sunburn
+b1-sunscreen	sunscreen
+b1-shade	shade
+b1-breeze	breeze
+b1-snorkeling	snorkeling
+b1-stroll	stroll
+b1-article	article
+b1-headline	headline
+b1-editor	editor
+b1-publish	publish
+b1-the-press	the press
+b1-front-page	front page
+b1-current-affairs	current affairs
+b1-according-to	according to
+b1-tabloid	tabloid
+b1-source	source
+b1-biased	biased
+b1-journalism	journalism
+b1-national	national
+b1-regional	regional
+b1-column	column
+b1-coverage	coverage
+b1-broadcast	broadcast
+b1-channel	channel
+b1-presenter	presenter
+b1-chat-show	chat show
+b1-game-show	game show
+b1-reality-show	reality show
+b1-soap-opera	soap opera
+b1-weather-forecast	weather forecast
+b1-viewer	viewer
+b1-commercial	commercial
+b1-celebrity	celebrity
+b1-influencer	influencer
+b1-go-viral	go viral
+b1-trending	trending
+b1-subscribe	subscribe
+b1-subscriber	subscriber
+b1-caption	caption
+b1-block	block
+b1-online-community	online community
+b1-screen-time	screen time
+b1-addicted-to	addicted to
+b1-rumor	rumor
+b1-forum	forum
+b1-blogger	blogger
+b1-landline	landline
+b1-dial	dial
+b1-leave-a-message	leave a message
+b1-answerphone	answerphone
+b1-engaged	engaged
+b1-who-s-calling	Who's calling?
+b1-wrong-number	wrong number
+b1-missed-call	missed call
+b1-get-in-touch	get in touch
+b1-be-in-touch	be in touch
+b1-phone-back	phone back
+b1-speaking	speaking
+b1-dialing-code	dialing code
+b1-instant-messaging	instant messaging
+b1-abbreviation	abbreviation
+b1-mention	mention
+b1-communicate	communicate
+b1-communication	communication
+b1-respond	respond
+b1-interrupt	interrupt
+b1-formal	formal
+b1-informal	informal
+b1-attachment	attachment
+b1-enclose	enclose
+b1-enquire	enquire
+b1-in-response-to	in response to
+b1-regret	regret
+b1-dear-sir-or-madam	Dear Sir or Madam
+b1-yours-faithfully	Yours faithfully
+b1-kind-regards	Kind regards
+b1-i-look-forward-to-hearing-from-you	I look forward to hearing from you
+b1-announcement	announcement
+b1-inform	inform
+b1-i-was-wondering-if	I was wondering if
+b1-sorry-to-keep-you-waiting	Sorry to keep you waiting
+b1-i-beg-your-pardon	I beg your pardon
+b1-never-mind	never mind
+b1-that-s-very-kind-of-you	that's very kind of you
+b1-best-wishes	best wishes
+b1-give-my-regards-to	give my regards to
+b1-yours-sincerely	Yours sincerely
+b1-i-would-be-grateful-if	I would be grateful if
+b1-device	device
+b1-gadget	gadget
+b1-wireless	wireless
+b1-remote-control	remote control
+b1-speaker	speaker
+b1-webcam	webcam
+b1-switch-on	switch on
+b1-unplug	unplug
+b1-e-reader	e-reader
+b1-electronic	electronic
+b1-user-friendly	user-friendly
+b1-instructions	instructions
+b1-automatic	automatic
+b1-software	software
+b1-hardware	hardware
+b1-folder	folder
+b1-click	click
+b1-scroll	scroll
+b1-swipe	swipe
+b1-copy-and-paste	copy and paste
+b1-back-up	back up
+b1-backup	backup
+b1-crash	crash
+b1-reboot	reboot
+b1-go-wrong	go wrong
+b1-scan	scan
+b1-print-out	print out
+b1-browser	browser
+b1-search-engine	search engine
+b1-sign-up	sign up
+b1-offline	offline
+b1-wi-fi	Wi-Fi
+b1-bookmark	bookmark
+b1-data	data
+b1-digital	digital
+b1-online-shopping	online shopping
+b1-e-book	e-book
+b1-gaming	gaming
+b1-emoji	emoji
+b1-selfie	selfie
+b1-qr-code	QR code
+b1-contactless	contactless
+b1-hacker	hacker
+b1-virus	virus
+b1-spam	spam
+b1-secure	secure
+b1-personal-information	personal information
+b1-identity-theft	identity theft
+b1-cyberbullying	cyberbullying
+b1-log-on	log on
+b1-fake	fake
+b1-invent	invent
+b1-invention	invention
+b1-inventor	inventor
+b1-discover	discover
+b1-discovery	discovery
+b1-breakthrough	breakthrough
+b1-robot	robot
+b1-artificial-intelligence	artificial intelligence
+b1-virtual-reality	virtual reality
+b1-satellite	satellite
+b1-programmer	programmer
+b1-high-tech	high-tech
+b1-outdated	outdated
+b1-innovation	innovation
+b1-double-click	double-click
+b1-icon	icon
+b1-paste	paste
+b1-create	create
+b1-enter	enter
+b1-log-off	log off
+b1-operating-system	operating system
+b1-hard-drive	hard drive
+b1-faqs	FAQs
+b1-browse	browse
+b1-surf-the-web	surf the web
+b1-go-online	go online
+b1-connect	connect
+b1-junk-mail	junk mail
+b1-anti-virus-software	anti-virus software
+b1-social-networking-site	social networking site
+b1-video-clip	video clip
+b1-up-to-date	up-to-date
+b1-out-of-date	out-of-date
+b1-latest	latest
+b1-develop	develop
+b1-electrical	electrical
+b1-plug	plug
+b1-criminal	criminal
+b1-commit-a-crime	commit a crime
+b1-robbery	robbery
+b1-robber	robber
+b1-burglar	burglar
+b1-burglary	burglary
+b1-break-into	break into
+b1-shoplifting	shoplifting
+b1-pickpocket	pickpocket
+b1-theft	theft
+b1-murder	murder
+b1-murderer	murderer
+b1-fraud	fraud
+b1-offense	offense
+b1-violence	violence
+b1-violent	violent
+b1-gang	gang
+b1-illegal	illegal
+b1-legal	legal
+b1-break-the-law	break the law
+b1-against-the-law	against the law
+b1-ban	ban
+b1-get-away	get away
+b1-arrest	arrest
+b1-under-arrest	under arrest
+b1-detective	detective
+b1-victim	victim
+b1-suspect	suspect
+b1-investigate	investigate
+b1-evidence	evidence
+b1-report-a-crime	report a crime
+b1-security-camera	security camera
+b1-trial	trial
+b1-judge	judge
+b1-jury	jury
+b1-guilty	guilty
+b1-innocent	innocent
+b1-prison	prison
+b1-jail	jail
+b1-punishment	punishment
+b1-government	government
+b1-politician	politician
+b1-politics	politics
+b1-political-party	political party
+b1-election	election
+b1-general-election	general election
+b1-vote	vote
+b1-elect	elect
+b1-president	president
+b1-prime-minister	prime minister
+b1-minister	minister
+b1-mayor	mayor
+b1-campaign	campaign
+b1-tax	tax
+b1-citizen	citizen
+b1-nation	nation
+b1-international	international
+b1-protest	protest
+b1-freedom	freedom
+b1-powerful	powerful
+b1-equal	equal
+b1-fair	fair
+b1-equality	equality
+b1-human-rights	human rights
+b1-belief	belief
+b1-religion	religion
+b1-tradition	tradition
+b1-society	society
+b1-community	community
+b1-population	population
+b1-poverty	poverty
+b1-wealthy	wealthy
+b1-homeless	homeless
+b1-charity	charity
+b1-donate	donate
+b1-raise-money	raise money
+b1-immigrant	immigrant
+b1-public	public
+b1-provide	provide
+b1-majority	majority
+b1-minority	minority
+b1-war	war
+b1-peace	peace
+b1-army	army
+b1-attack	attack
+b1-enemy	enemy
+b1-bomb	bomb
+b1-explode	explode
+b1-defend	defend
+b1-emergency-services	emergency services
+b1-pollute	pollute
+b1-climate-change	climate change
+b1-global-warming	global warming
+b1-greenhouse-gas	greenhouse gas
+b1-carbon-dioxide	carbon dioxide
+b1-fossil-fuel	fossil fuel
+b1-smog	smog
+b1-air-quality	air quality
+b1-waste	waste
+b1-litter	litter
+b1-landfill	landfill
+b1-deforestation	deforestation
+b1-destroy	destroy
+b1-shortage	shortage
+b1-pesticide	pesticide
+b1-recycle	recycle
+b1-reuse	reuse
+b1-reduce	reduce
+b1-protection	protection
+b1-renewable-energy	renewable energy
+b1-solar-power	solar power
+b1-wind-power	wind power
+b1-eco-friendly	eco-friendly
+b1-sustainable	sustainable
+b1-carbon-footprint	carbon footprint
+b1-switch-off	switch off
+b1-clean-up	clean up
+b1-be-made-of	be made of
+b1-natural-disaster	natural disaster
+b1-earthquake	earthquake
+b1-hurricane	hurricane
+b1-tsunami	tsunami
+b1-volcano	volcano
+b1-drought	drought
+b1-landslide	landslide
+b1-heatwave	heatwave
+b1-evacuate	evacuate
+b1-survivor	survivor
+b1-rescue	rescue
+b1-humidity	humidity
+b1-fog	fog
+b1-boiling	boiling
+b1-tropical	tropical
+b1-rainy-season	rainy season
+b1-dry-season	dry season
+b1-chilly	chilly
+b1-icy	icy
+b1-thunderstorm	thunderstorm
+b1-surface	surface
+b1-region	region
+b1-continent	continent
+b1-rock	rock
+b1-sand	sand
+b1-exist	exist
+b1-energy	energy
+b1-greenhouse-effect	greenhouse effect
+b1-take-action	take action
+b1-species	species
+b1-endangered	endangered
+b1-extinct	extinct
+b1-habitat	habitat
+b1-rainforest	rainforest
+b1-jungle	jungle
+b1-wild	wild
+b1-hunt	hunt
+b1-in-the-wild	in the wild
+b1-seed	seed
+b1-root	root
+b1-nest	nest
+b1-whale	whale
+b1-dolphin	dolphin
+b1-shark	shark
+b1-turtle	turtle
+b1-octopus	octopus
+b1-insect	insect
+b1-mosquito	mosquito
+b1-spider	spider
+b1-creature	creature
+b1-eagle	eagle
+b1-giraffe	giraffe
+b1-camel	camel
+b1-leopard	leopard
+b1-parrot	parrot
+b1-goat	goat
+b1-cage	cage
+b1-fur	fur
+b1-wing	wing
+b1-as-far-as-i-m-concerned	as far as I'm concerned
+b1-i-d-say	I'd say
+b1-i-suppose	I suppose
+b1-i-reckon	I reckon
+b1-point-out	point out
+b1-in-my-view	in my view
+b1-it-seems-to-me	it seems to me
+b1-doubt	doubt
+b1-certain	certain
+b1-convince	convince
+b1-persuade	persuade
+b1-admit	admit
+b1-deny	deny
+b1-i-agree-with-you	I agree with you
+b1-i-m-afraid-i-disagree	I'm afraid I disagree
+b1-absolutely	absolutely
+b1-not-at-all	not at all
+b1-that-s-true	that's true
+b1-good-point	good point
+b1-fair-enough	fair enough
+b1-i-see-what-you-mean	I see what you mean
+b1-up-to-a-point	up to a point
+b1-on-the-contrary	on the contrary
+b1-even-though	even though
+b1-despite	despite
+b1-in-spite-of	in spite of
+b1-whereas	whereas
+b1-on-the-one-hand	on the one hand
+b1-nevertheless	nevertheless
+b1-unlike	unlike
+b1-apart-from	apart from
+b1-except	except
+b1-rather-than	rather than
+b1-because-of	because of
+b1-due-to	due to
+b1-therefore	therefore
+b1-consequently	consequently
+b1-in-order-to	in order to
+b1-in-case	in case
+b1-as-long-as	as long as
+b1-otherwise	otherwise
+b1-lead-to	lead to
+b1-cause	cause
+b1-moreover	moreover
+b1-furthermore	furthermore
+b1-what-s-more	what's more
+b1-as-well-as	as well as
+b1-for-instance	for instance
+b1-in-particular	in particular
+b1-especially	especially
+b1-including	including
+b1-in-fact	in fact
+b1-firstly	firstly
+b1-secondly	secondly
+b1-lastly	lastly
+b1-meanwhile	meanwhile
+b1-afterwards	afterwards
+b1-eventually	eventually
+b1-nowadays	nowadays
+b1-currently	currently
+b1-in-general	in general
+b1-on-the-whole	on the whole
+b1-overall	overall
+b1-in-conclusion	in conclusion
+b1-to-sum-up	to sum up
+b1-fortunately	fortunately
+b1-surprisingly	surprisingly
+b1-hopefully	hopefully
+b1-apparently	apparently
+b1-obviously	obviously
+b1-possibly	possibly
+b1-basically	basically
+b1-seriously	seriously
+b1-as-a-matter-of-fact	as a matter of fact
+b1-benefit	benefit
+b1-drawback	drawback
+b1-pros-and-cons	pros and cons
+b1-if-i-were-you	if I were you
+b1-by-the-way	by the way
+b1-in-that-case	in that case
+b1-no-way	no way
+b1-you-must-be-joking	you must be joking
+b1-wait-and-see	wait and see
+b1-out-of-the-blue	out of the blue
+b1-ring-a-bell	ring a bell
+b1-now-and-then	now and then
+b1-straight-away	straight away
+b1-to-some-extent	to some extent
+b1-compared-with	compared with
+b1-in-contrast	in contrast
+b1-in-other-words	in other words
+b1-take-after	take after
+b1-get-along	get along
+b1-fall-out	fall out
+b1-split-up	split up
+b1-let-down	let down
+b1-cheer-up	cheer up
+b1-show-off	show off
+b1-put-up-with	put up with
+b1-settle-down	settle down
+b1-hang-out	hang out
+b1-come-round	come round
+b1-pass-away	pass away
+b1-call-off	call off
+b1-put-off	put off
+b1-go-ahead	go ahead
+b1-come-up-with	come up with
+b1-figure-out	figure out
+b1-sort-out	sort out
+b1-make-up-your-mind	make up your mind
+b1-turn-out	turn out
+b1-come-across	come across
+b1-run-into	run into
+b1-get-over	get over
+b1-get-rid-of	get rid of
+b1-hold-up	hold up
+b1-go-off	go off
+b1-look-into	look into
+b1-throw-away	throw away
+b1-give-away	give away
+b1-fill-up	fill up
+b1-put-out	put out
+b1-wear-out	wear out
+b1-slow-down	slow down
+b1-speed-up	speed up
+b1-warm-up	warm up
+b1-join-in	join in
+b1-hand-in	hand in
+b1-keep-on	keep on
+b1-show-up	show up
+b1-go-on	go on
+b1-stand-for	stand for
+b1-run-away	run away
+b1-turn-into	turn into
+b1-close-down	close down
+b1-make-a-complaint	make a complaint
+b1-make-a-difference	make a difference
+b1-make-an-excuse	make an excuse
+b1-make-a-living	make a living
+b1-make-a-phone-call	make a phone call
+b1-do-damage	do damage
+b1-do-the-washing-up	do the washing-up
+b1-have-a-go	have a go
+b1-have-an-argument	have an argument
+b1-have-a-word-with	have a word with
+b1-have-no-idea	have no idea
+b1-take-a-risk	take a risk
+b1-take-turns	take turns
+b1-take-into-account	take into account
+b1-take-advantage-of	take advantage of
+b1-keep-in-mind	keep in mind
+b1-keep-a-promise	keep a promise
+b1-break-a-promise	break a promise
+b1-gain-weight	gain weight
+b1-spend-time	spend time
+b1-come-true	come true
+b1-go-missing	go missing
+b1-catch-a-bus	catch a bus
+b1-miss-the-point	miss the point
+b1-raise-a-question	raise a question
+b1-heavy-traffic	heavy traffic
+b1-heavy-rain	heavy rain
+b1-strong-coffee	strong coffee
+b1-high-price	high price
+b1-deep-sleep	deep sleep
+b1-bad-luck	bad luck
+b1-common-sense	common sense
+b1-last-minute	last minute
+b1-narrow-escape	narrow escape
+b1-give-somebody-a-hand	give somebody a hand
+b1-get-in-touch-with	get in touch with
+b1-take-on	take on
+b1-leave-out	leave out
+b1-put-up	put up
+b1-keep-up	keep up
+b1-hand-out	hand out
+b1-lie-down	lie down
+b1-get-used-to	get used to
+b1-be-into	be into
+b1-rely-on	rely on
+b1-take-a-course	take a course
+b1-miss-a-chance	miss a chance

@@ -41,7 +41,7 @@ func main() {
 		if err := seeds.RunFoundation(db); err != nil {
 			log.Fatalf("failed to seed foundation: %v", err)
 		}
-		log.Println("Foundation seed completed (A1, A2, B1)")
+		log.Println("Foundation seed completed (A1, A2, B1 levels; A1-B1 vocabulary topics)")
 		return
 	}
 

@@ -1,0 +1,869 @@
+{
+  "bandLevel": {
+    "bandScore": 3.0,
+    "cefrLevel": "B1",
+    "title": "B1 Intermediate"
+  },
+  "topics": [
+    {
+      "slug": "b1-people-and-relationships",
+      "title": "People & Relationships",
+      "description": "Tính cách, cảm xúc, gia đình, các giai đoạn cuộc đời và các mối quan hệ",
+      "icon": "users",
+      "color": "rose",
+      "orderIndex": 1,
+      "emoji": "🤝",
+      "lessons": [
+        {
+          "slug": "b1-describing-character",
+          "title": "Describing Character",
+          "orderIndex": 1,
+          "wordCount": 14
+        },
+        {
+          "slug": "b1-feelings-and-emotions",
+          "title": "Feelings and Emotions",
+          "orderIndex": 2,
+          "wordCount": 16
+        },
+        {
+          "slug": "b1-family-and-friends",
+          "title": "Family and Friends",
+          "orderIndex": 3,
+          "wordCount": 14
+        },
+        {
+          "slug": "b1-growing-up-and-life-stages",
+          "title": "Growing Up and Life Stages",
+          "orderIndex": 4,
+          "wordCount": 12
+        },
+        {
+          "slug": "b1-love-and-marriage",
+          "title": "Love and Marriage",
+          "orderIndex": 5,
+          "wordCount": 11
+        },
+        {
+          "slug": "b1-people-around-you",
+          "title": "People Around You",
+          "orderIndex": 6,
+          "wordCount": 15
+        },
+        {
+          "slug": "b1-character-and-appearance",
+          "title": "Character and Appearance",
+          "orderIndex": 7,
+          "wordCount": 10
+        }
+      ]
+    },
+    {
+      "slug": "b1-daily-life-and-home",
+      "title": "Daily Life & Home",
+      "description": "Thói quen hằng ngày, nhà ở, đồ đạc và việc nhà",
+      "icon": "home",
+      "color": "teal",
+      "orderIndex": 2,
+      "emoji": "🏡",
+      "lessons": [
+        {
+          "slug": "b1-daily-routines",
+          "title": "Daily Routines",
+          "orderIndex": 1,
+          "wordCount": 15
+        },
+        {
+          "slug": "b1-free-time-and-meals",
+          "title": "Free Time and Meals",
+          "orderIndex": 2,
+          "wordCount": 13
+        },
+        {
+          "slug": "b1-where-you-live",
+          "title": "Where You Live",
+          "orderIndex": 3,
+          "wordCount": 14
+        },
+        {
+          "slug": "b1-rooms-and-furniture",
+          "title": "Rooms and Furniture",
+          "orderIndex": 4,
+          "wordCount": 13
+        },
+        {
+          "slug": "b1-kitchen-bedroom-and-bathroom",
+          "title": "Kitchen, Bedroom and Bathroom",
+          "orderIndex": 5,
+          "wordCount": 13
+        },
+        {
+          "slug": "b1-housework",
+          "title": "Housework",
+          "orderIndex": 6,
+          "wordCount": 14
+        },
+        {
+          "slug": "b1-problems-at-home",
+          "title": "Problems at Home",
+          "orderIndex": 7,
+          "wordCount": 9
+        }
+      ]
+    },
+    {
+      "slug": "b1-money-and-shopping",
+      "title": "Money & Shopping",
+      "description": "Tiền bạc, ngân hàng, mua sắm, quần áo và quyền lợi người tiêu dùng",
+      "icon": "wallet",
+      "color": "emerald",
+      "orderIndex": 3,
+      "emoji": "💳",
+      "lessons": [
+        {
+          "slug": "b1-managing-money",
+          "title": "Managing Money",
+          "orderIndex": 1,
+          "wordCount": 13
+        },
+        {
+          "slug": "b1-at-the-bank",
+          "title": "At the Bank",
+          "orderIndex": 2,
+          "wordCount": 12
+        },
+        {
+          "slug": "b1-loans-fees-and-profit",
+          "title": "Loans, Fees and Profit",
+          "orderIndex": 3,
+          "wordCount": 8
+        },
+        {
+          "slug": "b1-shopping",
+          "title": "Shopping",
+          "orderIndex": 4,
+          "wordCount": 13
+        },
+        {
+          "slug": "b1-shopping-expressions",
+          "title": "Shopping Expressions",
+          "orderIndex": 5,
+          "wordCount": 8
+        },
+        {
+          "slug": "b1-clothes-and-fashion",
+          "title": "Clothes and Fashion",
+          "orderIndex": 6,
+          "wordCount": 13
+        },
+        {
+          "slug": "b1-clothes-and-accessories",
+          "title": "Clothes and Accessories",
+          "orderIndex": 7,
+          "wordCount": 13
+        },
+        {
+          "slug": "b1-complaints-and-consumer-rights",
+          "title": "Complaints and Consumer Rights",
+          "orderIndex": 8,
+          "wordCount": 7
+        }
+      ]
+    },
+    {
+      "slug": "b1-health-and-the-body",
+      "title": "Health & the Body",
+      "description": "Cơ thể, triệu chứng, bệnh tật, điều trị và lối sống lành mạnh",
+      "icon": "heart-pulse",
+      "color": "red",
+      "orderIndex": 4,
+      "emoji": "🩺",
+      "lessons": [
+        {
+          "slug": "b1-the-body",
+          "title": "The Body",
+          "orderIndex": 1,
+          "wordCount": 14
+        },
+        {
+          "slug": "b1-body-movements",
+          "title": "Body Movements",
+          "orderIndex": 2,
+          "wordCount": 11
+        },
+        {
+          "slug": "b1-symptoms",
+          "title": "Symptoms",
+          "orderIndex": 3,
+          "wordCount": 9
+        },
+        {
+          "slug": "b1-illnesses-and-injuries",
+          "title": "Illnesses and Injuries",
+          "orderIndex": 4,
+          "wordCount": 13
+        },
+        {
+          "slug": "b1-at-the-doctor-s",
+          "title": "At the Doctor's",
+          "orderIndex": 5,
+          "wordCount": 9
+        },
+        {
+          "slug": "b1-treatment-and-recovery",
+          "title": "Treatment and Recovery",
+          "orderIndex": 6,
+          "wordCount": 12
+        },
+        {
+          "slug": "b1-a-healthy-lifestyle",
+          "title": "A Healthy Lifestyle",
+          "orderIndex": 7,
+          "wordCount": 16
+        }
+      ]
+    },
+    {
+      "slug": "b1-food-and-eating-out",
+      "title": "Food & Eating Out",
+      "description": "Nấu ăn, mùi vị, nhà hàng, quán cà phê và ăn uống lành mạnh",
+      "icon": "utensils",
+      "color": "orange",
+      "orderIndex": 5,
+      "emoji": "🍽️",
+      "lessons": [
+        {
+          "slug": "b1-tastes-and-textures",
+          "title": "Tastes and Textures",
+          "orderIndex": 1,
+          "wordCount": 16
+        },
+        {
+          "slug": "b1-cooking",
+          "title": "Cooking",
+          "orderIndex": 2,
+          "wordCount": 15
+        },
+        {
+          "slug": "b1-food-shopping-and-quantities",
+          "title": "Food Shopping and Quantities",
+          "orderIndex": 3,
+          "wordCount": 14
+        },
+        {
+          "slug": "b1-restaurants-and-caf-s",
+          "title": "Restaurants and Cafés",
+          "orderIndex": 4,
+          "wordCount": 14
+        },
+        {
+          "slug": "b1-eating-habits",
+          "title": "Eating Habits",
+          "orderIndex": 5,
+          "wordCount": 13
+        },
+        {
+          "slug": "b1-fruit-vegetables-and-seafood",
+          "title": "Fruit, Vegetables and Seafood",
+          "orderIndex": 6,
+          "wordCount": 15
+        }
+      ]
+    },
+    {
+      "slug": "b1-city-country-and-transport",
+      "title": "City, Country & Transport",
+      "description": "Cuộc sống thành phố và nông thôn, giao thông, lái xe và biển báo",
+      "icon": "car",
+      "color": "slate",
+      "orderIndex": 6,
+      "emoji": "🚦",
+      "lessons": [
+        {
+          "slug": "b1-city-life",
+          "title": "City Life",
+          "orderIndex": 1,
+          "wordCount": 14
+        },
+        {
+          "slug": "b1-life-in-the-country",
+          "title": "Life in the Country",
+          "orderIndex": 2,
+          "wordCount": 14
+        },
+        {
+          "slug": "b1-in-town",
+          "title": "In Town",
+          "orderIndex": 3,
+          "wordCount": 12
+        },
+        {
+          "slug": "b1-getting-around",
+          "title": "Getting Around",
+          "orderIndex": 4,
+          "wordCount": 9
+        },
+        {
+          "slug": "b1-vehicles-and-tickets",
+          "title": "Vehicles and Tickets",
+          "orderIndex": 5,
+          "wordCount": 10
+        },
+        {
+          "slug": "b1-on-the-road",
+          "title": "On the Road",
+          "orderIndex": 6,
+          "wordCount": 14
+        },
+        {
+          "slug": "b1-signs-and-directions",
+          "title": "Signs and Directions",
+          "orderIndex": 7,
+          "wordCount": 12
+        }
+      ]
+    },
+    {
+      "slug": "b1-education-and-learning",
+      "title": "Education & Learning",
+      "description": "Trường học, đại học, thi cử và học ngoại ngữ",
+      "icon": "graduation-cap",
+      "color": "indigo",
+      "orderIndex": 7,
+      "emoji": "🎓",
+      "lessons": [
+        {
+          "slug": "b1-school-education",
+          "title": "School Education",
+          "orderIndex": 1,
+          "wordCount": 14
+        },
+        {
+          "slug": "b1-exams-and-studying",
+          "title": "Exams and Studying",
+          "orderIndex": 2,
+          "wordCount": 14
+        },
+        {
+          "slug": "b1-university",
+          "title": "University",
+          "orderIndex": 3,
+          "wordCount": 14
+        },
+        {
+          "slug": "b1-subjects-and-studies",
+          "title": "Subjects and Studies",
+          "orderIndex": 4,
+          "wordCount": 12
+        },
+        {
+          "slug": "b1-learning-a-language",
+          "title": "Learning a Language",
+          "orderIndex": 5,
+          "wordCount": 14
+        },
+        {
+          "slug": "b1-study-skills",
+          "title": "Study Skills",
+          "orderIndex": 6,
+          "wordCount": 8
+        },
+        {
+          "slug": "b1-language-terms",
+          "title": "Language Terms",
+          "orderIndex": 7,
+          "wordCount": 10
+        }
+      ]
+    },
+    {
+      "slug": "b1-work-and-business",
+      "title": "Work & Business",
+      "description": "Nghề nghiệp, tuyển dụng, điều kiện làm việc, điều hành công ty và kinh tế",
+      "icon": "briefcase-business",
+      "color": "amber",
+      "orderIndex": 8,
+      "emoji": "💼",
+      "lessons": [
+        {
+          "slug": "b1-jobs-and-professions",
+          "title": "Jobs and Professions",
+          "orderIndex": 1,
+          "wordCount": 15
+        },
+        {
+          "slug": "b1-getting-a-job",
+          "title": "Getting a Job",
+          "orderIndex": 2,
+          "wordCount": 14
+        },
+        {
+          "slug": "b1-working-conditions",
+          "title": "Working Conditions",
+          "orderIndex": 3,
+          "wordCount": 12
+        },
+        {
+          "slug": "b1-in-the-office",
+          "title": "In the Office",
+          "orderIndex": 4,
+          "wordCount": 12
+        },
+        {
+          "slug": "b1-running-a-company",
+          "title": "Running a Company",
+          "orderIndex": 5,
+          "wordCount": 12
+        },
+        {
+          "slug": "b1-business-and-the-economy",
+          "title": "Business and the Economy",
+          "orderIndex": 6,
+          "wordCount": 16
+        },
+        {
+          "slug": "b1-business-trends",
+          "title": "Business Trends",
+          "orderIndex": 7,
+          "wordCount": 7
+        }
+      ]
+    },
+    {
+      "slug": "b1-sport-entertainment-and-events",
+      "title": "Sport, Entertainment & Events",
+      "description": "Thể thao, thi đấu, phim ảnh, sách, âm nhạc, nghệ thuật và lễ hội",
+      "icon": "trophy",
+      "color": "violet",
+      "orderIndex": 9,
+      "emoji": "🎭",
+      "lessons": [
+        {
+          "slug": "b1-sport-and-exercise",
+          "title": "Sport and Exercise",
+          "orderIndex": 1,
+          "wordCount": 14
+        },
+        {
+          "slug": "b1-competitions",
+          "title": "Competitions",
+          "orderIndex": 2,
+          "wordCount": 16
+        },
+        {
+          "slug": "b1-films-and-books",
+          "title": "Films and Books",
+          "orderIndex": 3,
+          "wordCount": 14
+        },
+        {
+          "slug": "b1-music-and-the-arts",
+          "title": "Music and the Arts",
+          "orderIndex": 4,
+          "wordCount": 14
+        },
+        {
+          "slug": "b1-festivals-and-special-events",
+          "title": "Festivals and Special Events",
+          "orderIndex": 5,
+          "wordCount": 13
+        },
+        {
+          "slug": "b1-more-sport-and-music",
+          "title": "More Sport and Music",
+          "orderIndex": 6,
+          "wordCount": 14
+        }
+      ]
+    },
+    {
+      "slug": "b1-travel-and-tourism",
+      "title": "Travel & Tourism",
+      "description": "Đặt chuyến đi, sân bay, khách sạn, tham quan và kỳ nghỉ ở biển",
+      "icon": "plane",
+      "color": "sky",
+      "orderIndex": 10,
+      "emoji": "✈️",
+      "lessons": [
+        {
+          "slug": "b1-planning-a-trip",
+          "title": "Planning a Trip",
+          "orderIndex": 1,
+          "wordCount": 13
+        },
+        {
+          "slug": "b1-places-to-stay",
+          "title": "Places to Stay",
+          "orderIndex": 2,
+          "wordCount": 14
+        },
+        {
+          "slug": "b1-at-the-airport",
+          "title": "At the Airport",
+          "orderIndex": 3,
+          "wordCount": 16
+        },
+        {
+          "slug": "b1-on-board",
+          "title": "On Board",
+          "orderIndex": 4,
+          "wordCount": 8
+        },
+        {
+          "slug": "b1-sightseeing",
+          "title": "Sightseeing",
+          "orderIndex": 5,
+          "wordCount": 16
+        },
+        {
+          "slug": "b1-by-the-sea",
+          "title": "By the Sea",
+          "orderIndex": 6,
+          "wordCount": 12
+        }
+      ]
+    },
+    {
+      "slug": "b1-media-and-communication",
+      "title": "Media & Communication",
+      "description": "Báo chí, truyền hình, mạng xã hội, gọi điện và thư từ trang trọng",
+      "icon": "newspaper",
+      "color": "cyan",
+      "orderIndex": 11,
+      "emoji": "📰",
+      "lessons": [
+        {
+          "slug": "b1-news-and-newspapers",
+          "title": "News and Newspapers",
+          "orderIndex": 1,
+          "wordCount": 16
+        },
+        {
+          "slug": "b1-television-and-radio",
+          "title": "Television and Radio",
+          "orderIndex": 2,
+          "wordCount": 10
+        },
+        {
+          "slug": "b1-social-media",
+          "title": "Social Media",
+          "orderIndex": 3,
+          "wordCount": 14
+        },
+        {
+          "slug": "b1-on-the-phone",
+          "title": "On the Phone",
+          "orderIndex": 4,
+          "wordCount": 10
+        },
+        {
+          "slug": "b1-messages-and-conversation",
+          "title": "Messages and Conversation",
+          "orderIndex": 5,
+          "wordCount": 10
+        },
+        {
+          "slug": "b1-formal-letters-and-emails",
+          "title": "Formal Letters and Emails",
+          "orderIndex": 6,
+          "wordCount": 13
+        },
+        {
+          "slug": "b1-polite-phrases",
+          "title": "Polite Phrases",
+          "orderIndex": 7,
+          "wordCount": 9
+        }
+      ]
+    },
+    {
+      "slug": "b1-technology-and-the-internet",
+      "title": "Technology & the Internet",
+      "description": "Thiết bị, máy tính, internet, phát minh và an toàn trên mạng",
+      "icon": "laptop",
+      "color": "blue",
+      "orderIndex": 12,
+      "emoji": "💻",
+      "lessons": [
+        {
+          "slug": "b1-devices-and-gadgets",
+          "title": "Devices and Gadgets",
+          "orderIndex": 1,
+          "wordCount": 13
+        },
+        {
+          "slug": "b1-using-a-computer",
+          "title": "Using a Computer",
+          "orderIndex": 2,
+          "wordCount": 14
+        },
+        {
+          "slug": "b1-the-internet",
+          "title": "The Internet",
+          "orderIndex": 3,
+          "wordCount": 15
+        },
+        {
+          "slug": "b1-staying-safe-online",
+          "title": "Staying Safe Online",
+          "orderIndex": 4,
+          "wordCount": 9
+        },
+        {
+          "slug": "b1-science-and-inventions",
+          "title": "Science and Inventions",
+          "orderIndex": 5,
+          "wordCount": 14
+        },
+        {
+          "slug": "b1-computer-actions",
+          "title": "Computer Actions",
+          "orderIndex": 6,
+          "wordCount": 9
+        },
+        {
+          "slug": "b1-online-life",
+          "title": "Online Life",
+          "orderIndex": 7,
+          "wordCount": 14
+        }
+      ]
+    },
+    {
+      "slug": "b1-society-crime-and-politics",
+      "title": "Society, Crime & Politics",
+      "description": "Tội phạm, pháp luật, chính phủ, bầu cử và các vấn đề xã hội",
+      "icon": "landmark",
+      "color": "slate",
+      "orderIndex": 13,
+      "emoji": "⚖️",
+      "lessons": [
+        {
+          "slug": "b1-crimes-and-criminals",
+          "title": "Crimes and Criminals",
+          "orderIndex": 1,
+          "wordCount": 14
+        },
+        {
+          "slug": "b1-violence-and-the-law",
+          "title": "Violence and the Law",
+          "orderIndex": 2,
+          "wordCount": 9
+        },
+        {
+          "slug": "b1-the-police",
+          "title": "The Police",
+          "orderIndex": 3,
+          "wordCount": 9
+        },
+        {
+          "slug": "b1-in-court",
+          "title": "In Court",
+          "orderIndex": 4,
+          "wordCount": 8
+        },
+        {
+          "slug": "b1-government-and-politics",
+          "title": "Government and Politics",
+          "orderIndex": 5,
+          "wordCount": 14
+        },
+        {
+          "slug": "b1-citizens-and-rights",
+          "title": "Citizens and Rights",
+          "orderIndex": 6,
+          "wordCount": 13
+        },
+        {
+          "slug": "b1-social-issues",
+          "title": "Social Issues",
+          "orderIndex": 7,
+          "wordCount": 14
+        },
+        {
+          "slug": "b1-war-and-emergencies",
+          "title": "War and Emergencies",
+          "orderIndex": 8,
+          "wordCount": 9
+        }
+      ]
+    },
+    {
+      "slug": "b1-environment-and-nature",
+      "title": "Environment & Nature",
+      "description": "Môi trường, khí hậu, thiên tai, động vật hoang dã và bảo vệ thiên nhiên",
+      "icon": "leaf",
+      "color": "green",
+      "orderIndex": 14,
+      "emoji": "🌍",
+      "lessons": [
+        {
+          "slug": "b1-environmental-problems",
+          "title": "Environmental Problems",
+          "orderIndex": 1,
+          "wordCount": 15
+        },
+        {
+          "slug": "b1-protecting-the-planet",
+          "title": "Protecting the Planet",
+          "orderIndex": 2,
+          "wordCount": 13
+        },
+        {
+          "slug": "b1-natural-disasters",
+          "title": "Natural Disasters",
+          "orderIndex": 3,
+          "wordCount": 11
+        },
+        {
+          "slug": "b1-weather-and-climate",
+          "title": "Weather and Climate",
+          "orderIndex": 4,
+          "wordCount": 9
+        },
+        {
+          "slug": "b1-our-planet",
+          "title": "Our Planet",
+          "orderIndex": 5,
+          "wordCount": 9
+        },
+        {
+          "slug": "b1-wildlife-in-danger",
+          "title": "Wildlife in Danger",
+          "orderIndex": 6,
+          "wordCount": 12
+        },
+        {
+          "slug": "b1-sea-creatures-and-insects",
+          "title": "Sea Creatures and Insects",
+          "orderIndex": 7,
+          "wordCount": 9
+        },
+        {
+          "slug": "b1-animals-and-birds",
+          "title": "Animals and Birds",
+          "orderIndex": 8,
+          "wordCount": 9
+        }
+      ]
+    },
+    {
+      "slug": "b1-opinions-and-linking-language",
+      "title": "Opinions & Linking Language",
+      "description": "Nêu ý kiến, đồng ý, phản đối và từ nối cho bài nói, bài viết",
+      "icon": "message-circle",
+      "color": "amber",
+      "orderIndex": 15,
+      "emoji": "💬",
+      "lessons": [
+        {
+          "slug": "b1-giving-opinions",
+          "title": "Giving Opinions",
+          "orderIndex": 1,
+          "wordCount": 13
+        },
+        {
+          "slug": "b1-agreeing-and-disagreeing",
+          "title": "Agreeing and Disagreeing",
+          "orderIndex": 2,
+          "wordCount": 10
+        },
+        {
+          "slug": "b1-contrast-and-concession",
+          "title": "Contrast and Concession",
+          "orderIndex": 3,
+          "wordCount": 10
+        },
+        {
+          "slug": "b1-cause-result-and-purpose",
+          "title": "Cause, Result and Purpose",
+          "orderIndex": 4,
+          "wordCount": 10
+        },
+        {
+          "slug": "b1-adding-and-giving-examples",
+          "title": "Adding and Giving Examples",
+          "orderIndex": 5,
+          "wordCount": 9
+        },
+        {
+          "slug": "b1-organizing-and-summing-up",
+          "title": "Organizing and Summing Up",
+          "orderIndex": 6,
+          "wordCount": 13
+        },
+        {
+          "slug": "b1-attitude-words",
+          "title": "Attitude Words",
+          "orderIndex": 7,
+          "wordCount": 12
+        },
+        {
+          "slug": "b1-useful-expressions-in-conversation",
+          "title": "Useful Expressions in Conversation",
+          "orderIndex": 8,
+          "wordCount": 14
+        }
+      ]
+    },
+    {
+      "slug": "b1-phrasal-verbs-and-collocations",
+      "title": "Phrasal Verbs & Collocations",
+      "description": "Cụm động từ và cụm từ đi kèm thường gặp trong giao tiếp và IELTS",
+      "icon": "link",
+      "color": "rose",
+      "orderIndex": 16,
+      "emoji": "🔗",
+      "lessons": [
+        {
+          "slug": "b1-phrasal-verbs-people-and-relationships",
+          "title": "Phrasal Verbs: People and Relationships",
+          "orderIndex": 1,
+          "wordCount": 12
+        },
+        {
+          "slug": "b1-phrasal-verbs-plans-and-problems",
+          "title": "Phrasal Verbs: Plans and Problems",
+          "orderIndex": 2,
+          "wordCount": 15
+        },
+        {
+          "slug": "b1-phrasal-verbs-daily-actions-1",
+          "title": "Phrasal Verbs: Daily Actions (1)",
+          "orderIndex": 3,
+          "wordCount": 9
+        },
+        {
+          "slug": "b1-phrasal-verbs-daily-actions-2",
+          "title": "Phrasal Verbs: Daily Actions (2)",
+          "orderIndex": 4,
+          "wordCount": 8
+        },
+        {
+          "slug": "b1-collocations-with-make-do-and-have",
+          "title": "Collocations with Make, Do and Have",
+          "orderIndex": 5,
+          "wordCount": 11
+        },
+        {
+          "slug": "b1-collocations-with-take-keep-and-other-verbs",
+          "title": "Collocations with Take, Keep and Other Verbs",
+          "orderIndex": 6,
+          "wordCount": 14
+        },
+        {
+          "slug": "b1-adjective-noun-collocations",
+          "title": "Adjective + Noun Collocations",
+          "orderIndex": 7,
+          "wordCount": 9
+        },
+        {
+          "slug": "b1-more-useful-phrasal-verbs",
+          "title": "More Useful Phrasal Verbs",
+          "orderIndex": 8,
+          "wordCount": 13
+        }
+      ]
+    }
+  ]
+}

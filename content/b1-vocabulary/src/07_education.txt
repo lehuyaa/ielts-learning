@@ -1,0 +1,94 @@
+## b1-education-and-learning | Education & Learning | Trường học, đại học, thi cử và học ngoại ngữ | graduation-cap | indigo
+### School Education
+nursery school|phrase|trường mẫu giáo, nhà trẻ|a school for children under five|My daughter goes to nursery school in the mornings.|Con gái tôi đi nhà trẻ vào buổi sáng.
+high school|phrase|trường trung học phổ thông|a school for students aged about 15 to 18|I studied chemistry in high school.|Tôi học hóa ở trường cấp ba.
+state school|phrase|trường công lập|a school paid for by the government|Most children here go to state schools.|Hầu hết trẻ em ở đây học trường công.
+private school|phrase|trường tư thục|a school that parents pay for|Private schools have smaller classes.|Trường tư có lớp học nhỏ hơn.
+boarding school|phrase|trường nội trú|a school where students live during the term|He was sent to a boarding school at twelve.|Cậu ấy được gửi vào trường nội trú năm mười hai tuổi.
+curriculum|noun|chương trình học|the subjects taught at a school|English is part of the curriculum from grade three.|Tiếng Anh nằm trong chương trình học từ lớp ba.
+optional|adjective|tự chọn|that you can choose to do or not|Music is optional in the final year.|Âm nhạc là môn tự chọn ở năm cuối.
+semester|noun|học kỳ|one of the two parts of a school year|The second semester starts in February.|Học kỳ hai bắt đầu vào tháng Hai.
+principal|noun|hiệu trưởng|the head of a school|The principal gave a speech at the graduation ceremony.|Thầy hiệu trưởng phát biểu tại lễ tốt nghiệp.
+discipline|noun|kỷ luật|training people to obey rules|The school is famous for its strict discipline.|Trường nổi tiếng vì kỷ luật nghiêm.
+punish|verb|phạt|to make someone suffer because they did something wrong|The teacher punished him for cheating.|Giáo viên phạt cậu ấy vì gian lận.
+break the rules|phrase|vi phạm nội quy|to do something that is not allowed|Students who break the rules have to stay after class.|Học sinh vi phạm nội quy phải ở lại sau giờ học.
+attendance|noun|sự chuyên cần, đi học đầy đủ|being present at school or a class|Attendance is checked at the start of every class.|Điểm danh được thực hiện đầu mỗi buổi học.
+vocational training|phrase|đào tạo nghề|teaching the skills for a particular job|He did vocational training to become a chef.|Anh ấy học nghề để trở thành đầu bếp.
+### Exams and Studying
+revision|noun|sự ôn tập|studying again before an exam|I need to do a lot of revision this weekend.|Cuối tuần này tôi cần ôn tập nhiều.
+retake|verb|thi lại|to take an exam again because you failed it|She has to retake the math exam in August.|Cô ấy phải thi lại môn toán vào tháng Tám.
+mark|noun|điểm số|a number or letter that shows how good your work is|I got a high mark in the history test.|Tôi được điểm cao bài kiểm tra lịch sử.
+cheat|verb|gian lận|to behave dishonestly in an exam|Anyone who cheats will fail the exam.|Ai gian lận sẽ bị đánh trượt.
+memorize|verb|học thuộc|to learn something so you remember it exactly|I memorized twenty new words today.|Hôm nay tôi học thuộc hai mươi từ mới.
+learn by heart|phrase|học thuộc lòng|to learn something so you can say it without reading|We had to learn the poem by heart.|Chúng tôi phải học thuộc lòng bài thơ.
+concentrate|verb|tập trung|to give all your attention to something|I can't concentrate with this noise.|Tôi không tập trung được với tiếng ồn này.
+make progress|phrase|tiến bộ|to improve or develop|You're making good progress with your English.|Tiếng Anh của bạn đang tiến bộ tốt.
+fall behind|phrasal verb|tụt lại phía sau|to make less progress than others|He fell behind after missing two weeks of school.|Cậu ấy bị tụt lại sau khi nghỉ học hai tuần.
+catch up|phrasal verb|bắt kịp|to reach the same level as others|I need to catch up on the lessons I missed.|Tôi cần học bù những bài đã lỡ.
+keep up with|phrasal verb|theo kịp|to stay at the same level or speed|It's hard to keep up with the fast students.|Thật khó theo kịp những bạn học nhanh.
+drop out|phrasal verb|bỏ học|to leave school or a course before finishing|She dropped out of college to start a business.|Cô ấy bỏ đại học để khởi nghiệp.
+get through|phrasal verb|vượt qua (kỳ thi)|to pass an exam or finish something difficult|I got through the driving test at the first try.|Tôi đỗ thi lái xe ngay lần đầu.
+do well|phrase|làm tốt, đạt kết quả tốt|to be successful|She did well in her final exams.|Cô ấy làm bài tốt trong kỳ thi cuối.
+### University
+undergraduate|noun|sinh viên đại học (chưa tốt nghiệp)|a student studying for a first degree|There are ten thousand undergraduates at the university.|Trường có mười nghìn sinh viên đại học.
+postgraduate|noun|học viên sau đại học|a student studying after a first degree|Postgraduates often work as teaching assistants.|Học viên sau đại học thường làm trợ giảng.
+bachelor's degree|phrase|bằng cử nhân|a first university degree|She has a bachelor's degree in economics.|Cô ấy có bằng cử nhân kinh tế.
+master's degree|phrase|bằng thạc sĩ|a university degree after a first degree|He is doing a master's degree in Australia.|Anh ấy đang học thạc sĩ ở Úc.
+lecturer|noun|giảng viên|a person who teaches at a university|Our lecturer explains things very clearly.|Giảng viên của chúng tôi giải thích rất rõ ràng.
+tutor|noun|gia sư, trợ giảng|a teacher who works with one student or a small group|My tutor helps me with my essays.|Gia sư giúp tôi viết luận.
+seminar|noun|buổi thảo luận chuyên đề|a class where a small group discusses a subject|We have a seminar on Thursday afternoons.|Chúng tôi có buổi thảo luận vào chiều thứ Năm.
+assignment|noun|bài tập lớn|a piece of work given to a student|The assignment must be handed in by Friday.|Bài tập lớn phải nộp trước thứ Sáu.
+thesis|noun|luận văn|a long piece of writing for a university degree|She is writing her thesis on climate change.|Cô ấy đang viết luận văn về biến đổi khí hậu.
+campus|noun|khuôn viên trường|the land and buildings of a university|First-year students live on campus.|Sinh viên năm nhất sống trong khuôn viên trường.
+tuition fees|phrase|học phí|money paid for teaching at a university|Tuition fees are rising every year.|Học phí tăng mỗi năm.
+scholarship|noun|học bổng|money given to a student to pay for studies|He won a scholarship to study in Japan.|Anh ấy giành học bổng du học Nhật.
+research|noun|nghiên cứu|careful study to discover new facts|The university does research into new medicines.|Trường đại học nghiên cứu các loại thuốc mới.
+do research|phrase|làm nghiên cứu|to study a subject carefully to find new information|She is doing research on wild animals.|Cô ấy đang nghiên cứu về động vật hoang dã.
+### Subjects and Studies
+economics|noun|kinh tế học|the study of money, trade and industry|Economics was my favorite subject.|Kinh tế học là môn tôi thích nhất.
+engineering|noun|kỹ thuật|the study of designing machines, roads and bridges|He studied engineering at university.|Anh ấy học ngành kỹ thuật ở đại học.
+architecture|noun|kiến trúc|the design of buildings|She wants to study architecture in Paris.|Cô ấy muốn học kiến trúc ở Paris.
+psychology|noun|tâm lý học|the study of the mind and behavior|Psychology helps us understand why people act as they do.|Tâm lý học giúp ta hiểu vì sao con người hành động như vậy.
+literature|noun|văn học|books, plays and poems|I love reading Vietnamese literature.|Tôi thích đọc văn học Việt Nam.
+geography|noun|địa lý|the study of countries, oceans and mountains|In geography we learned about rivers in Asia.|Trong giờ địa lý chúng tôi học về các con sông ở châu Á.
+biology|noun|sinh học|the study of living things|Biology is my daughter's favorite subject.|Sinh học là môn con gái tôi thích nhất.
+chemistry|noun|hóa học|the study of substances and how they change|We did an experiment in the chemistry lab.|Chúng tôi làm thí nghiệm trong phòng hóa.
+physics|noun|vật lý|the study of energy, forces and light|Physics is difficult but interesting.|Vật lý khó nhưng thú vị.
+experiment|noun|thí nghiệm|a scientific test to find out something|The students did an experiment with water and salt.|Học sinh làm thí nghiệm với nước và muối.
+laboratory|noun|phòng thí nghiệm|a room for scientific work|The new laboratory has modern equipment.|Phòng thí nghiệm mới có thiết bị hiện đại.
+knowledge|noun|kiến thức|information and understanding|He has a good knowledge of history.|Anh ấy có kiến thức lịch sử tốt.
+### Learning a Language
+fluent|adjective|trôi chảy, lưu loát|able to speak a language easily and well|She is fluent in English and French.|Cô ấy nói lưu loát tiếng Anh và tiếng Pháp.
+accent|noun|giọng (vùng miền)|the way people from a place pronounce words|He speaks English with an Australian accent.|Anh ấy nói tiếng Anh giọng Úc.
+mother tongue|phrase|tiếng mẹ đẻ|the first language you learn as a child|My mother tongue is Vietnamese.|Tiếng mẹ đẻ của tôi là tiếng Việt.
+bilingual|adjective|song ngữ|able to speak two languages very well|Their children are bilingual.|Con của họ nói được hai thứ tiếng.
+translate|verb|dịch|to change words into another language|Can you translate this letter into English?|Bạn dịch lá thư này sang tiếng Anh được không?
+translation|noun|bản dịch|words changed into another language|I read the book in translation.|Tôi đọc cuốn sách qua bản dịch.
+synonym|noun|từ đồng nghĩa|a word with the same meaning as another|"Big" is a synonym of "large".|"Big" là từ đồng nghĩa của "large".
+syllable|noun|âm tiết|a part of a word with one vowel sound|"Banana" has three syllables.|"Banana" có ba âm tiết.
+punctuation|noun|dấu câu|marks like commas and full stops|Check the punctuation in your essay.|Hãy kiểm tra dấu câu trong bài luận.
+brush up on|phrasal verb|ôn lại, trau dồi|to practice something you have forgotten a little|I need to brush up on my English before the trip.|Tôi cần ôn lại tiếng Anh trước chuyến đi.
+make yourself understood|phrase|làm người khác hiểu mình|to say things so that people understand|I can make myself understood in Japanese.|Tôi có thể nói tiếng Nhật đủ để người khác hiểu.
+wide vocabulary|phrase|vốn từ phong phú|knowing many words|Reading helps you build a wide vocabulary.|Đọc sách giúp bạn có vốn từ phong phú.
+have a good ear for|phrase|có năng khiếu nghe|to be good at hearing sounds|She has a good ear for languages.|Cô ấy có năng khiếu ngôn ngữ.
+pronounce|verb|phát âm|to say a word in a particular way|How do you pronounce this word?|Từ này phát âm thế nào?
+### Study Skills
+note down|phrasal verb|ghi lại|to write something so you remember it|Note down any new words you hear.|Ghi lại mọi từ mới bạn nghe được.
+highlight|verb|đánh dấu nổi bật|to mark text with a bright color|Highlight the key points in the article.|Đánh dấu các ý chính trong bài báo.
+look something up|phrase|tra cứu|to find information in a book or online|If you don't know a word, look it up.|Nếu không biết từ nào, hãy tra từ điển.
+topic|noun|chủ đề|a subject you talk or write about|The topic of today's lesson is the environment.|Chủ đề bài học hôm nay là môi trường.
+explanation|noun|lời giải thích|something that makes a thing clear|The teacher gave a clear explanation.|Giáo viên giải thích rất rõ ràng.
+preparation|noun|sự chuẩn bị|getting ready for something|Good preparation is the key to success.|Chuẩn bị tốt là chìa khóa thành công.
+accurate|adjective|chính xác|correct in every detail|Your pronunciation is very accurate.|Phát âm của bạn rất chính xác.
+willing|adjective|sẵn lòng|happy to do something|She is always willing to help other students.|Cô ấy luôn sẵn lòng giúp các bạn khác.
+### Language Terms
+vowel|noun|nguyên âm|a sound like a, e, i, o, u|English has more vowel sounds than letters.|Tiếng Anh có nhiều nguyên âm hơn số chữ cái.
+consonant|noun|phụ âm|a speech sound that is not a vowel|"B" and "c" are consonants.|"B" và "c" là phụ âm.
+prefix|noun|tiền tố|letters added to the start of a word|The prefix "un-" means "not".|Tiền tố "un-" có nghĩa là "không".
+suffix|noun|hậu tố|letters added to the end of a word|The suffix "-ful" makes an adjective.|Hậu tố "-ful" tạo thành tính từ.
+phrasal verb|phrase|cụm động từ|a verb with a small word such as "up" or "out"|"Give up" is a common phrasal verb.|"Give up" là một cụm động từ thông dụng.
+uncountable|adjective|không đếm được|that cannot be used with "a" or in the plural|"Information" is an uncountable noun.|"Information" là danh từ không đếm được.
+spelling|noun|chính tả|the way a word is written|Check your spelling before you hand it in.|Kiểm tra chính tả trước khi nộp bài.
+alphabet|noun|bảng chữ cái|all the letters of a language|The English alphabet has twenty-six letters.|Bảng chữ cái tiếng Anh có hai mươi sáu chữ.
+qualify|verb|đủ tiêu chuẩn, tốt nghiệp|to pass the exams for a job|She qualified as a doctor last year.|Cô ấy tốt nghiệp bác sĩ năm ngoái.
+qualified|adjective|có trình độ chuyên môn|having passed the exams for a job|We need a qualified English teacher.|Chúng tôi cần một giáo viên tiếng Anh có bằng cấp.

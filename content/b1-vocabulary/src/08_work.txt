@@ -1,0 +1,96 @@
+## b1-work-and-business | Work & Business | Nghề nghiệp, tuyển dụng, điều kiện làm việc, điều hành công ty và kinh tế | briefcase-business | amber
+### Jobs and Professions
+profession|noun|nghề nghiệp (cần đào tạo)|a job that needs special training|Teaching is a profession I respect a lot.|Dạy học là nghề tôi rất kính trọng.
+occupation|noun|nghề nghiệp (trên giấy tờ)|a job (often used on forms)|Please write your name and occupation.|Vui lòng ghi họ tên và nghề nghiệp.
+lawyer|noun|luật sư|a person who gives legal advice|You should talk to a lawyer before signing.|Bạn nên hỏi luật sư trước khi ký.
+architect|noun|kiến trúc sư|a person who designs buildings|The architect showed us the plans for the house.|Kiến trúc sư cho chúng tôi xem bản thiết kế ngôi nhà.
+pilot|noun|phi công|a person who flies a plane|The pilot welcomed us on board.|Phi công chào đón chúng tôi lên máy bay.
+soldier|noun|người lính|a member of an army|My grandfather was a soldier in his youth.|Ông tôi từng là lính thời trẻ.
+firefighter|noun|lính cứu hỏa|a person whose job is to stop fires|Firefighters arrived in five minutes.|Lính cứu hỏa đến trong năm phút.
+carpenter|noun|thợ mộc|a person who makes things from wood|A carpenter made our kitchen cupboards.|Một người thợ mộc đã đóng tủ bếp cho chúng tôi.
+builder|noun|thợ xây|a person who builds houses|The builders are working on the new school.|Thợ xây đang làm ngôi trường mới.
+journalist|noun|nhà báo|a person who writes news for newspapers or TV|She works as a journalist for a news website.|Cô ấy làm nhà báo cho một trang tin tức.
+consultant|noun|chuyên viên tư vấn|an expert who gives advice to companies|He works as an IT consultant.|Anh ấy làm chuyên viên tư vấn công nghệ thông tin.
+vet|noun|bác sĩ thú y|a doctor for animals|We took the dog to the vet.|Chúng tôi đưa chó đi bác sĩ thú y.
+self-employed|adjective|tự làm chủ|working for yourself, not for a company|My father is a self-employed builder.|Bố tôi là thợ xây tự làm chủ.
+freelance|adjective|tự do (không thuộc công ty)|working for different companies, not employed by one|She is a freelance designer.|Cô ấy là nhà thiết kế tự do.
+What do you do for a living?|phrase|Bạn làm nghề gì?|a question about someone's job|"What do you do for a living?" "I'm a nurse."|"Bạn làm nghề gì?" "Tôi là y tá."
+### Getting a Job
+recruit|verb|tuyển dụng|to find new people to work for a company|The bank is recruiting fifty new staff.|Ngân hàng đang tuyển năm mươi nhân viên mới.
+applicant|noun|người nộp đơn|a person who applies for a job|There were two hundred applicants for the job.|Có hai trăm người nộp đơn cho vị trí đó.
+résumé|noun|sơ yếu lý lịch|a document about your education and work (American English)|Please send your résumé to this email.|Vui lòng gửi sơ yếu lý lịch qua email này.
+reference|noun|thư giới thiệu|a letter from someone about your character and skills|My old boss wrote me a good reference.|Sếp cũ đã viết cho tôi một thư giới thiệu tốt.
+work experience|phrase|kinh nghiệm làm việc|time spent working in a job|Do you have any work experience in sales?|Bạn có kinh nghiệm làm bán hàng không?
+internship|noun|kỳ thực tập|a short period of work to get experience|She did a three-month internship at a bank.|Cô ấy thực tập ba tháng tại một ngân hàng.
+trainee|noun|thực tập sinh, học viên|a person learning to do a job|The trainees start on Monday.|Các thực tập sinh bắt đầu vào thứ Hai.
+permanent|adjective|lâu dài, chính thức|lasting for a long time|I finally got a permanent job.|Cuối cùng tôi đã có công việc chính thức.
+temporary|adjective|tạm thời|lasting for a short time|She has a temporary job for the summer.|Cô ấy có việc làm tạm thời trong mùa hè.
+employ|verb|tuyển dụng, thuê|to pay someone to work for you|The factory employs over a thousand people.|Nhà máy tuyển dụng hơn một nghìn người.
+get a promotion|phrase|được thăng chức|to be given a higher position at work|He got a promotion after two years.|Anh ấy được thăng chức sau hai năm.
+resign|verb|từ chức, xin nghỉ việc|to officially leave your job|She resigned to look after her children.|Cô ấy nghỉ việc để chăm con.
+lay off|phrasal verb|cho nghỉ việc (cắt giảm)|to stop employing workers because there is not enough work|The company laid off two hundred workers.|Công ty cho nghỉ việc hai trăm công nhân.
+unemployment|noun|thất nghiệp, tình trạng thất nghiệp|the state of not having a job|Unemployment among young people has fallen.|Thất nghiệp ở người trẻ đã giảm.
+### Working Conditions
+minimum wage|phrase|lương tối thiểu|the lowest pay allowed by law|The minimum wage will rise next year.|Lương tối thiểu sẽ tăng vào năm tới.
+bonus|noun|tiền thưởng|extra money for good work|Everyone got a bonus at the end of the year.|Mọi người được thưởng cuối năm.
+income tax|phrase|thuế thu nhập|tax paid on the money you earn|Income tax is taken from your salary every month.|Thuế thu nhập được trừ vào lương mỗi tháng.
+benefits|noun|phúc lợi|extra things a company gives workers, like health insurance|The job has good benefits, like free lunch.|Công việc có phúc lợi tốt như bữa trưa miễn phí.
+working hours|phrase|giờ làm việc|the hours when you work|My working hours are from eight to five.|Giờ làm việc của tôi từ tám đến năm giờ.
+flexible hours|phrase|giờ làm linh hoạt|working times that you can change|Flexible hours help parents with young children.|Giờ làm linh hoạt giúp các cha mẹ có con nhỏ.
+nine-to-five|adjective|làm giờ hành chính|with normal office hours|I don't want a nine-to-five job.|Tôi không muốn một công việc giờ hành chính.
+work from home|phrase|làm việc tại nhà|to do your job at home, not in an office|I work from home on Wednesdays.|Thứ Tư tôi làm việc ở nhà.
+maternity leave|phrase|nghỉ thai sản|time off work for a mother after having a baby|She is on maternity leave for six months.|Cô ấy nghỉ thai sản sáu tháng.
+workload|noun|khối lượng công việc|the amount of work you have to do|My workload is very heavy this month.|Khối lượng công việc tháng này của tôi rất nặng.
+rewarding|adjective|đáng làm, mang lại sự hài lòng|making you feel happy and satisfied|Nursing is hard but rewarding.|Nghề điều dưỡng vất vả nhưng đáng làm.
+challenging|adjective|đầy thử thách|difficult in an interesting way|My new job is challenging but fun.|Công việc mới của tôi đầy thử thách nhưng vui.
+### In the Office
+supervisor|noun|người giám sát|a person who watches and manages workers|Ask your supervisor if you can leave early.|Hãy hỏi người quản lý xem bạn có được về sớm không.
+report to|phrasal verb|báo cáo cho (cấp trên)|to have someone as your manager|I report to the sales director.|Tôi báo cáo cho giám đốc kinh doanh.
+work on|phrasal verb|làm (dự án, việc gì)|to spend time doing or improving something|I'm working on a new website for a client.|Tôi đang làm một trang web mới cho khách hàng.
+responsible for|phrase|chịu trách nhiệm về|having the job of looking after something|She is responsible for training new staff.|Cô ấy chịu trách nhiệm đào tạo nhân viên mới.
+presentation|noun|bài thuyết trình|a talk giving information to a group|I have to give a presentation to the board.|Tôi phải thuyết trình trước ban lãnh đạo.
+minutes|noun|biên bản cuộc họp|a written record of what was said at a meeting|Could you take the minutes today?|Hôm nay bạn ghi biên bản được không?
+photocopier|noun|máy photocopy|a machine that makes copies of documents|The photocopier is out of paper again.|Máy photo lại hết giấy rồi.
+filing cabinet|phrase|tủ đựng hồ sơ|a piece of furniture for keeping documents|The contracts are in the filing cabinet.|Các hợp đồng ở trong tủ hồ sơ.
+invoice|noun|hóa đơn (gửi khách)|a document that asks for payment|We'll send the invoice at the end of the month.|Chúng tôi sẽ gửi hóa đơn vào cuối tháng.
+paperwork|noun|giấy tờ, thủ tục giấy tờ|documents that you have to deal with|There's too much paperwork in this job.|Công việc này có quá nhiều giấy tờ.
+open-plan|adjective|không gian mở (văn phòng)|without walls between desks|We work in an open-plan office.|Chúng tôi làm việc trong văn phòng không gian mở.
+arrangement|noun|sự sắp xếp|a plan for how something will happen|We made arrangements for the visitors from Japan.|Chúng tôi đã sắp xếp cho đoàn khách Nhật.
+### Running a Company
+headquarters|noun|trụ sở chính|the main office of a company|The company's headquarters are in Ho Chi Minh City.|Trụ sở chính của công ty ở Thành phố Hồ Chí Minh.
+branch|noun|chi nhánh|one of the offices or shops of a company|The bank has a branch near my house.|Ngân hàng có một chi nhánh gần nhà tôi.
+firm|noun|công ty, hãng|a company|She works for a law firm.|Cô ấy làm cho một công ty luật.
+set up|phrasal verb|thành lập|to start a company or organization|He set up his own company at twenty-five.|Anh ấy thành lập công ty riêng năm hai mươi lăm tuổi.
+run a business|phrase|điều hành công việc kinh doanh|to manage a company|My aunt runs a small business selling flowers.|Dì tôi điều hành một cửa hàng hoa nhỏ.
+launch|verb|ra mắt (sản phẩm)|to start selling a new product|The company will launch a new phone in May.|Công ty sẽ ra mắt điện thoại mới vào tháng Năm.
+advertising|noun|quảng cáo (ngành)|the business of telling people about products|They spend a lot on advertising.|Họ chi nhiều cho quảng cáo.
+competitor|noun|đối thủ cạnh tranh|a company that sells the same things as another|Our main competitor lowered its prices.|Đối thủ chính của chúng tôi đã giảm giá.
+take over|phrasal verb|tiếp quản, mua lại|to get control of a company|A Japanese firm took over the factory.|Một công ty Nhật đã mua lại nhà máy.
+expand|verb|mở rộng|to become bigger|The business expanded to three cities.|Công việc kinh doanh mở rộng ra ba thành phố.
+achievement|noun|thành tựu|something good that you succeed in doing|Opening our tenth shop was a great achievement.|Mở cửa hàng thứ mười là một thành tựu lớn.
+ambition|noun|hoài bão, tham vọng|a strong wish to succeed|Her ambition is to run her own hotel.|Hoài bão của cô ấy là điều hành khách sạn của riêng mình.
+### Business and the Economy
+economy|noun|nền kinh tế|the system of trade and money in a country|The economy grew by six percent last year.|Nền kinh tế tăng trưởng sáu phần trăm năm ngoái.
+economic|adjective|thuộc kinh tế|connected with the economy|The country has serious economic problems.|Đất nước gặp các vấn đề kinh tế nghiêm trọng.
+inflation|noun|lạm phát|a general rise in prices|Inflation makes food more expensive.|Lạm phát làm đồ ăn đắt hơn.
+recession|noun|suy thoái kinh tế|a time when the economy is doing badly|Many companies closed during the recession.|Nhiều công ty đóng cửa trong thời kỳ suy thoái.
+profit|noun|lợi nhuận|money you make after paying costs|The company made a profit of two billion dong.|Công ty lãi hai tỷ đồng.
+loss|noun|khoản lỗ|money that a business loses|The shop made a loss in its first year.|Cửa hàng bị lỗ năm đầu tiên.
+invest|verb|đầu tư|to put money into something to make more money|They invested in property.|Họ đầu tư vào bất động sản.
+investment|noun|khoản đầu tư, sự đầu tư|money put into something to make a profit|Learning English is a good investment.|Học tiếng Anh là một khoản đầu tư tốt.
+export|verb|xuất khẩu|to sell goods to another country|Vietnam exports a lot of coffee and rice.|Việt Nam xuất khẩu nhiều cà phê và gạo.
+import|verb|nhập khẩu|to buy goods from another country|We import cars from Japan and Korea.|Chúng ta nhập khẩu ô tô từ Nhật và Hàn.
+percentage|noun|tỷ lệ phần trăm|an amount shown as part of a hundred|A large percentage of students work part-time.|Một tỷ lệ lớn sinh viên làm thêm.
+increase|verb|tăng|to become larger in amount|Sales increased by ten percent this year.|Doanh số tăng mười phần trăm năm nay.
+decrease|verb|giảm|to become smaller in amount|The number of visitors decreased in winter.|Số du khách giảm vào mùa đông.
+sharply|adverb|mạnh, đột ngột|suddenly and by a large amount|Prices rose sharply after the storm.|Giá tăng vọt sau cơn bão.
+gradually|adverb|dần dần|slowly over a period of time|The weather gradually got warmer.|Thời tiết ấm dần lên.
+trend|noun|xu hướng|a general change or development|There is a trend toward working from home.|Đang có xu hướng làm việc tại nhà.
+### Business Trends
+figures|noun|số liệu|numbers, especially official ones|The sales figures for May were good.|Số liệu bán hàng tháng Năm khá tốt.
+go up|phrasal verb|tăng lên|to increase|Prices went up by ten percent.|Giá tăng mười phần trăm.
+go down|phrasal verb|giảm xuống|to decrease|The number of customers went down last month.|Số khách hàng giảm vào tháng trước.
+slightly|adverb|nhẹ, một chút|a little|Costs rose slightly this year.|Chi phí tăng nhẹ năm nay.
+percent|noun|phần trăm|a part in every hundred|Twenty percent of the staff work part-time.|Hai mươi phần trăm nhân viên làm bán thời gian.
+demand|noun|nhu cầu|the need for goods or services|There is a big demand for English teachers.|Nhu cầu giáo viên tiếng Anh rất lớn.
+former|adjective|cũ, trước đây|existing in the past|He is a former manager of the bank.|Ông ấy là cựu giám đốc ngân hàng.

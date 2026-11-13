@@ -1,0 +1,86 @@
+## b1-travel-and-tourism | Travel & Tourism | Đặt chuyến đi, sân bay, khách sạn, tham quan và kỳ nghỉ ở biển | plane | sky
+### Planning a Trip
+accommodation|noun|chỗ ở|a place to stay, such as a hotel|We need to find accommodation for four nights.|Chúng tôi cần tìm chỗ ở cho bốn đêm.
+package holiday|phrase|tour trọn gói|a holiday with travel and hotel sold together|A package holiday is often cheaper.|Tour trọn gói thường rẻ hơn.
+city break|phrase|kỳ nghỉ ngắn ở thành phố|a short holiday in a city|We had a city break in Bangkok.|Chúng tôi có kỳ nghỉ ngắn ở Bangkok.
+adventure holiday|phrase|kỳ nghỉ phiêu lưu|a holiday with exciting activities|We went on an adventure holiday in the mountains.|Chúng tôi có kỳ nghỉ phiêu lưu trên núi.
+go on a cruise|phrase|đi du thuyền|to take a holiday on a large ship|My parents went on a cruise for their anniversary.|Bố mẹ tôi đi du thuyền nhân ngày kỷ niệm.
+seaside resort|phrase|khu nghỉ mát ven biển|a town by the sea where people go on holiday|Nha Trang is a popular seaside resort.|Nha Trang là khu nghỉ mát ven biển nổi tiếng.
+book online|phrase|đặt trực tuyến|to reserve something on the internet|It's cheaper to book online.|Đặt trực tuyến thì rẻ hơn.
+travel agent|phrase|đại lý du lịch|a person or company that arranges trips|The travel agent found us a cheap flight.|Đại lý du lịch tìm cho chúng tôi một chuyến bay rẻ.
+travel insurance|phrase|bảo hiểm du lịch|insurance that pays if you have problems on a trip|Don't forget to buy travel insurance.|Đừng quên mua bảo hiểm du lịch.
+backpacker|noun|người du lịch ba lô|a person who travels cheaply with a backpack|The street is full of cafés for backpackers.|Con phố đầy quán cà phê cho khách ba lô.
+overseas|adverb|ở nước ngoài|in or to another country|She has never traveled overseas.|Cô ấy chưa từng đi nước ngoài.
+excursion|noun|chuyến tham quan ngắn|a short trip for pleasure|We went on an excursion to the caves.|Chúng tôi đi tham quan các hang động.
+all-inclusive|adjective|trọn gói (bao gồm ăn uống)|including meals and drinks in the price|We booked an all-inclusive hotel.|Chúng tôi đặt khách sạn trọn gói.
+### Places to Stay
+hostel|noun|nhà nghỉ giá rẻ (ký túc)|a cheap place to stay, often with shared rooms|Backpackers often stay in hostels.|Dân du lịch ba lô thường ở nhà nghỉ giá rẻ.
+homestay|noun|nhà dân cho khách ở|staying in a local family's home|We stayed at a homestay in Sapa.|Chúng tôi ở homestay tại Sa Pa.
+resort|noun|khu nghỉ dưỡng|a place where people go on holiday|The resort has three swimming pools.|Khu nghỉ dưỡng có ba hồ bơi.
+B&B|noun|nhà nghỉ có bữa sáng|a small hotel that gives you a bed and breakfast|We stayed in a lovely B&B by the sea.|Chúng tôi ở một nhà nghỉ dễ thương bên biển.
+campsite|noun|khu cắm trại|a place where people stay in tents|The campsite has showers and a shop.|Khu cắm trại có nhà tắm và cửa hàng.
+twin room|phrase|phòng hai giường đơn|a hotel room with two single beds|We'd like a twin room for two nights.|Chúng tôi muốn một phòng hai giường đơn trong hai đêm.
+suite|noun|phòng hạng sang (nhiều phòng)|a set of expensive hotel rooms|They stayed in the honeymoon suite.|Họ ở phòng trăng mật hạng sang.
+en suite|adjective|có phòng tắm riêng|with a private bathroom|All bedrooms are en suite.|Mọi phòng ngủ đều có phòng tắm riêng.
+room service|phrase|dịch vụ phòng|a hotel service that brings food to your room|We ordered breakfast from room service.|Chúng tôi gọi bữa sáng từ dịch vụ phòng.
+wake-up call|phrase|cuộc gọi báo thức|a phone call from the hotel to wake you|Could I have a wake-up call at six?|Cho tôi cuộc gọi báo thức lúc sáu giờ nhé?
+sea view|phrase|hướng biển|a view of the sea from a room|I'd like a room with a sea view.|Tôi muốn một phòng hướng biển.
+half board|phrase|bao gồm bữa sáng và tối|a hotel price with breakfast and dinner|Half board costs an extra twenty dollars a night.|Gói hai bữa tốn thêm hai mươi đô mỗi đêm.
+vacancies|noun|phòng trống|rooms that are free in a hotel|The sign says "No vacancies".|Biển ghi "Hết phòng".
+reserve|verb|đặt trước|to arrange to have something kept for you|I reserved a room near the beach.|Tôi đã đặt trước một phòng gần biển.
+### At the Airport
+check-in desk|phrase|quầy làm thủ tục|the place where you show your ticket and leave your bags|The check-in desk opens two hours before the flight.|Quầy làm thủ tục mở hai tiếng trước giờ bay.
+boarding card|phrase|thẻ lên máy bay|a card you show to get on a plane|Please have your boarding card ready.|Vui lòng chuẩn bị sẵn thẻ lên máy bay.
+departure lounge|phrase|phòng chờ khởi hành|the waiting area before you get on a plane|We had a coffee in the departure lounge.|Chúng tôi uống cà phê trong phòng chờ.
+departures board|phrase|bảng thông tin chuyến bay đi|a screen that shows flights leaving|Check the departures board for your gate.|Xem bảng thông tin để biết cửa ra máy bay.
+board|verb|lên (máy bay, tàu)|to get on a plane, train or ship|Passengers can now board the plane.|Hành khách giờ có thể lên máy bay.
+runway|noun|đường băng|the long road where planes take off and land|The plane waited on the runway for twenty minutes.|Máy bay chờ trên đường băng hai mươi phút.
+cabin crew|phrase|tiếp viên (tổ bay)|the people who look after passengers on a plane|The cabin crew served drinks and snacks.|Tiếp viên phục vụ đồ uống và đồ ăn nhẹ.
+hand luggage|phrase|hành lý xách tay|a small bag you take on the plane with you|You can take one piece of hand luggage.|Bạn được mang một kiện hành lý xách tay.
+excess baggage|phrase|hành lý quá cước|bags weighing more than allowed|I had to pay for excess baggage.|Tôi phải trả tiền hành lý quá cước.
+baggage reclaim|phrase|khu nhận hành lý|the place where you collect your bags after a flight|We waited at baggage reclaim for our suitcases.|Chúng tôi chờ va li ở khu nhận hành lý.
+terminal|noun|nhà ga sân bay|a building at an airport|International flights leave from Terminal 2.|Các chuyến bay quốc tế khởi hành từ nhà ga 2.
+duty-free|adjective|miễn thuế|that you can buy without tax at airports|She bought some duty-free perfume.|Cô ấy mua nước hoa miễn thuế.
+nothing to declare|phrase|không có gì phải khai báo|having no goods to tell customs about|Go through the green channel if you have nothing to declare.|Đi qua lối xanh nếu bạn không có gì phải khai báo.
+connecting flight|phrase|chuyến bay nối chuyến|a second flight you take to continue a journey|I almost missed my connecting flight.|Tôi suýt lỡ chuyến bay nối chuyến.
+jet lag|phrase|mệt mỏi do lệch múi giờ|tiredness after a long flight across time zones|I had terrible jet lag after flying to New York.|Tôi bị lệch múi giờ nặng sau khi bay đến New York.
+fasten|verb|thắt, cài|to close or tie something firmly|Please fasten your seat belts.|Vui lòng thắt dây an toàn.
+### On Board
+aircraft|noun|máy bay|a plane or helicopter|The aircraft landed safely.|Chiếc máy bay hạ cánh an toàn.
+take-off|noun|sự cất cánh|the moment when a plane leaves the ground|Please turn off your phone during take-off.|Vui lòng tắt điện thoại khi máy bay cất cánh.
+landing|noun|sự hạ cánh|the moment when a plane comes down to the ground|We had a smooth landing.|Máy bay hạ cánh êm ái.
+flight number|phrase|số hiệu chuyến bay|the code that identifies a flight|What's your flight number?|Số hiệu chuyến bay của bạn là gì?
+overhead locker|phrase|khoang hành lý phía trên|a cupboard above the seats on a plane|Put your bag in the overhead locker.|Hãy để túi lên khoang hành lý phía trên.
+on board|phrase|trên máy bay, tàu|on a plane, ship or train|There were two hundred passengers on board.|Có hai trăm hành khách trên máy bay.
+landing card|phrase|tờ khai nhập cảnh|a form you fill in before entering a country|Fill in the landing card before you arrive.|Điền tờ khai nhập cảnh trước khi đến nơi.
+delayed|adjective|bị hoãn, trễ|later than planned|Our flight was delayed by two hours.|Chuyến bay của chúng tôi bị trễ hai tiếng.
+### Sightseeing
+go sightseeing|phrase|đi tham quan|to visit famous places as a tourist|We went sightseeing in Hue all day.|Chúng tôi đi tham quan Huế cả ngày.
+sights|noun|danh lam thắng cảnh|famous places that tourists visit|We saw all the sights in two days.|Chúng tôi đi hết các thắng cảnh trong hai ngày.
+have a look round|phrase|đi xem một vòng|to walk around a place to see it|Let's have a look round the market.|Đi xem một vòng quanh chợ đi.
+attraction|noun|điểm thu hút khách|a place that people visit for pleasure|The bridge is the town's main attraction.|Cây cầu là điểm thu hút chính của thị trấn.
+castle|noun|lâu đài|a large old building with thick walls|We visited a castle in Scotland.|Chúng tôi tham quan một lâu đài ở Scotland.
+cathedral|noun|nhà thờ lớn|a large important church|Notre Dame Cathedral is in the center of Saigon.|Nhà thờ Đức Bà nằm ở trung tâm Sài Gòn.
+pagoda|noun|chùa (có tháp)|a Buddhist temple with several roofs|The One Pillar Pagoda is very old.|Chùa Một Cột rất cổ kính.
+monument|noun|đài tưởng niệm, di tích|a building or statue in memory of a person or event|The monument was built in 1960.|Đài tưởng niệm được xây năm 1960.
+statue|noun|bức tượng|a figure of a person made from stone or metal|There is a statue of a king in the square.|Có tượng một vị vua ở quảng trường.
+magnificent|adjective|tráng lệ|very beautiful and impressive|The palace is magnificent at night.|Cung điện thật tráng lệ về đêm.
+picturesque|adjective|đẹp như tranh|pretty, like a painting|Hoi An is a picturesque town.|Hội An là một thị trấn đẹp như tranh.
+breathtaking|adjective|đẹp ngỡ ngàng|extremely beautiful|The view of the rice terraces was breathtaking.|Quang cảnh ruộng bậc thang đẹp ngỡ ngàng.
+touristy|adjective|quá đông khách du lịch|full of tourists and shops for them|The old town has become very touristy.|Khu phố cổ đã trở nên quá du lịch.
+unspoiled|adjective|còn hoang sơ|not changed by tourism or building|We found an unspoiled beach in the south.|Chúng tôi tìm được một bãi biển hoang sơ ở phía nam.
+off the beaten track|phrase|ít người biết đến|far from places where tourists usually go|We stayed in a village off the beaten track.|Chúng tôi ở một ngôi làng ít người biết đến.
+guidebook|noun|sách hướng dẫn du lịch|a book for tourists about a place|The guidebook recommends this market.|Sách hướng dẫn giới thiệu khu chợ này.
+### By the Sea
+coast|noun|bờ biển|the land next to the sea|We drove along the coast to Quy Nhon.|Chúng tôi lái xe dọc bờ biển đến Quy Nhơn.
+shore|noun|bờ (biển, hồ)|the land along the edge of the sea or a lake|We walked along the shore at sunset.|Chúng tôi đi dạo dọc bờ biển lúc hoàng hôn.
+cliff|noun|vách đá|a high, steep rock by the sea|The hotel is on top of a cliff.|Khách sạn nằm trên đỉnh vách đá.
+sandy|adjective|có cát|covered with sand|The island has long sandy beaches.|Hòn đảo có những bãi cát dài.
+waves|noun|sóng|lines of water moving across the sea|The waves are too big for swimming today.|Hôm nay sóng quá lớn để bơi.
+sunbathe|verb|tắm nắng|to lie in the sun to make your skin brown|Tourists sunbathe on the beach all day.|Khách du lịch tắm nắng trên bãi biển cả ngày.
+sunburn|noun|cháy nắng|red, painful skin from too much sun|I got sunburn on my first day.|Tôi bị cháy nắng ngay ngày đầu.
+sunscreen|noun|kem chống nắng|a cream that protects your skin from the sun|Put on some sunscreen before you go out.|Thoa kem chống nắng trước khi ra ngoài.
+shade|noun|bóng râm|an area out of the sun|Let's sit in the shade.|Ngồi trong bóng râm đi.
+breeze|noun|gió nhẹ|a light, gentle wind|There's a nice breeze from the sea.|Có làn gió biển dễ chịu.
+snorkeling|noun|lặn ống thở|swimming with a tube to breathe and looking underwater|We went snorkeling around the island.|Chúng tôi đi lặn ống thở quanh đảo.
+stroll|verb|đi dạo|to walk slowly for pleasure|We strolled along the beach after dinner.|Chúng tôi tản bộ dọc bãi biển sau bữa tối.

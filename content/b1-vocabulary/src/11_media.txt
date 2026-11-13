@@ -1,0 +1,90 @@
+## b1-media-and-communication | Media & Communication | Báo chí, truyền hình, mạng xã hội, gọi điện và thư từ trang trọng | newspaper | cyan
+### News and Newspapers
+article|noun|bài báo|a piece of writing in a newspaper or magazine|I read an interesting article about sleep.|Tôi đọc một bài báo thú vị về giấc ngủ.
+headline|noun|tiêu đề bài báo|the title of a newspaper story|The headline was about the floods in the south.|Tiêu đề bài báo nói về lũ lụt ở miền Nam.
+editor|noun|biên tập viên|a person who is in charge of a newspaper or checks writing|The editor changed the title of my article.|Biên tập viên đã đổi tiêu đề bài viết của tôi.
+publish|verb|xuất bản, đăng|to print a book, article or newspaper|The newspaper published the story on Monday.|Tờ báo đăng câu chuyện vào thứ Hai.
+the press|phrase|báo chí|newspapers and journalists|The press were waiting outside the hotel.|Báo chí đang chờ bên ngoài khách sạn.
+front page|phrase|trang nhất|the first page of a newspaper|The story was on the front page of every newspaper.|Câu chuyện xuất hiện trên trang nhất mọi tờ báo.
+current affairs|phrase|thời sự|important political and social events happening now|She likes programs about current affairs.|Cô ấy thích các chương trình thời sự.
+according to|phrase|theo (nguồn tin)|as said by someone or something|According to the report, prices will rise.|Theo báo cáo, giá cả sẽ tăng.
+tabloid|noun|báo lá cải|a newspaper with short stories about famous people|Tabloids love stories about celebrities.|Báo lá cải thích chuyện về người nổi tiếng.
+source|noun|nguồn tin|a person or book that gives information|Always check the source of the information.|Luôn kiểm tra nguồn của thông tin.
+biased|adjective|thiên vị, phiến diện|showing unfair support for one side|The report was biased against the government.|Bài báo thiên vị chống lại chính phủ.
+journalism|noun|nghề báo|the work of writing news|She studied journalism at university.|Cô ấy học báo chí ở đại học.
+national|adjective|toàn quốc|for the whole country|It's a national newspaper.|Đó là một tờ báo toàn quốc.
+regional|adjective|thuộc khu vực, địa phương|for one part of a country|The regional news is on after the main news.|Tin địa phương phát sau bản tin chính.
+column|noun|chuyên mục|a regular article by the same writer|She writes a weekly column about food.|Cô ấy viết chuyên mục ẩm thực hằng tuần.
+coverage|noun|sự đưa tin|the reporting of an event|There was a lot of coverage of the election.|Cuộc bầu cử được đưa tin rộng rãi.
+### Television and Radio
+broadcast|verb|phát sóng|to send out a program on TV or radio|The match will be broadcast live at seven.|Trận đấu sẽ được truyền hình trực tiếp lúc bảy giờ.
+channel|noun|kênh|a TV station|Which channel is the film on?|Phim chiếu trên kênh nào?
+presenter|noun|người dẫn chương trình|a person who introduces a TV or radio program|The presenter asked the guests some funny questions.|Người dẫn chương trình hỏi khách mời vài câu hài hước.
+chat show|phrase|chương trình trò chuyện|a TV show where famous people are interviewed|She talked about her new film on a chat show.|Cô ấy nói về bộ phim mới trên một chương trình trò chuyện.
+game show|phrase|chương trình trò chơi truyền hình|a TV show where people win prizes|My parents watch a game show every night.|Bố mẹ tôi xem trò chơi truyền hình mỗi tối.
+reality show|phrase|chương trình truyền hình thực tế|a TV show about real people in real situations|Cooking reality shows are very popular.|Các chương trình thực tế về nấu ăn rất được ưa chuộng.
+soap opera|phrase|phim truyền hình dài tập|a TV series about the daily lives of a group of people|My grandmother never misses her soap opera.|Bà tôi không bao giờ bỏ lỡ bộ phim dài tập của mình.
+weather forecast|phrase|dự báo thời tiết|a report about what the weather will be like|The weather forecast says it will rain tomorrow.|Dự báo thời tiết nói mai trời sẽ mưa.
+viewer|noun|người xem (truyền hình)|a person who watches TV|The show has millions of viewers.|Chương trình có hàng triệu người xem.
+commercial|noun|quảng cáo (trên TV, radio)|an advertisement on TV or radio|I make tea during the commercials.|Tôi pha trà trong lúc có quảng cáo.
+### Social Media
+celebrity|noun|người nổi tiếng|a famous person|Many celebrities have millions of followers.|Nhiều người nổi tiếng có hàng triệu người theo dõi.
+influencer|noun|người có ảnh hưởng (trên mạng)|a person who affects what others buy or think online|The influencer posted a video about the café.|Người có ảnh hưởng đăng video về quán cà phê.
+go viral|phrase|lan truyền mạnh trên mạng|to be shared very quickly by many people online|His dancing video went viral overnight.|Video nhảy của anh ấy lan truyền chóng mặt chỉ sau một đêm.
+trending|adjective|đang thịnh hành|very popular online at the moment|That song is trending on social media.|Bài hát đó đang thịnh hành trên mạng xã hội.
+subscribe|verb|đăng ký theo dõi|to choose to receive something regularly|Subscribe to our channel for more videos.|Hãy đăng ký kênh của chúng tôi để xem thêm video.
+subscriber|noun|người đăng ký|a person who pays for or signs up to something|The channel has two million subscribers.|Kênh có hai triệu người đăng ký.
+caption|noun|chú thích (ảnh)|words under a photo|Write a funny caption for this photo.|Viết một chú thích hài hước cho bức ảnh này.
+block|verb|chặn|to stop someone from contacting you online|She blocked him after the argument.|Cô ấy chặn anh ta sau cuộc cãi vã.
+online community|phrase|cộng đồng trực tuyến|a group of people who share interests on the internet|I joined an online community of English learners.|Tôi tham gia một cộng đồng học tiếng Anh trực tuyến.
+screen time|phrase|thời gian dùng thiết bị|time spent looking at phones and computers|Parents should limit their children's screen time.|Cha mẹ nên giới hạn thời gian dùng thiết bị của con.
+addicted to|phrase|nghiện|unable to stop doing or using something|Many teenagers are addicted to their phones.|Nhiều thiếu niên nghiện điện thoại.
+rumor|noun|tin đồn|a story that may not be true|There's a rumor that the company will close.|Có tin đồn công ty sẽ đóng cửa.
+forum|noun|diễn đàn|a website where people discuss a subject|I asked a question on an English forum.|Tôi đặt câu hỏi trên một diễn đàn tiếng Anh.
+blogger|noun|người viết blog|a person who writes a blog|She's a food blogger with many readers.|Cô ấy là blogger ẩm thực có nhiều độc giả.
+### On the Phone
+landline|noun|điện thoại cố định|a phone that is connected by a wire|Few people have a landline at home now.|Giờ ít người còn điện thoại cố định ở nhà.
+dial|verb|bấm số|to press the numbers on a phone|Dial 115 for an ambulance.|Gọi 115 để gọi xe cứu thương.
+leave a message|phrase|để lại lời nhắn|to give information for someone who is not there|He's not in. Would you like to leave a message?|Anh ấy không có ở đây. Anh chị có muốn để lại lời nhắn không?
+answerphone|noun|máy trả lời tự động|a machine that records phone messages|I left a message on her answerphone.|Tôi để lại lời nhắn trên máy trả lời tự động của cô ấy.
+engaged|adjective|máy bận|being used by someone else (telephone)|I tried to call, but the line was engaged.|Tôi gọi nhưng máy bận.
+Who's calling?|phrase|Ai đang gọi vậy?|a polite question to ask who is on the phone|"Can I speak to Ms. Lan?" "Who's calling, please?"|"Cho tôi gặp chị Lan." "Xin hỏi ai đang gọi ạ?"
+wrong number|phrase|nhầm số|a phone number that is not the one you wanted|Sorry, you've got the wrong number.|Xin lỗi, bạn gọi nhầm số rồi.
+missed call|phrase|cuộc gọi nhỡ|a call that you did not answer|I had three missed calls from my mother.|Tôi có ba cuộc gọi nhỡ của mẹ.
+get in touch|phrase|liên lạc|to contact someone|Get in touch if you need any help.|Hãy liên lạc nếu bạn cần giúp đỡ.
+be in touch|phrase|giữ liên lạc|to contact someone again|Thanks for the interview; we'll be in touch.|Cảm ơn buổi phỏng vấn, chúng tôi sẽ liên lạc lại.
+### Messages and Conversation
+phone back|phrasal verb|gọi lại|to call someone again|Can I phone you back in ten minutes?|Tôi gọi lại cho bạn sau mười phút được không?
+speaking|phrase|tôi đây (nghe máy)|used on the phone to say you are the person asked for|"Can I speak to Lan?" "Speaking."|"Cho tôi gặp Lan." "Lan đây ạ."
+dialing code|phrase|mã vùng|the numbers you dial before a phone number|What's the dialing code for Vietnam?|Mã vùng của Việt Nam là gì?
+instant messaging|phrase|nhắn tin tức thời|sending messages that arrive immediately online|We use instant messaging at work.|Chúng tôi dùng ứng dụng nhắn tin ở chỗ làm.
+abbreviation|noun|chữ viết tắt|a short form of a word|"Dr" is an abbreviation of "doctor".|"Dr" là chữ viết tắt của "doctor".
+mention|verb|đề cập|to speak about something briefly|She mentioned that she was moving house.|Cô ấy có nhắc đến việc chuyển nhà.
+communicate|verb|giao tiếp|to share information with others|We communicate by email.|Chúng tôi liên lạc qua email.
+communication|noun|sự giao tiếp|the sharing of information|Good communication is important in a team.|Giao tiếp tốt rất quan trọng trong một nhóm.
+respond|verb|phản hồi|to reply|She hasn't responded to my email.|Cô ấy chưa trả lời email của tôi.
+interrupt|verb|ngắt lời|to stop someone while they are speaking|Sorry to interrupt, but there's a phone call for you.|Xin lỗi cắt ngang, có điện thoại cho bạn.
+### Formal Letters and Emails
+formal|adjective|trang trọng|serious and polite, used in official situations|Use formal language in a job application.|Dùng ngôn ngữ trang trọng khi viết đơn xin việc.
+informal|adjective|thân mật, không trang trọng|relaxed and friendly|An email to a friend can be informal.|Email cho bạn bè có thể dùng giọng thân mật.
+attachment|noun|tệp đính kèm|a file sent with an email|Please see the attachment for more details.|Vui lòng xem tệp đính kèm để biết thêm chi tiết.
+enclose|verb|gửi kèm|to send something with a letter|I enclose a copy of my certificate.|Tôi xin gửi kèm bản sao chứng chỉ.
+enquire|verb|hỏi thông tin|to ask for information (formal)|I am writing to enquire about your English courses.|Tôi viết thư để hỏi về các khóa học tiếng Anh của quý trung tâm.
+in response to|phrase|để đáp lại|as an answer to something|I am writing in response to your advertisement.|Tôi viết thư để phản hồi quảng cáo của quý công ty.
+regret|verb|lấy làm tiếc|to be sorry about something (formal)|We regret to inform you that the course is full.|Chúng tôi rất tiếc phải thông báo rằng khóa học đã đủ người.
+Dear Sir or Madam|phrase|Kính gửi Ông/Bà|a formal way to begin a letter to someone you do not know|Dear Sir or Madam, I would like to apply for the job.|Kính gửi Ông/Bà, tôi muốn ứng tuyển vị trí này.
+Yours faithfully|phrase|Trân trọng (thư trang trọng)|a formal way to end a letter when you don't know the name|Yours faithfully, Nguyen Van Huy|Trân trọng, Nguyễn Văn Huy
+Kind regards|phrase|Trân trọng (email)|a polite way to end an email|Kind regards, Mai|Trân trọng, Mai
+I look forward to hearing from you|phrase|Tôi mong nhận được hồi âm|a polite way to end a formal letter|I look forward to hearing from you soon.|Tôi mong sớm nhận được hồi âm của quý vị.
+announcement|noun|thông báo|an official statement that tells people something|The manager made an announcement about the new rules.|Quản lý đưa ra thông báo về quy định mới.
+inform|verb|thông báo|to tell someone facts officially|Please inform us if you cannot come.|Vui lòng báo cho chúng tôi nếu bạn không thể đến.
+### Polite Phrases
+I was wondering if|phrase|không biết liệu (lời nhờ lịch sự)|a polite way to ask for something|I was wondering if you could help me.|Không biết bạn có thể giúp tôi không.
+Sorry to keep you waiting|phrase|xin lỗi đã để bạn chờ|used to apologize for being late or slow|Sorry to keep you waiting. Come in.|Xin lỗi đã để anh chờ. Mời vào.
+I beg your pardon|phrase|xin lỗi, anh/chị nói gì ạ|a polite way to ask someone to repeat something|I beg your pardon? Could you say that again?|Xin lỗi, anh nói lại được không?
+never mind|phrase|không sao đâu|used to say something is not important|"I forgot your book." "Never mind."|"Tôi quên sách của bạn rồi." "Không sao đâu."
+that's very kind of you|phrase|bạn thật tốt bụng|used to thank someone politely|You brought me lunch? That's very kind of you.|Bạn mang bữa trưa cho tôi à? Bạn thật tốt.
+best wishes|phrase|thân chúc (cuối thư)|a friendly way to end a letter or card|Best wishes, Lan|Thân chúc, Lan
+give my regards to|phrase|cho tôi gửi lời hỏi thăm|used to send good wishes to someone|Give my regards to your parents.|Cho tôi gửi lời hỏi thăm bố mẹ bạn.
+Yours sincerely|phrase|Trân trọng (khi biết tên người nhận)|a formal way to end a letter to a named person|Yours sincerely, Tran Thi Mai|Trân trọng, Trần Thị Mai
+I would be grateful if|phrase|tôi rất biết ơn nếu|a formal way to ask for something|I would be grateful if you could send me a brochure.|Tôi rất biết ơn nếu quý vị gửi cho tôi một tờ giới thiệu.

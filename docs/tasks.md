@@ -2437,6 +2437,8 @@ Requirements:
 
 - About 1,400 entries in about 16 topics: about 1,100 B1 words not in A1-A2 and about 300 phrasal verbs and collocations; IPA, Vietnamese meaning, example of at most 20 words, audio manifest; same checks as the A2 builder.
 
+Status: done. `content/b1-vocabulary`: 1,393 entries in 16 topics and 114 lessons (7-16 words each), all new against A1-A2, about 300 of them phrasal verbs, collocations and fixed phrases (topics 15-16 plus 2-4 per lesson elsewhere); American spelling and IPA, Vietnamese meaning, simple English definition, own example of at most 20 words with its Vietnamese translation. Headwords were picked with the *English Vocabulary in Use* index as a reference list plus our own IELTS-topic additions; no text from the book is used and lessons do not follow its units (README). `build_b1.py` (A2 builder with A1+A2 duplicate check and the 20-word limit) builds `b1_vocabulary_import.xlsx`, `audio_manifest.tsv` and `backend/seeds/data/foundation_b1.json`; the foundation seed now creates the B1 topics and lessons and their quizzes. Checked: build with 0 problems, seed → import (1,393 rows, 0 invalid) → seed, 570 B1 quiz questions, B1 vocabulary topics open on the roadmap while the B1 weeks still show "Bài học theo tuần của cấp này đang được soạn."; backend tests pass.
+
 ### Task D27 - B1 Grammar and Sounds Bundles
 
 Requirements:

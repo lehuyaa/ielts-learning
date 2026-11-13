@@ -1,0 +1,96 @@
+## b1-environment-and-nature | Environment & Nature | Môi trường, khí hậu, thiên tai, động vật hoang dã và bảo vệ thiên nhiên | leaf | green
+### Environmental Problems
+pollute|verb|làm ô nhiễm|to make air, water or land dirty|Factories pollute the river with chemicals.|Các nhà máy làm ô nhiễm dòng sông bằng hóa chất.
+climate change|phrase|biến đổi khí hậu|changes in the world's weather caused by people|Climate change is causing more floods.|Biến đổi khí hậu đang gây ra nhiều lũ lụt hơn.
+global warming|phrase|sự nóng lên toàn cầu|the rise in the earth's temperature|Global warming is melting the ice at the poles.|Sự nóng lên toàn cầu đang làm tan băng ở các cực.
+greenhouse gas|phrase|khí nhà kính|a gas that traps heat around the earth|Cars produce a lot of greenhouse gases.|Ô tô thải ra nhiều khí nhà kính.
+carbon dioxide|phrase|khí CO2|a gas produced when we burn fuel|Trees take in carbon dioxide.|Cây xanh hấp thụ khí CO2.
+fossil fuel|phrase|nhiên liệu hóa thạch|fuel such as coal, oil and gas|We need to use fewer fossil fuels.|Chúng ta cần dùng ít nhiên liệu hóa thạch hơn.
+smog|noun|khói bụi (sương khói ô nhiễm)|dirty air in cities|The city was covered in smog this morning.|Sáng nay thành phố phủ đầy khói bụi.
+air quality|phrase|chất lượng không khí|how clean or dirty the air is|The air quality in Hanoi is bad in winter.|Chất lượng không khí ở Hà Nội kém vào mùa đông.
+waste|noun|rác thải|things that are thrown away|The factory produces a lot of waste.|Nhà máy thải ra nhiều rác thải.
+litter|noun|rác vứt bừa bãi|paper and bottles left on the ground|The park was full of litter after the concert.|Công viên đầy rác sau buổi hòa nhạc.
+landfill|noun|bãi chôn lấp rác|a place where waste is buried|Most of our rubbish goes to landfill.|Phần lớn rác của chúng ta bị đưa ra bãi chôn lấp.
+deforestation|noun|nạn phá rừng|cutting down large areas of forest|Deforestation destroys the homes of many animals.|Nạn phá rừng phá hủy nơi ở của nhiều loài vật.
+destroy|verb|phá hủy|to damage something so badly that it cannot be used|The fire destroyed the whole forest.|Đám cháy thiêu rụi cả khu rừng.
+shortage|noun|sự thiếu hụt|a situation when there is not enough of something|There is a water shortage in the summer.|Mùa hè thường thiếu nước.
+pesticide|noun|thuốc trừ sâu|a chemical used to kill insects on plants|Organic farmers don't use pesticides.|Nông dân hữu cơ không dùng thuốc trừ sâu.
+### Protecting the Planet
+recycle|verb|tái chế|to use materials again to make new things|We recycle bottles and paper.|Chúng tôi tái chế chai lọ và giấy.
+reuse|verb|tái sử dụng|to use something again|Reuse your shopping bags.|Hãy tái sử dụng túi mua sắm.
+reduce|verb|giảm|to make something smaller in amount|We must reduce the amount of plastic we use.|Chúng ta phải giảm lượng nhựa sử dụng.
+protection|noun|sự bảo vệ|keeping something safe|The law gives protection to wild animals.|Luật pháp bảo vệ động vật hoang dã.
+renewable energy|phrase|năng lượng tái tạo|energy from the sun, wind or water|Vietnam is investing in renewable energy.|Việt Nam đang đầu tư vào năng lượng tái tạo.
+solar power|phrase|năng lượng mặt trời|electricity made from sunlight|Our house uses solar power.|Nhà chúng tôi dùng năng lượng mặt trời.
+wind power|phrase|năng lượng gió|electricity made from the wind|There are wind power farms along the coast.|Có các trang trại điện gió dọc bờ biển.
+eco-friendly|adjective|thân thiện với môi trường|not harmful to the environment|Bamboo straws are eco-friendly.|Ống hút tre thân thiện với môi trường.
+sustainable|adjective|bền vững|able to continue without harming the environment|We need more sustainable ways of farming.|Chúng ta cần các cách canh tác bền vững hơn.
+carbon footprint|phrase|dấu chân carbon|the amount of carbon dioxide your activities produce|Flying less reduces your carbon footprint.|Bay ít hơn giúp giảm dấu chân carbon.
+switch off|phrasal verb|tắt|to stop a machine or light working|Switch off the lights when you leave.|Tắt đèn khi bạn ra ngoài.
+clean up|phrasal verb|dọn sạch|to remove dirt or rubbish from a place|Students cleaned up the beach on Saturday.|Sinh viên dọn sạch bãi biển vào thứ Bảy.
+be made of|phrase|được làm bằng|to be produced from a material|This bag is made of recycled plastic.|Chiếc túi này được làm từ nhựa tái chế.
+### Natural Disasters
+natural disaster|phrase|thiên tai|an event like a flood or earthquake that causes great damage|Vietnam suffers from many natural disasters.|Việt Nam chịu nhiều thiên tai.
+earthquake|noun|động đất|a sudden shaking of the ground|The earthquake damaged many buildings.|Trận động đất làm hư hại nhiều tòa nhà.
+hurricane|noun|bão lớn (Đại Tây Dương)|a violent storm with very strong winds|The hurricane hit the coast of Florida.|Cơn bão đổ bộ vào bờ biển Florida.
+tsunami|noun|sóng thần|a very large wave caused by an earthquake|The tsunami destroyed villages along the coast.|Sóng thần đã phá hủy các làng ven biển.
+volcano|noun|núi lửa|a mountain that sends out hot rock and gas|The volcano is still active.|Ngọn núi lửa vẫn còn hoạt động.
+drought|noun|hạn hán|a long time with no rain|The drought killed most of the crops.|Hạn hán làm chết phần lớn mùa màng.
+landslide|noun|sạt lở đất|earth and rocks falling down a hill|Heavy rain caused a landslide on the mountain road.|Mưa lớn gây sạt lở trên đường núi.
+heatwave|noun|đợt nắng nóng|a period of very hot weather|Many old people suffered during the heatwave.|Nhiều người già bị ảnh hưởng trong đợt nắng nóng.
+evacuate|verb|sơ tán|to move people away from a dangerous place|Thousands of people were evacuated before the storm.|Hàng nghìn người được sơ tán trước cơn bão.
+survivor|noun|người sống sót|a person who stays alive after a disaster|Rescue teams are still looking for survivors.|Đội cứu hộ vẫn đang tìm người sống sót.
+rescue|verb|cứu|to save someone from danger|Fishermen rescued two tourists from the sea.|Ngư dân đã cứu hai du khách khỏi biển.
+### Weather and Climate
+humidity|noun|độ ẩm|the amount of water in the air|The humidity makes it feel hotter.|Độ ẩm làm trời có cảm giác nóng hơn.
+fog|noun|sương mù|thick cloud near the ground|The flight was delayed because of fog.|Chuyến bay bị trễ vì sương mù.
+boiling|adjective|nóng như thiêu|very hot|It's boiling today. Let's go swimming.|Hôm nay nóng như thiêu. Đi bơi thôi.
+tropical|adjective|nhiệt đới|from the hot parts of the world|Vietnam has a tropical climate.|Việt Nam có khí hậu nhiệt đới.
+rainy season|phrase|mùa mưa|the time of year when it rains a lot|The rainy season starts in May.|Mùa mưa bắt đầu vào tháng Năm.
+dry season|phrase|mùa khô|the time of year when there is little rain|The dry season is the best time to visit.|Mùa khô là thời điểm tốt nhất để ghé thăm.
+chilly|adjective|se lạnh|quite cold|It's chilly this morning; take a jacket.|Sáng nay trời se lạnh, mang áo khoác nhé.
+icy|adjective|đóng băng|covered with ice|Be careful; the road is icy.|Cẩn thận, đường đóng băng đấy.
+thunderstorm|noun|giông bão|a storm with thunder and lightning|There was a thunderstorm last night.|Đêm qua có giông bão.
+### Our Planet
+surface|noun|bề mặt|the top or outside part of something|Most of the earth's surface is water.|Phần lớn bề mặt trái đất là nước.
+region|noun|vùng, khu vực|a large area of a country|The northern region is cold in winter.|Vùng phía bắc lạnh vào mùa đông.
+continent|noun|châu lục|one of the large land masses of the world|Asia is the largest continent.|Châu Á là châu lục lớn nhất.
+rock|noun|đá|the hard material that forms mountains|They climbed over the rocks to the beach.|Họ trèo qua những tảng đá xuống bãi biển.
+sand|noun|cát|tiny pieces of rock on beaches|The children built castles in the sand.|Bọn trẻ xây lâu đài cát.
+exist|verb|tồn tại|to be real or alive|Do you think life exists on other planets?|Bạn có nghĩ sự sống tồn tại trên hành tinh khác không?
+energy|noun|năng lượng|power used to make machines work|We should use less energy at home.|Chúng ta nên dùng ít năng lượng hơn ở nhà.
+greenhouse effect|phrase|hiệu ứng nhà kính|the warming of the earth by gases in the air|The greenhouse effect is making summers hotter.|Hiệu ứng nhà kính khiến mùa hè nóng hơn.
+take action|phrase|hành động|to do something to solve a problem|We must take action to save the oceans.|Chúng ta phải hành động để cứu đại dương.
+### Wildlife in Danger
+species|noun|loài|a group of animals or plants of the same type|There are thousands of species of birds.|Có hàng nghìn loài chim.
+endangered|adjective|có nguy cơ tuyệt chủng|in danger of disappearing completely|The Sumatran tiger is an endangered species.|Hổ Sumatra là loài có nguy cơ tuyệt chủng.
+extinct|adjective|tuyệt chủng|no longer existing|Dinosaurs became extinct millions of years ago.|Khủng long tuyệt chủng từ hàng triệu năm trước.
+habitat|noun|môi trường sống|the natural home of an animal or plant|Pandas are losing their habitat.|Gấu trúc đang mất dần môi trường sống.
+rainforest|noun|rừng mưa nhiệt đới|a thick forest in a hot, wet place|The Amazon rainforest is huge.|Rừng mưa Amazon vô cùng rộng lớn.
+jungle|noun|rừng rậm|a thick tropical forest|They walked through the jungle for three days.|Họ đi xuyên rừng rậm trong ba ngày.
+wild|adjective|hoang dã|living in nature, not with people|Wild elephants still live in this forest.|Voi hoang dã vẫn sống trong khu rừng này.
+hunt|verb|săn bắt|to chase and kill animals|It is illegal to hunt tigers.|Săn hổ là bất hợp pháp.
+in the wild|phrase|trong tự nhiên|living in natural conditions|Few tigers still live in the wild.|Rất ít hổ còn sống trong tự nhiên.
+seed|noun|hạt giống|a small part of a plant that grows into a new plant|Plant the seeds in spring.|Gieo hạt vào mùa xuân.
+root|noun|rễ cây|the part of a plant under the ground|The roots of this tree are very deep.|Rễ của cây này cắm rất sâu.
+nest|noun|tổ (chim)|the home a bird makes for its eggs|There's a bird's nest in the tree.|Có một tổ chim trên cây.
+### Sea Creatures and Insects
+whale|noun|cá voi|a very large sea animal|We saw a whale from the boat.|Chúng tôi thấy một con cá voi từ trên thuyền.
+dolphin|noun|cá heo|an intelligent sea animal|Dolphins swam next to our boat.|Cá heo bơi cạnh thuyền chúng tôi.
+shark|noun|cá mập|a large, dangerous fish|There are no sharks near this beach.|Không có cá mập gần bãi biển này.
+turtle|noun|rùa biển|an animal with a hard shell that lives in the sea|Sea turtles lay their eggs on the beach.|Rùa biển đẻ trứng trên bãi cát.
+octopus|noun|bạch tuộc|a sea animal with eight long arms|We had grilled octopus at the market.|Chúng tôi ăn bạch tuộc nướng ở chợ.
+insect|noun|côn trùng|a small animal with six legs|Many insects live in the grass.|Nhiều côn trùng sống trong cỏ.
+mosquito|noun|con muỗi|a small flying insect that bites|Mosquitoes can carry diseases.|Muỗi có thể truyền bệnh.
+spider|noun|con nhện|a small animal with eight legs|There's a spider in the bathroom.|Có một con nhện trong nhà tắm.
+creature|noun|sinh vật|any living animal|The ocean is full of strange creatures.|Đại dương có đầy những sinh vật kỳ lạ.
+### Animals and Birds
+eagle|noun|đại bàng|a large bird that hunts small animals|An eagle flew over the mountains.|Một con đại bàng bay qua những ngọn núi.
+giraffe|noun|hươu cao cổ|a tall African animal with a very long neck|Giraffes eat leaves from tall trees.|Hươu cao cổ ăn lá trên cây cao.
+camel|noun|lạc đà|a large desert animal with a hump|We rode camels in the desert.|Chúng tôi cưỡi lạc đà trên sa mạc.
+leopard|noun|báo hoa mai|a large wild cat with spots|Leopards are very good at climbing trees.|Báo hoa mai leo cây rất giỏi.
+parrot|noun|con vẹt|a colorful bird that can copy words|Our parrot can say "hello".|Con vẹt nhà tôi biết nói "xin chào".
+goat|noun|con dê|an animal with horns that gives milk|The farmer keeps goats and chickens.|Người nông dân nuôi dê và gà.
+cage|noun|cái lồng|a box made of wire or bars for animals|The bird escaped from its cage.|Con chim thoát khỏi lồng.
+fur|noun|lông thú|the soft hair of an animal|The cat has soft white fur.|Con mèo có bộ lông trắng mềm.
+wing|noun|cánh|the part of a bird used for flying|The bird hurt its wing.|Con chim bị thương ở cánh.

@@ -1,0 +1,92 @@
+## b1-health-and-the-body | Health & the Body | Cơ thể, triệu chứng, bệnh tật, điều trị và lối sống lành mạnh | heart-pulse | red
+### The Body
+chest|noun|ngực|the front part of your body between your neck and stomach|I have a pain in my chest when I run.|Tôi bị đau ngực khi chạy.
+elbow|noun|khuỷu tay|the joint in the middle of your arm|He hurt his elbow playing tennis.|Anh ấy bị đau khuỷu tay khi chơi quần vợt.
+hip|noun|hông|the part at the side of your body below your waist|My grandmother had a hip operation.|Bà tôi đã phẫu thuật hông.
+skin|noun|da|the outer layer of a person's body|Use sun cream to protect your skin.|Dùng kem chống nắng để bảo vệ da.
+lungs|noun|phổi|the two organs that you breathe with|Smoking damages your lungs.|Hút thuốc làm hại phổi.
+liver|noun|gan|an organ that cleans your blood|Too much alcohol damages your liver.|Uống quá nhiều rượu làm hại gan.
+forehead|noun|trán|the part of your face above your eyes|She kissed the baby on the forehead.|Cô ấy hôn lên trán em bé.
+cheek|noun|má|the soft part of your face below your eyes|Her cheeks were red from the cold.|Má cô ấy đỏ ửng vì lạnh.
+chin|noun|cằm|the part of your face below your mouth|He has a scar on his chin.|Anh ấy có vết sẹo ở cằm.
+lips|noun|môi|the edges of your mouth|My lips are dry in winter.|Môi tôi bị khô vào mùa đông.
+thumb|noun|ngón cái|the short, thick finger on your hand|I hurt my thumb playing volleyball.|Tôi bị đau ngón cái khi chơi bóng chuyền.
+toe|noun|ngón chân|one of the five parts at the end of your foot|I dropped a book on my toe.|Tôi làm rơi sách vào ngón chân.
+heel|noun|gót chân|the back part of your foot|These shoes hurt my heels.|Đôi giày này làm đau gót chân tôi.
+waist|noun|eo|the middle part of your body|These trousers are too big around the waist.|Chiếc quần này rộng ở eo.
+### Body Movements
+nod|verb|gật đầu|to move your head up and down to say yes|She nodded when I asked if she was ready.|Cô ấy gật đầu khi tôi hỏi đã sẵn sàng chưa.
+yawn|verb|ngáp|to open your mouth wide because you are tired|He kept yawning during the meeting.|Anh ấy cứ ngáp suốt buổi họp.
+shake hands|phrase|bắt tay|to hold someone's hand when you meet|We shook hands and introduced ourselves.|Chúng tôi bắt tay và tự giới thiệu.
+fold your arms|phrase|khoanh tay|to cross your arms over your chest|He folded his arms and waited.|Anh ấy khoanh tay chờ đợi.
+shake your head|phrase|lắc đầu|to move your head from side to side to say no|He shook his head and said nothing.|Anh ấy lắc đầu không nói gì.
+wave|verb|vẫy tay|to move your hand to say hello or goodbye|The children waved to us from the bus.|Bọn trẻ vẫy tay chào chúng tôi từ xe buýt.
+hug|verb|ôm|to put your arms around someone|She hugged her son at the airport.|Cô ấy ôm con trai ở sân bay.
+blow your nose|phrase|xì mũi|to clear your nose by blowing air through it|Here's a tissue to blow your nose.|Đây là khăn giấy để bạn xì mũi.
+burst into tears|phrase|òa khóc|to suddenly start crying|She burst into tears when she heard the news.|Cô ấy òa khóc khi nghe tin.
+in tears|phrase|đang khóc|crying|The little boy was in tears.|Cậu bé đang khóc.
+fall over|phrasal verb|ngã|to fall to the ground|My son fell over and cut his knee.|Con trai tôi ngã và bị trầy đầu gối.
+### Symptoms
+ache|verb|đau nhức|to feel a continuous pain|My back aches after sitting all day.|Lưng tôi đau sau khi ngồi cả ngày.
+painful|adjective|đau đớn|causing pain|The injection wasn't painful at all.|Mũi tiêm không đau chút nào.
+sore|adjective|đau, rát|painful, often because of an infection or too much use|I have a sore throat and a cough.|Tôi bị đau họng và ho.
+feel sick|phrase|buồn nôn|to feel that you are going to vomit|I feel sick when I read in the car.|Tôi buồn nôn khi đọc sách trên xe.
+itchy|adjective|ngứa|making you want to scratch your skin|Mosquito bites are very itchy.|Vết muỗi đốt rất ngứa.
+blocked nose|phrase|nghẹt mũi|a nose that you cannot breathe through|I can't smell anything with this blocked nose.|Nghẹt mũi thế này tôi không ngửi thấy gì.
+stomachache|noun|đau bụng|a pain in your stomach|I had a stomachache after eating too much.|Tôi bị đau bụng sau khi ăn quá nhiều.
+faint|verb|ngất xỉu|to suddenly become unconscious|She fainted because of the heat.|Cô ấy ngất vì nóng.
+insomnia|noun|chứng mất ngủ|being unable to sleep|Stress can cause insomnia.|Căng thẳng có thể gây mất ngủ.
+### Illnesses and Injuries
+illness|noun|bệnh tật|a disease or a period of being ill|He missed work because of a long illness.|Anh ấy nghỉ làm vì một trận ốm dài.
+disease|noun|bệnh|an illness that affects people or animals|Heart disease is common in older people.|Bệnh tim phổ biến ở người lớn tuổi.
+infection|noun|nhiễm trùng|an illness caused by bacteria or a virus|The doctor gave me antibiotics for the infection.|Bác sĩ cho tôi thuốc kháng sinh để trị nhiễm trùng.
+allergic to|phrase|bị dị ứng với|having an allergy to something|My son is allergic to cats.|Con trai tôi bị dị ứng với mèo.
+food poisoning|phrase|ngộ độc thực phẩm|an illness from eating bad food|Several guests got food poisoning after the party.|Nhiều khách bị ngộ độc thực phẩm sau bữa tiệc.
+heart attack|phrase|cơn đau tim, nhồi máu cơ tim|a sudden serious problem with the heart|He had a heart attack at the age of sixty.|Ông ấy bị nhồi máu cơ tim năm sáu mươi tuổi.
+injure|verb|làm bị thương|to hurt a person or part of the body|Two people were injured in the accident.|Hai người bị thương trong vụ tai nạn.
+twist|verb|trẹo, vặn|to injure a joint by turning it too much|I twisted my wrist when I fell.|Tôi bị trẹo cổ tay khi ngã.
+suffer from|phrasal verb|bị (bệnh)|to have an illness or pain|She suffers from headaches.|Cô ấy hay bị đau đầu.
+infectious|adjective|dễ lây|easily passed from one person to another|The flu is very infectious.|Cúm rất dễ lây.
+break a leg|phrase|gãy chân|to crack a bone in your leg|He broke a leg skiing last winter.|Anh ấy gãy chân khi trượt tuyết mùa đông năm ngoái.
+cancer|noun|ung thư|a serious disease where cells grow in the wrong way|Smoking can cause lung cancer.|Hút thuốc có thể gây ung thư phổi.
+obesity|noun|béo phì|being very overweight|Obesity is a growing problem among children.|Béo phì là vấn đề ngày càng tăng ở trẻ em.
+### At the Doctor's
+GP|noun|bác sĩ đa khoa|a doctor who treats general health problems|You should see your GP about that cough.|Bạn nên đi khám bác sĩ đa khoa về cơn ho đó.
+make an appointment|phrase|đặt lịch hẹn|to arrange a time to see someone|I made an appointment with the dentist for Monday.|Tôi đặt lịch hẹn với nha sĩ vào thứ Hai.
+emergency room|phrase|phòng cấp cứu|the part of a hospital for urgent cases|We waited three hours in the emergency room.|Chúng tôi chờ ba tiếng ở phòng cấp cứu.
+vaccine|noun|vắc-xin|a substance that protects you from a disease|Everyone should get the flu vaccine.|Mọi người nên tiêm vắc-xin cúm.
+stitches|noun|mũi khâu|threads used to close a wound|He needed five stitches in his head.|Anh ấy phải khâu năm mũi ở đầu.
+wound|noun|vết thương|an injury where the skin is cut|Clean the wound with water.|Rửa vết thương bằng nước.
+scar|noun|vết sẹo|a mark left on the skin after a wound|He has a scar on his arm.|Anh ấy có một vết sẹo trên cánh tay.
+heal|verb|lành lại|to become healthy again after an injury|The cut healed in a week.|Vết cắt lành sau một tuần.
+health insurance|phrase|bảo hiểm y tế|insurance that pays for medical care|Does your job include health insurance?|Công việc của bạn có bảo hiểm y tế không?
+### Treatment and Recovery
+treatment|noun|sự điều trị|medical care for an illness or injury|The treatment for this illness is quite simple.|Việc điều trị bệnh này khá đơn giản.
+treat|verb|điều trị|to give medical care to someone|The nurses treated him for burns.|Các y tá đã điều trị bỏng cho anh ấy.
+cure|verb|chữa khỏi|to make an ill person healthy again|There is still no medicine to cure the common cold.|Vẫn chưa có thuốc chữa khỏi cảm thông thường.
+surgeon|noun|bác sĩ phẫu thuật|a doctor who performs operations|The surgeon said the operation went well.|Bác sĩ phẫu thuật nói ca mổ diễn ra tốt đẹp.
+operation|noun|ca phẫu thuật|cutting into a body to repair or remove something|She needs an operation on her knee.|Cô ấy cần phẫu thuật đầu gối.
+operate on|phrasal verb|phẫu thuật cho|to cut open a body to fix a problem|The surgeon operated on her knee.|Bác sĩ phẫu thuật đầu gối cho cô ấy.
+recover from|phrasal verb|hồi phục sau|to become healthy again after an illness|It took me two weeks to recover from the flu.|Tôi mất hai tuần để khỏi cúm.
+get worse|phrase|tệ hơn|to become more ill|If your cough gets worse, see a doctor.|Nếu ho nặng hơn, hãy đi khám bác sĩ.
+blind|adjective|mù|unable to see|The old man is blind in one eye.|Ông lão bị mù một mắt.
+deaf|adjective|điếc|unable to hear|My grandfather is a little deaf.|Ông tôi hơi lãng tai.
+wheelchair|noun|xe lăn|a chair with wheels for people who cannot walk|The building is easy to enter in a wheelchair.|Tòa nhà dễ ra vào bằng xe lăn.
+alive|adjective|còn sống|living, not dead|Is your grandmother still alive?|Bà của bạn vẫn còn sống chứ?
+### A Healthy Lifestyle
+lifestyle|noun|lối sống|the way a person lives|A healthy lifestyle includes sleep and exercise.|Một lối sống lành mạnh bao gồm ngủ đủ và tập thể dục.
+go on a diet|phrase|ăn kiêng|to eat less to lose weight|I'm going on a diet after the holidays.|Sau kỳ nghỉ tôi sẽ ăn kiêng.
+fitness|noun|thể lực, sự khỏe mạnh|the state of being physically strong and healthy|Swimming is good for your fitness.|Bơi lội tốt cho thể lực.
+in shape|phrase|khỏe khoắn, cân đối|healthy and strong|He runs every morning to stay in shape.|Anh ấy chạy mỗi sáng để giữ dáng.
+give up smoking|phrase|bỏ thuốc lá|to stop smoking|My father gave up smoking ten years ago.|Bố tôi đã bỏ thuốc lá mười năm trước.
+well-being|noun|sức khỏe, hạnh phúc|the state of being healthy and happy|Walking in nature is good for your well-being.|Đi bộ giữa thiên nhiên tốt cho sức khỏe tinh thần.
+mental health|phrase|sức khỏe tinh thần|the health of your mind|Talking to friends helps your mental health.|Trò chuyện với bạn bè giúp ích cho sức khỏe tinh thần.
+mental|adjective|thuộc về tinh thần|connected with the mind|Exercise is good for your mental health.|Tập thể dục tốt cho sức khỏe tinh thần.
+balanced diet|phrase|chế độ ăn cân bằng|food with the right amount of different types|A balanced diet includes fruit and vegetables.|Chế độ ăn cân bằng bao gồm trái cây và rau.
+vitamin|noun|vitamin|a natural substance in food that keeps you healthy|Oranges are full of vitamin C.|Cam chứa nhiều vitamin C.
+protein|noun|chất đạm|a substance in meat, eggs and beans|Eggs are a good source of protein.|Trứng là nguồn đạm tốt.
+cut down on|phrasal verb|cắt giảm|to eat or drink less of something|I'm trying to cut down on sugar.|Tôi đang cố giảm đường.
+unhealthy|adjective|không lành mạnh|bad for your health|Fast food is unhealthy.|Đồ ăn nhanh không tốt cho sức khỏe.
+calorie|noun|calo|a unit for measuring the energy in food|This drink has a lot of calories.|Đồ uống này có nhiều calo.
+hydrated|adjective|đủ nước|having enough water in your body|Drink plenty of water to stay hydrated.|Uống nhiều nước để cơ thể đủ nước.
+meditation|noun|thiền|sitting quietly to make your mind calm|Meditation helps me sleep better.|Thiền giúp tôi ngủ ngon hơn.

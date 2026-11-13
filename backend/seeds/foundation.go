@@ -24,6 +24,12 @@ var foundationA1JSON []byte
 //go:embed data/foundation_a2.json
 var foundationA2JSON []byte
 
+// foundationB1JSON lists the B1 vocabulary topics and lessons (Task D26),
+// generated with content/b1-vocabulary/b1_vocabulary_import.xlsx.
+//
+//go:embed data/foundation_b1.json
+var foundationB1JSON []byte
+
 const (
 	foundationQuizQuestionsPerLesson = 5
 	foundationLessonXPReward         = 30
@@ -64,18 +70,21 @@ const (
 )
 
 // RunFoundation seeds the Foundation English (CEFR) course with its A1, A2
-// and B1 levels and the A1-A2 vocabulary libraries (topics + lessons), without touching
+// and B1 levels and the A1-B1 vocabulary libraries (topics + lessons), without touching
 // demo users or progress. It is idempotent: run it once before importing the
 // vocabulary Excel files, and again after each import to (re)build each
 // lesson's quiz from its imported words. It also moves the A1 band level created by older
 // versions of this seed out of the IELTS course, keeping its IDs and progress.
 func RunFoundation(db *gorm.DB) error {
-	var file, a2File foundationFile
+	var file, a2File, b1File foundationFile
 	if err := json.Unmarshal(foundationA1JSON, &file); err != nil {
 		return fmt.Errorf("parse foundation data: %w", err)
 	}
 	if err := json.Unmarshal(foundationA2JSON, &a2File); err != nil {
 		return fmt.Errorf("parse foundation A2 data: %w", err)
+	}
+	if err := json.Unmarshal(foundationB1JSON, &b1File); err != nil {
+		return fmt.Errorf("parse foundation B1 data: %w", err)
 	}
 
 	return db.Transaction(func(tx *gorm.DB) error {
@@ -93,8 +102,9 @@ func RunFoundation(db *gorm.DB) error {
 		if err != nil {
 			return err
 		}
-		// B1 (Task 88): the level only; its vocabulary and weeks come later (D26-D44).
-		if _, err := seedFoundationLevel(tx, course.ID, b1Level); err != nil {
+		// B1 (Task 88): its vocabulary comes from foundation_b1.json (D26); its weeks come later (D29-D44).
+		b1Band, err := seedFoundationLevel(tx, course.ID, b1Level)
+		if err != nil {
 			return err
 		}
 
@@ -107,6 +117,11 @@ func RunFoundation(db *gorm.DB) error {
 			return err
 		}
 		lessons = append(lessons, a2Lessons...)
+		b1Lessons, err := seedFoundationTopicsAndLessons(tx, b1Band, b1File.Topics)
+		if err != nil {
+			return err
+		}
+		lessons = append(lessons, b1Lessons...)
 
 		if err := seedFoundationQuiz(tx, lessons); err != nil {
 			return err
@@ -322,7 +337,8 @@ func seedFoundationQuiz(db *gorm.DB, lessons []models.Lesson) error {
 }
 
 // foundationLevel is a CEFR level after A1 (Task 81). Its weeks come from
-// content bundles; its vocabulary topics from foundation_a2.json (Task D11).
+// content bundles; its vocabulary topics from foundation_a2.json (Task D11)
+// and foundation_b1.json (Task D26).
 type foundationLevel struct {
 	CEFR        string
 	BandScore   float64
