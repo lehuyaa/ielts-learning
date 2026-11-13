@@ -503,9 +503,12 @@ def writing_activity(key, required=False, prompts=None):
     """A WRITING activity for one prompt (spec §4.1). prompts: another
     level's PROMPTS (content/a2 passes its own)."""
     prompt = (prompts or PROMPTS)[key]
+    # Sentence prompts (A1-A2) or word-count prompts with a paragraph plan
+    # (B1, Task 90): only the fields the prompt has.
     content = {field: prompt[field] for field in (
         "promptVi", "promptEn", "frame", "minSentences", "maxSentences",
-        "targetGrammar", "targetVocabulary", "modelAnswer")}
+        "minWords", "maxWords", "paragraphPlan",
+        "targetGrammar", "targetVocabulary", "modelAnswer") if field in prompt}
     return {
         "slug": "writing", "type": "WRITING", "title": prompt["title"],
         "instructionsVi": "Viết đoạn văn theo đề. AI sẽ chấm điểm, chỉ ra lỗi; sửa lại bài để hoàn thành.",

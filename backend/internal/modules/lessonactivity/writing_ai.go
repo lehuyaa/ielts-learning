@@ -9,6 +9,7 @@ import (
 	"log"
 	"math"
 	"strings"
+	"unicode"
 	"unicode/utf16"
 
 	"ielts-learning/backend/internal/models"
@@ -32,6 +33,20 @@ type WritingContent struct {
 	TargetGrammar    []string `json:"targetGrammar"`
 	TargetVocabulary []string `json:"targetVocabulary"`
 	ModelAnswer      string   `json:"modelAnswer"`
+	// MinWords / MaxWords set the length in words instead of sentences
+	// (B1 emails and essays, Task 90).
+	MinWords int `json:"minWords,omitempty"`
+	MaxWords int `json:"maxWords,omitempty"`
+	// ParagraphPlan is the expected paragraphs (e.g. introduction, body 1,
+	// body 2, conclusion), shown as the frame (Task 90).
+	ParagraphPlan []ParagraphStep `json:"paragraphPlan,omitempty"`
+}
+
+// ParagraphStep is one paragraph of a writing plan.
+type ParagraphStep struct {
+	Title  string   `json:"title"`
+	HintVI string   `json:"hintVi,omitempty"`
+	Frame  []string `json:"frame,omitempty"`
 }
 
 // WritingScores are 1-10 per criterion.
@@ -45,8 +60,10 @@ type WritingScores struct {
 // WritingMistake marks one error. Start/End are UTF-16 offsets into the text
 // that was graded (-1 when the AI's quote could not be found).
 type WritingMistake struct {
-	Start         int    `json:"start"`
-	End           int    `json:"end"`
+	Start int `json:"start"`
+	End   int `json:"end"`
+	// Paragraph is the 1-based paragraph of the mistake (0 when not found).
+	Paragraph     int    `json:"paragraph"`
 	Wrong         string `json:"wrong"`
 	Correct       string `json:"correct"`
 	SkillTag      string `json:"skillTag"`
@@ -67,6 +84,17 @@ type WritingReport struct {
 	UsedTargets     WritingTargets   `json:"usedTargets"`
 	FeedbackVI      string           `json:"feedbackVi"`
 	RewriteRequired bool             `json:"rewriteRequired"`
+	// ParagraphNotes comment on each paragraph when the task asks for
+	// paragraphs (Task 90).
+	ParagraphNotes []ParagraphNote `json:"paragraphNotes"`
+	WordCount      int             `json:"wordCount"`
+	ParagraphCount int             `json:"paragraphCount"`
+}
+
+// ParagraphNote is a short comment on one paragraph (1-based).
+type ParagraphNote struct {
+	Paragraph int    `json:"paragraph"`
+	CommentVI string `json:"commentVi"`
 }
 
 func intField() map[string]any {
@@ -111,8 +139,21 @@ var writingSchema = ai.Schema{
 				"additionalProperties": false,
 			},
 			"feedbackVi": map[string]any{"type": "string"},
+			"paragraphNotes": map[string]any{
+				"type":        "array",
+				"description": "one short Vietnamese comment per paragraph when the task gives a paragraph plan or a word count, otherwise empty",
+				"items": map[string]any{
+					"type": "object",
+					"properties": map[string]any{
+						"paragraph": map[string]any{"type": "integer", "description": "1-based"},
+						"commentVi": map[string]any{"type": "string"},
+					},
+					"required":             []string{"paragraph", "commentVi"},
+					"additionalProperties": false,
+				},
+			},
 		},
-		"required":             []string{"scores", "correctedText", "mistakes", "usedTargets", "feedbackVi"},
+		"required":             []string{"scores", "correctedText", "mistakes", "usedTargets", "feedbackVi", "paragraphNotes"},
 		"additionalProperties": false,
 	},
 }
@@ -123,7 +164,7 @@ const writingRulesTemplate = `Rules:
 - skillTag: "grammar:<slug>" using one of these slugs when it fits: %s; otherwise "spelling", "vocab:word-choice", "capitalization" or "punctuation".
 - explanationVi: one short sentence in Vietnamese, quoting English words in single quotes.
 - correctedText: the learner text with only the mistakes fixed.
-- scores 1-10: taskAchievement (answers the prompt, enough sentences), grammar, vocabulary (uses the target words), coherence (clear order, linking words).
+- scores 1-10: taskAchievement (answers the prompt, right length), grammar, vocabulary (uses the target words), coherence (clear order, linking words; when paragraphs are asked for: one main idea per paragraph, following the plan).
 - usedTargets: the target grammar slugs and vocabulary words the learner used correctly.
 - Level: %s
 - feedbackVi: 1-2 encouraging sentences in Vietnamese: one strength and the most important thing to fix.`
@@ -153,11 +194,15 @@ func (g *AIGrader) levelGrammarSlugs(level string) []string {
 
 // GradeWriting asks the AI to grade a text for a WRITING activity.
 func (g *AIGrader) GradeWriting(ctx context.Context, userID uint, content WritingContent, level string, text string) (WritingReport, error) {
-	user := fmt.Sprintf("Task (Vietnamese): %s\nTask (English): %s\nSentence frames: %s\nLength: %d-%d sentences\nTarget grammar: %s\nTarget words: %s\n\nLearner text:\n%s",
-		content.PromptVI, content.PromptEN, strings.Join(content.Frame, " | "), content.MinSentences, content.MaxSentences,
-		strings.Join(content.TargetGrammar, ", "), strings.Join(targetWords(content.TargetVocabulary), ", "), text)
+	user := fmt.Sprintf("Task (Vietnamese): %s\nTask (English): %s\nSentence frames: %s\n%s\nTarget grammar: %s\nTarget words: %s\n\nLearner text (paragraphs numbered for you; the numbers are not part of the text):\n%s",
+		content.PromptVI, content.PromptEN, strings.Join(content.Frame, " | "), lengthRule(content, text),
+		strings.Join(content.TargetGrammar, ", "), strings.Join(targetWords(content.TargetVocabulary), ", "), numberedParagraphs(text))
 	system := "You grade short texts written by a Vietnamese adult learning English at CEFR " + level + ".\n" + g.writingRules(level)
-	return g.callWriting(ctx, userID, system, user, text)
+	report, err := g.callWriting(ctx, userID, system, user, text)
+	if err == nil && len(content.ParagraphPlan) == 0 && content.MinWords == 0 {
+		report.ParagraphNotes = []ParagraphNote{} // only paragraph tasks get notes
+	}
+	return report, err
 }
 
 // CheckRewrite asks the AI which mistakes remain in a corrected text.
@@ -209,6 +254,7 @@ func finishReport(report WritingReport, text string) WritingReport {
 	sum := report.Scores.TaskAchievement + report.Scores.Grammar + report.Scores.Vocabulary + report.Scores.Coherence
 	report.Overall = int(math.Round(float64(sum) * 10 / 4))
 
+	spans := paragraphSpans(text)
 	mistakes := make([]WritingMistake, 0, len(report.Mistakes))
 	cursor := 0
 	for _, mistake := range report.Mistakes {
@@ -220,9 +266,10 @@ func finishReport(report WritingReport, text string) WritingReport {
 		start, end := locate(text, mistake.Wrong, cursor)
 		if start >= 0 {
 			cursor = end
+			mistake.Paragraph = paragraphOf(spans, start)
 			mistake.Start, mistake.End = utf16Offset(text, start), utf16Offset(text, end)
 		} else {
-			mistake.Start, mistake.End = -1, -1
+			mistake.Start, mistake.End, mistake.Paragraph = -1, -1, 0
 		}
 		mistakes = append(mistakes, mistake)
 	}
@@ -234,6 +281,14 @@ func finishReport(report WritingReport, text string) WritingReport {
 		report.UsedTargets.Vocabulary = []string{}
 	}
 	report.RewriteRequired = len(mistakes) > 0
+	notes := make([]ParagraphNote, 0, len(report.ParagraphNotes))
+	for _, note := range report.ParagraphNotes {
+		if note.Paragraph >= 1 && note.Paragraph <= len(spans) && strings.TrimSpace(note.CommentVI) != "" {
+			notes = append(notes, note)
+		}
+	}
+	report.ParagraphNotes = notes
+	report.WordCount, report.ParagraphCount = countWords(text), len(spans)
 	return report
 }
 
@@ -264,4 +319,73 @@ func targetWords(slugs []string) []string {
 		words = append(words, strings.ReplaceAll(strings.TrimPrefix(slug, "a1-"), "-", " "))
 	}
 	return words
+}
+
+// lengthRule tells the grader the expected length and the paragraph plan,
+// and what the learner wrote (Task 90).
+func lengthRule(content WritingContent, text string) string {
+	words, paragraphs := countWords(text), len(paragraphSpans(text))
+	rule := fmt.Sprintf("Length: %d-%d sentences", content.MinSentences, content.MaxSentences)
+	if content.MinWords > 0 {
+		rule = fmt.Sprintf("Length: %d-%d words", content.MinWords, content.MaxWords)
+	}
+	if len(content.ParagraphPlan) > 0 {
+		titles := make([]string, 0, len(content.ParagraphPlan))
+		for i, step := range content.ParagraphPlan {
+			titles = append(titles, fmt.Sprintf("%d. %s", i+1, step.Title))
+		}
+		rule += fmt.Sprintf("\nParagraph plan (%d paragraphs): %s", len(content.ParagraphPlan), strings.Join(titles, "; "))
+	}
+	return rule + fmt.Sprintf("\nThe learner wrote %d words in %d paragraph(s).", words, paragraphs)
+}
+
+// numberedParagraphs prefixes each paragraph with [n] for the grader.
+func numberedParagraphs(text string) string {
+	spans := paragraphSpans(text)
+	if len(spans) < 2 {
+		return text
+	}
+	parts := make([]string, 0, len(spans))
+	for i, span := range spans {
+		parts = append(parts, fmt.Sprintf("[%d] %s", i+1, text[span[0]:span[1]]))
+	}
+	return strings.Join(parts, "\n\n")
+}
+
+// paragraphSpans are the byte ranges of the non-empty lines of the text (a
+// paragraph is what the learner separated with Enter).
+func paragraphSpans(text string) [][2]int {
+	var spans [][2]int
+	start := 0
+	for start <= len(text) {
+		end := strings.IndexByte(text[start:], '\n')
+		if end < 0 {
+			end = len(text)
+		} else {
+			end += start
+		}
+		line := text[start:end]
+		if trimmed := strings.TrimSpace(line); trimmed != "" {
+			left := start + strings.Index(line, trimmed)
+			spans = append(spans, [2]int{left, left + len(trimmed)})
+		}
+		start = end + 1
+	}
+	return spans
+}
+
+// paragraphOf is the 1-based paragraph holding a byte offset (0 when none).
+func paragraphOf(spans [][2]int, offset int) int {
+	for i, span := range spans {
+		if offset >= span[0] && offset < span[1] {
+			return i + 1
+		}
+	}
+	return 0
+}
+
+func countWords(text string) int {
+	return len(strings.FieldsFunc(text, func(r rune) bool {
+		return !(unicode.IsLetter(r) || unicode.IsDigit(r) || r == '\'' || r == '’' || r == '-')
+	}))
 }

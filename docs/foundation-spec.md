@@ -461,6 +461,25 @@ Lesson completion (CORE lessons that have activities): all `is_required` activit
 }
 ```
 
+
+B1 prompts (Task 90) give the length in words and may give a paragraph plan instead of sentence limits:
+
+```json
+{
+  "promptVi": "Trẻ em dưới 12 tuổi có nên dùng điện thoại thông minh không? Nêu quan điểm, lý do và ví dụ.",
+  "minWords": 150,
+  "maxWords": 180,
+  "paragraphPlan": [
+    { "title": "Introduction", "hintVi": "Nhắc lại đề và nêu quan điểm.", "frame": ["These days, many people believe that ...", "In my opinion, ..."] },
+    { "title": "Body 1", "hintVi": "Lý do thứ nhất + ví dụ.", "frame": ["Firstly, ...", "For example, ..."] },
+    { "title": "Body 2", "hintVi": "Lý do thứ hai + ví dụ.", "frame": ["Secondly, ...", "As a result, ..."] },
+    { "title": "Conclusion", "hintVi": "Tóm tắt, nhắc lại quan điểm.", "frame": ["In conclusion, ..."] }
+  ],
+  "modelAnswer": "…"
+}
+```
+
+A paragraph is a line the learner ends with Enter. Texts from 70% of `minWords` to 150% of `maxWords` are graded (the AI marks the length down outside the range). The grader gets the paragraphs numbered, the word and paragraph counts and the plan; the report adds `paragraphNotes` (one Vietnamese comment per paragraph, paragraph tasks only), `wordCount`, `paragraphCount` and each mistake's `paragraph`.
 ---
 
 ## 5. Exercise Types

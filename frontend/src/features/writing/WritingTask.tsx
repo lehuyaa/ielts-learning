@@ -10,7 +10,16 @@ import type { WritingContent, WritingSubmission } from "@/types/writing";
 
 import { MistakeText } from "./MistakeText";
 import { ScoreBars } from "./ScoreBars";
-import { countSentences } from "./sentences";
+import { countParagraphs, countSentences, countWords } from "./sentences";
+
+/** The length rule of a prompt: words (B1) or sentences. */
+function lengthLabel(content: WritingContent) {
+  const paragraphs = content.paragraphPlan?.length ? `, ${content.paragraphPlan.length} đoạn` : "";
+  if (content.minWords) {
+    return `Viết ${content.minWords}–${content.maxWords ?? content.minWords + 40} từ${paragraphs}.`;
+  }
+  return `Viết ${content.minSentences ?? 3}–${content.maxSentences ?? 7} câu${paragraphs}.`;
+}
 
 type WritingTaskProps = {
   activityId: number;
@@ -63,9 +72,7 @@ function PromptCard({ content }: { content: WritingContent }) {
       </p>
       <p className="mt-2 text-lg font-semibold">{content.promptVi}</p>
       {content.promptEn ? <p className="mt-1 text-sm text-muted-foreground">{content.promptEn}</p> : null}
-      <p className="mt-2 text-xs text-muted-foreground">
-        Viết {content.minSentences ?? 3}–{content.maxSentences ?? 7} câu.
-      </p>
+      <p className="mt-2 text-xs text-muted-foreground">{lengthLabel(content)}</p>
     </section>
   );
 }
@@ -83,8 +90,15 @@ function Editor({
   const textareaRef = useRef<HTMLTextAreaElement>(null);
   const submit = useMutation({ mutationFn: submitWriting, onSuccess: onSubmitted });
   const sentences = countSentences(text);
-  const min = content.minSentences ?? 3;
-  const max = content.maxSentences ?? 7;
+  const words = countWords(text);
+  const paragraphs = countParagraphs(text);
+  const byWords = Boolean(content.minWords);
+  const min = byWords ? (content.minWords ?? 0) : (content.minSentences ?? 3);
+  const max = byWords ? (content.maxWords ?? min + 40) : (content.maxSentences ?? 7);
+  const count = byWords ? words : sentences;
+  // Word-count prompts are graded from 70% of the minimum (the AI marks the length down).
+  const canSubmit = byWords ? words >= Math.floor((min * 7) / 10) : sentences >= min;
+  const plan = content.paragraphPlan ?? [];
 
   /** Inserts a frame at the cursor ("..." becomes the selection to replace). */
   function insertFrame(frame: string) {
@@ -104,6 +118,43 @@ function Editor({
 
   return (
     <section className="rounded-3xl border bg-white p-5 shadow-sm">
+      {plan.length > 0 ? (
+        <div className="mb-4">
+          <p className="mb-2 text-xs font-semibold text-muted-foreground">
+            Dàn ý · mỗi đoạn một ý chính, xuống dòng (Enter) giữa các đoạn · chạm mẫu câu để chèn
+          </p>
+          <ol className="space-y-2">
+            {plan.map((step, index) => (
+              <li
+                className={cn(
+                  "rounded-2xl border p-3",
+                  paragraphs === index + 1 ? "border-primary bg-primary/5" : paragraphs > index + 1 ? "border-emerald-200 bg-emerald-50/50" : "bg-white",
+                )}
+                key={step.title}
+              >
+                <p className="text-sm font-bold">
+                  Đoạn {index + 1} · {step.title}
+                </p>
+                {step.hintVi ? <p className="text-sm text-muted-foreground">{step.hintVi}</p> : null}
+                {step.frame?.length ? (
+                  <div className="mt-2 flex flex-wrap gap-2">
+                    {step.frame.map((frame) => (
+                      <button
+                        className="cursor-pointer rounded-full border border-primary/30 bg-primary/5 px-3 py-1 text-sm font-medium text-primary hover:bg-primary/10"
+                        key={frame}
+                        onClick={() => insertFrame(frame)}
+                        type="button"
+                      >
+                        {frame}
+                      </button>
+                    ))}
+                  </div>
+                ) : null}
+              </li>
+            ))}
+          </ol>
+        </div>
+      ) : null}
       {content.frame?.length ? (
         <div className="mb-3">
           <p className="mb-2 text-xs font-semibold text-muted-foreground">Mẫu câu gợi ý (chạm để chèn, rồi sửa phần "...")</p>
@@ -122,18 +173,28 @@ function Editor({
         </div>
       ) : null}
       <textarea
-        className="min-h-44 w-full resize-y rounded-2xl border-2 border-input bg-white p-4 text-lg leading-relaxed outline-none focus:border-primary"
+        className={cn(
+          "w-full resize-y rounded-2xl border-2 border-input bg-white p-4 text-lg leading-relaxed outline-none focus:border-primary",
+          byWords ? "min-h-80" : "min-h-44",
+        )}
         onChange={(event) => setText(event.target.value)}
-        placeholder="Viết bài của bạn ở đây…"
+        placeholder={plan.length > 0 ? "Viết bài của bạn ở đây, xuống dòng giữa các đoạn…" : "Viết bài của bạn ở đây…"}
         ref={textareaRef}
         spellCheck={false}
         value={text}
       />
       <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
-        <span className={cn("text-sm font-semibold", sentences < min ? "text-muted-foreground" : sentences > max ? "text-amber-600" : "text-emerald-600")}>
-          {sentences} / {min}–{max} câu
+        <span className="flex flex-wrap gap-3 text-sm font-semibold">
+          <span className={cn(count < min ? "text-muted-foreground" : count > max ? "text-amber-600" : "text-emerald-600")}>
+            {count} / {min}–{max} {byWords ? "từ" : "câu"}
+          </span>
+          {plan.length > 0 ? (
+            <span className={cn(paragraphs === plan.length ? "text-emerald-600" : "text-muted-foreground")}>
+              {paragraphs} / {plan.length} đoạn
+            </span>
+          ) : null}
         </span>
-        <Button disabled={sentences < min || submit.isPending} onClick={() => submit.mutate({ activityId, text })} size="lg">
+        <Button disabled={!canSubmit || submit.isPending} onClick={() => submit.mutate({ activityId, text })} size="lg">
           <Send className="size-4" /> {submit.isPending ? "AI đang chấm…" : "Nộp bài"}
         </Button>
       </div>
@@ -179,6 +240,7 @@ function Result({
           Bài của bạn {report.mistakes.length > 0 ? `· ${report.mistakes.length} lỗi (chạm vào lỗi để xem giải thích)` : "· không có lỗi"}
         </h3>
         <MistakeText mistakes={report.mistakes} text={submission.text} />
+        <ParagraphNotes notes={report.paragraphNotes ?? []} />
 
         {submission.modelAnswer ? (
           <details className="mt-4">
@@ -250,5 +312,27 @@ function Rewrite({ submission, onUpdated }: { submission: WritingSubmission; onU
       </div>
       {rewrite.error ? <p className="mt-2 text-sm text-red-600">{getApiErrorMessage(rewrite.error, "Không gửi được bài sửa.")}</p> : null}
     </section>
+  );
+}
+
+/** The grader's comment on each paragraph (Task 90). */
+function ParagraphNotes({ notes }: { notes: { paragraph: number; commentVi: string }[] }) {
+  if (notes.length === 0) return null;
+  return (
+    <div className="mt-4">
+      <h3 className="mb-2 font-bold">Nhận xét từng đoạn</h3>
+      <ul className="space-y-2 text-sm">
+        {[...notes]
+          .sort((a, b) => a.paragraph - b.paragraph)
+          .map((note) => (
+            <li className="flex gap-2 rounded-2xl bg-muted/30 p-3" key={note.paragraph}>
+              <span className="shrink-0 rounded-full bg-primary px-2 py-0.5 text-xs font-bold text-primary-foreground">
+                Đoạn {note.paragraph}
+              </span>
+              <span>{note.commentVi}</span>
+            </li>
+          ))}
+      </ul>
+    </div>
   );
 }

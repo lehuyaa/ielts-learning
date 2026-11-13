@@ -95,3 +95,17 @@ func TestValidateLongTurn(t *testing.T) {
 		t.Fatal("a long turn outside a speaking activity is refused")
 	}
 }
+
+func TestValidateWritingWords(t *testing.T) {
+	good := `{"promptVi":"Viết bài luận","modelAnswer":"x","minWords":150,"maxWords":180,"paragraphPlan":[{"title":"Introduction"},{"title":"Body 1"},{"title":"Body 2"},{"title":"Conclusion"}]}`
+	if errs := validateWritingContent([]byte(good)); len(errs) != 0 {
+		t.Fatalf("valid essay prompt: %v", errs)
+	}
+	bad := `{"promptVi":"x","modelAnswer":"x","minWords":200,"maxWords":150,"paragraphPlan":[{"title":""}]}`
+	if errs := validateWritingContent([]byte(bad)); len(errs) != 3 {
+		t.Fatalf("expected 3 errors, got %v", errs)
+	}
+	if errs := validateWritingContent([]byte(`{"promptVi":"x","modelAnswer":"x","minSentences":8,"maxSentences":12}`)); len(errs) != 0 {
+		t.Fatalf("sentence prompts still work: %v", errs)
+	}
+}

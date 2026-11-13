@@ -24,7 +24,7 @@ var (
 	ErrWritingNotCompleted  = errors.New("writing not completed")
 )
 
-const maxWritingChars = 2000
+const maxWritingChars = 3000
 
 type SubmitWritingRequest struct {
 	ActivityID uint   `json:"activityId"`
@@ -70,6 +70,13 @@ func countSentences(text string) int {
 func writingContent(activity models.LessonActivity) WritingContent {
 	var content WritingContent
 	_ = json.Unmarshal(activity.ContentJSON, &content)
+	if content.MinWords > 0 {
+		// Word-count prompts (Task 90) are not limited in sentences.
+		if content.MaxWords < content.MinWords {
+			content.MaxWords = content.MinWords + 40
+		}
+		return content
+	}
 	if content.MinSentences <= 0 {
 		content.MinSentences = 3
 	}
@@ -226,6 +233,17 @@ func checkLength(text string, content WritingContent) error {
 	if len(text) > maxWritingChars {
 		return fmt.Errorf("%w: max %d characters", ErrWritingTooLong, maxWritingChars)
 	}
+	if content.MinWords > 0 {
+		// Up to 30% short or 50% long is still graded (and marked down by the AI).
+		words := countWords(text)
+		if minimum := content.MinWords * 7 / 10; words < minimum {
+			return fmt.Errorf("%w: write at least %d words (now %d)", ErrWritingTooShort, minimum, words)
+		}
+		if maximum := content.MaxWords * 3 / 2; words > maximum {
+			return fmt.Errorf("%w: write at most %d words (now %d)", ErrWritingTooLong, maximum, words)
+		}
+		return nil
+	}
 	if count := countSentences(text); count < content.MinSentences {
 		return fmt.Errorf("%w: write at least %d sentences (now %d)", ErrWritingTooShort, content.MinSentences, count)
 	}
@@ -294,6 +312,9 @@ func toWritingResponse(submission models.WritingSubmission, activity models.Less
 	_ = json.Unmarshal(submission.ReportJSON, &report)
 	if report.Mistakes == nil {
 		report.Mistakes = []WritingMistake{}
+	}
+	if report.ParagraphNotes == nil {
+		report.ParagraphNotes = []ParagraphNote{}
 	}
 	response := WritingSubmissionResponse{
 		ID:           submission.ID,

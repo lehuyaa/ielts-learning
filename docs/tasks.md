@@ -2406,6 +2406,8 @@ Requirements:
 - Writing prompts accept `minWords` / `maxWords` and an optional paragraph plan (e.g. introduction, body 1, body 2, conclusion) shown as the frame; the editor shows a live word count and paragraph count.
 - B1 grading adds paragraphing and coherence; the feedback marks which paragraph each mistake is in.
 
+Status: done. WRITING content takes `minWords` / `maxWords` (30-400) and `paragraphPlan` (2-6 steps of title, hintVi, frame) besides the sentence limits (spec §4.1); import validates them and `writing_prompts.writing_activity` passes them through (A1-A2 bundles unchanged). A word-count text is graded from 70% of minWords to 150% of maxWords; the grader receives the length rule, the plan, the word and paragraph counts and the paragraphs numbered, and coherence now covers one idea per paragraph. The report adds `paragraphNotes` (paragraph tasks only), `wordCount`, `paragraphCount` and `paragraph` on each mistake. Frontend: the plan as numbered paragraph cards with their frames (the paragraph being written is highlighted), live word and paragraph counters, a larger editor, "Đoạn N" on the selected mistake and "Nhận xét từng đoạn" under the text. Checked with a fake AI endpoint (B1 essay in the browser) and an A2 sentence prompt (unchanged).
+
 ### Task 91 - Longer Passages and IELTS-Style Question Sets
 
 Requirements:

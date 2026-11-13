@@ -73,6 +73,9 @@ export function MistakeText({ text, mistakes }: { text: string; mistakes: Writin
           <p>
             <span className="text-red-600 line-through">{current.wrong}</span> →{" "}
             <span className="font-semibold text-emerald-700">{current.correct}</span>
+            {current.paragraph ? (
+              <span className="ml-2 rounded bg-primary/10 px-1.5 py-0.5 text-xs font-semibold text-primary">Đoạn {current.paragraph}</span>
+            ) : null}
             {current.skillTag ? (
               <span className="ml-2 rounded bg-muted px-1.5 py-0.5 text-xs text-muted-foreground">{current.skillTag}</span>
             ) : null}

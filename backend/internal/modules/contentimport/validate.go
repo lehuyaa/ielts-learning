@@ -602,6 +602,12 @@ type writingPrompt struct {
 	MinSentences int      `json:"minSentences"`
 	MaxSentences int      `json:"maxSentences"`
 	ModelAnswer  string   `json:"modelAnswer"`
+	// Word count and paragraph plan (B1, Task 90).
+	MinWords      int `json:"minWords"`
+	MaxWords      int `json:"maxWords"`
+	ParagraphPlan []struct {
+		Title string `json:"title"`
+	} `json:"paragraphPlan"`
 }
 
 // validateWritingContent checks a WRITING prompt (docs/foundation-spec.md §4.1).
@@ -614,8 +620,22 @@ func validateWritingContent(content json.RawMessage) []string {
 	if strings.TrimSpace(prompt.PromptVI) == "" {
 		errs = append(errs, "content.promptVi is required")
 	}
-	if prompt.MinSentences < 1 || prompt.MaxSentences < prompt.MinSentences {
-		errs = append(errs, "content needs 1 <= minSentences <= maxSentences")
+	switch {
+	case prompt.MinWords > 0 || prompt.MaxWords > 0:
+		if prompt.MinWords < 30 || prompt.MaxWords < prompt.MinWords || prompt.MaxWords > 400 {
+			errs = append(errs, "content needs 30 <= minWords <= maxWords <= 400")
+		}
+	case prompt.MinSentences < 1 || prompt.MaxSentences < prompt.MinSentences:
+		errs = append(errs, "content needs 1 <= minSentences <= maxSentences (or minWords / maxWords)")
+	}
+	if len(prompt.ParagraphPlan) == 1 || len(prompt.ParagraphPlan) > 6 {
+		errs = append(errs, "content.paragraphPlan needs 2-6 paragraphs")
+	}
+	for _, step := range prompt.ParagraphPlan {
+		if strings.TrimSpace(step.Title) == "" {
+			errs = append(errs, "every paragraphPlan step needs a title")
+			break
+		}
 	}
 	if strings.TrimSpace(prompt.ModelAnswer) == "" {
 		errs = append(errs, "content.modelAnswer is required")
