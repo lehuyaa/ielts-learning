@@ -18,6 +18,7 @@ import type {
 
 import { AudioButton } from "./AudioButton";
 import { DictationExercise } from "./DictationExercise";
+import { LongTurnExercise } from "./LongTurnExercise";
 import { choiceOptions, optionLabel, str, strList } from "./payload";
 
 export type ExerciseRendererProps = {
@@ -49,6 +50,7 @@ const renderers: Record<ExerciseType, Renderer> = {
   LISTEN_GAP_FILL: GapFillExercise,
   WORD_STRESS: WordStressExercise,
   SPEAK: SpeakExercise,
+  LONG_TURN: LongTurnExercise,
 };
 
 export function ExerciseRenderer(props: ExerciseRendererProps) {

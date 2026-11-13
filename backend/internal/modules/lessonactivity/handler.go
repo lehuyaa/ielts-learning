@@ -2,6 +2,7 @@ package lessonactivity
 
 import (
 	"errors"
+	"io"
 	"log"
 	"net/http"
 	"strconv"
@@ -215,6 +216,14 @@ func writeActivityError(c *gin.Context, err error) {
 		response.Error(c, http.StatusBadRequest, "WRITING_NOT_COMPLETED", "Submit your text and its rewrite before finishing")
 	case errors.Is(err, ErrSpeakingNotCompleted):
 		response.Error(c, http.StatusBadRequest, "SPEAKING_NOT_COMPLETED", "Finish a conversation with the AI before completing this activity")
+	case errors.Is(err, ErrNotLongTurn):
+		response.Error(c, http.StatusBadRequest, "NOT_LONG_TURN", "This exercise is not a long turn")
+	case errors.Is(err, ErrLongTurnNoInput):
+		response.Error(c, http.StatusBadRequest, "AUDIO_INVALID", `A recording under "audio" or a typed talk under "transcript" is required`)
+	case errors.Is(err, ErrLongTurnNoSpeech):
+		response.Error(c, http.StatusUnprocessableEntity, "NO_SPEECH", "No speech was heard in the recording. Check the microphone and try again.")
+	case errors.Is(err, ErrLongTurnTooShort):
+		response.Error(c, http.StatusUnprocessableEntity, "TALK_TOO_SHORT", "The talk is too short to grade: say at least a few sentences.")
 	case errors.Is(err, ErrAILimitReached):
 		response.Error(c, http.StatusTooManyRequests, "AI_LIMIT_REACHED", "You have used today's AI gradings. Try again tomorrow.")
 	case errors.Is(err, ErrAIUnavailable):
@@ -440,6 +449,63 @@ func (h Handler) FinishTestOut(c *gin.Context) {
 		return
 	}
 	result, err := h.service.FinishTestOut(userID, testOutID)
+	if err != nil {
+		writeActivityError(c, err)
+		return
+	}
+	response.OK(c, result)
+}
+
+// maxLongTurnBytes leaves room above 3 minutes of 16 kHz mono 16-bit PCM (~5.8 MB).
+const maxLongTurnBytes = 7 << 20
+
+// SubmitLongTurn godoc
+// @Summary Grade a long turn (1-2 minute talk)
+// @Description Transcribes the recording of a LONG_TURN exercise (IELTS Speaking Part 2 shape) and returns AI feedback: fluency and coherence, vocabulary, grammar (1-10) and, from the transcription confidence, a pronunciation estimate; overall = 10 × average. Without a microphone the talk can be typed ("transcript"; no pronunciation score). Mistakes are logged for review. Submit {"attemptId"} as the exercise answer. The audio is not stored.
+// @Tags Activities
+// @Accept multipart/form-data
+// @Produce json
+// @Security BearerAuth
+// @Param exerciseId path int true "LONG_TURN exercise ID"
+// @Param audio formData file false "WAV recording (16 kHz, mono, 16-bit, max 3 minutes)"
+// @Param transcript formData string false "Typed talk when no microphone is available"
+// @Success 200 {object} response.SuccessResponse{data=LongTurnAttemptResponse}
+// @Failure 400 {object} response.ErrorResponse
+// @Failure 403 {object} response.ErrorResponse
+// @Failure 422 {object} response.ErrorResponse
+// @Failure 429 {object} response.ErrorResponse
+// @Failure 503 {object} response.ErrorResponse
+// @Router /exercises/{exerciseId}/long-turn [post]
+func (h Handler) SubmitLongTurn(c *gin.Context) {
+	userID, ok := middleware.GetUserID(c)
+	if !ok {
+		response.Error(c, http.StatusUnauthorized, "UNAUTHORIZED", "Authentication is required")
+		return
+	}
+	exerciseID, ok := parseIDParam(c, "exerciseId")
+	if !ok {
+		return
+	}
+	input := LongTurnInput{Transcript: c.PostForm("transcript")}
+	if fileHeader, err := c.FormFile("audio"); err == nil {
+		if fileHeader.Size > maxLongTurnBytes {
+			response.Error(c, http.StatusBadRequest, "AUDIO_INVALID", "Recording is too long (max 3 minutes)")
+			return
+		}
+		file, err := fileHeader.Open()
+		if err != nil {
+			response.Error(c, http.StatusBadRequest, "AUDIO_INVALID", "Could not read the recording")
+			return
+		}
+		defer file.Close()
+		audio, err := io.ReadAll(io.LimitReader(file, maxLongTurnBytes+1))
+		if err != nil || len(audio) > maxLongTurnBytes {
+			response.Error(c, http.StatusBadRequest, "AUDIO_INVALID", "Could not read the recording")
+			return
+		}
+		input.Audio = audio
+	}
+	result, err := h.service.SubmitLongTurn(c.Request.Context(), userID, exerciseID, input)
 	if err != nil {
 		writeActivityError(c, err)
 		return

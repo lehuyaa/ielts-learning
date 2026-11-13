@@ -75,6 +75,14 @@ func validateActivity(activity ActivityInput, knownVocabulary map[string]bool) [
 	if activity.Type == string(models.ActivityWriting) {
 		errs = append(errs, validateWritingContent(activity.Content)...)
 	}
+	if activity.Type != string(models.ActivitySpeaking) && activity.Type != string(models.ActivityCheckpoint) {
+		for _, exercise := range activity.Exercises {
+			if exercise.Type == string(models.ExerciseLongTurn) {
+				errs = append(errs, "LONG_TURN exercises belong in a SPEAKING or CHECKPOINT activity")
+				break
+			}
+		}
+	}
 
 	if activity.Type == string(models.ActivityVocabulary) {
 		slugs := vocabularySlugs(activity.Content)
@@ -283,6 +291,9 @@ func validateExercise(exercise ExerciseInput) []string {
 		} else {
 			canonical = map[string]any{"stressIndex": *answer.StressIndex}
 		}
+	case models.ExerciseLongTurn:
+		// Graded from a recording by the AI: only the card is checked (Task 89).
+		return append(errs, validateLongTurn(exercise.Payload, exercise.Answer)...)
 	case models.ExerciseSpeak:
 		if payload.Text == "" {
 			errs = append(errs, "payload.text is required")
@@ -670,6 +681,58 @@ func validateConnectedSpeech(exerciseType models.ExerciseType, payload json.RawM
 	}
 	if strings.TrimSpace(speech.Rule) == "" || len(speech.Rule) > 10 {
 		errs = append(errs, "payload.connectedSpeech.rule must be a sound card symbol (max 10 bytes)")
+	}
+	return errs
+}
+
+// validateLongTurn checks a LONG_TURN topic card: a title, 2-5 prompts,
+// timings within the recorder's limit and an optional answer.minScore.
+func validateLongTurn(payloadJSON, answerJSON json.RawMessage) []string {
+	var card struct {
+		Title       string   `json:"title"`
+		Prompts     []string `json:"prompts"`
+		Phrases     []string `json:"phrases"`
+		PrepSeconds *int     `json:"prepSeconds"`
+		MinSeconds  *int     `json:"minSeconds"`
+		MaxSeconds  *int     `json:"maxSeconds"`
+	}
+	var answer struct {
+		MinScore *int `json:"minScore"`
+	}
+	if err := json.Unmarshal(payloadJSON, &card); err != nil {
+		return []string{"payload: " + err.Error()}
+	}
+	if err := json.Unmarshal(answerJSON, &answer); err != nil {
+		return []string{"answer: " + err.Error()}
+	}
+	var errs []string
+	if strings.TrimSpace(card.Title) == "" {
+		errs = append(errs, "payload.title is required")
+	}
+	if len(card.Prompts) < 2 || len(card.Prompts) > 5 {
+		errs = append(errs, "payload.prompts needs 2-5 prompts")
+	}
+	for _, prompt := range append(append([]string{}, card.Prompts...), card.Phrases...) {
+		if strings.TrimSpace(prompt) == "" {
+			errs = append(errs, "payload.prompts and payload.phrases cannot have empty items")
+			break
+		}
+	}
+	if card.PrepSeconds != nil && (*card.PrepSeconds < 0 || *card.PrepSeconds > 120) {
+		errs = append(errs, "payload.prepSeconds must be 0-120")
+	}
+	minSeconds, maxSeconds := 60, 120
+	if card.MinSeconds != nil {
+		minSeconds = *card.MinSeconds
+	}
+	if card.MaxSeconds != nil {
+		maxSeconds = *card.MaxSeconds
+	}
+	if minSeconds < 15 || maxSeconds > lessonactivity.MaxLongTurnSeconds || minSeconds > maxSeconds {
+		errs = append(errs, fmt.Sprintf("payload.minSeconds / maxSeconds must be within 15-%d and min ≤ max", lessonactivity.MaxLongTurnSeconds))
+	}
+	if answer.MinScore != nil && (*answer.MinScore < 1 || *answer.MinScore > 100) {
+		errs = append(errs, "answer.minScore must be 1-100")
 	}
 	return errs
 }

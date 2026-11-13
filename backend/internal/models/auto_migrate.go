@@ -44,6 +44,7 @@ func AutoMigrateModels() []interface{} {
 		&Phoneme{},
 		&UserPhonemeProgress{},
 		&PronunciationAttempt{},
+		&LongTurnAttempt{},
 		&PracticeSet{},
 		&Passage{},
 		&WritingSubmission{},

@@ -103,6 +103,10 @@ type TranscriptionSegment struct {
 	Start float64 `json:"start"`
 	End   float64 `json:"end"`
 	Text  string  `json:"text"`
+	// AvgLogprob is Whisper's confidence in the segment's words (verbose_json;
+	// 0 when the model does not return it).
+	AvgLogprob   float64 `json:"avg_logprob"`
+	NoSpeechProb float64 `json:"no_speech_prob"`
 }
 
 // Transcribe sends audio to the transcription endpoint (Whisper) and returns

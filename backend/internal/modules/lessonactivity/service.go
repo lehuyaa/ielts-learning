@@ -55,6 +55,10 @@ func (s Service) ListActivities(userID uint, lessonID uint) (LessonActivitiesRes
 	if err != nil {
 		return LessonActivitiesResponse{}, err
 	}
+	longTurns, err := s.repository.CountExercisesOfType(activityIDs, models.ExerciseLongTurn)
+	if err != nil {
+		return LessonActivitiesResponse{}, err
+	}
 
 	locks := activityLocks(ctx.activities, ctx.progress)
 	items := make([]ActivityItem, 0, len(ctx.activities))
@@ -63,7 +67,7 @@ func (s Service) ListActivities(userID uint, lessonID uint) (LessonActivitiesRes
 		progress, hasProgress := ctx.progress[activity.ID]
 		count := counts[activity.ID]
 		if drawn := checkpointItemCount(activity); drawn > 0 && drawn < count {
-			count = drawn
+			count = drawn + longTurns[activity.ID]
 		}
 		item := toActivityItem(activity, progress, hasProgress, count, locks[activity.ID])
 		items = append(items, item)
@@ -238,6 +242,16 @@ func (s Service) SubmitAnswer(ctx context.Context, userID uint, activityID uint,
 			return AnswerResult{}, ErrInvalidAnswerShape
 		}
 		matched = gradeSpeak(attempt.Accuracy, pronunciation.MinAccuracy(exercise.AnswerJSON))
+	}
+	if matched.LongTurnAttempt != 0 {
+		attempt, found, err := s.repository.FindLongTurnAttempt(userID, matched.LongTurnAttempt)
+		if err != nil {
+			return AnswerResult{}, err
+		}
+		if !found || attempt.ExerciseID != exercise.ID {
+			return AnswerResult{}, ErrInvalidAnswerShape
+		}
+		matched = gradeLongTurn(attempt.Score, longTurnMinScore(exercise.AnswerJSON))
 	}
 	// AI runs outside the transaction: it can take seconds.
 	result := s.aiGrader.Resolve(ctx, userID, exercise, req.Answer, matched)

@@ -526,6 +526,42 @@ func (r Repository) FindScenario(id uint) (models.AIConversationScenario, bool, 
 }
 
 // FindPronunciationAttempt returns a learner's scored recording (Task 71).
+func (r Repository) SaveLongTurnAttempt(attempt *models.LongTurnAttempt) error {
+	if err := r.db.Create(attempt).Error; err != nil {
+		return fmt.Errorf("save long turn attempt: %w", err)
+	}
+	return nil
+}
+
+func (r Repository) FindLongTurnAttempt(userID, attemptID uint) (models.LongTurnAttempt, bool, error) {
+	var attempt models.LongTurnAttempt
+	err := r.db.Where("id = ? AND user_id = ?", attemptID, userID).Take(&attempt).Error
+	if errors.Is(err, gorm.ErrRecordNotFound) {
+		return attempt, false, nil
+	}
+	if err != nil {
+		return attempt, false, fmt.Errorf("find long turn attempt: %w", err)
+	}
+	return attempt, true, nil
+}
+
+// CountExercisesOfType counts the exercises of one type per activity.
+func (r Repository) CountExercisesOfType(activityIDs []uint, exerciseType models.ExerciseType) (map[uint]int, error) {
+	result := make(map[uint]int, len(activityIDs))
+	if len(activityIDs) == 0 {
+		return result, nil
+	}
+	var rows []exerciseCount
+	if err := r.db.Model(&models.Exercise{}).Select("activity_id, COUNT(*) AS total").
+		Where("activity_id IN ? AND type = ?", activityIDs, exerciseType).Group("activity_id").Scan(&rows).Error; err != nil {
+		return nil, fmt.Errorf("count exercises: %w", err)
+	}
+	for _, row := range rows {
+		result[row.ActivityID] = row.Total
+	}
+	return result, nil
+}
+
 func (r Repository) FindPronunciationAttempt(userID, attemptID uint) (models.PronunciationAttempt, bool, error) {
 	var attempt models.PronunciationAttempt
 	err := r.db.Where("id = ? AND user_id = ?", attemptID, userID).Take(&attempt).Error

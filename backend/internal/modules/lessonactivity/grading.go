@@ -34,6 +34,9 @@ type GradeResult struct {
 	// PronunciationAttempt is set for a SPEAK answer scored by Azure
 	// ({"attemptId"}); the service grades it from the stored attempt (Task 71).
 	PronunciationAttempt uint
+	// LongTurnAttempt is set for a LONG_TURN answer ({"attemptId"}); the
+	// service grades it from the stored attempt (Task 89).
+	LongTurnAttempt uint
 }
 
 // Submitted is the union of answer shapes from docs/foundation-spec.md §5.1.
@@ -123,6 +126,11 @@ func Grade(exerciseType models.ExerciseType, payloadJSON []byte, answerJSON []by
 			return GradeResult{}, ErrInvalidAnswerShape
 		}
 		return GradeResult{IsCorrect: true, ScoreRatio: 1}, nil
+	case models.ExerciseLongTurn:
+		if submitted.AttemptID == nil || *submitted.AttemptID == 0 {
+			return GradeResult{}, ErrInvalidAnswerShape
+		}
+		return GradeResult{LongTurnAttempt: *submitted.AttemptID}, nil
 	default:
 		return GradeResult{}, fmt.Errorf("%w: unsupported exercise type %q", ErrInvalidAnswerKey, exerciseType)
 	}

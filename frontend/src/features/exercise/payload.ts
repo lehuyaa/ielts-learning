@@ -48,7 +48,8 @@ export function formatCorrectAnswer(exercise: Exercise, correct: unknown): strin
 
   switch (exercise.type) {
     case "SPEAK":
-      // Shown by ExerciseFeedback as the accuracy line.
+    case "LONG_TURN":
+      // Shown by ExerciseFeedback as the accuracy / score line.
       return "";
     case "TRUE_FALSE":
       return correct ? "Đúng (True)" : "Sai (False)";

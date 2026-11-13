@@ -18,6 +18,7 @@ const aiStatusNote: Record<NonNullable<AnswerResult["aiStatus"]>, string> = {
 export function ExerciseFeedback({ exercise, result }: { exercise: Exercise; result: AnswerResult }) {
   const partial = !result.isCorrect && result.scoreRatio > 0;
   const speakScore = exercise.type === "SPEAK" ? speakAccuracy(result.correctAnswer) : null;
+  const longTurn = exercise.type === "LONG_TURN" ? longTurnScore(result.correctAnswer) : null;
   const correctText = formatCorrectAnswer(exercise, result.correctAnswer);
   const ai = result.gradedBy === "AI" ? result.aiFeedback : undefined;
   const showSuggested = ai && !result.isCorrect && ai.suggested;
@@ -59,6 +60,12 @@ export function ExerciseFeedback({ exercise, result }: { exercise: Exercise; res
           <span className="font-semibold">{correctText}</span>
         </p>
       ) : null}
+      {longTurn ? (
+        <p className="mt-1">
+          Điểm bài nói <span className="font-semibold">{longTurn.score}/100</span> (cần ≥ {longTurn.minScore})
+          {result.isCorrect ? "" : " — xem nhận xét ở trên rồi nói lại ở lần làm sau."}
+        </p>
+      ) : null}
       {speakScore ? (
         <p className="mt-1">
           Độ chính xác <span className="font-semibold">{speakScore.accuracy}/100</span> (cần ≥ {speakScore.minAccuracy})
@@ -82,6 +89,14 @@ function speakAccuracy(value: unknown): { accuracy: number; minAccuracy: number 
   if (value && typeof value === "object" && "accuracy" in value && "minAccuracy" in value) {
     const { accuracy, minAccuracy } = value as { accuracy: number; minAccuracy: number };
     return { accuracy, minAccuracy };
+  }
+  return null;
+}
+
+function longTurnScore(value: unknown): { score: number; minScore: number } | null {
+  if (value && typeof value === "object" && "score" in value && "minScore" in value) {
+    const { score, minScore } = value as { score: number; minScore: number };
+    return { score, minScore };
   }
   return null;
 }

@@ -23,5 +23,6 @@ func RegisterRoutes(router *gin.RouterGroup, db *gorm.DB, jwtManager sharedjwt.M
 	router.POST("/test-outs/:testOutId/answers", auth, handler.AnswerTestOut)
 	router.POST("/test-outs/:testOutId/finish", auth, handler.FinishTestOut)
 	router.POST("/writing/submissions", auth, handler.SubmitWriting)
+	router.POST("/exercises/:exerciseId/long-turn", auth, handler.SubmitLongTurn)
 	router.POST("/writing/submissions/:submissionId/rewrite", auth, handler.RewriteWriting)
 }

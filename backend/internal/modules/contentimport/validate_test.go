@@ -72,3 +72,26 @@ func TestParseBundleRejectsUnknownFields(t *testing.T) {
 		t.Fatal("expected unknown field error")
 	}
 }
+
+func TestValidateLongTurn(t *testing.T) {
+	good := ExerciseInput{Type: "LONG_TURN", Prompt: "Nói 1-2 phút",
+		Payload: []byte(`{"title":"A trip you enjoyed","prompts":["where you went","who with","why you enjoyed it"],"phrases":["The best part was..."]}`),
+		Answer:  []byte(`{"minScore":60}`)}
+	if errs := ValidateExercise(good); len(errs) != 0 {
+		t.Fatalf("valid card: %v", errs)
+	}
+	bad := good
+	bad.Payload = []byte(`{"title":"","prompts":["only one"],"minSeconds":200}`)
+	bad.Answer = []byte(`{"minScore":0}`)
+	if errs := ValidateExercise(bad); len(errs) != 4 {
+		t.Fatalf("expected 4 errors, got %v", errs)
+	}
+	activity := ActivityInput{Slug: "grammar", Type: "GRAMMAR", Title: "G", Exercises: []ExerciseInput{good}}
+	found := false
+	for _, err := range validateActivity(activity, map[string]bool{}) {
+		found = found || err == "LONG_TURN exercises belong in a SPEAKING or CHECKPOINT activity"
+	}
+	if !found {
+		t.Fatal("a long turn outside a speaking activity is refused")
+	}
+}

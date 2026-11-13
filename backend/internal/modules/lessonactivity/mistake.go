@@ -11,7 +11,7 @@ import (
 // ExerciseMistake builds the mistake-log row for a wrong answer (Task 73).
 // The skill tag falls back to the activity type (e.g. "reading").
 func ExerciseMistake(userID uint, exercise models.Exercise, activityType string, submitted []byte, result GradeOutcome, now time.Time) (models.LearnerMistake, bool) {
-	if result.IsCorrect || exercise.Type == models.ExerciseSpeak {
+	if result.IsCorrect || exercise.Type == models.ExerciseSpeak || exercise.Type == models.ExerciseLongTurn {
 		return models.LearnerMistake{}, false
 	}
 	wrong, correct, ok := mistakes.DescribeExercise(exercise.Type, exercise.PayloadJSON, exercise.AnswerJSON, submitted)

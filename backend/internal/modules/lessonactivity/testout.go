@@ -50,7 +50,7 @@ func testOutPool(activities []models.LessonActivity, exercises []models.Exercise
 	}
 	pool := make([]models.Exercise, 0, len(exercises))
 	for _, exercise := range exercises {
-		if exercise.Type == models.ExerciseSpeak {
+		if exercise.Type == models.ExerciseSpeak || exercise.Type == models.ExerciseLongTurn {
 			continue
 		}
 		switch typeOf[exercise.ActivityID] {

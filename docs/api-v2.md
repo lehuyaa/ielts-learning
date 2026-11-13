@@ -1667,6 +1667,7 @@ Request/response details: `docs/foundation-spec.md` §5 (answer shapes), §6 (AI
 | POST | `/api/v1/writing/submissions`, `/api/v1/writing/submissions/:id/rewrite` | 66 |
 | POST | `/api/v1/ai-conversations/sessions`, `.../:id/messages`, `.../:id/hint`, `.../:id/finish` | 69, 70 |
 | POST | `/api/v1/pronunciation/assess` | 71 |
+| POST | `/api/v1/exercises/:exerciseId/long-turn` | 89 |
 | GET / PATCH | `/api/v1/mistakes`, `/api/v1/mistakes/:id` | 73 |
 | POST | `/api/v1/practice/generate` | 74 |
 | GET | `/api/v1/foundation/summary?level=A1` | 76 |

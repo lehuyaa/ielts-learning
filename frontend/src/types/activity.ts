@@ -35,6 +35,7 @@ export type ExerciseType =
   | 'ENDING_SOUND'
   | 'WORD_STRESS'
   | 'SPEAK'
+  | 'LONG_TURN'
 
 export type ActivityItem = {
   id: number

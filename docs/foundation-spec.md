@@ -486,6 +486,7 @@ Lesson completion (CORE lessons that have activities): all `is_required` activit
 | `ENDING_SOUND` | pronunciation | `{ "word": "watched", "audioUrl", "options": ["/t/","/d/","/ɪd/"] }` | `{ "correct": "/t/" }` | exact |
 | `WORD_STRESS` | pronunciation | `{ "word": "computer", "syllables": ["com","pu","ter"], "audioUrl" }` | `{ "stressIndex": 1 }` | exact |
 | `SPEAK` | pronunciation, shadowing | `{ "text": "I'm from Vietnam.", "audioUrl", "ipa"? }` | `{ "minAccuracy": 70 }` | Azure accuracy ≥ minAccuracy (Task 71); before Task 71: self-check, always 1 |
+| `LONG_TURN` | speaking (B1, Task 89) | `{ "title": "Describe a trip you enjoyed", "prompts": ["where you went", "who you went with", "…"], "phrases"?: ["The best part was…"], "prepSeconds"?: 60, "minSeconds"?: 60, "maxSeconds"?: 120 }` | `{ "minScore"?: 60 }` | answer `{ "attemptId" }` from `POST /exercises/:id/long-turn` (§6.8); correct when the talk's score ≥ minScore, score ratio = score / 100. Only in SPEAKING and CHECKPOINT activities; a checkpoint always gives its long turns after the drawn items; never in lesson test-outs |
 
 ### 5.1 Answer submission
 
@@ -591,6 +592,10 @@ Only called when normalised matching fails.
 
 Input: last 6 turns + task. Output: `{ "hintVi": "Hãy nói tên và công việc của bạn.", "sayThis": "My name is Huy and I'm a developer." }`. Each hint increments `hint_count`; checkpoints disallow hints.
 
+### 6.8 Long turn (Task 89)
+
+`POST /exercises/:exerciseId/long-turn` (multipart): `audio` = 16 kHz mono WAV of at most 3 minutes, or `transcript` = the talk typed by a learner without a microphone. The recording is transcribed (Whisper, audio not stored), then the AI returns `{ scores: { fluencyCoherence, vocabulary, grammar } (1-10), missedPrompts, mistakes[{ wrong, correct, skillTag, explanationVi }] (≤ 8), improvedSentences[{ original, improved }], feedbackVi }` for the card and the level (B1 ≈ IELTS 4-5), with the speaking time, word count and words per minute in the prompt. The backend adds `pronunciation` (1-10) from Whisper's word confidence (`avg_logprob` of the segments; none for a typed talk), caps fluency at 5 below `minSeconds` (3 below half of it), and sets overall = 10 × average of the scores. A typed talk counts 2 words per second of speech. Mistakes go to the mistake log (`SPEAKING`); the attempt is stored in `long_turn_attempts` and submitted as the answer `{ "attemptId" }`. Errors: `NO_SPEECH`, `TALK_TOO_SHORT` (under 15 words), `AI_UNAVAILABLE`, `AI_LIMIT_REACHED` (`AI_LONG_TURN_DAILY_LIMIT`, default 20 a day).
+
 ### 6.6 Content generation (admin only, Task 74 and content pipeline)
 
 Input: activity type, CEFR level, grammar point / situation / phonemes, allowed vocabulary list, count. Output: a JSON array of exercises in the §5 format, always saved as `DRAFT`. A second call validates: one correct answer per item, no words above the level, sentences ≤ 12 words at A1.
@@ -598,7 +603,7 @@ Input: activity type, CEFR level, grammar point / situation / phonemes, allowed 
 ### 6.7 Cost guard
 
 - Speaking: send at most the last 20 messages plus the system prompt.
-- Per-user daily limits from config: 200 AI chat turns, 30 writing gradings, 300 short-answer gradings. Exceeding returns `AI_LIMIT_REACHED`.
+- Per-user daily limits from config: 200 AI chat turns, 30 writing gradings, 20 long turns, 300 short-answer gradings. Exceeding returns `AI_LIMIT_REACHED`.
 
 ---
 
@@ -706,6 +711,7 @@ All endpoints are under `/api/v1`, protected unless noted, using the standard re
 | POST | `/ai-conversations/sessions/:id/hint` | 70 | Vietnamese hint |
 | POST | `/ai-conversations/sessions/:id/finish` | 69 | Feedback report, XP, mistakes |
 | POST | `/pronunciation/assess` | 71 | multipart `audio` + `referenceText` (+ `exerciseId`) → scores |
+| POST | `/exercises/:exerciseId/long-turn` | 89 | multipart `audio` or `transcript` → long-turn feedback (§6.8) |
 | GET | `/mistakes` · PATCH `/mistakes/:id` | 73 | Mistake log, mark fixed |
 | POST | `/practice/generate` | 74 | AI extra practice for a skill tag (cached per user/day) |
 | GET | `/foundation/summary?level=A1` | 76 | Per-skill progress and A1 checklist |
@@ -713,7 +719,7 @@ All endpoints are under `/api/v1`, protected unless noted, using the standard re
 | POST | `/admin/passages/transcribe` | 64 | Whisper import |
 | POST | `/admin/content/extract` | 65 | PDF/image extraction |
 
-Error codes added: `ACTIVITY_LOCKED`, `EXERCISE_NOT_IN_ACTIVITY`, `INVALID_ANSWER_SHAPE`, `AI_UNAVAILABLE`, `AI_LIMIT_REACHED`, `SESSION_FINISHED`, `AUDIO_INVALID`.
+Error codes added: `ACTIVITY_LOCKED`, `EXERCISE_NOT_IN_ACTIVITY`, `INVALID_ANSWER_SHAPE`, `AI_UNAVAILABLE`, `AI_LIMIT_REACHED`, `SESSION_FINISHED`, `AUDIO_INVALID`, `NOT_LONG_TURN`, `NO_SPEECH`, `TALK_TOO_SHORT`.
 
 ---
 

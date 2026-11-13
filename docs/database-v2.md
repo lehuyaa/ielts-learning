@@ -1161,6 +1161,7 @@ ai_conversation_messages   + session_id
 | `writing_submissions` | writing attempts and AI reports | 66 |
 | `ai_conversation_sessions` | one speaking attempt with report | 69 |
 | `pronunciation_attempts` | Azure scores (audio not stored) | 71 |
+| `long_turn_attempts` | long-turn talks: transcript, typed flag, speaking time, score, AI report (audio not stored) | 89 |
 | `learner_mistakes` | deduplicated mistakes from all skills | 66 / 73 |
 
 ### 14.3 Rules

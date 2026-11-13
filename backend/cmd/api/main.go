@@ -97,7 +97,8 @@ func main() {
 	contentAIClient := sharedai.New(cfg.OpenAIAPIKey, cfg.OpenAIModel, cfg.OpenAIBaseURL).
 		WithTranscribeModel(cfg.OpenAITranscribeModel).WithTimeout(3 * time.Minute)
 	aiGrader := lessonactivitymodule.NewAIGrader(db, aiClient, cfg.OpenAIModel, cfg.AIShortAnswerDailyLimit).
-		WithWritingLimit(cfg.AIWritingDailyLimit)
+		WithWritingLimit(cfg.AIWritingDailyLimit).
+		WithLongTurnLimit(cfg.AILongTurnDailyLimit)
 	lessonactivitymodule.RegisterRoutes(api, db, jwtManager, aiGrader)
 	grammarmodule.RegisterRoutes(api, db, jwtManager, aiGrader)
 	phonememodule.RegisterRoutes(api, db, jwtManager)

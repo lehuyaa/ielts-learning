@@ -57,6 +57,9 @@ const (
 	ExerciseEndingSound     ExerciseType = "ENDING_SOUND"
 	ExerciseWordStress      ExerciseType = "WORD_STRESS"
 	ExerciseSpeak           ExerciseType = "SPEAK"
+	// ExerciseLongTurn is a 1-2 minute talk on a topic card (IELTS Speaking
+	// Part 2 shape, Task 89), graded from a LongTurnAttempt.
+	ExerciseLongTurn ExerciseType = "LONG_TURN"
 )
 
 // LessonActivity is an ordered skill step of a CORE lesson.

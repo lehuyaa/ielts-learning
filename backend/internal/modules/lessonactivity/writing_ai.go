@@ -135,15 +135,20 @@ var defaultGrammarSlugs = []string{"g1-to-be", "g2-nouns-articles", "g3-present-
 // writingRules fills the rules with the grammar points of the learner's
 // level and the levels before it, and the level's rubric (Task 82).
 func (g *AIGrader) writingRules(level string) string {
-	slugs := defaultGrammarSlugs
+	return fmt.Sprintf(writingRulesTemplate, strings.Join(g.levelGrammarSlugs(level), ", "), cefr.WritingRubric(level))
+}
+
+// levelGrammarSlugs lists the grammar points of the level and the levels
+// before it (skill tags the AI may use).
+func (g *AIGrader) levelGrammarSlugs(level string) []string {
 	if g != nil && g.db != nil {
 		var found []string
 		if err := g.db.Model(&models.GrammarPoint{}).Where("cefr_level <= ?", cefr.Normalize(level)).
 			Order("cefr_level ASC, order_index ASC").Pluck("slug", &found).Error; err == nil && len(found) > 0 {
-			slugs = found
+			return found
 		}
 	}
-	return fmt.Sprintf(writingRulesTemplate, strings.Join(slugs, ", "), cefr.WritingRubric(level))
+	return defaultGrammarSlugs
 }
 
 // GradeWriting asks the AI to grade a text for a WRITING activity.
