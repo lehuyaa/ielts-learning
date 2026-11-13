@@ -204,6 +204,7 @@ Rules:
 - Weeks 4, 8, 12 and 16 are review weeks: their checkpoints draw 20 items from the weeks since the previous review.
 - Vocabulary: about 1,400 entries — about 1,100 single words at B1 that are not in A1 or A2, and about 300 phrasal verbs and collocations — in about 16 VOCABULARY topics.
 - Exercises reuse the A1-A2 types (§5); sentences may be up to 20 words. True / False / Not Given is a `MULTIPLE_CHOICE` with the three fixed options; matching headings is one `MULTIPLE_CHOICE` per paragraph with the heading list as options; sentence and note completion use `LISTEN_GAP_FILL` / gap fill on the text.
+- IELTS-style sets (Task 91): `MULTIPLE_CHOICE` with `payload.format` `"TFNG"` (options exactly `T` True, `F` False, `NG` Not Given; the item shows a one-line explanation of Not Given) or `"HEADING"` (`payload.paragraph` = the letter, at least 3 headings as options). A READING activity with `content.paragraphLabels: true` letters the passage's paragraphs A, B, C… (a paragraph is a line of `bodyText`). Listening monologues use the genres ANNOUNCEMENT, TALK, PODCAST and VOICEMAIL; longer texts REPORT, BLOG and GUIDE. B1 audio is generated at natural speed (185 words/min) and played at 1.0 with 0.85 as the slow option. Imports warn when a passage is longer than its level expects (A1 150 words, A2 300 listening / 280 reading, B1 450 / 400).
 - New exercise type `LONG_TURN` (speaking, Task 89): a topic card with 3-4 prompts, 60 s preparation, 1-2 min recording, transcript plus AI feedback on fluency and coherence, vocabulary, grammar and pronunciation (word level), with the mistakes added to the mistake log.
 - Role-play scenarios: 144 + 16 checkpoint scenarios with `cefrLevel = B1`, 12 learner turns (`maxTurns = 12`, 14 for the week 8 and 16 checkpoints).
 - Writing prompts use `minWords` / `maxWords` (120-150, then 150-180) and paragraphs, graded with the B1 rubric (§6.3, Task 90).
@@ -346,7 +347,7 @@ Phoneme set: American English as transcribed in our vocabulary data (Oxford NAmE
 id uint pk
 slug varchar(150) unique
 cefr_level varchar(5)
-genre varchar(30)                       DIALOGUE | MESSAGE | EMAIL | NOTICE | MENU | SCHEDULE | ARTICLE | PROFILE | MONOLOGUE | REVIEW | AD | RULES
+genre varchar(30)                       DIALOGUE | MESSAGE | EMAIL | NOTICE | MENU | SCHEDULE | ARTICLE | PROFILE | MONOLOGUE | REVIEW | AD | RULES | ANNOUNCEMENT | TALK | PODCAST | VOICEMAIL | REPORT | BLOG | GUIDE
 title varchar(255)
 body_text text                          full transcript / reading text
 audio_url varchar(500) null

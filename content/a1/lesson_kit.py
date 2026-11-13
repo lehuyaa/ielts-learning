@@ -31,6 +31,8 @@ MAX_WORDS = {"A1": 12, "A2": 15, "B1": 20}
 # (listening min, max), (reading min, max) (spec §2.4, §2.6; Task 88).
 # A1 is not checked.
 PASSAGE_WORDS = {"A2": ((170, 260), (150, 250)), "B1": ((300, 450), (250, 400))}
+# Player speeds of listening passages: B1 audio is at natural speed (Task 91).
+LISTENING_SPEEDS = {"B1": [0.85, 1.0]}
 k = ""             # key of the lesson being written ("l1"…, "rv")
 audio_lines = {}   # audio key -> (text spoken, voice or "")
 passages = []      # listening/reading texts (docs/foundation-spec.md §3.3)
@@ -260,7 +262,7 @@ def listening(key, title, lines, exercises, extra_dictation=2):
 
     return {"slug": "listening", "type": "LISTENING", "title": title,
             "instructionsVi": "Nghe hội thoại (có thể nghe chậm và nghe lại từng câu), rồi trả lời câu hỏi.",
-            "passageSlug": slug, "content": {"speeds": [0.75, 1.0], "transcript": "AFTER_ANSWER"},
+            "passageSlug": slug, "content": {"speeds": LISTENING_SPEEDS.get(LEVEL, [0.75, 1.0]), "transcript": "AFTER_ANSWER"},
             "exercises": exercises}
 
 

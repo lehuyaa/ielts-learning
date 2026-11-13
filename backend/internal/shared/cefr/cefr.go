@@ -57,3 +57,27 @@ func StudyHours(level string) (int, int) {
 		return 90, 100
 	}
 }
+
+// MaxPassageWords is the longest listening or reading passage expected at a
+// level (spec §2.4, §2.6); longer ones get an import warning (Task 91).
+func MaxPassageWords(level string, listening bool) int {
+	switch Normalize(level) {
+	case "A1":
+		return 150
+	case "A2":
+		if listening {
+			return 300
+		}
+		return 280
+	case "B1":
+		if listening {
+			return 450
+		}
+		return 400
+	default:
+		if listening {
+			return 700
+		}
+		return 600
+	}
+}

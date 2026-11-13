@@ -5,7 +5,8 @@
 #                 ./generate_lesson_audio.sh ../a2      (another level's folder)
 # The folder name is the level: files go to frontend/public/audio/<folder>/ and
 # the speaking rate defaults to 150 words/min for a1 (slow, clear) and 170 for
-# a2 (about 0.95 of natural speed, spec §2.4); 180 for later levels.
+# a2 (about 0.95 of natural speed, spec §2.4), 185 for b1 (natural speed, Task 91)
+# and 180 for other levels.
 # Options: VOICE=Samantha MALE_VOICE=Daniel FEMALE_VOICE=Samantha RATE=150 FORCE=1 ./generate_lesson_audio.sh
 # A manifest line is "path<TAB>text" or "path<TAB>text<TAB>voice"; voice is
 # "male" / "female" (dialogue speakers) or a macOS voice name. List installed
@@ -18,6 +19,7 @@ OUT="../../frontend/public/audio/$LEVEL_DIR"
 case "$LEVEL_DIR" in
   a1) DEFAULT_RATE=150 ;;
   a2) DEFAULT_RATE=170 ;;
+  b1) DEFAULT_RATE=185 ;; # natural speed (Task 91)
   *) DEFAULT_RATE=180 ;;
 esac
 VOICE="${VOICE:-Samantha}"

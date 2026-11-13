@@ -9,6 +9,7 @@ import (
 
 	"ielts-learning/backend/internal/models"
 	"ielts-learning/backend/internal/modules/lessonactivity"
+	"ielts-learning/backend/internal/shared/cefr"
 )
 
 var slugPattern = regexp.MustCompile(`^[a-z0-9]+(?:-[a-z0-9]+)*$`)
@@ -193,6 +194,9 @@ func validateExercise(exercise ExerciseInput) []string {
 		}
 		if exerciseType == models.ExerciseIPAToWord && payload.IPA == "" {
 			errs = append(errs, "payload.ipa is required")
+		}
+		if exerciseType == models.ExerciseMultipleChoice {
+			errs = append(errs, validateQuestionFormat(exercise.Payload)...)
 		}
 		if answer.Correct != nil {
 			canonical = map[string]any{"optionId": *answer.Correct}
@@ -529,6 +533,24 @@ var passageGenres = map[string]bool{
 	string(models.GenreNotice): true, string(models.GenreMenu): true, string(models.GenreSchedule): true,
 	string(models.GenreArticle): true, string(models.GenreProfile): true, string(models.GenreMonologue): true,
 	string(models.GenreReview): true, string(models.GenreAd): true, string(models.GenreRules): true,
+	string(models.GenreAnnouncement): true, string(models.GenreTalk): true, string(models.GenrePodcast): true,
+	string(models.GenreVoicemail): true, string(models.GenreReport): true, string(models.GenreBlog): true,
+	string(models.GenreGuide): true,
+}
+
+// passageLengthWarning is set when a passage is longer than its level
+// expects (a warning: real recordings may run longer, Task 91).
+func passageLengthWarning(passage PassageInput, level string) string {
+	listening := models.PassageGenre(passage.Genre).IsListening()
+	words, limit := len(strings.Fields(passage.BodyText)), cefr.MaxPassageWords(level, listening)
+	if words <= limit {
+		return ""
+	}
+	kind := "reading"
+	if listening {
+		kind = "listening"
+	}
+	return fmt.Sprintf("passage %q has %d words, more than the %d expected for %s %s", passage.Slug, words, limit, cefr.Normalize(level), kind)
 }
 
 type passageSegment struct {
@@ -547,7 +569,7 @@ type glossaryEntry struct {
 func validatePassage(passage PassageInput) []string {
 	errs := validateSlug(passage.Slug)
 	if !passageGenres[passage.Genre] {
-		errs = append(errs, fmt.Sprintf("genre %q must be one of DIALOGUE, MESSAGE, EMAIL, NOTICE, MENU, SCHEDULE, ARTICLE, PROFILE, MONOLOGUE, REVIEW, AD, RULES", passage.Genre))
+		errs = append(errs, fmt.Sprintf("genre %q must be one of DIALOGUE, MONOLOGUE, ANNOUNCEMENT, TALK, PODCAST, VOICEMAIL, MESSAGE, EMAIL, NOTICE, MENU, SCHEDULE, ARTICLE, PROFILE, REVIEW, AD, RULES, REPORT, BLOG, GUIDE", passage.Genre))
 	}
 	if strings.TrimSpace(passage.Title) == "" {
 		errs = append(errs, "title is required")
@@ -755,4 +777,51 @@ func validateLongTurn(payloadJSON, answerJSON json.RawMessage) []string {
 		errs = append(errs, "answer.minScore must be 1-100")
 	}
 	return errs
+}
+
+// tfngOptions are the fixed options of a True / False / Not Given item.
+var tfngOptions = [][2]string{{"T", "True"}, {"F", "False"}, {"NG", "Not Given"}}
+
+var paragraphLetter = regexp.MustCompile(`^[A-Z]$`)
+
+// validateQuestionFormat checks the IELTS-style MULTIPLE_CHOICE formats
+// (Task 91): "TFNG" needs exactly the options T True, F False, NG Not Given;
+// "HEADING" (match a heading to paragraph X) needs payload.paragraph and at
+// least 3 headings.
+func validateQuestionFormat(payloadJSON json.RawMessage) []string {
+	var payload struct {
+		Format    string `json:"format"`
+		Paragraph string `json:"paragraph"`
+		Options   []struct {
+			ID   string `json:"id"`
+			Text string `json:"text"`
+		} `json:"options"`
+	}
+	if err := json.Unmarshal(payloadJSON, &payload); err != nil {
+		return nil // the option checks report the shape
+	}
+	switch payload.Format {
+	case "":
+		return nil
+	case "TFNG":
+		ok := len(payload.Options) == len(tfngOptions)
+		for i := 0; ok && i < len(tfngOptions); i++ {
+			ok = payload.Options[i].ID == tfngOptions[i][0] && payload.Options[i].Text == tfngOptions[i][1]
+		}
+		if !ok {
+			return []string{`TFNG options must be [{"id":"T","text":"True"},{"id":"F","text":"False"},{"id":"NG","text":"Not Given"}]`}
+		}
+	case "HEADING":
+		var errs []string
+		if !paragraphLetter.MatchString(payload.Paragraph) {
+			errs = append(errs, "HEADING needs payload.paragraph, a letter A-Z")
+		}
+		if len(payload.Options) < 3 {
+			errs = append(errs, "HEADING needs at least 3 headings in payload.options")
+		}
+		return errs
+	default:
+		return []string{fmt.Sprintf("payload.format %q must be TFNG or HEADING", payload.Format)}
+	}
+	return nil
 }

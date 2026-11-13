@@ -11,6 +11,13 @@ export type PassageGenre =
   | 'REVIEW'
   | 'AD'
   | 'RULES'
+  | 'ANNOUNCEMENT'
+  | 'TALK'
+  | 'PODCAST'
+  | 'VOICEMAIL'
+  | 'REPORT'
+  | 'BLOG'
+  | 'GUIDE'
 
 export type PassageSegment = {
   index: number

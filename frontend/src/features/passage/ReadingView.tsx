@@ -18,10 +18,33 @@ const genreLabel: Record<PassageGenre, string> = {
   REVIEW: "Bài đánh giá",
   AD: "Quảng cáo",
   RULES: "Nội quy",
+  ANNOUNCEMENT: "Thông báo (nghe)",
+  TALK: "Bài nói chuyện",
+  PODCAST: "Podcast",
+  VOICEMAIL: "Tin nhắn thoại",
+  REPORT: "Báo cáo",
+  BLOG: "Blog",
+  GUIDE: "Hướng dẫn",
 };
 
+/** The text's paragraphs (non-empty lines). */
+function paragraphsOf(text: string) {
+  return text.split("\n").map((line) => line.trim()).filter(Boolean);
+}
+
 /** A READING passage with tap-to-translate words. */
-export function ReadingView({ passage, tapToTranslate = true, readAloud = false }: { passage: PassageCard; tapToTranslate?: boolean; readAloud?: boolean }) {
+export function ReadingView({
+  passage,
+  tapToTranslate = true,
+  readAloud = false,
+  paragraphLabels = false,
+}: {
+  passage: PassageCard;
+  tapToTranslate?: boolean;
+  readAloud?: boolean;
+  /** Letters the paragraphs A, B, C… for matching headings (Task 91). */
+  paragraphLabels?: boolean;
+}) {
   return (
     <div>
       <div className="mb-3 flex flex-wrap items-center gap-2 text-xs font-semibold text-muted-foreground">
@@ -34,7 +57,23 @@ export function ReadingView({ passage, tapToTranslate = true, readAloud = false 
         ) : null}
       </div>
       <div className="rounded-2xl bg-amber-50/60 p-4 text-lg leading-relaxed sm:p-5">
-        {tapToTranslate ? (
+        {paragraphLabels ? (
+          <div className="space-y-4">
+            {paragraphsOf(passage.bodyText).map((paragraph, index) => (
+              <div className="flex gap-3" key={index}>
+                <span
+                  aria-label={`Đoạn ${String.fromCharCode(65 + index)}`}
+                  className="mt-1 flex size-7 shrink-0 items-center justify-center rounded-lg bg-primary text-sm font-bold text-primary-foreground"
+                >
+                  {String.fromCharCode(65 + index)}
+                </span>
+                <p className="min-w-0 flex-1">
+                  {tapToTranslate ? <TappableText passageId={passage.id} text={paragraph} /> : paragraph}
+                </p>
+              </div>
+            ))}
+          </div>
+        ) : tapToTranslate ? (
           <TappableText passageId={passage.id} text={passage.bodyText} />
         ) : (
           <p className="whitespace-pre-line">{passage.bodyText}</p>

@@ -625,6 +625,9 @@ func (s Service) applyPassages(repo Repository, bundle Bundle, commit bool, resu
 	ids := map[string]uint{}
 	for _, input := range bundle.Passages {
 		item := ItemResult{Kind: KindPassage, Path: "passage:" + input.Slug, Title: input.Title, Errors: validatePassage(input)}
+		if warning := passageLengthWarning(input, defaultString(input.CEFRLevel, bundle.CEFRLevel)); warning != "" {
+			result.Warnings = append(result.Warnings, warning)
+		}
 		if _, duplicate := ids[input.Slug]; duplicate {
 			item.Errors = append(item.Errors, "duplicate passage slug in this file")
 		}

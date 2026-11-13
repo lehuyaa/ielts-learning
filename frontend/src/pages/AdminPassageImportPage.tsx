@@ -11,7 +11,10 @@ import { AudioPlayer } from "@/features/audio/AudioPlayer";
 import { downloadText } from "@/lib/download";
 import type { PassageCard, PassageGenre } from "@/types/passage";
 
-const GENRES: PassageGenre[] = ["DIALOGUE", "MONOLOGUE", "MESSAGE", "EMAIL", "NOTICE", "MENU", "SCHEDULE", "ARTICLE", "PROFILE", "REVIEW", "AD", "RULES"];
+const GENRES: PassageGenre[] = [
+  "DIALOGUE", "MONOLOGUE", "ANNOUNCEMENT", "TALK", "PODCAST", "VOICEMAIL",
+  "MESSAGE", "EMAIL", "NOTICE", "MENU", "SCHEDULE", "ARTICLE", "PROFILE", "REVIEW", "AD", "RULES", "REPORT", "BLOG", "GUIDE",
+];
 
 /** Task 64: upload a recording → Whisper transcript with sentence times → edit → save as a passage. */
 export function AdminPassageImportPage() {

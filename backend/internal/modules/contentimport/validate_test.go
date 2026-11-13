@@ -109,3 +109,39 @@ func TestValidateWritingWords(t *testing.T) {
 		t.Fatalf("sentence prompts still work: %v", errs)
 	}
 }
+
+func TestQuestionFormats(t *testing.T) {
+	tfng := ExerciseInput{Type: "MULTIPLE_CHOICE", Prompt: "The museum opens on Mondays.", SkillTag: "reading",
+		Payload: []byte(`{"format":"TFNG","options":[{"id":"T","text":"True"},{"id":"F","text":"False"},{"id":"NG","text":"Not Given"}]}`),
+		Answer:  []byte(`{"correct":"NG"}`)}
+	if errs := ValidateExercise(tfng); len(errs) != 0 {
+		t.Fatalf("valid TFNG: %v", errs)
+	}
+	tfng.Payload = []byte(`{"format":"TFNG","options":[{"id":"T","text":"Yes"},{"id":"F","text":"No"},{"id":"NG","text":"Not Given"}]}`)
+	if errs := ValidateExercise(tfng); len(errs) != 1 {
+		t.Fatalf("TFNG needs the fixed options: %v", errs)
+	}
+	heading := ExerciseInput{Type: "MULTIPLE_CHOICE", Prompt: "Choose the heading for paragraph B.", SkillTag: "reading",
+		Payload: []byte(`{"format":"HEADING","paragraph":"B","options":[{"id":"i","text":"A cheap holiday"},{"id":"ii","text":"Too many tourists"},{"id":"iii","text":"Local food"}]}`),
+		Answer:  []byte(`{"correct":"ii"}`)}
+	if errs := ValidateExercise(heading); len(errs) != 0 {
+		t.Fatalf("valid heading: %v", errs)
+	}
+	heading.Payload = []byte(`{"format":"HEADING","paragraph":"b2","options":[{"id":"i","text":"x"},{"id":"ii","text":"y"}]}`)
+	if errs := ValidateExercise(heading); len(errs) != 2 {
+		t.Fatalf("heading errors: %v", errs)
+	}
+}
+
+func TestPassageLengthWarning(t *testing.T) {
+	long := PassageInput{Slug: "b1-w9-l1-podcast", Genre: "PODCAST", BodyText: strings.Repeat("word ", 460)}
+	if passageLengthWarning(long, "B1") == "" {
+		t.Fatal("a 460-word B1 podcast is longer than expected")
+	}
+	if passageLengthWarning(PassageInput{Genre: "PODCAST", BodyText: strings.Repeat("word ", 420)}, "B1") != "" {
+		t.Fatal("420 words is fine for B1 listening")
+	}
+	if passageLengthWarning(PassageInput{Genre: "BLOG", BodyText: strings.Repeat("word ", 420)}, "B1") == "" {
+		t.Fatal("420 words is too long for B1 reading")
+	}
+}

@@ -2416,6 +2416,8 @@ Requirements:
 - Reading view numbers paragraphs (A, B, C…) for matching headings; True / False / Not Given items show the three fixed options and a short explanation of "Not Given".
 - Listening audio at rate 1.0 for B1.
 
+Status: done. New passage genres ANNOUNCEMENT, TALK, PODCAST, VOICEMAIL (listening, `PassageGenre.IsListening`) and REPORT, BLOG, GUIDE (reading), in the importer, the reading view labels and the passage import page. `cefr.MaxPassageWords` per level (A1 150; A2 300 listening / 280 reading; B1 450 / 400; later 700 / 600): a longer passage gets an import warning, not an error, since real recordings run longer (all A1-A2 passages are within). `MULTIPLE_CHOICE` formats `TFNG` (fixed options T / F / NG, validated; three columns and a one-line explanation of Not Given) and `HEADING` (paragraph letter + at least 3 headings; a "Chọn tiêu đề đúng cho đoạn B" badge). `content.paragraphLabels` letters the reading passage's paragraphs A, B, C…. B1 audio: `generate_lesson_audio.sh` defaults to 185 words/min for b1, and `lesson_kit` gives B1 listening the speeds 0.85 / 1.0 (A1-A2 bundles unchanged). Checked with a throw-away B1 bundle (warning on a 468-word podcast; headings and TFNG answered in the browser), then removed.
+
 ## 30. Milestone 29 - B1 Content Tools
 
 ### Task 92 - Content Kit for B1

@@ -95,9 +95,19 @@ function ChoiceExercise({ exercise, result, onChange }: ExerciseRendererProps) {
   const word = str(exercise.payload, "word");
   const sentence = str(exercise.payload, "sentence");
   const hasImages = options.some((option) => option.imageUrl);
+  const format = str(exercise.payload, "format");
+  const paragraph = str(exercise.payload, "paragraph");
 
   return (
     <div>
+      {format === "HEADING" && paragraph ? (
+        <p className="mb-4 text-center">
+          <span className="inline-flex items-center gap-2 rounded-full bg-primary/10 px-3 py-1 text-sm font-semibold text-primary">
+            <span className="flex size-6 items-center justify-center rounded-md bg-primary text-primary-foreground">{paragraph}</span>
+            Chọn tiêu đề đúng cho đoạn {paragraph}
+          </span>
+        </p>
+      ) : null}
       <ExerciseAudio exercise={exercise} />
       {ipa || word ? (
         <p className="mb-5 text-center text-2xl font-bold tracking-normal">
@@ -106,7 +116,7 @@ function ChoiceExercise({ exercise, result, onChange }: ExerciseRendererProps) {
         </p>
       ) : null}
       {sentence ? <p className="mb-5 text-center text-xl font-semibold tracking-normal">{sentence}</p> : null}
-      <div className={cn("grid gap-3", hasImages ? "grid-cols-2" : "sm:grid-cols-2")}>
+      <div className={cn("grid gap-3", hasImages ? "grid-cols-2" : format === "TFNG" ? "sm:grid-cols-3" : "sm:grid-cols-2")}>
         {options.map((option) => {
           const isChosen = chosen === option.id;
           const isCorrect = result && result.correctAnswer === option.id;
@@ -145,6 +155,12 @@ function ChoiceExercise({ exercise, result, onChange }: ExerciseRendererProps) {
           );
         })}
       </div>
+      {format === "TFNG" ? (
+        <p className="mt-4 rounded-xl bg-muted/50 p-3 text-sm text-muted-foreground">
+          <b>True</b>: bài nói đúng như câu này · <b>False</b>: bài nói ngược lại · <b>Not Given</b>: bài không nhắc
+          tới — đừng đoán theo hiểu biết của bạn.
+        </p>
+      ) : null}
     </div>
   );
 }
