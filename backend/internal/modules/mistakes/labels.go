@@ -69,6 +69,31 @@ func SkillLabel(tag string, grammarTitles map[string]string) string {
 			return "Bỏ âm /h/ khi nói nhanh"
 		case "jw-link":
 			return "Nối âm /j/ và /w/"
+		// B1 sound cards (Task D27).
+		case "weak-aux":
+			return "Đọc yếu had / would / been"
+		case "modal-have":
+			return "would've / should've / must've"
+		case "future":
+			return "'ll và going to khi nói nhanh"
+		case "ing-ending":
+			return "Đuôi -ing khi nói nhanh"
+		case "fam-stress":
+			return "Trọng âm trong họ từ"
+		case "compound":
+			return "Trọng âm danh từ ghép"
+		case "phrasal":
+			return "Trọng âm cụm động từ"
+		case "chunking":
+			return "Chia cụm ý và ngắt nghỉ"
+		case "reported":
+			return "Ngữ điệu câu hỏi tường thuật"
+		case "feelings":
+			return "Ngữ điệu cảm xúc"
+		case "contrast":
+			return "Nhấn mạnh đối lập"
+		case "rhythm":
+			return "Nhịp câu"
 		}
 		if a, b, pair := strings.Cut(rest, "-"); pair && a != "" && b != "" {
 			return "Phân biệt /" + a + "/ và /" + b + "/"

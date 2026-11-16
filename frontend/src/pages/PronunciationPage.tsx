@@ -9,7 +9,7 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { IpaText } from "@/features/pronunciation/IpaText";
 import { usePhonemes } from "@/features/pronunciation/hooks/usePhonemes";
 import { scoreBg, scoreTone } from "@/features/pronunciation/scoreColors";
-import { phonemePath } from "@/lib/ipa";
+import { phonemePath, ruleLevel } from "@/lib/ipa";
 import { playPronunciation } from "@/lib/pronunciation";
 import { cn } from "@/lib/utils";
 import type { PhonemeItem } from "@/types/phoneme";
@@ -36,6 +36,21 @@ export function PronunciationPage() {
   const diphthongs = items.filter((item) => item.kind === "DIPHTHONG");
   const otherConsonants = items.filter((item) => item.kind === "CONSONANT" && !paired.has(item.symbol));
   const rules = items.filter((item) => item.kind === "CONNECTED");
+  // A2 connected-speech rules (Task 85) and B1 stress / intonation cards (Task D27).
+  const ruleGroups = [
+    {
+      level: "A2",
+      title: "Nói nối và nói nhanh (A2)",
+      subtitle: "Người bản xứ không đọc từng từ riêng lẻ",
+      items: rules.filter((rule) => ruleLevel(rule.orderIndex) === "A2"),
+    },
+    {
+      level: "B1",
+      title: "Nói tự nhiên: trọng âm, ngắt nghỉ, ngữ điệu (B1)",
+      subtitle: "Câu dài rõ ý, đúng nhịp và có cảm xúc",
+      items: rules.filter((rule) => ruleLevel(rule.orderIndex) === "B1"),
+    },
+  ];
   // Weakest sounds (Task 72): practised enough to trust, lowest accuracy first.
   const weakest = items
     .filter((item) => item.progress.practised && item.progress.attempts >= 3 && item.progress.accuracy < 80)
@@ -140,29 +155,31 @@ export function PronunciationPage() {
 
           {current && current.kind !== "CONNECTED" ? <Preview item={current} /> : null}
 
-          {rules.length > 0 ? (
-            <ChartSection title="Nói nối và nói nhanh (A2)" subtitle="Người bản xứ không đọc từng từ riêng lẻ">
-              <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
-                {rules.map((rule) => (
-                  <Link
-                    className="flex items-center justify-between gap-3 rounded-2xl border bg-white p-3 transition-colors hover:border-primary/40"
-                    key={rule.symbol}
-                    to={phonemePath(rule.symbol)}
-                  >
-                    <span className="min-w-0">
-                      <span className="block font-semibold">{rule.nameVi}</span>
-                      {rule.exampleWord ? (
-                        <span className="flex flex-wrap items-baseline gap-1.5 text-xs text-muted-foreground">
-                          {rule.exampleWord.word} → <IpaText ipa={rule.exampleWord.ipa} linked={false} />
-                        </span>
-                      ) : null}
-                    </span>
-                    <ArrowRight className="size-4 shrink-0 text-primary" />
-                  </Link>
-                ))}
-              </div>
-            </ChartSection>
-          ) : null}
+          {ruleGroups.map((group) =>
+            group.items.length > 0 ? (
+              <ChartSection key={group.level} subtitle={group.subtitle} title={group.title}>
+                <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+                  {group.items.map((rule) => (
+                    <Link
+                      className="flex items-center justify-between gap-3 rounded-2xl border bg-white p-3 transition-colors hover:border-primary/40"
+                      key={rule.symbol}
+                      to={phonemePath(rule.symbol)}
+                    >
+                      <span className="min-w-0">
+                        <span className="block font-semibold">{rule.nameVi}</span>
+                        {rule.exampleWord ? (
+                          <span className="flex flex-wrap items-baseline gap-1.5 text-xs text-muted-foreground">
+                            {rule.exampleWord.word} → <IpaText ipa={rule.exampleWord.ipa} linked={false} />
+                          </span>
+                        ) : null}
+                      </span>
+                      <ArrowRight className="size-4 shrink-0 text-primary" />
+                    </Link>
+                  ))}
+                </div>
+              </ChartSection>
+            ) : null,
+          )}
 
           {(query.data?.practiceTopics ?? []).map((topic) => (
             <Link

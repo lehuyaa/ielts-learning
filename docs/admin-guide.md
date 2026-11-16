@@ -192,6 +192,10 @@ Sound cards (IPA):
   (built by `content/a2/build_sounds.py`, audio with
   `content/a2/generate_lesson_audio.sh`) after the A2 level exists. They are
   listed under "Nói nối và nói nhanh (A2)".
+- B1 sound cards (Task D27): import `content/b1/b1-sounds.json` (built by
+  `content/b1/build_sounds.py`, audio with `content/b1/generate_lesson_audio.sh`)
+  after the B1 level exists: 12 stress, rhythm, chunking, intonation and fast-speech
+  cards, listed under "Nói tự nhiên: trọng âm, ngắt nghỉ, ngữ điệu (B1)".
 - Learners see the chart at `/pronunciation` and a sound card at
   `/pronunciation/:symbol` (API `GET /api/v1/phonemes`, module
   `backend/internal/modules/phoneme/`).
@@ -206,6 +210,8 @@ Grammar points:
   (API `GET /api/v1/grammar-points`, module `backend/internal/modules/grammar/`).
 - A2: import `content/a2/a2-grammar.json` (G15-G24, built by
   `content/a2/build_grammar.py`) before the A2 week bundles.
+- B1: import `content/b1/b1-grammar.json` (G25-G39, built by
+  `content/b1/build_grammar.py`) before the B1 week bundles.
 
 Pronunciation scoring (Azure Speech or OpenAI):
 

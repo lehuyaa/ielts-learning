@@ -40,6 +40,8 @@ func TestSkillLabelAndPractice(t *testing.T) {
 		"sound:θ":             "Âm /θ/",
 		"sound:ending-ed":     "Phát âm đuôi -ed",
 		"sound:clusters":      "Cụm phụ âm cuối",
+		"sound:weak-aux":      "Đọc yếu had / would / been",
+		"sound:fam-stress":    "Trọng âm trong họ từ",
 		"listening:dictation": "Nghe chép chính tả",
 		"reading":             "Đọc hiểu",
 	}

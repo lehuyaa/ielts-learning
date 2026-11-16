@@ -1,0 +1,878 @@
+{
+  "version": 1,
+  "courseSlug": "foundation-english",
+  "cefrLevel": "B1",
+  "grammarPoints": [
+    {
+      "slug": "g25-narrative-tenses",
+      "title": "Narrative tenses: past perfect, past simple and past continuous",
+      "titleVi": "Các thì kể chuyện: quá khứ hoàn thành, quá khứ đơn và quá khứ tiếp diễn",
+      "summaryVi": "Khi kể chuyện, quá khứ đơn kể các sự việc chính theo thứ tự; quá khứ tiếp diễn (was/were + V-ing) tả bối cảnh đang diễn ra; quá khứ hoàn thành (had + V3) nói một việc đã xảy ra TRƯỚC một mốc trong quá khứ. Ví dụ: When I arrived, the film had already started (phim bắt đầu trước khi tôi đến). Nếu dùng quá khứ đơn cho cả hai (When I arrived, the film started) thì nghĩa là phim bắt đầu ngay lúc tôi đến. Khi nói, had thường rút gọn thành 'd: I'd, she'd, they'd. Hay đi với already, just, never, by the time, before, after.",
+      "formula": "Sự việc chính:   S + V2 (quá khứ đơn)                 → I opened the door.\nBối cảnh:        S + was/were + V-ing                 → It was raining.\nViệc xảy ra trước: S + had + V3                        → Someone had broken the window.\nPhủ định: hadn't + V3 · Câu hỏi: Had + S + V3…?\n\nby the time / when + quá khứ đơn, S + had + V3\n→ By the time we got there, the shop had closed.\nRút gọn: I had → I'd · she had → she'd (I'd = I had hoặc I would: xem động từ sau)",
+      "examples": [
+        {
+          "en": "When I got to the station, the train had already left.",
+          "vi": "Khi tôi đến ga thì tàu đã chạy mất rồi."
+        },
+        {
+          "en": "It was raining and everyone was waiting for the bus.",
+          "vi": "Trời đang mưa và mọi người đang chờ xe buýt."
+        },
+        {
+          "en": "She had never flown before, so she was very nervous.",
+          "vi": "Cô ấy chưa bao giờ đi máy bay nên rất hồi hộp."
+        },
+        {
+          "en": "By the time the police arrived, the thief had escaped.",
+          "vi": "Khi cảnh sát đến thì tên trộm đã trốn thoát."
+        },
+        {
+          "en": "I realized that I'd left my wallet at home.",
+          "vi": "Tôi nhận ra là mình đã để quên ví ở nhà."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "When I arrived, the meeting already started.",
+          "right": "When I arrived, the meeting had already started.",
+          "noteVi": "Việc xảy ra trước một mốc quá khứ dùng had + V3."
+        },
+        {
+          "wrong": "I had went to the bank before work.",
+          "right": "I had gone to the bank before work.",
+          "noteVi": "Sau had dùng V3: go → gone."
+        },
+        {
+          "wrong": "She told me she has lost her keys.",
+          "right": "She told me she had lost her keys.",
+          "noteVi": "Kể chuyện ở quá khứ thì lùi has lost → had lost."
+        },
+        {
+          "wrong": "While I walked home, it was starting to rain.",
+          "right": "While I was walking home, it started to rain.",
+          "noteVi": "Hành động dài làm nền dùng quá khứ tiếp diễn; hành động ngắn xen vào dùng quá khứ đơn."
+        },
+        {
+          "wrong": "I had seen him yesterday at the café.",
+          "right": "I saw him yesterday at the café.",
+          "noteVi": "Không có mốc 'trước đó' thì chỉ dùng quá khứ đơn, đừng lạm dụng had."
+        }
+      ],
+      "cefrLevel": "B1",
+      "orderIndex": 25
+    },
+    {
+      "slug": "g26-future-forms",
+      "title": "Future forms: will, going to, present continuous and present simple",
+      "titleVi": "Các cách nói tương lai: will, going to, hiện tại tiếp diễn và hiện tại đơn",
+      "summaryVi": "Tiếng Anh có nhiều cách nói về tương lai, chọn theo ý nghĩa: 'going to' cho dự định đã có từ trước và dự đoán có dấu hiệu rõ (Look at the clouds, it's going to rain); hiện tại tiếp diễn cho kế hoạch đã sắp xếp cụ thể với người khác, giờ giấc (I'm meeting the client at 3); hiện tại đơn cho lịch trình cố định (The train leaves at 7.15); 'will' cho quyết định ngay lúc nói, lời hứa, lời đề nghị giúp và dự đoán theo ý kiến (I think prices will rise). Khi nói, will rút gọn thành 'll và going to thường nghe như /ɡənə/.",
+      "formula": "Dự định:            S + am/is/are going to + V    → We're going to move house.\nSắp xếp cụ thể:     S + am/is/are + V-ing         → I'm flying to Da Nang on Friday.\nLịch trình:         S + V(s/es)                   → The meeting starts at nine.\nQuyết định tức thì: S + will + V                  → I'll call him now.\nHứa / đề nghị:      I'll… / Shall I…? / I won't…  → I'll help you with that.\nDự đoán:            I think / probably + will      → It'll probably be busy.",
+      "examples": [
+        {
+          "en": "I'm going to apply for a new job next year.",
+          "vi": "Năm sau tôi định nộp đơn xin việc mới."
+        },
+        {
+          "en": "We're having dinner with my parents on Saturday.",
+          "vi": "Thứ Bảy chúng tôi ăn tối với bố mẹ."
+        },
+        {
+          "en": "The last bus leaves at eleven, so don't be late.",
+          "vi": "Chuyến xe buýt cuối chạy lúc mười một giờ, đừng về muộn nhé."
+        },
+        {
+          "en": "The phone's ringing. Don't worry, I'll answer it.",
+          "vi": "Điện thoại reo kìa. Đừng lo, để tôi nghe."
+        },
+        {
+          "en": "I promise I won't tell anyone your secret.",
+          "vi": "Tôi hứa sẽ không kể bí mật của bạn với ai."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I will meet my boss tomorrow at ten, we arranged it.",
+          "right": "I'm meeting my boss tomorrow at ten; we arranged it.",
+          "noteVi": "Lịch hẹn đã sắp xếp dùng hiện tại tiếp diễn."
+        },
+        {
+          "wrong": "Wait, I am helping you with that bag.",
+          "right": "Wait, I'll help you with that bag.",
+          "noteVi": "Quyết định giúp ngay lúc nói dùng will."
+        },
+        {
+          "wrong": "The train will leave at 7.15 every morning.",
+          "right": "The train leaves at 7.15 every morning.",
+          "noteVi": "Lịch trình cố định dùng hiện tại đơn."
+        },
+        {
+          "wrong": "I'm going to the gym tomorrow, I decide it now.",
+          "right": "OK, I'll go to the gym tomorrow.",
+          "noteVi": "Vừa quyết định thì dùng will; going to dành cho dự định có từ trước."
+        },
+        {
+          "wrong": "When I will arrive, I'll call you.",
+          "right": "When I arrive, I'll call you.",
+          "noteVi": "Sau when, as soon as, before, after dùng hiện tại đơn dù nói về tương lai."
+        }
+      ],
+      "cefrLevel": "B1",
+      "orderIndex": 26
+    },
+    {
+      "slug": "g27-present-perfect-continuous",
+      "title": "Present perfect continuous; for and since",
+      "titleVi": "Thì hiện tại hoàn thành tiếp diễn; for và since",
+      "summaryVi": "Hiện tại hoàn thành tiếp diễn (have/has been + V-ing) nhấn mạnh một hoạt động kéo dài từ quá khứ đến bây giờ, thường còn đang tiếp tục, hoặc vừa dừng và còn để lại dấu vết: I've been waiting for an hour. You're wet! Have you been running? So với hiện tại hoàn thành đơn: dạng tiếp diễn nói về QUÁ TRÌNH (bao lâu), dạng đơn nói về KẾT QUẢ (được bao nhiêu, xong chưa): I've been writing emails all morning / I've written ten emails. Động từ trạng thái (know, like, have = sở hữu) không dùng dạng tiếp diễn: I've known her for years.",
+      "formula": "I / You / We / They + have been + V-ing   → I've been learning English for two years.\nHe / She / It + has been + V-ing          → She's been working here since May.\nCâu hỏi: How long have you been + V-ing…? · Phủ định: haven't been + V-ing\n\nQuá trình (bao lâu):   I've been painting the room all day.\nKết quả (bao nhiêu):   I've painted two walls.\nfor + khoảng thời gian · since + mốc thời gian",
+      "examples": [
+        {
+          "en": "I've been waiting for the doctor for forty minutes.",
+          "vi": "Tôi đã chờ bác sĩ bốn mươi phút rồi."
+        },
+        {
+          "en": "How long have you been living in this neighborhood?",
+          "vi": "Bạn sống ở khu này được bao lâu rồi?"
+        },
+        {
+          "en": "She's been studying all evening, so she's very tired.",
+          "vi": "Cô ấy học cả buổi tối nên rất mệt."
+        },
+        {
+          "en": "It's been raining since Monday, and the streets are flooded.",
+          "vi": "Trời mưa từ thứ Hai và các con phố bị ngập."
+        },
+        {
+          "en": "I've been reading this book for a week, but I've only read half.",
+          "vi": "Tôi đọc cuốn này một tuần rồi mà mới được một nửa."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I am waiting here since two o'clock.",
+          "right": "I've been waiting here since two o'clock.",
+          "noteVi": "Việc kéo dài từ quá khứ đến nay không dùng hiện tại tiếp diễn."
+        },
+        {
+          "wrong": "I've been knowing him for ten years.",
+          "right": "I've known him for ten years.",
+          "noteVi": "know là động từ trạng thái, không dùng -ing."
+        },
+        {
+          "wrong": "She has been work here for a year.",
+          "right": "She has been working here for a year.",
+          "noteVi": "Sau been phải là V-ing."
+        },
+        {
+          "wrong": "I've been drinking three cups of coffee today.",
+          "right": "I've drunk three cups of coffee today.",
+          "noteVi": "Nói số lượng, kết quả dùng hiện tại hoàn thành đơn."
+        },
+        {
+          "wrong": "How long are you learning English?",
+          "right": "How long have you been learning English?",
+          "noteVi": "Hỏi 'bao lâu rồi' dùng How long have you been + V-ing."
+        }
+      ],
+      "cefrLevel": "B1",
+      "orderIndex": 27
+    },
+    {
+      "slug": "g28-passive-simple",
+      "title": "The passive: present and past simple, by + agent",
+      "titleVi": "Câu bị động: hiện tại đơn và quá khứ đơn, by + người làm",
+      "summaryVi": "Câu bị động (be + V3) dùng khi điều quan trọng là SỰ VIỆC hoặc ĐỐI TƯỢNG chịu tác động, không phải người làm, hoặc khi không biết / không cần nói ai làm: Rice is grown in the Mekong Delta. My bike was stolen. Chỉ thêm 'by + người làm' khi thông tin đó có ích: The bridge was designed by a French engineer. Bị động rất hay gặp khi mô tả quy trình, lịch sử công ty, tin tức và trong bài IELTS Writing Task 1 (quy trình). Chỉ động từ có tân ngữ mới đổi sang bị động được (không nói 'The accident was happened').",
+      "formula": "Hiện tại đơn: S + am/is/are + V3   → Coffee is exported to many countries.\nQuá khứ đơn:  S + was/were + V3    → The museum was built in 1910.\nPhủ định: isn't / wasn't + V3 · Câu hỏi: Is/Was + S + V3…?\nNgười làm: … + by + O              → The song was written by Trinh Cong Son.\n\nChủ động → bị động: They make cars here. → Cars are made here.",
+      "examples": [
+        {
+          "en": "The beans are picked by hand and dried in the sun.",
+          "vi": "Hạt cà phê được hái bằng tay và phơi nắng."
+        },
+        {
+          "en": "This company was founded in 1998 by two students.",
+          "vi": "Công ty này được hai sinh viên thành lập năm 1998."
+        },
+        {
+          "en": "My car was damaged in the storm last night.",
+          "vi": "Xe của tôi bị hư hại trong cơn bão đêm qua."
+        },
+        {
+          "en": "Are the exams marked by your own teachers?",
+          "vi": "Bài thi có được chính giáo viên của bạn chấm không?"
+        },
+        {
+          "en": "The results weren't announced until Friday.",
+          "vi": "Mãi đến thứ Sáu kết quả mới được công bố."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The letter was send yesterday.",
+          "right": "The letter was sent yesterday.",
+          "noteVi": "Bị động dùng V3: send → sent."
+        },
+        {
+          "wrong": "English is speak all over the world.",
+          "right": "English is spoken all over the world.",
+          "noteVi": "Sau be phải là V3: spoken."
+        },
+        {
+          "wrong": "The accident was happened at night.",
+          "right": "The accident happened at night.",
+          "noteVi": "happen không có tân ngữ nên không có dạng bị động."
+        },
+        {
+          "wrong": "The cake made by my mother.",
+          "right": "The cake was made by my mother.",
+          "noteVi": "Bị động phải có động từ be."
+        },
+        {
+          "wrong": "My phone was stolen by someone.",
+          "right": "My phone was stolen.",
+          "noteVi": "Không cần 'by someone' khi không biết người làm."
+        }
+      ],
+      "cefrLevel": "B1",
+      "orderIndex": 28
+    },
+    {
+      "slug": "g29-passive-perfect-modal",
+      "title": "Passive with present perfect, will and modals; have something done",
+      "titleVi": "Bị động với hiện tại hoàn thành, will và động từ khuyết thiếu; have something done",
+      "summaryVi": "Bị động có thể đi với các thì và động từ khuyết thiếu khác, chỉ cần giữ 'be' ở đúng dạng rồi thêm V3: has been sent (đã được gửi), will be delivered (sẽ được giao), can be done (có thể được làm), must be paid (phải được trả). 'Have something done' (hoặc get something done) nghĩa là NHỜ / THUÊ người khác làm việc gì cho mình: I had my phone repaired = Tôi mang điện thoại đi sửa (thợ sửa, không phải tôi). Người Việt hay nói 'I repaired my phone' dù không tự sửa, nghe như mình tự làm.",
+      "formula": "Hiện tại hoàn thành: has/have been + V3   → Your order has been shipped.\nTương lai:           will be + V3          → The results will be sent by email.\nKhuyết thiếu:        can/must/should be + V3 → The form must be signed.\n\nNhờ / thuê làm:  S + have/get + O + V3\n→ I'm having my hair cut tomorrow. · We got the car serviced last week.",
+      "examples": [
+        {
+          "en": "Your password has been changed successfully.",
+          "vi": "Mật khẩu của bạn đã được thay đổi thành công."
+        },
+        {
+          "en": "The new software will be installed over the weekend.",
+          "vi": "Phần mềm mới sẽ được cài đặt vào cuối tuần."
+        },
+        {
+          "en": "This problem can be fixed in ten minutes.",
+          "vi": "Vấn đề này có thể được khắc phục trong mười phút."
+        },
+        {
+          "en": "I had my laptop repaired at a shop near the office.",
+          "vi": "Tôi mang máy tính đi sửa ở một cửa hàng gần cơ quan."
+        },
+        {
+          "en": "You should get your eyes tested every year.",
+          "vi": "Bạn nên đi kiểm tra mắt mỗi năm."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Your parcel has delivered.",
+          "right": "Your parcel has been delivered.",
+          "noteVi": "Bị động ở hiện tại hoàn thành cần 'been'."
+        },
+        {
+          "wrong": "The form must be sign by the manager.",
+          "right": "The form must be signed by the manager.",
+          "noteVi": "Sau must be dùng V3."
+        },
+        {
+          "wrong": "I cut my hair yesterday at the salon.",
+          "right": "I had my hair cut yesterday at the salon.",
+          "noteVi": "Thợ cắt cho mình thì dùng have something done."
+        },
+        {
+          "wrong": "I had repaired my car.",
+          "right": "I had my car repaired.",
+          "noteVi": "Trật tự là have + đồ vật + V3."
+        },
+        {
+          "wrong": "The meeting will be cancel.",
+          "right": "The meeting will be canceled.",
+          "noteVi": "Sau will be dùng V3."
+        }
+      ],
+      "cefrLevel": "B1",
+      "orderIndex": 29
+    },
+    {
+      "slug": "g30-modals-deduction",
+      "title": "Modals of deduction: must, might, could, can't",
+      "titleVi": "Động từ khuyết thiếu để suy đoán: must, might, could, can't",
+      "summaryVi": "Dùng để đoán điều gì đó dựa trên dấu hiệu, theo mức độ chắc chắn: must (chắc chắn là đúng, khoảng 90%), might / may / could (có thể, khoảng 50%), can't (chắc chắn không đúng). He's not answering. He must be busy. · She might be at the gym. · That can't be Minh, he's in Japan. Lưu ý: phủ định của 'must' khi suy đoán là 'can't', không phải mustn't (mustn't = cấm). Đoán về quá khứ: must/might/can't + have + V3 (He must have missed the bus).",
+      "formula": "Hiện tại:  S + must / might / may / could / can't + V\n           S + must / might / can't + be + V-ing\n→ The lights are off. They must be asleep.\n→ She might be working late.\n\nQuá khứ:   S + must / might / could / can't + have + V3\n→ The road is wet. It must have rained.\nChắc chắn đúng: must · có thể: might / may / could · chắc chắn không: can't",
+      "examples": [
+        {
+          "en": "You've been traveling all day. You must be exhausted.",
+          "vi": "Bạn đi cả ngày rồi. Chắc hẳn bạn mệt lắm."
+        },
+        {
+          "en": "I'm not sure where Lan is. She might be in a meeting.",
+          "vi": "Tôi không chắc Lan ở đâu. Có thể cô ấy đang họp."
+        },
+        {
+          "en": "That can't be the right price. It's far too cheap.",
+          "vi": "Không thể là giá đúng được. Rẻ quá."
+        },
+        {
+          "en": "The parcel hasn't arrived. It could be at the post office.",
+          "vi": "Bưu kiện chưa đến. Có thể nó đang ở bưu điện."
+        },
+        {
+          "en": "He looks upset. He must have failed the test.",
+          "vi": "Trông anh ấy buồn. Chắc là anh ấy trượt bài kiểm tra rồi."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "He mustn't be at home; his car isn't here.",
+          "right": "He can't be at home; his car isn't here.",
+          "noteVi": "Đoán chắc chắn KHÔNG đúng dùng can't."
+        },
+        {
+          "wrong": "She must to be tired.",
+          "right": "She must be tired.",
+          "noteVi": "Sau must / might / can't dùng động từ nguyên mẫu, không có to."
+        },
+        {
+          "wrong": "He might is at work.",
+          "right": "He might be at work.",
+          "noteVi": "Sau might dùng be, không dùng is."
+        },
+        {
+          "wrong": "They must have forget the meeting.",
+          "right": "They must have forgotten the meeting.",
+          "noteVi": "Sau have dùng V3."
+        },
+        {
+          "wrong": "Maybe she is busy, she must be.",
+          "right": "She might be busy.",
+          "noteVi": "Chưa chắc chắn thì dùng might, không dùng must."
+        }
+      ],
+      "cefrLevel": "B1",
+      "orderIndex": 30
+    },
+    {
+      "slug": "g31-second-conditional",
+      "title": "Second conditional: If I had…, I would…",
+      "titleVi": "Câu điều kiện loại 2: If I had…, I would…",
+      "summaryVi": "Câu điều kiện loại 2 nói về tình huống KHÔNG CÓ THẬT hoặc khó xảy ra ở hiện tại / tương lai và kết quả tưởng tượng: If I had more time, I would learn to play the guitar (thực tế tôi không có thời gian). Mệnh đề if dùng quá khứ đơn nhưng nghĩa là hiện tại; mệnh đề chính dùng would / could / might + V. Với 'be', dùng 'were' cho mọi ngôi, nhất là trong câu khuyên: If I were you, I'd take the job. So với loại 1 (If it rains, I'll stay home): loại 1 là việc có thể xảy ra thật, loại 2 là giả định.",
+      "formula": "If + S + V2 (quá khứ đơn), S + would / could / might + V\n→ If I won the lottery, I would travel around the world.\nS + would + V + if + S + V2\n→ I'd buy a bigger flat if I earned more.\n\nKhuyên: If I were you, I'd…\nRút gọn: I would → I'd · would not → wouldn't",
+      "examples": [
+        {
+          "en": "If I had a car, I would drive to work.",
+          "vi": "Nếu tôi có ô tô, tôi sẽ lái xe đi làm."
+        },
+        {
+          "en": "What would you do if you lost your passport abroad?",
+          "vi": "Bạn sẽ làm gì nếu mất hộ chiếu ở nước ngoài?"
+        },
+        {
+          "en": "If I were you, I'd talk to the manager.",
+          "vi": "Nếu tôi là bạn, tôi sẽ nói chuyện với quản lý."
+        },
+        {
+          "en": "We could go to the beach if it weren't so cold.",
+          "vi": "Chúng ta có thể ra biển nếu trời không lạnh thế này."
+        },
+        {
+          "en": "She wouldn't be so tired if she went to bed earlier.",
+          "vi": "Cô ấy sẽ không mệt như vậy nếu đi ngủ sớm hơn."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "If I have more money, I would buy a house.",
+          "right": "If I had more money, I would buy a house.",
+          "noteVi": "Mệnh đề if của loại 2 dùng quá khứ đơn."
+        },
+        {
+          "wrong": "If I would know the answer, I would tell you.",
+          "right": "If I knew the answer, I would tell you.",
+          "noteVi": "Không dùng would trong mệnh đề if."
+        },
+        {
+          "wrong": "If I was you, I will apply.",
+          "right": "If I were you, I would apply.",
+          "noteVi": "Loại 2: were … would."
+        },
+        {
+          "wrong": "I would to help you if I could.",
+          "right": "I would help you if I could.",
+          "noteVi": "Sau would dùng động từ nguyên mẫu, không có to."
+        },
+        {
+          "wrong": "If she studied harder, she will pass.",
+          "right": "If she studied harder, she would pass.",
+          "noteVi": "Không trộn loại 1 và loại 2: studied đi với would."
+        }
+      ],
+      "cefrLevel": "B1",
+      "orderIndex": 31
+    },
+    {
+      "slug": "g32-reported-statements",
+      "title": "Reported statements: say and tell, tense backshift",
+      "titleVi": "Câu tường thuật (câu kể): say và tell, lùi thì",
+      "summaryVi": "Khi kể lại lời người khác, ta thường lùi thì một bậc: am/is → was, present simple → past simple, will → would, can → could, past simple / present perfect → past perfect. Đại từ, từ chỉ thời gian và nơi chốn cũng đổi theo: I → he/she, today → that day, tomorrow → the next day, here → there, this → that. 'tell' luôn cần người nghe (told me, told us); 'say' không cần (said that…) hoặc dùng say to somebody. Nếu điều được kể vẫn còn đúng, có thể giữ nguyên thì: She said she lives in Hue.",
+      "formula": "\"I'm tired.\"            → She said (that) she was tired.\n\"I'll call you.\"        → He told me (that) he would call me.\n\"We've finished.\"       → They said they had finished.\n\"I can't come.\"         → She said she couldn't come.\n\nsay (that) … · say to sb … · tell sb (that) …\ntoday → that day · tomorrow → the next day · yesterday → the day before\nhere → there · this → that · now → then",
+      "examples": [
+        {
+          "en": "The guide said the museum was closed on Mondays.",
+          "vi": "Hướng dẫn viên nói bảo tàng đóng cửa vào thứ Hai."
+        },
+        {
+          "en": "My manager told me that I had done a great job.",
+          "vi": "Quản lý nói với tôi rằng tôi đã làm rất tốt."
+        },
+        {
+          "en": "She said she would send the documents the next day.",
+          "vi": "Cô ấy nói sẽ gửi tài liệu vào ngày hôm sau."
+        },
+        {
+          "en": "He told us he couldn't find a hotel near the station.",
+          "vi": "Anh ấy nói với chúng tôi là không tìm được khách sạn gần ga."
+        },
+        {
+          "en": "They said they were staying there for a week.",
+          "vi": "Họ nói họ sẽ ở đó một tuần."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "He said me that he was busy.",
+          "right": "He told me that he was busy.",
+          "noteVi": "Có người nghe ngay sau thì dùng tell, không dùng say."
+        },
+        {
+          "wrong": "She told that she liked the hotel.",
+          "right": "She said that she liked the hotel.",
+          "noteVi": "tell phải có người nghe; không có thì dùng say."
+        },
+        {
+          "wrong": "He said he will come tomorrow.",
+          "right": "He said he would come the next day.",
+          "noteVi": "Lùi will → would và tomorrow → the next day."
+        },
+        {
+          "wrong": "She said she has lost her phone.",
+          "right": "She said she had lost her phone.",
+          "noteVi": "Lùi present perfect → past perfect."
+        },
+        {
+          "wrong": "He told to me the truth.",
+          "right": "He told me the truth.",
+          "noteVi": "tell + người nghe, không có 'to'."
+        }
+      ],
+      "cefrLevel": "B1",
+      "orderIndex": 32
+    },
+    {
+      "slug": "g33-reported-questions",
+      "title": "Reported questions and commands: asked if, told me to",
+      "titleVi": "Tường thuật câu hỏi và câu mệnh lệnh: asked if, told me to",
+      "summaryVi": "Câu hỏi tường thuật dùng TRẬT TỰ CÂU KỂ (chủ ngữ trước động từ), không có do/does/did và không có dấu hỏi: \"Where do you live?\" → She asked me where I lived. Câu hỏi Yes/No dùng if hoặc whether: \"Are you ready?\" → He asked if I was ready. Câu mệnh lệnh, yêu cầu dùng tell / ask + người + to V; phủ định là not to V: \"Don't be late.\" → She told me not to be late. Thì vẫn lùi như câu kể. Câu hỏi gián tiếp lịch sự cũng theo trật tự này: Could you tell me where the station is?",
+      "formula": "Wh-:     S + asked (O) + wh- + S + V (lùi thì)\n→ \"What time does it start?\" → He asked what time it started.\nYes/No:  S + asked (O) + if / whether + S + V\n→ \"Can you help?\" → She asked if I could help.\n\nMệnh lệnh: S + told / asked + O + (not) to + V\n→ \"Please wait here.\" → The nurse asked me to wait there.\n→ \"Don't touch it.\" → He told us not to touch it.",
+      "examples": [
+        {
+          "en": "The interviewer asked me why I wanted the job.",
+          "vi": "Người phỏng vấn hỏi tôi vì sao tôi muốn công việc này."
+        },
+        {
+          "en": "She asked if I had ever worked abroad.",
+          "vi": "Cô ấy hỏi tôi đã từng làm việc ở nước ngoài chưa."
+        },
+        {
+          "en": "My boss told me to finish the report by Friday.",
+          "vi": "Sếp bảo tôi hoàn thành báo cáo trước thứ Sáu."
+        },
+        {
+          "en": "The doctor told him not to drink coffee for a week.",
+          "vi": "Bác sĩ dặn anh ấy không uống cà phê trong một tuần."
+        },
+        {
+          "en": "Could you tell me where the nearest pharmacy is?",
+          "vi": "Bạn có thể cho tôi biết hiệu thuốc gần nhất ở đâu không?"
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "She asked me where did I live.",
+          "right": "She asked me where I lived.",
+          "noteVi": "Câu hỏi tường thuật không dùng did, chủ ngữ đứng trước động từ."
+        },
+        {
+          "wrong": "He asked me was I hungry.",
+          "right": "He asked me if I was hungry.",
+          "noteVi": "Câu hỏi Yes/No tường thuật dùng if / whether."
+        },
+        {
+          "wrong": "She told me don't park here.",
+          "right": "She told me not to park here.",
+          "noteVi": "Mệnh lệnh phủ định: told + O + not to V."
+        },
+        {
+          "wrong": "The teacher said us to sit down.",
+          "right": "The teacher told us to sit down.",
+          "noteVi": "Mệnh lệnh dùng tell / ask + người + to V."
+        },
+        {
+          "wrong": "Can you tell me where is the bank?",
+          "right": "Can you tell me where the bank is?",
+          "noteVi": "Câu hỏi gián tiếp: where the bank is."
+        }
+      ],
+      "cefrLevel": "B1",
+      "orderIndex": 33
+    },
+    {
+      "slug": "g34-non-defining-relatives",
+      "title": "Non-defining relative clauses and whose",
+      "titleVi": "Mệnh đề quan hệ không xác định và whose",
+      "summaryVi": "Mệnh đề quan hệ không xác định thêm thông tin PHỤ về một người / vật đã rõ là ai, cái gì; bỏ đi câu vẫn đủ nghĩa. Nó nằm giữa hai dấu phẩy (khi nói thì có ngắt nhẹ): My sister, who lives in Hue, is a nurse. Dùng who (người), which (vật, hoặc cả mệnh đề trước đó), where (nơi chốn), whose (của ai/của cái gì). Không dùng 'that' và không được bỏ đại từ quan hệ trong loại mệnh đề này. 'which' có thể thay cho cả ý trước: He passed the exam, which surprised everyone.",
+      "formula": "N, who + V…, …      → Mr Nam, who teaches us history, is retiring.\nN, which + V…, …    → My laptop, which I bought last year, is broken.\nN, where + S + V…   → Hoi An, where I grew up, is very beautiful.\nN, whose + N + V…   → Lan, whose father is a doctor, wants to study medicine.\n…, which + V        → The bus was late, which made me miss the meeting.\n\nKhông dùng that · không bỏ who/which · luôn có dấu phẩy",
+      "examples": [
+        {
+          "en": "My grandmother, who is ninety, still walks every morning.",
+          "vi": "Bà tôi, năm nay chín mươi tuổi, vẫn đi bộ mỗi sáng."
+        },
+        {
+          "en": "The film, which was made in Korea, won three awards.",
+          "vi": "Bộ phim, được làm ở Hàn Quốc, đã giành ba giải thưởng."
+        },
+        {
+          "en": "We visited Da Lat, where my parents met.",
+          "vi": "Chúng tôi đến thăm Đà Lạt, nơi bố mẹ tôi gặp nhau."
+        },
+        {
+          "en": "I called Minh, whose brother works at the bank.",
+          "vi": "Tôi gọi cho Minh, người có anh trai làm ở ngân hàng."
+        },
+        {
+          "en": "The train was canceled, which meant we had to take a taxi.",
+          "vi": "Chuyến tàu bị hủy, nên chúng tôi phải đi taxi."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "My father, that is a teacher, loves books.",
+          "right": "My father, who is a teacher, loves books.",
+          "noteVi": "Mệnh đề có dấu phẩy không dùng that."
+        },
+        {
+          "wrong": "Hanoi, I live, is very busy.",
+          "right": "Hanoi, where I live, is very busy.",
+          "noteVi": "Không được bỏ đại từ quan hệ (where)."
+        },
+        {
+          "wrong": "Lan, who her mother is a nurse, is kind.",
+          "right": "Lan, whose mother is a nurse, is kind.",
+          "noteVi": "'của cô ấy' trong mệnh đề quan hệ là whose."
+        },
+        {
+          "wrong": "He was late again, what annoyed the boss.",
+          "right": "He was late again, which annoyed the boss.",
+          "noteVi": "Thay cho cả ý trước dùng which, không dùng what."
+        },
+        {
+          "wrong": "The hotel which we stayed was cheap.",
+          "right": "The hotel where we stayed was cheap.",
+          "noteVi": "Nơi chốn + mệnh đề có chủ ngữ riêng dùng where (hoặc which … at)."
+        }
+      ],
+      "cefrLevel": "B1",
+      "orderIndex": 34
+    },
+    {
+      "slug": "g35-phrasal-verbs",
+      "title": "Phrasal verbs: separable and inseparable",
+      "titleVi": "Cụm động từ: loại tách được và không tách được",
+      "summaryVi": "Cụm động từ = động từ + tiểu từ (up, off, out, on, after…), nghĩa thường khác hẳn động từ gốc. Có ba loại: (1) không có tân ngữ: wake up, break down, give up; (2) TÁCH ĐƯỢC: tân ngữ đứng giữa hoặc sau (turn the TV off / turn off the TV), nhưng nếu tân ngữ là đại từ (it, them, him) thì BẮT BUỘC đứng giữa: turn it off (không nói turn off it); (3) KHÔNG TÁCH ĐƯỢC: tân ngữ luôn đứng sau: look after the kids, look after them, get over it, deal with it. Từ điển ghi 'sth' giữa hai từ (turn sth off) là loại tách được.",
+      "formula": "Không tân ngữ:  S + V + particle            → The car broke down.\nTách được:      V + O + particle             → Pick your bag up. / Pick up your bag.\n                V + đại từ + particle        → Pick it up.  (KHÔNG: pick up it)\nKhông tách:     V + particle + O / đại từ    → I'll look after them.\n\nTách được hay gặp: turn on/off, put on, take off, pick up, fill in, give back, throw away, look up\nKhông tách: look after, look for, get over, deal with, come across, run into, get on (a bus)",
+      "examples": [
+        {
+          "en": "It's cold in here. Could you turn the air conditioning off?",
+          "vi": "Trong này lạnh quá. Bạn tắt điều hòa giúp được không?"
+        },
+        {
+          "en": "I don't know this word. I'll look it up.",
+          "vi": "Tôi không biết từ này. Để tôi tra."
+        },
+        {
+          "en": "Who looks after your children when you're at work?",
+          "vi": "Ai trông con khi bạn đi làm?"
+        },
+        {
+          "en": "Please fill in this form and give it back to me.",
+          "vi": "Vui lòng điền mẫu đơn này rồi đưa lại cho tôi."
+        },
+        {
+          "en": "It took her months to get over the illness.",
+          "vi": "Cô ấy mất nhiều tháng mới khỏi bệnh."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "This is your coat. Put on it.",
+          "right": "This is your coat. Put it on.",
+          "noteVi": "Đại từ (it) phải đứng giữa cụm tách được."
+        },
+        {
+          "wrong": "Can you look the kids after tonight?",
+          "right": "Can you look after the kids tonight?",
+          "noteVi": "look after không tách được."
+        },
+        {
+          "wrong": "I threw away them yesterday.",
+          "right": "I threw them away yesterday.",
+          "noteVi": "Đại từ đứng giữa: threw them away."
+        },
+        {
+          "wrong": "My car broke down it on the highway.",
+          "right": "My car broke down on the highway.",
+          "noteVi": "break down không có tân ngữ."
+        },
+        {
+          "wrong": "I'm looking forward to see you.",
+          "right": "I'm looking forward to seeing you.",
+          "noteVi": "look forward to + V-ing (to ở đây là giới từ)."
+        }
+      ],
+      "cefrLevel": "B1",
+      "orderIndex": 35
+    },
+    {
+      "slug": "g36-third-conditional",
+      "title": "Third conditional and should have",
+      "titleVi": "Câu điều kiện loại 3 và should have",
+      "summaryVi": "Câu điều kiện loại 3 nói về QUÁ KHỨ không có thật: tưởng tượng một việc đã xảy ra khác đi và kết quả khác đi. If I had known about the traffic, I would have left earlier (thực tế tôi không biết, và tôi đã đi muộn). Hay dùng để nói về tiếc nuối, rút kinh nghiệm. 'should have + V3' = lẽ ra nên làm (nhưng đã không làm); 'shouldn't have + V3' = lẽ ra không nên làm (nhưng đã làm). Khi nói, would have / should have rút gọn thành would've /ˈwʊdəv/, should've /ˈʃʊdəv/.",
+      "formula": "If + S + had + V3, S + would / could / might + have + V3\n→ If we had booked earlier, we would have gotten a cheaper flight.\nS + would have + V3 + if + S + had + V3\n→ I wouldn't have missed the bus if I hadn't overslept.\n\nTiếc nuối / phê bình: S + should (not) have + V3\n→ I should have saved more money. · You shouldn't have shouted at him.",
+      "examples": [
+        {
+          "en": "If I had checked the website, I wouldn't have paid so much.",
+          "vi": "Nếu tôi kiểm tra trang web thì đã không phải trả nhiều như vậy."
+        },
+        {
+          "en": "We would have arrived on time if the train hadn't been late.",
+          "vi": "Chúng tôi đã đến đúng giờ nếu tàu không bị trễ."
+        },
+        {
+          "en": "If she hadn't helped me, I couldn't have finished the project.",
+          "vi": "Nếu cô ấy không giúp, tôi đã không thể hoàn thành dự án."
+        },
+        {
+          "en": "I should have read the contract more carefully.",
+          "vi": "Lẽ ra tôi nên đọc hợp đồng kỹ hơn."
+        },
+        {
+          "en": "You shouldn't have clicked on that link. It was a scam.",
+          "vi": "Lẽ ra bạn không nên nhấp vào đường link đó. Đó là lừa đảo."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "If I knew about the party, I would have come.",
+          "right": "If I had known about the party, I would have come.",
+          "noteVi": "Quá khứ không có thật: mệnh đề if dùng had + V3."
+        },
+        {
+          "wrong": "If I had left earlier, I would catch the train.",
+          "right": "If I had left earlier, I would have caught the train.",
+          "noteVi": "Mệnh đề chính của loại 3: would have + V3."
+        },
+        {
+          "wrong": "If he would have asked, I would have helped.",
+          "right": "If he had asked, I would have helped.",
+          "noteVi": "Không dùng would trong mệnh đề if."
+        },
+        {
+          "wrong": "I should studied harder.",
+          "right": "I should have studied harder.",
+          "noteVi": "Tiếc nuối về quá khứ: should have + V3."
+        },
+        {
+          "wrong": "You should have came to the meeting.",
+          "right": "You should have come to the meeting.",
+          "noteVi": "Sau have dùng V3: come."
+        }
+      ],
+      "cefrLevel": "B1",
+      "orderIndex": 36
+    },
+    {
+      "slug": "g37-wish",
+      "title": "Wish and if only: present and past",
+      "titleVi": "Wish và if only: ước ở hiện tại và quá khứ",
+      "summaryVi": "'wish' / 'if only' diễn tả mong muốn điều gì đó khác với thực tế. Ước cho HIỆN TẠI: wish + quá khứ đơn (be → were): I wish I had more free time (thực tế không có). Ước cho QUÁ KHỨ (tiếc nuối): wish + had + V3: I wish I had studied harder (thực tế đã không học chăm). Muốn người khác / tình huống thay đổi (thường là phàn nàn): wish + would + V: I wish he would stop talking. 'If only' giống wish nhưng cảm xúc mạnh hơn: If only I hadn't said that!",
+      "formula": "Hiện tại: S + wish + S + V2 / were      → I wish I lived near the sea.\n                                         → I wish it weren't so hot.\nQuá khứ:  S + wish + S + had + V3       → She wishes she had taken the job.\nPhàn nàn: S + wish + S + would + V      → I wish the neighbors would be quieter.\nIf only + (giống wish)                  → If only I had more money!\n\nKhả năng: wish + could + V              → I wish I could speak Japanese.",
+      "examples": [
+        {
+          "en": "I wish I could speak English as fluently as my teacher.",
+          "vi": "Ước gì tôi nói tiếng Anh trôi chảy như cô giáo."
+        },
+        {
+          "en": "She wishes she lived closer to her parents.",
+          "vi": "Cô ấy ước được sống gần bố mẹ hơn."
+        },
+        {
+          "en": "I wish I hadn't eaten so much at dinner.",
+          "vi": "Ước gì tối qua tôi đã không ăn nhiều như vậy."
+        },
+        {
+          "en": "If only we had bought the house five years ago!",
+          "vi": "Giá mà chúng tôi mua căn nhà đó từ năm năm trước!"
+        },
+        {
+          "en": "I wish my brother would help more with the housework.",
+          "vi": "Tôi ước anh trai mình chịu giúp việc nhà nhiều hơn."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I wish I have a bigger flat.",
+          "right": "I wish I had a bigger flat.",
+          "noteVi": "Ước cho hiện tại dùng quá khứ đơn."
+        },
+        {
+          "wrong": "I wish I didn't go to that party last night.",
+          "right": "I wish I hadn't gone to that party last night.",
+          "noteVi": "Tiếc nuối về quá khứ dùng had + V3."
+        },
+        {
+          "wrong": "I wish I would be taller.",
+          "right": "I wish I were taller.",
+          "noteVi": "Không dùng wish + would cho chính mình; dùng were."
+        },
+        {
+          "wrong": "I wish I can drive.",
+          "right": "I wish I could drive.",
+          "noteVi": "Ước về khả năng dùng could."
+        },
+        {
+          "wrong": "If only I knew the answer yesterday.",
+          "right": "If only I had known the answer yesterday.",
+          "noteVi": "Có 'yesterday' (quá khứ) thì dùng had + V3."
+        }
+      ],
+      "cefrLevel": "B1",
+      "orderIndex": 37
+    },
+    {
+      "slug": "g38-used-to-be-used-to",
+      "title": "Used to, be used to and get used to",
+      "titleVi": "Used to, be used to và get used to",
+      "summaryVi": "Ba cấu trúc rất dễ nhầm: (1) used to + V: thói quen / trạng thái trong quá khứ, nay không còn (A2): I used to smoke. (2) be used to + V-ing / danh từ: ĐÃ QUEN với việc gì: I'm used to getting up early (dậy sớm không còn khó với tôi). (3) get used to + V-ing / danh từ: DẦN QUEN, quá trình làm quen: I'm getting used to driving on the right. Ở (2) và (3), 'to' là giới từ nên sau nó là V-ing hoặc danh từ, không phải động từ nguyên mẫu. be / get chia theo thì: I wasn't used to…, You'll get used to it.",
+      "formula": "Thói quen cũ:  S + used to + V                → We used to live in the countryside.\nĐã quen:       S + be used to + V-ing / N      → She's used to working at night.\nDần quen:      S + get used to + V-ing / N     → It took me a month to get used to the cold.\n\nPhủ định: didn't use to + V · isn't used to + V-ing · can't get used to + V-ing\n→ You'll soon get used to it.",
+      "examples": [
+        {
+          "en": "I used to take the bus, but now I cycle to work.",
+          "vi": "Trước đây tôi đi xe buýt, nhưng giờ tôi đạp xe đi làm."
+        },
+        {
+          "en": "Nurses are used to working long hours.",
+          "vi": "Y tá đã quen với việc làm việc nhiều giờ."
+        },
+        {
+          "en": "I'm not used to eating spicy food for breakfast.",
+          "vi": "Tôi không quen ăn đồ cay vào bữa sáng."
+        },
+        {
+          "en": "It took me months to get used to the weather in London.",
+          "vi": "Tôi mất mấy tháng mới quen với thời tiết ở London."
+        },
+        {
+          "en": "Don't worry about the new software. You'll soon get used to it.",
+          "vi": "Đừng lo về phần mềm mới. Bạn sẽ sớm quen thôi."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I'm used to get up at six.",
+          "right": "I'm used to getting up at six.",
+          "noteVi": "be used to + V-ing."
+        },
+        {
+          "wrong": "I used to working at night.",
+          "right": "I'm used to working at night.",
+          "noteVi": "Nói 'đã quen' cần be: I'm used to."
+        },
+        {
+          "wrong": "I am used to play tennis when I was young.",
+          "right": "I used to play tennis when I was young.",
+          "noteVi": "Thói quen cũ không còn nữa: used to + V, không có be."
+        },
+        {
+          "wrong": "You will get use to it.",
+          "right": "You will get used to it.",
+          "noteVi": "Viết 'used' có -d: get used to."
+        },
+        {
+          "wrong": "She can't get used to live alone.",
+          "right": "She can't get used to living alone.",
+          "noteVi": "get used to + V-ing."
+        }
+      ],
+      "cefrLevel": "B1",
+      "orderIndex": 38
+    },
+    {
+      "slug": "g39-linking-contrast",
+      "title": "Linking for argument and contrast",
+      "titleVi": "Từ nối để lập luận và diễn tả sự đối lập",
+      "summaryVi": "Bài nói và bài viết B1 (và IELTS) cần nối ý rõ ràng. Mỗi từ nối có VỊ TRÍ và CẤU TRÚC riêng: although / even though + mệnh đề (Although it was late, …); despite / in spite of + danh từ hoặc V-ing (Despite the rain, …); however / on the other hand đứng đầu câu mới, sau nó có dấu phẩy; whereas / while nối hai mệnh đề đối lập trong một câu. Thêm ý: in addition, moreover, what's more. Kết quả: as a result, therefore, so. Đừng dùng 'although … but' trong cùng một câu như tiếng Việt 'tuy … nhưng'.",
+      "formula": "Although / Even though + S + V, S + V      → Although he was ill, he went to work.\nDespite / In spite of + N / V-ing, S + V   → Despite feeling ill, he went to work.\nS + V. However, S + V.                      → The flat is small. However, it's very cheap.\nS + V, whereas / while + S + V              → I like tea, whereas my wife prefers coffee.\nOn the one hand, … On the other hand, …\nIn addition, … / Moreover, … · As a result, … / Therefore, …",
+      "examples": [
+        {
+          "en": "Although the hotel was expensive, the service was terrible.",
+          "vi": "Mặc dù khách sạn đắt, dịch vụ lại rất tệ."
+        },
+        {
+          "en": "Despite living in the city for years, he still gets lost.",
+          "vi": "Dù sống ở thành phố nhiều năm, anh ấy vẫn bị lạc."
+        },
+        {
+          "en": "Online courses are cheap. However, they need a lot of self-discipline.",
+          "vi": "Khóa học trực tuyến rẻ. Tuy nhiên, chúng đòi hỏi tính tự giác cao."
+        },
+        {
+          "en": "Cities offer more jobs, whereas the countryside is more peaceful.",
+          "vi": "Thành phố có nhiều việc làm hơn, trong khi nông thôn yên bình hơn."
+        },
+        {
+          "en": "Many roads were flooded. As a result, schools closed for two days.",
+          "vi": "Nhiều tuyến đường bị ngập. Vì vậy, trường học đóng cửa hai ngày."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Although it was raining, but we went out.",
+          "right": "Although it was raining, we went out.",
+          "noteVi": "Không dùng although và but trong cùng một câu."
+        },
+        {
+          "wrong": "Despite it was cold, we went swimming.",
+          "right": "Despite the cold, we went swimming.",
+          "noteVi": "despite + danh từ / V-ing, không + mệnh đề."
+        },
+        {
+          "wrong": "In spite of he is rich, he is unhappy.",
+          "right": "Although he is rich, he is unhappy.",
+          "noteVi": "Muốn dùng mệnh đề thì chọn although."
+        },
+        {
+          "wrong": "The phone is cheap, however it is slow.",
+          "right": "The phone is cheap. However, it is slow.",
+          "noteVi": "however thường bắt đầu câu mới và có dấu phẩy sau nó."
+        },
+        {
+          "wrong": "On the other hand, I think cities are better.",
+          "right": "In my opinion, cities are better.",
+          "noteVi": "on the other hand chỉ dùng để đưa ra mặt đối lập, không dùng để nêu ý kiến."
+        }
+      ],
+      "cefrLevel": "B1",
+      "orderIndex": 39
+    }
+  ],
+  "topics": []
+}

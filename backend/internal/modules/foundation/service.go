@@ -42,6 +42,10 @@ var tenseTags = map[string]bool{
 	// A2 tense points (spec §2.4; slugs used by the A2 grammar bundle).
 	"grammar:g15-past-continuous": true, "grammar:g16-used-to": true,
 	"grammar:g17-present-perfect": true, "grammar:g18-perfect-vs-past": true, "grammar:g22-first-conditional": true,
+	// B1 tense points (spec §2.6; slugs used by the B1 grammar bundle, Task D27).
+	"grammar:g25-narrative-tenses": true, "grammar:g26-future-forms": true,
+	"grammar:g27-present-perfect-continuous": true, "grammar:g31-second-conditional": true,
+	"grammar:g36-third-conditional": true,
 }
 
 type Service struct {

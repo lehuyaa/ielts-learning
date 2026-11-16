@@ -73,3 +73,8 @@ export function phonemePath(symbol: string) {
 export function isRuleSymbol(symbol: string) {
   return /^[a-z-]{4,}$/.test(symbol)
 }
+
+/** Level of a rule card: A2 cards are numbered 101+, B1 cards 201+ (Task D27). */
+export function ruleLevel(orderIndex: number) {
+  return orderIndex > 200 ? 'B1' : 'A2'
+}

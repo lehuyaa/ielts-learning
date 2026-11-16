@@ -1,0 +1,487 @@
+{
+  "version": 1,
+  "courseSlug": "foundation-english",
+  "cefrLevel": "B1",
+  "phonemes": [
+    {
+      "symbol": "weak-aux",
+      "kind": "CONNECTED",
+      "nameVi": "Đọc yếu had, would, been (I'd, she'd)",
+      "exampleWords": [
+        {
+          "word": "I'd already eaten",
+          "ipa": "/aɪd ɔːlˈredi ˈiːtn/",
+          "audioUrl": "/audio/b1/sounds/weak-aux-i-d-already-eaten.m4a"
+        },
+        {
+          "word": "she'd never been there",
+          "ipa": "/ʃid ˈnevər bɪn ˈðer/",
+          "audioUrl": "/audio/b1/sounds/weak-aux-she-d-never-been-there.m4a"
+        },
+        {
+          "word": "we'd love to come",
+          "ipa": "/wid ˈlʌv tə ˈkʌm/",
+          "audioUrl": "/audio/b1/sounds/weak-aux-we-d-love-to-come.m4a"
+        },
+        {
+          "word": "I've been waiting",
+          "ipa": "/aɪv bɪn ˈweɪtɪŋ/",
+          "audioUrl": "/audio/b1/sounds/weak-aux-i-ve-been-waiting.m4a"
+        },
+        {
+          "word": "he had left",
+          "ipa": "/hi əd ˈleft/",
+          "audioUrl": "/audio/b1/sounds/weak-aux-he-had-left.m4a"
+        },
+        {
+          "word": "it would be nice",
+          "ipa": "/ɪt wəd bi ˈnaɪs/",
+          "audioUrl": "/audio/b1/sounds/weak-aux-it-would-be-nice.m4a"
+        }
+      ],
+      "minimalPairs": [],
+      "mouthVi": "Trong câu nói nhanh, các trợ động từ không được nhấn: had → /əd/ hoặc chỉ còn /d/ (I'd, she'd, we'd), would → /wəd/ hoặc /d/, been → /bɪn/ (không phải /biːn/). I'd có hai nghĩa: I had (+ V3) và I would (+ V nguyên mẫu); hãy nhìn động từ phía sau: I'd left (had) · I'd leave (would).",
+      "mistakesVi": "Người Việt hay đọc rõ 'had' /hæd/ và 'been' /biːn/ nên câu dài nghe nặng và chậm; khi nghe thì bỏ sót hẳn âm /d/ của I'd, she'd, nên hiểu nhầm thì của câu (nghe 'I left' thay vì 'I'd left').",
+      "audioUrl": "/audio/b1/sounds/weak-aux-i-d-already-eaten.m4a",
+      "orderIndex": 201
+    },
+    {
+      "symbol": "modal-have",
+      "kind": "CONNECTED",
+      "nameVi": "would've, should've, must've",
+      "exampleWords": [
+        {
+          "word": "I should've known",
+          "ipa": "/aɪ ˈʃʊdəv ˈnoʊn/",
+          "audioUrl": "/audio/b1/sounds/modal-have-i-should-ve-known.m4a"
+        },
+        {
+          "word": "you would've loved it",
+          "ipa": "/ju ˈwʊdəv ˈlʌvd ɪt/",
+          "audioUrl": "/audio/b1/sounds/modal-have-you-would-ve-loved-it.m4a"
+        },
+        {
+          "word": "she must've forgotten",
+          "ipa": "/ʃi ˈmʌstəv fərˈɡɑːtn/",
+          "audioUrl": "/audio/b1/sounds/modal-have-she-must-ve-forgotten.m4a"
+        },
+        {
+          "word": "it might've been him",
+          "ipa": "/ɪt ˈmaɪtəv bɪn ɪm/",
+          "audioUrl": "/audio/b1/sounds/modal-have-it-might-ve-been-him.m4a"
+        },
+        {
+          "word": "we could've walked",
+          "ipa": "/wi ˈkʊdəv ˈwɔːkt/",
+          "audioUrl": "/audio/b1/sounds/modal-have-we-could-ve-walked.m4a"
+        },
+        {
+          "word": "you shouldn't have said that",
+          "ipa": "/ju ˈʃʊdntəv ˈsed ðæt/",
+          "audioUrl": "/audio/b1/sounds/modal-have-you-shouldn-t-have-said-that.m4a"
+        }
+      ],
+      "minimalPairs": [],
+      "mouthVi": "Động từ khuyết thiếu + have + V3 rút gọn thành một khối: would have → would've /ˈwʊdəv/, should have → /ˈʃʊdəv/, could have → /ˈkʊdəv/, must have → /ˈmʌstəv/, might have → /ˈmaɪtəv/; phủ định giữ /nt/: shouldn't have → /ˈʃʊdntəv/. 'have' chỉ còn /əv/, nghe rất giống 'of'.",
+      "mistakesVi": "Vì 've nghe như 'of', người học hay viết sai 'should of', 'would of' — luôn viết should have / should've. Khi nghe, nếu thấy /əv/ ngay sau would / should / must thì đó là câu nói về quá khứ (lẽ ra, chắc hẳn đã).",
+      "audioUrl": "/audio/b1/sounds/modal-have-i-should-ve-known.m4a",
+      "orderIndex": 202
+    },
+    {
+      "symbol": "future",
+      "kind": "CONNECTED",
+      "nameVi": "'ll và going to khi nói nhanh",
+      "exampleWords": [
+        {
+          "word": "I'll call you back",
+          "ipa": "/aɪl ˈkɔːl ju ˈbæk/",
+          "audioUrl": "/audio/b1/sounds/future-i-ll-call-you-back.m4a"
+        },
+        {
+          "word": "it'll be fine",
+          "ipa": "/ˈɪtl bi ˈfaɪn/",
+          "audioUrl": "/audio/b1/sounds/future-it-ll-be-fine.m4a"
+        },
+        {
+          "word": "I won't be late",
+          "ipa": "/aɪ ˈwoʊnt bi ˈleɪt/",
+          "audioUrl": "/audio/b1/sounds/future-i-won-t-be-late.m4a"
+        },
+        {
+          "word": "we're going to miss it",
+          "ipa": "/wɪr ɡənə ˈmɪs ɪt/",
+          "audioUrl": "/audio/b1/sounds/future-we-re-going-to-miss-it.m4a"
+        },
+        {
+          "word": "that'll cost a lot",
+          "ipa": "/ˈðætl ˈkɔːst ə ˈlɑːt/",
+          "audioUrl": "/audio/b1/sounds/future-that-ll-cost-a-lot.m4a"
+        }
+      ],
+      "minimalPairs": [],
+      "mouthVi": "will gần như luôn rút gọn thành 'll và dính vào chủ ngữ: I'll /aɪl/, you'll /jʊl/, it'll /ˈɪtl/, that'll /ˈðætl/. will not → won't /woʊnt/ (khác với want /wɑːnt/). going to + động từ thường nói thành /ɡənə/: I'm going to call → /aɪm ɡənə ˈkɔːl/. Phần được nhấn là động từ chính, không phải 'll hay going to.",
+      "mistakesVi": "Người học hay bỏ mất 'll khi nghe (nghe 'I call you' thay vì 'I'll call you') và nhầm won't với want. Khi nói, đừng đọc 'will' rõ ràng trong mọi câu; chỉ nhấn will khi muốn hứa chắc chắn: I WILL finish it.",
+      "audioUrl": "/audio/b1/sounds/future-i-ll-call-you-back.m4a",
+      "orderIndex": 203
+    },
+    {
+      "symbol": "ing-ending",
+      "kind": "CONNECTED",
+      "nameVi": "Đuôi -ing khi nói nhanh",
+      "exampleWords": [
+        {
+          "word": "I've been waiting all day",
+          "ipa": "/aɪv bɪn ˈweɪtɪŋ ɔːl ˈdeɪ/",
+          "audioUrl": "/audio/b1/sounds/ing-ending-i-ve-been-waiting-all-day.m4a"
+        },
+        {
+          "word": "we're going out",
+          "ipa": "/wɪr ˈɡoʊɪŋ ˈaʊt/",
+          "audioUrl": "/audio/b1/sounds/ing-ending-we-re-going-out.m4a"
+        },
+        {
+          "word": "she's working on it",
+          "ipa": "/ʃiz ˈwɜːrkɪŋ ˈɑːn ɪt/",
+          "audioUrl": "/audio/b1/sounds/ing-ending-she-s-working-on-it.m4a"
+        },
+        {
+          "word": "nothing happened",
+          "ipa": "/ˈnʌθɪŋ ˈhæpənd/",
+          "audioUrl": "/audio/b1/sounds/ing-ending-nothing-happened.m4a"
+        },
+        {
+          "word": "thinking about it",
+          "ipa": "/ˈθɪŋkɪŋ əˈbaʊt ɪt/",
+          "audioUrl": "/audio/b1/sounds/ing-ending-thinking-about-it.m4a"
+        }
+      ],
+      "minimalPairs": [],
+      "mouthVi": "-ing là âm /ɪŋ/: lưỡi sau chạm vòm mềm, không bật /ɡ/ ở cuối. Khi -ing đứng trước nguyên âm thì nối sang: going out → /ˈɡoʊɪŋ ˈaʊt/ nghe như 'goin-gout'. Trong lời nói thân mật, người bản xứ hay đọc /ɪn/ (nothin', somethin'); bạn chỉ cần nghe hiểu, khi nói vẫn đọc /ɪŋ/.",
+      "mistakesVi": "Người Việt hay đọc -ing thành 'inh' /ɪɲ/ hoặc bỏ hẳn, nên 'waiting' nghe như 'wait'. Cũng đừng thêm /ɡ/ bật ra ở cuối ('sing-g'). Luyện: kéo dài /ɪŋ/ như âm 'ng' trong 'ngủ', rồi nối với từ sau.",
+      "audioUrl": "/audio/b1/sounds/ing-ending-i-ve-been-waiting-all-day.m4a",
+      "orderIndex": 204
+    },
+    {
+      "symbol": "fam-stress",
+      "kind": "CONNECTED",
+      "nameVi": "Trọng âm đổi trong họ từ",
+      "exampleWords": [
+        {
+          "word": "photograph",
+          "ipa": "/ˈfoʊtəɡræf/",
+          "audioUrl": "/audio/b1/sounds/fam-stress-photograph.m4a"
+        },
+        {
+          "word": "photography",
+          "ipa": "/fəˈtɑːɡrəfi/",
+          "audioUrl": "/audio/b1/sounds/fam-stress-photography.m4a"
+        },
+        {
+          "word": "economy",
+          "ipa": "/ɪˈkɑːnəmi/",
+          "audioUrl": "/audio/b1/sounds/fam-stress-economy.m4a"
+        },
+        {
+          "word": "economic",
+          "ipa": "/ˌekəˈnɑːmɪk/",
+          "audioUrl": "/audio/b1/sounds/fam-stress-economic.m4a"
+        },
+        {
+          "word": "decide",
+          "ipa": "/dɪˈsaɪd/",
+          "audioUrl": "/audio/b1/sounds/fam-stress-decide.m4a"
+        },
+        {
+          "word": "decision",
+          "ipa": "/dɪˈsɪʒn/",
+          "audioUrl": "/audio/b1/sounds/fam-stress-decision.m4a"
+        },
+        {
+          "word": "national",
+          "ipa": "/ˈnæʃənl/",
+          "audioUrl": "/audio/b1/sounds/fam-stress-national.m4a"
+        },
+        {
+          "word": "nationality",
+          "ipa": "/ˌnæʃəˈnæləti/",
+          "audioUrl": "/audio/b1/sounds/fam-stress-nationality.m4a"
+        }
+      ],
+      "minimalPairs": [],
+      "mouthVi": "Trong một họ từ, trọng âm có thể dịch chuyển khi thêm hậu tố, và nguyên âm cũng đổi theo. Các đuôi -ion, -ic, -ity, -ical kéo trọng âm về âm tiết NGAY TRƯỚC chúng: PHOtograph → phoTOgraphy → photoGRAphic; ECOnomy → ecoNOmic; DEcorate → decoRAtion; NAtional → natioNAlity. Âm tiết không nhấn thường thành /ə/.",
+      "mistakesVi": "Người học hay giữ trọng âm của từ gốc cho cả họ từ (đọc 'PHOtography'), khiến người nghe không nhận ra từ. Khi học một từ mới, hãy học cả họ từ và đánh dấu trọng âm của từng từ.",
+      "audioUrl": "/audio/b1/sounds/fam-stress-photograph.m4a",
+      "orderIndex": 205
+    },
+    {
+      "symbol": "compound",
+      "kind": "CONNECTED",
+      "nameVi": "Trọng âm danh từ ghép",
+      "exampleWords": [
+        {
+          "word": "smartphone",
+          "ipa": "/ˈsmɑːrtfoʊn/",
+          "audioUrl": "/audio/b1/sounds/compound-smartphone.m4a"
+        },
+        {
+          "word": "password",
+          "ipa": "/ˈpæswɜːrd/",
+          "audioUrl": "/audio/b1/sounds/compound-password.m4a"
+        },
+        {
+          "word": "bus stop",
+          "ipa": "/ˈbʌs stɑːp/",
+          "audioUrl": "/audio/b1/sounds/compound-bus-stop.m4a"
+        },
+        {
+          "word": "shopping mall",
+          "ipa": "/ˈʃɑːpɪŋ mɔːl/",
+          "audioUrl": "/audio/b1/sounds/compound-shopping-mall.m4a"
+        },
+        {
+          "word": "credit card",
+          "ipa": "/ˈkredɪt kɑːrd/",
+          "audioUrl": "/audio/b1/sounds/compound-credit-card.m4a"
+        },
+        {
+          "word": "software update",
+          "ipa": "/ˈsɔːftwer ˈʌpdeɪt/",
+          "audioUrl": "/audio/b1/sounds/compound-software-update.m4a"
+        }
+      ],
+      "minimalPairs": [],
+      "mouthVi": "Danh từ ghép (hai từ thành một khái niệm) thường nhấn vào từ ĐẦU: SMARTphone, PASSword, BUS stop, SHOPping mall, CAR park, WEATHer forecast. Còn tính từ + danh từ thông thường thì nhấn từ sau: a black BIRD (con chim màu đen) khác a BLACKbird (chim sáo đen).",
+      "mistakesVi": "Người Việt hay nhấn đều hai từ hoặc nhấn từ sau (bus STOP), nên nghe như một cụm mô tả chứ không phải một vật. Hãy nói từ đầu cao và dài hơn, từ sau thấp và nhẹ.",
+      "audioUrl": "/audio/b1/sounds/compound-smartphone.m4a",
+      "orderIndex": 206
+    },
+    {
+      "symbol": "phrasal",
+      "kind": "CONNECTED",
+      "nameVi": "Trọng âm và nối âm trong cụm động từ",
+      "exampleWords": [
+        {
+          "word": "pick it up",
+          "ipa": "/ˌpɪkɪˈtʌp/",
+          "audioUrl": "/audio/b1/sounds/phrasal-pick-it-up.m4a"
+        },
+        {
+          "word": "turn it off",
+          "ipa": "/ˌtɜːrnɪˈtɔːf/",
+          "audioUrl": "/audio/b1/sounds/phrasal-turn-it-off.m4a"
+        },
+        {
+          "word": "I gave up",
+          "ipa": "/aɪ ˌɡeɪˈvʌp/",
+          "audioUrl": "/audio/b1/sounds/phrasal-i-gave-up.m4a"
+        },
+        {
+          "word": "look after them",
+          "ipa": "/ˌlʊˈkæftər ðəm/",
+          "audioUrl": "/audio/b1/sounds/phrasal-look-after-them.m4a"
+        },
+        {
+          "word": "fill in the form",
+          "ipa": "/ˌfɪˈlɪn ðə ˈfɔːrm/",
+          "audioUrl": "/audio/b1/sounds/phrasal-fill-in-the-form.m4a"
+        },
+        {
+          "word": "check out at noon",
+          "ipa": "/ˌtʃeˈkaʊt ət ˈnuːn/",
+          "audioUrl": "/audio/b1/sounds/phrasal-check-out-at-noon.m4a"
+        }
+      ],
+      "minimalPairs": [],
+      "mouthVi": "Trong cụm động từ, tiểu từ (up, off, out, on, away…) thường được NHẤN, nhất là ở cuối câu: pick it UP, turn it OFF, give UP. Phụ âm cuối của động từ nối sang tiểu từ bắt đầu bằng nguyên âm: pick it up → /ˌpɪkɪˈtʌp/, look after → /ˌlʊˈkæftər/, get on → /ɡeˈtɑːn/. Đại từ it / them ở giữa đọc rất nhẹ.",
+      "mistakesVi": "Người học hay nhấn động từ và đọc nhẹ tiểu từ ('PICK it up'), hoặc tách từng từ nên nghe 'pick... it... up'. Khi nghe, cả cụm dính lại như một từ dài; hãy chú ý âm tiết được nhấn ở cuối để đoán tiểu từ.",
+      "audioUrl": "/audio/b1/sounds/phrasal-pick-it-up.m4a",
+      "orderIndex": 207
+    },
+    {
+      "symbol": "chunking",
+      "kind": "CONNECTED",
+      "nameVi": "Chia cụm ý và ngắt nghỉ (thought groups)",
+      "exampleWords": [
+        {
+          "word": "when I got home | I realized | I'd lost my keys",
+          "ipa": "/wen aɪ ɡɑːt ˈhoʊm | aɪ ˈriːəlaɪzd | aɪd ˈlɔːst maɪ ˈkiːz/",
+          "audioUrl": "/audio/b1/sounds/chunking-when-i-got-home-i-realized-i-d-lost-my-keys.m4a"
+        },
+        {
+          "word": "my sister | who lives in Hue | is a nurse",
+          "ipa": "/maɪ ˈsɪstər | hu lɪvz ɪn ˈhweɪ | ɪz ə ˈnɜːrs/",
+          "audioUrl": "/audio/b1/sounds/chunking-my-sister-who-lives-in-hue-is-a-nurse.m4a"
+        },
+        {
+          "word": "if I were you | I'd take the job",
+          "ipa": "/ɪf aɪ wər ˈjuː | aɪd teɪk ðə ˈdʒɑːb/",
+          "audioUrl": "/audio/b1/sounds/chunking-if-i-were-you-i-d-take-the-job.m4a"
+        },
+        {
+          "word": "the train was late | so we took a taxi",
+          "ipa": "/ðə treɪn wəz ˈleɪt | soʊ wi tʊk ə ˈtæksi/",
+          "audioUrl": "/audio/b1/sounds/chunking-the-train-was-late-so-we-took-a-taxi.m4a"
+        },
+        {
+          "word": "in my opinion | public transport | should be free",
+          "ipa": "/ɪn maɪ əˈpɪnjən | ˈpʌblɪk ˈtrænspɔːrt | ʃəd bi ˈfriː/",
+          "audioUrl": "/audio/b1/sounds/chunking-in-my-opinion-public-transport-should-be-free.m4a"
+        }
+      ],
+      "minimalPairs": [],
+      "mouthVi": "Câu dài được nói thành từng CỤM Ý (thought group), mỗi cụm một hơi, có một từ được nhấn mạnh nhất, và ngắt nhẹ giữa các cụm (ký hiệu |). Ngắt ở dấu phẩy, trước liên từ (because, but, which), và quanh mệnh đề quan hệ không xác định: My sister | who lives in Hue | is a nurse. Trong mỗi cụm, các từ dính liền với nhau.",
+      "mistakesVi": "Người Việt hay ngắt sau từng từ hoặc nói một mạch không nghỉ, nên người nghe khó theo ý. Ngắt sai chỗ còn đổi nghĩa (ngắt quanh 'who lives in Hue' nghĩa là bạn chỉ có một chị gái). Trong IELTS Speaking, chia cụm tốt giúp điểm Fluency và Pronunciation.",
+      "audioUrl": "/audio/b1/sounds/chunking-when-i-got-home-i-realized-i-d-lost-my-keys.m4a",
+      "orderIndex": 208
+    },
+    {
+      "symbol": "reported",
+      "kind": "CONNECTED",
+      "nameVi": "Ngữ điệu câu hỏi tường thuật",
+      "exampleWords": [
+        {
+          "word": "she asked me where I lived ↘",
+          "ipa": "/ʃi ˈæskt mi wer aɪ ˈlɪvd/",
+          "audioUrl": "/audio/b1/sounds/reported-she-asked-me-where-i-lived.m4a"
+        },
+        {
+          "word": "he asked if I was ready ↘",
+          "ipa": "/hi ˈæskt ɪf aɪ wəz ˈredi/",
+          "audioUrl": "/audio/b1/sounds/reported-he-asked-if-i-was-ready.m4a"
+        },
+        {
+          "word": "they told us to wait ↘",
+          "ipa": "/ðeɪ ˈtoʊld əs tə ˈweɪt/",
+          "audioUrl": "/audio/b1/sounds/reported-they-told-us-to-wait.m4a"
+        },
+        {
+          "word": "could you tell me where the station is ↗",
+          "ipa": "/kəd ju ˈtel mi wer ðə ˈsteɪʃn ɪz/",
+          "audioUrl": "/audio/b1/sounds/reported-could-you-tell-me-where-the-station-is.m4a"
+        },
+        {
+          "word": "do you know what time it opens ↗",
+          "ipa": "/də ju ˈnoʊ wʌt ˈtaɪm ɪt ˈoʊpənz/",
+          "audioUrl": "/audio/b1/sounds/reported-do-you-know-what-time-it-opens.m4a"
+        }
+      ],
+      "minimalPairs": [],
+      "mouthVi": "Câu hỏi tường thuật và câu hỏi gián tiếp là CÂU KỂ, nên ngữ điệu đi xuống ở cuối như câu kể: She asked me where I lived ↘. Câu hỏi gián tiếp lịch sự (Could you tell me…?) thì lên giọng ở cuối cả câu vì toàn câu là câu hỏi Yes/No: Could you tell me where the station is ↗? Trong lời tường thuật, nhấn vào thông tin mới.",
+      "mistakesVi": "Người học hay lên giọng ở giữa câu như đang hỏi thật (She asked me where did I live ↗), làm câu nghe sai cả ngữ pháp lẫn ngữ điệu. Hãy nói phần sau 'asked' như một câu kể bình thường.",
+      "audioUrl": "/audio/b1/sounds/reported-she-asked-me-where-i-lived.m4a",
+      "orderIndex": 209
+    },
+    {
+      "symbol": "feelings",
+      "kind": "CONNECTED",
+      "nameVi": "Ngữ điệu thể hiện cảm xúc",
+      "exampleWords": [
+        {
+          "word": "really? you won? ↗↘",
+          "ipa": "/ˈrɪəli | ju ˈwʌn/",
+          "audioUrl": "/audio/b1/sounds/feelings-really-you-won.m4a"
+        },
+        {
+          "word": "I wish I'd known ↘",
+          "ipa": "/aɪ ˈwɪʃ aɪd ˈnoʊn/",
+          "audioUrl": "/audio/b1/sounds/feelings-i-wish-i-d-known.m4a"
+        },
+        {
+          "word": "oh, thank goodness ↘",
+          "ipa": "/oʊ | ˈθæŋk ˈɡʊdnəs/",
+          "audioUrl": "/audio/b1/sounds/feelings-oh-thank-goodness.m4a"
+        },
+        {
+          "word": "shall I carry that for you? ↗",
+          "ipa": "/ʃəl aɪ ˈkæri ðæt fər ju/",
+          "audioUrl": "/audio/b1/sounds/feelings-shall-i-carry-that-for-you.m4a"
+        },
+        {
+          "word": "I promise I'll be careful ↘",
+          "ipa": "/aɪ ˈprɑːmɪs aɪl bi ˈkerfl/",
+          "audioUrl": "/audio/b1/sounds/feelings-i-promise-i-ll-be-careful.m4a"
+        }
+      ],
+      "minimalPairs": [],
+      "mouthVi": "Cùng một câu, ngữ điệu cho biết cảm xúc. Ngạc nhiên: giọng lên cao rồi xuống mạnh, khoảng cao độ rộng (Really? ↗↘). Tiếc nuối, thất vọng: giọng thấp, chậm, xuống dần (I should've told her ↘). Nhẹ nhõm: thở ra, xuống dài (Oh, thank goodness ↘). Lời đề nghị và lời hứa thân thiện: giọng ấm, lên nhẹ ở cuối (Shall I carry that ↗? I'll help you ↘). Giọng đều đều dễ bị hiểu là không quan tâm hoặc khó chịu.",
+      "mistakesVi": "Người Việt hay giữ giọng ngang hoặc dùng thanh điệu tiếng Việt lên từng từ, khiến lời cảm ơn hay lời xin lỗi nghe thiếu thành ý. Hãy cho phần nhấn rơi vào một từ chính và để cao độ thay đổi rõ ở từ đó.",
+      "audioUrl": "/audio/b1/sounds/feelings-really-you-won.m4a",
+      "orderIndex": 210
+    },
+    {
+      "symbol": "contrast",
+      "kind": "CONNECTED",
+      "nameVi": "Nhấn mạnh để đối lập (contrastive stress)",
+      "exampleWords": [
+        {
+          "word": "not Tuesday — Thursday",
+          "ipa": "/nɑːt ˈtuːzdeɪ | ˈθɜːrzdeɪ/",
+          "audioUrl": "/audio/b1/sounds/contrast-not-tuesday-thursday.m4a"
+        },
+        {
+          "word": "the flat is small, but it's cheap",
+          "ipa": "/ðə flæt ɪz ˈsmɔːl | bət ɪts ˈtʃiːp/",
+          "audioUrl": "/audio/b1/sounds/contrast-the-flat-is-small-but-it-s-cheap.m4a"
+        },
+        {
+          "word": "I prefer tea, whereas she prefers coffee",
+          "ipa": "/aɪ prɪˈfɜːr ˈtiː | werˈæz ʃi prɪˈfɜːrz ˈkɔːfi/",
+          "audioUrl": "/audio/b1/sounds/contrast-i-prefer-tea-whereas-she-prefers-coffee.m4a"
+        },
+        {
+          "word": "cities are exciting, but villages are calmer",
+          "ipa": "/ˈsɪtiz ər ɪkˈsaɪtɪŋ | bət ˈvɪlɪdʒɪz ər ˈkɑːmər/",
+          "audioUrl": "/audio/b1/sounds/contrast-cities-are-exciting-but-villages-are-calmer.m4a"
+        },
+        {
+          "word": "I didn't say she took it",
+          "ipa": "/aɪ ˈdɪdnt ˈseɪ ʃi tʊk ɪt/",
+          "audioUrl": "/audio/b1/sounds/contrast-i-didn-t-say-she-took-it.m4a"
+        }
+      ],
+      "minimalPairs": [],
+      "mouthVi": "Khi so sánh hai ý hoặc sửa lời người khác, ta nhấn mạnh từ mang thông tin ĐỐI LẬP, kể cả từ nhỏ: I didn't say SHE took it, I said HE took it. · The flat is SMALL, but it's CHEAP. · Not TUESday — THURSday. Từ được nhấn nói to hơn, dài hơn, cao hơn; phần còn lại đọc nhẹ.",
+      "mistakesVi": "Người học hay nhấn đều mọi từ, nên người nghe không thấy ý đối lập; trong tranh luận hoặc bài nói IELTS, lập luận nghe thiếu sức thuyết phục. Hãy gạch dưới hai từ đối lập trước khi nói.",
+      "audioUrl": "/audio/b1/sounds/contrast-not-tuesday-thursday.m4a",
+      "orderIndex": 211
+    },
+    {
+      "symbol": "rhythm",
+      "kind": "CONNECTED",
+      "nameVi": "Nhịp câu dài và từ nối",
+      "exampleWords": [
+        {
+          "word": "CATS chase MICE",
+          "ipa": "/ˈkæts ˈtʃeɪs ˈmaɪs/",
+          "audioUrl": "/audio/b1/sounds/rhythm-cats-chase-mice.m4a"
+        },
+        {
+          "word": "the CATS have been CHASing the MICE",
+          "ipa": "/ðə ˈkæts əv bɪn ˈtʃeɪsɪŋ ðə ˈmaɪs/",
+          "audioUrl": "/audio/b1/sounds/rhythm-the-cats-have-been-chasing-the-mice.m4a"
+        },
+        {
+          "word": "however, | it was too late",
+          "ipa": "/haʊˈevər | ɪt wəz tuː ˈleɪt/",
+          "audioUrl": "/audio/b1/sounds/rhythm-however-it-was-too-late.m4a"
+        },
+        {
+          "word": "as a result, | prices went up",
+          "ipa": "/əz ə rɪˈzʌlt | ˈpraɪsɪz went ˈʌp/",
+          "audioUrl": "/audio/b1/sounds/rhythm-as-a-result-prices-went-up.m4a"
+        },
+        {
+          "word": "in addition, | it's very cheap",
+          "ipa": "/ɪn əˈdɪʃn | ɪts ˈveri ˈtʃiːp/",
+          "audioUrl": "/audio/b1/sounds/rhythm-in-addition-it-s-very-cheap.m4a"
+        }
+      ],
+      "minimalPairs": [],
+      "mouthVi": "Tiếng Anh có nhịp theo trọng âm: các âm tiết được nhấn đến đều đặn như nhịp trống, các âm tiết không nhấn ở giữa được nói nhanh và nhẹ để 'lọt' vào nhịp. Câu dài hơn nhưng số từ nhấn bằng nhau thì thời gian gần bằng nhau. Từ nối đầu câu (However, In addition, As a result) là một cụm riêng, nhấn ở âm tiết chính (howEVer, as a reSULT) rồi ngắt nhẹ.",
+      "mistakesVi": "Tiếng Việt đọc mỗi âm tiết dài như nhau, nên khi nói tiếng Anh người Việt hay đọc từng âm tiết rõ ràng, câu dài thành chậm và nặng. Hãy vỗ tay theo từ được nhấn và nói lướt phần còn lại.",
+      "audioUrl": "/audio/b1/sounds/rhythm-cats-chase-mice.m4a",
+      "orderIndex": 212
+    }
+  ],
+  "topics": []
+}

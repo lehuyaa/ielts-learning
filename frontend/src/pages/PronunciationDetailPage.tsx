@@ -14,7 +14,7 @@ import { scoreTone } from "@/features/pronunciation/scoreColors";
 import { usePronunciationStatus } from "@/features/pronunciation/hooks/usePronunciation";
 import { cn } from "@/lib/utils";
 import { usePhoneme } from "@/features/pronunciation/hooks/usePhonemes";
-import { isRuleSymbol, phonemePath } from "@/lib/ipa";
+import { isRuleSymbol, phonemePath, ruleLevel } from "@/lib/ipa";
 import { playPronunciation } from "@/lib/pronunciation";
 import type { MinimalPair, PhonemeCard } from "@/types/phoneme";
 
@@ -22,7 +22,7 @@ const kindLabel: Record<PhonemeCard["kind"], string> = {
   VOWEL: "Nguyên âm",
   DIPHTHONG: "Nguyên âm đôi",
   CONSONANT: "Phụ âm",
-  CONNECTED: "Nói nối (A2)",
+  CONNECTED: "Nói nối",
 };
 
 export function PronunciationDetailPage() {
@@ -76,7 +76,10 @@ export function PronunciationDetailPage() {
             <div className="min-w-0 flex-1">
               <h1 className="text-2xl font-bold tracking-normal">{isRule ? phoneme.nameVi : `Âm ${phoneme.nameVi}`}</h1>
               <div className="mt-2 flex flex-wrap gap-2">
-                <Badge variant="outline">{kindLabel[phoneme.kind]}</Badge>
+                <Badge variant="outline">
+                  {kindLabel[phoneme.kind]}
+                  {isRule ? ` (${ruleLevel(phoneme.orderIndex)})` : ""}
+                </Badge>
                 {phoneme.voiced !== null ? (
                   <Badge variant="outline">{phoneme.voiced ? "Hữu thanh — rung cổ" : "Vô thanh — không rung cổ"}</Badge>
                 ) : null}
