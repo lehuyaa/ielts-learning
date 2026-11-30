@@ -28,4 +28,9 @@ export type FoundationSummary = {
   checklist: FoundationGoal[]
   goalsDone: number
   nextLesson: { id: number; title: string; topicTitle: string } | null
+  /** Why the level's weeks are closed, e.g. "Hoàn thành A2 để mở B1." (Task 88). */
+  lockedReason?: string | null
+  /** Level tabs (Task 83); current = level of the next lesson. */
+  levels: { level: string; title: string; current: boolean; lessons: number }[]
+  studyTime: { minutes: number; targetMinHours: number; targetMaxHours: number }
 }

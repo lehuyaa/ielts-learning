@@ -1,6 +1,10 @@
 package roadmap
 
-import "ielts-learning/backend/internal/models"
+import (
+	"time"
+
+	"ielts-learning/backend/internal/models"
+)
 
 type Response struct {
 	Course     CourseResponse      `json:"course"`
@@ -39,6 +43,13 @@ type BandLevelResponse struct {
 	TopicsCompleted    int                 `json:"topicsCompleted"`
 	TotalTopics        int                 `json:"totalTopics"`
 	Topics             []TopicResponse     `json:"topics"`
+	// LockedReason says why a CEFR level's weekly lessons are closed (Task 81):
+	// the previous level to finish, or that they are not published yet. The
+	// level's vocabulary topics stay open (Task D11).
+	LockedReason *string `json:"lockedReason"`
+	// CompletedAt is when the learner passed the level's final checkpoint —
+	// the last lesson of its last week (Task 86).
+	CompletedAt *time.Time `json:"completedAt"`
 }
 
 type TopicResponse struct {
@@ -53,6 +64,9 @@ type TopicResponse struct {
 	TotalLessons       int                 `json:"totalLessons"`
 	ProgressPercentage int                 `json:"progressPercentage"`
 	Lessons            []LessonResponse    `json:"lessons"`
+	// WeekTestOutLessonID is the week's checkpoint when it can be taken
+	// early to skip the week (Task 79).
+	WeekTestOutLessonID *uint `json:"weekTestOutLessonId"`
 }
 
 type LessonResponse struct {

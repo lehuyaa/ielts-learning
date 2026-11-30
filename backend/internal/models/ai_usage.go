@@ -10,6 +10,8 @@ import (
 const (
 	AIUsageShortAnswer = "SHORT_ANSWER"
 	AIUsageWriting     = "WRITING"
+	// AIUsageLongTurn counts long-turn gradings (transcription + feedback, Task 89).
+	AIUsageLongTurn = "LONG_TURN"
 	// AIUsagePronunciation counts Azure pronunciation assessments (Task 71).
 	AIUsagePronunciation = "PRONUNCIATION"
 	// AIUsagePractice counts AI-generated practice sets (Task 74).

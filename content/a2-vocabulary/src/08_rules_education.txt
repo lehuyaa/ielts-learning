@@ -1,0 +1,64 @@
+## a2-rules-and-education | Rules, School & Courses | Nội quy, quy định nơi làm việc và tòa nhà, họp phụ huynh, đăng ký khóa học và thị thực | graduation-cap | violet
+### Rules & Permission
+allow|verb|cho phép|to say someone can do something|Smoking is not allowed here.|Ở đây không được phép hút thuốc.
+permission|noun|sự cho phép|the right to do something that someone gives you|You need permission to park here.|Bạn cần được cho phép mới được đỗ xe ở đây.
+forbidden|adjective|bị cấm|not allowed|Food is forbidden in the lab.|Cấm mang đồ ăn vào phòng thí nghiệm.
+mustn't|modal|không được phép|used to say something is against the rules|You mustn't use your phone while driving.|Bạn không được dùng điện thoại khi lái xe.
+don't have to|modal|không cần phải|used to say something is not necessary|You don't have to wear a suit on Fridays.|Thứ Sáu bạn không cần mặc vest.
+necessary|adjective|cần thiết|needed|Is it necessary to book in advance?|Có cần đặt trước không?
+compulsory|adjective|bắt buộc|that you must do because of a rule|The safety training is compulsory.|Khóa huấn luyện an toàn là bắt buộc.
+parking fine|noun|tiền phạt đỗ xe|money you pay for parking in the wrong place|I got a parking fine yesterday.|Hôm qua tôi bị phạt vì đỗ xe sai chỗ.
+against the rules|phrase|trái quy định|not allowed by the rules|It's against the rules to eat at your desk.|Ăn ở bàn làm việc là trái quy định.
+obey|verb|tuân theo|to do what a rule or person tells you|Everyone must obey the law.|Mọi người phải tuân thủ pháp luật.
+law|noun|luật|the rules of a country|It's the law to wear a helmet.|Đội mũ bảo hiểm là quy định của luật.
+helmet|noun|mũ bảo hiểm|a hard hat that protects your head|Always wear a helmet on a motorbike.|Luôn đội mũ bảo hiểm khi đi xe máy.
+### Workplace & Building Rules
+dress code|noun|quy định trang phục|rules about what clothes to wear|The dress code is smart casual.|Quy định trang phục là lịch sự thoải mái.
+uniform|noun|đồng phục|special clothes for work or school|Nurses wear a white uniform.|Y tá mặc đồng phục màu trắng.
+day off|noun|ngày nghỉ|a day when you do not work|I'm taking a day off on Friday.|Thứ Sáu tôi xin nghỉ một ngày.
+sick leave|noun|nghỉ ốm|time off work because you are ill|She is on sick leave this week.|Tuần này cô ấy nghỉ ốm.
+annual leave|noun|nghỉ phép năm|paid holiday from work each year|We get twelve days of annual leave.|Chúng tôi có mười hai ngày phép năm.
+fire exit|noun|lối thoát hiểm|a door to use when there is a fire|Don't block the fire exit.|Đừng chắn lối thoát hiểm.
+parking space|noun|chỗ đỗ xe|a place to park a car or motorbike|Each flat has one parking space.|Mỗi căn hộ có một chỗ đỗ xe.
+recycling|noun|tái chế|collecting things so they can be used again|Put the bottles in the recycling.|Bỏ chai vào thùng tái chế.
+quiet hours|noun|giờ giữ yên lặng|times when you must not make noise|Quiet hours are from 10 p.m. to 6 a.m.|Giờ giữ yên lặng là từ 10 giờ tối đến 6 giờ sáng.
+visitor|noun|khách đến thăm|a person who comes to see a place or person|All visitors must sign in.|Mọi khách đến thăm phải ký tên.
+sign in|phrasal verb|ký tên vào sổ (khi đến)|to write your name when you arrive|Please sign in at reception.|Vui lòng ký tên ở quầy lễ tân.
+### School & Parents
+parent-teacher meeting|noun|buổi họp phụ huynh|a meeting between parents and teachers|The parent-teacher meeting is on Thursday.|Họp phụ huynh vào thứ Năm.
+report card|noun|phiếu điểm, học bạ|a document that shows a student's results|Her report card was excellent.|Phiếu điểm của cô bé rất tốt.
+term|noun|học kỳ|one part of the school year|The new term starts in September.|Học kỳ mới bắt đầu vào tháng Chín.
+behavior|noun|hạnh kiểm, cách cư xử|the way a person acts|His behavior in class is very good.|Cháu cư xử trong lớp rất ngoan.
+pay attention|phrase|chú ý|to listen and watch carefully|She doesn't pay attention in class.|Cháu không chú ý trong lớp.
+progress report|noun|báo cáo tiến bộ|a document about how well someone is doing|We got a progress report from the school.|Chúng tôi nhận được báo cáo học tập từ trường.
+exam|noun|kỳ thi|an important test|She passed all her exams.|Cháu đã qua tất cả các kỳ thi.
+pass|verb|đỗ, qua (kỳ thi)|to succeed in an exam|Did you pass the test?|Bạn có qua bài kiểm tra không?
+fail|verb|trượt|to not succeed in an exam|He failed his driving test.|Anh ấy trượt kỳ thi lái xe.
+headteacher|noun|hiệu trưởng|the person in charge of a school|The headteacher spoke to the parents.|Thầy hiệu trưởng nói chuyện với phụ huynh.
+pupil|noun|học sinh|a child at school|There are thirty pupils in each class.|Mỗi lớp có ba mươi học sinh.
+extra class|noun|lớp học thêm|a lesson after normal school time|My son takes extra classes in maths.|Con trai tôi học thêm môn toán.
+### Courses & Learning
+register|verb|đăng ký|to put your name on an official list|You can register on the website.|Bạn có thể đăng ký trên trang web.
+enroll|verb|ghi danh, nhập học|to officially join a course or school|I enrolled in a cooking class.|Tôi ghi danh vào một lớp nấu ăn.
+beginner|noun|người mới bắt đầu|a person who is starting to learn something|This course is for beginners.|Khóa học này dành cho người mới bắt đầu.
+level|noun|trình độ|how good you are at something|What level is your English?|Tiếng Anh của bạn ở trình độ nào?
+tuition fee|noun|học phí|money you pay to study|The tuition fee is paid each term.|Học phí đóng theo từng học kỳ.
+online course|noun|khóa học trực tuyến|a course you take on the internet|Online courses are cheaper.|Khóa học trực tuyến rẻ hơn.
+certificate of completion|noun|chứng chỉ hoàn thành|a paper that shows you finished a course|You get a certificate of completion at the end.|Cuối khóa bạn nhận được chứng chỉ hoàn thành.
+deadline for applications|phrase|hạn nộp hồ sơ|the last day to apply|The deadline for applications is May 1st.|Hạn nộp hồ sơ là ngày 1 tháng 5.
+attend|verb|tham dự|to go to an event or class|Please attend every lesson.|Vui lòng tham dự đầy đủ các buổi học.
+revise|verb|ôn tập|to study again before an exam|I need to revise for my test.|Tôi cần ôn tập cho bài kiểm tra.
+take notes|phrase|ghi chép|to write down important information|Take notes during the lecture.|Hãy ghi chép trong buổi giảng.
+lecture|noun|bài giảng|a talk to students about a subject|The lecture starts at nine.|Bài giảng bắt đầu lúc chín giờ.
+### Visa & Official Appointments
+visa|noun|thị thực|a document that lets you enter a country|Do I need a visa for Thailand?|Tôi có cần thị thực đi Thái Lan không?
+embassy|noun|đại sứ quán|the office of a country in another country|I have an appointment at the embassy.|Tôi có lịch hẹn ở đại sứ quán.
+interviewer|noun|người phỏng vấn|a person who asks the questions in an interview|The interviewer asked about my job.|Người phỏng vấn hỏi về công việc của tôi.
+purpose|noun|mục đích|the reason for doing something|What is the purpose of your visit?|Mục đích chuyến đi của bạn là gì?
+bank statement|noun|sao kê ngân hàng|a document showing money going in and out|Bring your bank statements for three months.|Mang theo sao kê ngân hàng ba tháng.
+approve|verb|chấp thuận, duyệt|to officially accept a plan or request|My visa was approved.|Thị thực của tôi đã được duyệt.
+reject|verb|bác bỏ, từ chối (hồ sơ)|to say no to a request|Why was my application rejected?|Tại sao hồ sơ của tôi bị từ chối?
+process|verb|xử lý (hồ sơ)|to deal with documents officially|It takes ten days to process the visa.|Mất mười ngày để xử lý thị thực.
+length of stay|noun|thời gian lưu trú|how long you will be in a place|What is the length of your stay?|Bạn sẽ lưu trú bao lâu?
+invitation letter|noun|thư mời|a letter asking you to visit|My friend sent me an invitation letter.|Bạn tôi gửi cho tôi thư mời.
+travel plans|noun|kế hoạch đi lại|details of where and when you will travel|Tell me about your travel plans.|Hãy kể cho tôi về kế hoạch đi lại của bạn.

@@ -2219,3 +2219,258 @@ Checklist:
 - Every A1 lesson can be completed end-to-end; each exercise type renders and grades correctly.
 - AI failures show a friendly retry message, never a blank page.
 - Full study run of A1 by the learner; content fixes logged and applied.
+
+# Part 3 - A1 Extension and A2 Foundation
+
+Goal of Part 3: reach the Cambridge guided-learning hours — A1 about 90-100 hours (8 weeks), A2 about 90-100 more (8 weeks); A1 gets five more grammar points (G10-G14) and A2 has ten (G15-G24) — at about 2 hours a day, with a fast track for learners who already know a part. Spec: `docs/foundation-spec.md` §1.1, §2.3-§2.5. Same conventions as Part 2; A2 content prefix `a2-`, built in `content/a2/` with the shared `lesson_kit.py`.
+
+## 23. Milestone 22 - Fast Track
+
+### Task 78 - Skip a Lesson
+
+Requirements:
+
+- "Tôi biết rồi" on an unlocked CORE lesson that is not done: `POST /lessons/:id/test-out` starts a 6-item quick test drawn from the lesson's exercises (one per skill where possible, same draw rule as checkpoints); answers through the existing exercise endpoints.
+- Score ≥ 90 marks every required activity done, unlocks the next lesson, gives the test XP only. Wrong items go to the mistake log.
+- Lesson Player shows the button and the result.
+
+Status: done. Model `lesson_test_outs` (one per user, lesson and day; drawn item ids + results JSON). `GET/POST /lessons/:lessonId/test-out`, `POST /test-outs/:id/answers`, `POST /test-outs/:id/finish` in `lessonactivity/testout.go`. The pool is the lesson's exercises that stand alone: no SPEAK, no checkpoint lessons, and from LISTENING/READING only items with their own audio (dictation, numbers, gap fill); 6 items drawn round-robin by skill. A pass (≥ 90) marks every required activity passed with the test score, completes the lesson without the lesson XP, gives 10 XP (`LESSON_TEST_OUT`) and unlocks the next lesson; wrong answers go to the mistake log and grammar progress. `GET /lessons/:id/activities` returns `testOut` (available, reason, today's status). Frontend: banner "Tôi biết rồi" in the Lesson Player, page `/lessons/:lessonId/test-out` (intro → items → result with "Học bài tiếp theo").
+
+### Task 79 - Skip a Week
+
+Requirements:
+
+- The week's checkpoint can be opened from the first lesson of the week. Taken early, its pass mark is 85; passing marks all lessons of the week done and unlocks the next week. One early attempt per day.
+- Roadmap shows "Kiểm tra vượt tuần" on the current week.
+
+Status: done. `lessonactivity/weekskip.go`: a week's checkpoint (last lesson of a CORE topic with a CHECKPOINT activity) opens while its lessons are not all done, once the week has started (first lesson open). Opened early, the checkpoint's pass mark is 85 (`WeekTestOutPassScore`) and its role-play must still be done without hints; the first answer of each early attempt records a `lesson_test_outs` row for the day, so a second attempt the same day gets `TEST_OUT_USED_TODAY`. A pass marks every lesson of the week completed (required activities passed with the checkpoint score, no lesson XP), completes the checkpoint and unlocks the next week. `GET /lessons/:id/activities` returns `weekTestOut` (pass score, today's status); `GET /roadmap` topics and `GET /topics/:id` return `weekTestOutLessonId`. Frontend: "Kiểm tra vượt tuần" under the current week on the roadmap, a card on the week page, and a banner in the Lesson Player.
+
+## 24. Milestone 23 - A1 Weeks 5-8
+
+### Task 80 - Lesson Targets from Content
+
+Requirements:
+
+- The dashboard targets (lessons, checkpoints) are counted from the level's published CORE lessons instead of the fixed 36/4, so A1 becomes 72/8 when weeks 5-8 are imported.
+- `build_scenarios.py` handles weeks 5-8 (72 + 8 scenarios).
+
+Status: done. `foundation` summary: `lessons.target` = published situation lessons of the level and the checkpoint count = published checkpoints (no fixed 36/4); the "situations" goal uses that number. `build_scenarios.py` builds any weeks in `WEEKS` and refuses a week without its checkpoint role-play; `check_import.py` checks every `week-N.json` present (weeks 1-8).
+
+### Task D18-D21 - A1 Weeks 5-8
+
+- Grammar bundle: add A1 points G10-G14 (Wh- questions, pronouns and possessives, some/any + How much/many, like + -ing / would like, imperatives + Let's) to `a1-grammar.json` with theory cards and practice banks.
+- One task per week (spec §2.3 table): 9 lessons with the week's new point(s) and review of G1-G9 + checkpoint, longer dialogues (≤ 60 s) and texts (≤ 120 words), writing prompts, scenarios, audio manifest; import and `check_import.py` clean.
+
+Status: Week 5 done (D18). `a1-grammar.json` has G10-G14 (14 cards). `build_week5.py` → `week-5.json`: Home and Neighbourhood, 9 lessons + checkpoint (G10 Wh- questions, G11 pronouns and possessives), 18 passages, 302 exercises; 5 writing prompts (`w5-*`) and 9 + 1 role-plays in `build_scenarios.py` (50 scenarios). Week 6 done (D19): `build_week6.py` → `week-6.json`, Food, Clothes and Health (G12 some / any, G13 like + -ing / would like), 300 exercises, 5 prompts (`w6-*`), 60 scenarios. Week 7 done (D20): `build_week7.py` → `week-7.json`, Free Time and Travel (G14 imperatives and Let's; review G6-G8), 303 exercises, 5 prompts (`w7-*`), 70 scenarios. Week 8 done (D21): `build_week8.py` → `week-8.json`, Real Life Review (G1-G14 mixed), 304 exercises, A1 final test with 20 items, 5 prompts (`w8-*`, 40 in all), 80 scenarios. Week 4's checkpoint text now says it unlocks Week 5. A1 is 72 situation lessons + 8 checkpoints.
+
+## 25. Milestone 24 - Make the Engine Level-Aware
+
+### Task 81 - A2 Band Level and Cross-Level Unlocking
+
+Requirements:
+
+- Seed band level A2 (`band_score = 2.0`, `cefr_level = A2`) in course `foundation-english`, idempotent, in `-only-foundation`.
+- `weekgate`: the first CORE week of a level is locked until the last checkpoint of the previous level in the same course is passed (A1 Week 8 → A2 Week 1). IELTS bands unchanged.
+- Roadmap shows A2 under A1 with the lock reason "Hoàn thành A1 để mở A2".
+
+Acceptance criteria:
+
+- A user who has not passed the A1 Week 8 checkpoint sees A2 Week 1 locked; after passing it, A2 Week 1 lesson 1 opens.
+
+Status: done. `go run ./cmd/seed -only-foundation` also creates band level A2 "A2 Elementary" (`band_score` 2.0, order 2; `seedFoundationLevel`, matched by `cefr_level`). The week chain already runs over bands in course order (`weekgate.trackTopics`), so A2 Week 1 waits for the A1 Week 8 checkpoint, and that checkpoint unlocks A2 Week 1 lesson 1. New: `weekgate.WeekLockReason` gives "Hoàn thành A1 để mở A2." as the lesson lock reason when the previous week is in another level; `GET /roadmap` band levels return `lockedReason` (same text, or "Nội dung cấp này đang được soạn." when the previous level is done but the level has no open lessons), shown under the level on the roadmap. Checked with a temporary A2 test bundle (locked → unlocked after the A1 final checkpoint).
+
+### Task 82 - Remove A1 Hard-Coding
+
+Requirements:
+
+- Level comes from the lesson's band level everywhere it is now fixed to "A1": AI practice generation (`practice/generate.go`: max 12 words at A1, 15 at A2), practice focus level, short-answer and writing grading prompts (A2 rubric, spec §2.4), content import defaults (`cefrLevel` from the bundle, else the topic's level).
+- Writing validation and prompts accept 8-12 sentences when the activity sets them.
+- Checkpoints accept `itemCount` 20 for review weeks.
+- Unit tests for the A1/A2 rules.
+
+Status: done. New `internal/shared/cefr`: `Normalize`, `MaxSentenceWords` (A1 12, A2 15, B1 20) and `WritingRubric` per level. AI practice uses the level of the grammar point, otherwise the level of the lesson the learner studied last (`practice.learnerLevel`), and the matching sentence limit. Writing grading and rewrite checks list the grammar points of the learner's level and below (from `grammar_points`) and add the level rubric (A2: 8-12 sentences, tense consistency, linking words). Lesson-level fallbacks use `cefr.Default`. Content import sets a lesson's band range from its band level (A2 → 2.0-2.5, was fixed 1.0-1.5); Whisper passage drafts and PDF extraction take `cefrLevel` (default A1). Writing prompts already accept any `minSentences`/`maxSentences`, and checkpoints any `itemCount` (20 for review weeks).
+
+### Task 83 - Foundation Dashboard per Level
+
+Requirements:
+
+- `/foundation` gets A1 / A2 tabs (default: the level of the next lesson); `GET /foundation/summary?level=A2` returns the same shape with A2 targets.
+- "A2 reached" checklist from spec §1.1; study hours (sum of time in lessons) against the 90-100 h target.
+
+Status: done. `GET /foundation/summary` without `level` returns the learner's current level (first level with an unfinished situation lesson) and adds `levels` (tabs: level, title, current, lessons) and `studyTime` (estimated minutes vs 90-100 h). Study time = answers in the level's lessons grouped into sittings (gaps up to 5 min count, a new sitting counts 1 min) + finished role-plays of the level (≤ 20 min each) + completed writings (10 min each). A2 checklist (6 goals, spec §1.1): past-story role-plays (`a2-w1-*`), experience/work role-plays (`a2-w2-*`, `a2-w3-*`), situations, listening + reading, A2 pronunciation activities (connected speech), 3 writings of 8+ sentences without tense mistakes (A2 tense slugs `g15-past-continuous`, `g16-used-to`, `g17-present-perfect`, `g18-perfect-vs-past`, `g22-first-conditional` — use these in the A2 grammar bundle). `/foundation` shows A1 / A2 tabs ("đang học", "sắp có"), a study-time card and a note while a level has no lessons; the sidebar item is now "Foundation".
+
+## 26. Milestone 25 - A2 Content Tools
+
+### Task 84 - Content Kit for A2
+
+Requirements:
+
+- `lesson_kit.py` takes the level (`start_week(level="A2", ...)`): slugs, vocabulary prefix, sentence-length check (≤ 15 words), listening rate 0.95 in the audio manifest.
+- `content/a2/` with `build_grammar.py`, `build_sounds.py`, `build_scenarios.py`, `build_weekN.py`, `check_import.py` (A2 bundle list).
+- `generate_lesson_audio.sh` accepts the content folder and speaking rate.
+
+Status: done. `lesson_kit.start_week(…, level="A2")` sets the slug prefix (`a2-w1-l1-dialogue`), the audio folder (`/audio/a2/…`), the bundle's `cefrLevel` and the passage source; `finish` stops the build when an exercise sentence (FILL / TRANSFORM sentence, REORDER / ERROR_CORRECTION tokens, DICTATION answer) is longer than `MAX_WORDS` (A2 15; A1 is not enforced). A1 weeks 1-8 rebuild byte-identical. `content/a2/`: README (builder template, workflow, import order, A2 tense slugs), `writing_prompts.py` (own PROMPTS, A1's `writing_activity`), `check_import.py` and `generate_lesson_audio.sh` (wrappers). The shared `check_import.py` takes the level from the folder name; `generate_lesson_audio.sh [folder]` writes to `audio/<folder>` at 150 words/min for a1 and 170 (≈ 0.95) for a2. The A2 `build_grammar.py`, `build_sounds.py`, `build_scenarios.py` and week builders come with Tasks 85, D12-D17.
+
+### Task 85 - Connected-Speech Exercises
+
+Requirements:
+
+- `DICTATION` and `GAP_FILL` accept `connectedSpeech: true`: feedback shows the written form and the spoken form (e.g. *going to* → /ˈɡʌnə/) and the sound card for the rule.
+- Sound cards for the A2 rules (weak forms, linking, elision, contractions) in `a2-sounds.json`.
+
+Status: done. New phoneme kind `CONNECTED` (rule card; examples are phrases written → spoken). `content/a2/build_sounds.py` → `a2-sounds.json`: 7 cards `weak`, `linking`, `jw-link`, `contract`, `elision`, `gonna`, `h-drop` (Vietnamese "how to say it" and typical mistakes, 40 example phrases, audio in `audio_manifest_sounds.tsv`, the audio says the spoken form). DICTATION / LISTEN_GAP_FILL accept `payload.connectedSpeech = {spokenIpa, rule, noteVi}` (validated on import); the feedback shows "Viết … / Nói /…/", the note and a link to the rule card. Kit helpers `connected_dictation` / `connected_gap_fill` (tag `sound:<rule>`; mistake labels added). `/pronunciation` lists the cards under "Nói nối và nói nhanh (A2)"; the card page and lesson sound chips show them as rules. Checked with a temporary A2 lesson (removed).
+
+## 27. Milestone 26 - A2 Content
+
+### Task D11 - A2 Vocabulary
+
+- CEFR-J Wordlist A2 entries, grouped into theme topics (track `VOCABULARY`, slugs `a2-…`), with IPA, Vietnamese meaning, definition, example + translation, audio — same pipeline as D1-D4.
+
+Status: done. `content/a2-vocabulary/`: 875 new words and phrases (none repeated from A1) in 13 topics / 72 lessons that follow the A2 weeks, incl. phrasal verbs and make/do/take/get collocations; `build_a2.py` rejects A1 words, duplicates, missing IPA and examples over 15 words or without the word. `-only-foundation` now also seeds the A2 vocabulary topics and lessons (`backend/seeds/data/foundation_a2.json`) and their quizzes after the Excel import. A2 vocabulary topics are always open; the roadmap's A2 level shows why its weeks are still closed ("Hoàn thành A1 để mở A2." / "Bài học theo tuần của cấp này đang được soạn.").
+
+### Task D12 - A2 Grammar and Sounds Bundles
+
+- `a2-grammar.json`: G15-G24 theory cards and practice banks. `a2-sounds.json`: A2 sound rules and minimal pairs.
+
+Status: done. `content/a2/build_grammar.py` → `a2-grammar.json`: 10 theory cards G15-G24 (`g15-past-continuous`, `g16-used-to` with the A2 irregular verbs, `g17-present-perfect`, `g18-perfect-vs-past`, `g19-quantifiers`, `g20-obligation-possibility`, `g21-verb-ing-to`, `g22-first-conditional`, `g23-relative-clauses`, `g24-comparison-adverbs`), each with a Vietnamese summary, formula, 5 examples and 5 typical Vietnamese-learner mistakes; `orderIndex` 15-24 after A1; the build checks slugs and the 15-word limit. As in A1, each point's practice bank is written in the week builders (exercises tagged `grammar:<slug>`, D14-D25). Sounds: the connected-speech rule cards are `a2-sounds.json` (Task 85); the A2 sound focuses (/ɔː/–/ɑː/, /ʃ/–/tʃ/, clusters, schwa) use the 40 A1 sound cards and their minimal pairs in the week lessons.
+
+### Task D13 - A2 Scenarios
+
+- 72 situation scenarios + 8 checkpoint scenarios (`cefrLevel = A2`, `maxTurns = 10`), each with a small problem to solve.
+
+Status: done. `content/a2/build_scenarios.py` → `a2-scenarios.json`: 72 situation role-plays (the situations of spec §2.4, week by week) + 8 checkpoints, `cefrLevel` A2, 10 learner turns (end-of-A2 checkpoint: 12), opening lines of at most 15 words and target patterns from the week's grammar (G15-G24). Each situation ends with "Problem: …" (room not ready, lost luggage, wrong order, a gap in the CV…); the role-play prompt now tells the AI partner to raise the problem and let the learner solve it (`aiconversation/prompt.go`, only when the situation has a problem), and the task ends with "and solve the problem" so the report checks it. Groups "A2 · Week N · …", listed after A1 (`orderIndex` 101+). Model dialogues are linked once the week bundles exist (`BUILT_WEEKS`).
+
+### Task D14-D17 and D22-D25 - A2 Weeks 1-8
+
+- One task per week (D14-D17 = weeks 1-4, D22-D25 = weeks 5-8): 9 lessons + checkpoint, writing prompts, audio manifest; import and `check_import.py` clean. Weeks 4 and 8 are review weeks with 20-item checkpoints.
+
+Status: Week 1 done (D14). `content/a2/build_week1.py` → `week-1.json`: Past and Stories, 9 lessons of about 75 minutes + checkpoint (G15 past continuous + when / while, G16 used to and the A2 irregular verbs, spiral review of G8 past simple), 18 passages (dialogues of 180-210 words ≈ 65-75 s, each with an inference question and weak was / were or used to dictation; texts of 150-175 words incl. an email, a review, a notice and a profile), 426 exercises (every expected answer checked against the grader), 5 writing prompts `w1-*` (8-12 sentences, model answers of about 100 words) and the 9 + 1 role-plays linked (`BUILT_WEEKS = {1}`). New passage genres REVIEW, AD and RULES (spec §2.4 A2 texts). `lesson_kit`: A2 role-play instructions mention the problem to solve; `--vocab` takes several rows files separated by commas. Week 2 done (D15): `build_week2.py` → `week-2.json`, Experiences (G17 present perfect with ever / never, just / already / yet, been / gone; spiral review of G8 and G15), 18 passages (dialogues of 175-205 words, texts of 150-170 words incl. reviews, a schedule and an airline notice), 422 exercises (all expected answers checked), connected speech: contractions I've / she's / hasn't and h-dropping in have / has; 5 prompts `w2-*`; role-plays linked (`BUILT_WEEKS = {1, 2}`). Week 3 done (D16): `build_week3.py` → `week-3.json`, Work (G18 present perfect or past simple, for / since, How long…?; review of G16-G17), 18 passages (dialogues of 175-215 words, texts of 150-160 words incl. a job advert, office rules and a bank advert), 417 exercises (all expected answers checked), linking and question intonation; 5 prompts `w3-*`; role-plays linked (`BUILT_WEEKS = {1, 2, 3}`). Week 4 done (D17): `build_week4.py` → `week-4.json`, Review 1 (G15-G18 mixed in longer situations: stolen phone, insurance claim, travel story, customer service follow-up, course, medical history, reunion, a guest, my year so far), sounds /ɔː/–/ɑː/ and -ed endings, 5 prompts `w4-*`. The checkpoint is the mid-A2 test: 20 items drawn from weeks 1-4 (`review_pool` copies the grammar and sound items of week-1..3.json, so build weeks 1-3 first); 719 exercises incl. the pool, all lesson answers checked. Week 5 done (D22): `build_week5.py` → `week-5.json`, Home and Food (G19 quantifiers, G21 verb + -ing / to V; review of A1 G12-G13), 18 passages incl. an ad, a recipe, building rules and an app review, 416 exercises (all lesson answers checked), sounds: /str/ /spl/ /skr/ clusters, weak to and of; 5 prompts `w5-*`. Week 6 done (D23): `build_week6.py` → `week-6.json`, Rules, Health and Services (G20 have to / don't have to / mustn't + might / could; review of A1 G7), 18 passages incl. staff and building rules, medicine instructions and a warranty, 411 exercises (all lesson answers checked), sounds: can / can't in fast speech, silent letters, /ʃ/–/tʃ/; 5 prompts `w6-*`. Week 7 done (D24): `build_week7.py` → `week-7.json`, Plans and People (G22 first conditional + when / as soon as / unless, G23 relative clauses who / which / that / where with TRANSFORM sentence-joining; review of A1 G9 and G14), 18 passages, 410 exercises (all lesson answers checked), sounds: contrastive sentence stress, intonation in lists, offers and choices; 5 prompts `w7-*`. Week 8 (D25) is built: 9 lessons plus the end-of-A2 test (20 random items from weeks 5-8 and a 12-turn role-play), 713 exercises, 5 writing prompts; all A2 weeks are now in a2-scenarios.json.
+
+## 28. Milestone 27 - A2 Completion
+
+### Task 86 - Level Completion
+
+Requirements:
+
+- Passing the last checkpoint of a level marks it done on the dashboard (badge + date) and the roadmap (A1 and A2).
+
+Status: done. A level is done when its final checkpoint — the last lesson of its last CORE week (A1 Week 8, A2 Week 8) — is completed; nothing new is stored. `weekgate.CompletedLevel` / `LevelCompletions` find it; `GET /roadmap` returns `completedAt` on each CEFR band (the roadmap header shows "Đã hoàn thành" and "Hoàn thành A2 ngày dd/mm/yyyy"), `GET /dashboard/summary` returns `completedLevels` [{level, title, completedAt}] (a badge per level under the greeting), and completing the final checkpoint returns `lesson.completedLevel` so the result screen congratulates the learner. Checked end to end for A1 and A2 (the mid-A2 test does not count).
+
+### Task 87 - A1 Extension and A2 QA and Study Run
+
+Checklist:
+
+- Every lesson of A1 weeks 5-8 and A2 can be completed end-to-end; fast-track tests and connected-speech feedback are correct.
+- Full study run by the learner; content fixes logged and applied.
+
+Status: automated QA done; the learner's study run is next. Checked on a fresh database copy with new learners:
+
+- Content links (A1 weeks 5-8, A2 weeks 1-8): every vocabulary, grammar, scenario and passage slug resolves, every audio URL is in a manifest, no duplicate exercises or options, sentence limits respected (2 A1 stretch items of 13 words kept).
+- End-to-end through the API: all 160 CORE lessons from A1 Week 1 to A2 Week 8 in order, 3,143 answers all graded correct, 255 checkpoint items; each lesson stays locked until the previous one is done, each week until its checkpoint, A2 until the A1 final test; A1 and A2 are then marked done on the dashboard and roadmap (Task 86). Checkpoint role-plays were recorded as finished sessions (the AI was not called).
+- Fast track: lesson test-out (6 items; a pass completes the lesson with 10 XP and opens the next one; a fail logs the mistakes, keeps the next lesson locked and refuses a second try the same day); week test-out at 85 (week done, next week open; second early try the same day refused); all 16 weeks of A1 and A2 skipped with week tests, which also completes both levels; 72 A2 lesson test-outs passed (items drawn include connected-speech dictation, numbers, gap fill, stress and error correction).
+- Connected speech: 234 items, all 7 rule cards present. Fix: dictation typed as heard (`I'm gonna…`, `wanna`) or without apostrophes (`Im`, `dont`) was graded wrong; normalisation now accepts them (spec §5.2), and the A2 notes say gonna / wanna are fine in dictation but not in writing (`week-5.json`, `week-8.json`, `a2-sounds.json` rebuilt).
+- UI (Playwright): every exercise of 15 lessons (one per week of A1 5-8 and A2 1-8, plus the A1 final, mid-A2 and end-of-A2 tests) answered by clicking and typing: all graded correct, no page errors; an unfinished attempt resumes where it stopped; no horizontal scroll at phone width.
+
+Study run (learner): re-import `week-5.json`, `week-8.json` and `a2-sounds.json`, generate the lesson audio, then study and note anything odd (audio, a hard or unnatural sentence, an answer that should be accepted, an AI partner that drifts) with the lesson name; the fixes are logged here.
+
+# Part 4 - B1 Intermediate (Bridge to IELTS)
+
+Goal of Part 4: B1 in 16 weeks (about 190-200 hours, Cambridge guided learning hours 350-400 from zero), with about 1,400 new words and phrases and grammar G25-G39, so the learner can move on to the IELTS course (B1 ≈ IELTS 4.0-5.0). Everyday situations stay the core; IELTS task shapes (long texts with True / False / Not Given and matching headings, the long turn, the opinion essay) come in step by step. Spec: `docs/foundation-spec.md` §1.2, §2.5, §2.6. Same conventions as Parts 2-3; B1 content prefix `b1-`, built in `content/b1/` with the shared `lesson_kit.py`. Start after Task 87.
+
+## 29. Milestone 28 - B1 Level in the Engine
+
+### Task 88 - B1 Band Level
+
+Requirements:
+
+- Seed the "B1 Intermediate" band level (`cefr_level = B1`, `band_score = 3.0`) in the Foundation course; B1 Week 1 opens when the A2 final test is passed; vocabulary topics always open.
+- `cefr` package: B1 writing rubric (paragraphs, range of tenses, linking words, opinions with reasons, word count); content import sets B1 lessons' band range (3.0-3.5).
+- `lesson_kit.py`: B1 role-play instructions (12 turns, follow-up why / how, one polite disagreement), sentence limit 20, B1 passage length checks.
+
+Status: done. `go run ./cmd/seed -only-foundation` adds "B1 Intermediate" (`cefr_level` B1, `band_score` 3.0, range 3.0-3.5, order 3) without topics; until content is imported the roadmap shows "Nội dung cấp này đang được soạn." and the Foundation tab "B1 · sắp có". The weekgate rule opens B1 Week 1 after the A2 final test and imported B1 lessons get the 3.0-3.5 range (checked with a throw-away B1 bundle, then removed). Role-play rule for B1 (§6.1): max 20 words, follow-up why / how, one polite disagreement. `cefr.WritingRubric("B1")`: 2-4 paragraphs, 120-150 / 150-180 words, range of tenses, linking words, reasons for opinions; `cefr.StudyHours`: A1 and A2 90-100 h, B1 180-200 h. Foundation dashboard: study target per level, and a locked level shows its reason ("Hoàn thành A2 để mở B1.") instead of "Học tiếp" (the A2 tab had the same problem before A1 was done); the goals card is hidden while a level has no goals (B1 goals come with Task 93). `lesson_kit.py`: B1 role-play instructions, `PASSAGE_WORDS` per level (A2 listening 170-260 / reading 150-250, B1 300-450 / 250-400) checked when a week is built (all A2 weeks pass unchanged).
+
+### Task 89 - Long Turn (IELTS Speaking Part 2 Shape)
+
+Requirements:
+
+- New exercise type `LONG_TURN`: topic card (title, 3-4 prompts, optional useful phrases), 60 s preparation timer, recording of 1-2 minutes.
+- Backend transcribes the recording and returns AI feedback (JSON schema): fluency and coherence, vocabulary, grammar, pronunciation (word level), speaking time, a corrected version of 2-3 sentences, Vietnamese comments; mistakes go to the mistake log. Counts against the AI quota.
+- Can be used inside a SPEAKING activity and in the week 8 and 16 checkpoints; content import validates it.
+
+Status: done. Exercise type `LONG_TURN` (payload: title, 2-5 prompts, optional phrases, prepSeconds 60, minSeconds 60, maxSeconds 120, at most 180; answer: optional minScore 60). `POST /exercises/:exerciseId/long-turn` takes the WAV (or a typed talk when there is no microphone), transcribes it, asks the AI for fluency and coherence, vocabulary and grammar (1-10), missed prompts, up to 8 mistakes, 2-3 better sentences and a Vietnamese comment, adds a pronunciation estimate from the transcription confidence, caps fluency when the talk is shorter than minSeconds, stores `long_turn_attempts` and logs the mistakes (spec §6.8). The answer `{ "attemptId" }` is correct at minScore or more. Quota `AI_LONG_TURN_DAILY_LIMIT` (20). Checkpoints always give their long turns after the drawn items; lesson test-outs never use them; import accepts them only in SPEAKING and CHECKPOINT activities. Frontend: topic card → 1 minute preparation with notes (or "Nói ngay") → recording with timer, minimum marker and level meter (auto stop at maxSeconds) → report (score, time, words per minute, four criteria, missed prompts, mistakes, better sentences, transcript) with "Nói lại" before checking; typed fallback with a word target. Checked with a fake OpenAI endpoint: recorded and typed talks, short / silent recordings, wrong attempt, locked lesson, checkpoint draw, and the whole flow in the browser with a fake microphone.
+
+### Task 90 - Paragraph Writing and Essays
+
+Requirements:
+
+- Writing prompts accept `minWords` / `maxWords` and an optional paragraph plan (e.g. introduction, body 1, body 2, conclusion) shown as the frame; the editor shows a live word count and paragraph count.
+- B1 grading adds paragraphing and coherence; the feedback marks which paragraph each mistake is in.
+
+Status: done. WRITING content takes `minWords` / `maxWords` (30-400) and `paragraphPlan` (2-6 steps of title, hintVi, frame) besides the sentence limits (spec §4.1); import validates them and `writing_prompts.writing_activity` passes them through (A1-A2 bundles unchanged). A word-count text is graded from 70% of minWords to 150% of maxWords; the grader receives the length rule, the plan, the word and paragraph counts and the paragraphs numbered, and coherence now covers one idea per paragraph. The report adds `paragraphNotes` (paragraph tasks only), `wordCount`, `paragraphCount` and `paragraph` on each mistake. Frontend: the plan as numbered paragraph cards with their frames (the paragraph being written is highlighted), live word and paragraph counters, a larger editor, "Đoạn N" on the selected mistake and "Nhận xét từng đoạn" under the text. Checked with a fake AI endpoint (B1 essay in the browser) and an A2 sentence prompt (unchanged).
+
+### Task 91 - Longer Passages and IELTS-Style Question Sets
+
+Requirements:
+
+- Passage limits per level in content validation (B1: dialogues up to about 450 words, texts up to 400 words); monologue genres for listening (ANNOUNCEMENT, TALK, PODCAST, VOICEMAIL).
+- Reading view numbers paragraphs (A, B, C…) for matching headings; True / False / Not Given items show the three fixed options and a short explanation of "Not Given".
+- Listening audio at rate 1.0 for B1.
+
+Status: done. New passage genres ANNOUNCEMENT, TALK, PODCAST, VOICEMAIL (listening, `PassageGenre.IsListening`) and REPORT, BLOG, GUIDE (reading), in the importer, the reading view labels and the passage import page. `cefr.MaxPassageWords` per level (A1 150; A2 300 listening / 280 reading; B1 450 / 400; later 700 / 600): a longer passage gets an import warning, not an error, since real recordings run longer (all A1-A2 passages are within). `MULTIPLE_CHOICE` formats `TFNG` (fixed options T / F / NG, validated; three columns and a one-line explanation of Not Given) and `HEADING` (paragraph letter + at least 3 headings; a "Chọn tiêu đề đúng cho đoạn B" badge). `content.paragraphLabels` letters the reading passage's paragraphs A, B, C…. B1 audio: `generate_lesson_audio.sh` defaults to 185 words/min for b1, and `lesson_kit` gives B1 listening the speeds 0.85 / 1.0 (A1-A2 bundles unchanged). Checked with a throw-away B1 bundle (warning on a 468-word podcast; headings and TFNG answered in the browser), then removed.
+
+## 30. Milestone 29 - B1 Content Tools
+
+### Task 92 - Content Kit for B1
+
+Requirements:
+
+- `lesson_kit` helpers for TFNG sets, matching headings, note completion, long-turn cards and essay prompts; `review_pool` shared by all levels (used for weeks 4, 8, 12, 16).
+- Check scripts (passage lengths, error-correction preview, answer self-check) take the level's limits.
+
+Status: done. `lesson_kit.py`: `tfng`, `headings` (one item per paragraph, one shared shuffled list i, ii, iii…; `reading()` letters the paragraphs and stops on a missing one), `note_completion` (`LISTEN_GAP_FILL` with `format: NOTES` on the activity's passage, answers within maxWords; import accepts it without its own audio), monologue `listening(…, genre=…)` (slug `-listening`, no speaker labels), `long_turn` / `long_turn_activity`, shared `review_pool` (A2 weeks 4 and 8 now use it), passage lengths checked by genre (`LISTENING_GENRES`); `writing_prompts.paragraph_plan` and the model-answer check for word-count prompts. `check_week.py` checks any built week against its level (passage lengths and seconds, long sentences, error-correction preview, TFNG / heading / notes items, long turns, writing prompts); the expected answers are graded by the import preview (`check_import.py`). Frontend: notes items are shown left-aligned with wider blanks and the word limit. All A1 and A2 bundles rebuild byte for byte; a throw-away B1 week built with every new helper passed `check_week.py`, imported without warnings and played in the browser, then was removed.
+
+## 31. Milestone 30 - B1 Content
+
+### Task D26 - B1 Vocabulary
+
+Requirements:
+
+- About 1,400 entries in about 16 topics: about 1,100 B1 words not in A1-A2 and about 300 phrasal verbs and collocations; IPA, Vietnamese meaning, example of at most 20 words, audio manifest; same checks as the A2 builder.
+
+Status: done. `content/b1-vocabulary`: 1,393 entries in 16 topics and 114 lessons (7-16 words each), all new against A1-A2, about 300 of them phrasal verbs, collocations and fixed phrases (topics 15-16 plus 2-4 per lesson elsewhere); American spelling and IPA, Vietnamese meaning, simple English definition, own example of at most 20 words with its Vietnamese translation. Headwords were picked with the *English Vocabulary in Use* index as a reference list plus our own IELTS-topic additions; no text from the book is used and lessons do not follow its units (README). `build_b1.py` (A2 builder with A1+A2 duplicate check and the 20-word limit) builds `b1_vocabulary_import.xlsx`, `audio_manifest.tsv` and `backend/seeds/data/foundation_b1.json`; the foundation seed now creates the B1 topics and lessons and their quizzes. Checked: build with 0 problems, seed → import (1,393 rows, 0 invalid) → seed, 570 B1 quiz questions, B1 vocabulary topics open on the roadmap while the B1 weeks still show "Bài học theo tuần của cấp này đang được soạn."; backend tests pass.
+
+### Task D27 - B1 Grammar and Sounds Bundles
+
+Requirements:
+
+- Theory cards G25-G39 (Vietnamese summary, formula, 5 examples, 5 typical Vietnamese-learner mistakes); `b1-sounds.json` with the B1 sound rules (weak forms of had / would / been, stress shift in word families, compound and phrasal verb stress, chunking, intonation for feelings).
+
+Status: done. `content/b1/build_grammar.py` → `b1-grammar.json`: 15 theory cards G25-G39 (`g25-narrative-tenses`, `g26-future-forms`, `g27-present-perfect-continuous`, `g28-passive-simple`, `g29-passive-perfect-modal`, `g30-modals-deduction`, `g31-second-conditional`, `g32-reported-statements`, `g33-reported-questions`, `g34-non-defining-relatives`, `g35-phrasal-verbs`, `g36-third-conditional`, `g37-wish`, `g38-used-to-be-used-to`, `g39-linking-contrast`), each with a Vietnamese summary, formula, 5 examples and 5 typical Vietnamese-learner mistakes; `orderIndex` 25-39; the build checks slugs and the 20-word limit. g25, g26, g27, g31 and g36 are tense points on the dashboard (`tenseTags`). As in A1-A2, practice banks come with the week builders. `content/b1/build_sounds.py` → `b1-sounds.json`: 12 CONNECTED cards (`weak-aux`, `modal-have`, `future`, `ing-ending`, `fam-stress`, `compound`, `phrasal`, `chunking`, `reported`, `feelings`, `contrast`, `rhythm`; 67 example phrases with IPA and audio manifest; `orderIndex` 201+), mapped to the weeks in `content/b1/README.md`. `/pronunciation` now groups rule cards by level (A2 101+, B1 201+: "Nói tự nhiên: trọng âm, ngắt nghỉ, ngữ điệu (B1)"), the card badge shows the level, and the mistake log has Vietnamese labels for the B1 card tags. Also `content/b1/README.md`, `check_import.py` and `generate_lesson_audio.sh` (185 words/min). Checked: both bundles import with 0 errors (15 + 12 created), the cards and grammar pages render, backend tests, `tsc` and eslint pass.
+
+### Task D28 - B1 Scenarios
+
+Requirements:
+
+- 144 situation role-plays + 16 checkpoints, `cefrLevel` B1, 12 learner turns (14 for weeks 8 and 16), each with a problem or a point of disagreement; long-turn topic cards for weeks 8-16.
+
+### Task D29-D44 - B1 Weeks 1-16
+
+Requirements:
+
+- One task per week (D29 = Week 1 … D44 = Week 16) following §2.6: 9 lessons of about 75 minutes + checkpoint, 18 passages, 5 writing prompts, role-plays linked; weeks 4, 8, 12 and 16 are review weeks (20-item checkpoints; week 8 = mid-B1 test, week 16 = end-of-B1 test).
+
+## 32. Milestone 31 - B1 Completion
+
+### Task 93 - Hand-Off to IELTS
+
+Requirements:
+
+- B1 goals checklist on the Foundation dashboard (spec §1.2), like A1 and A2.
+- After the end-of-B1 test: a result page with the level badge, an estimated IELTS range from the B1 tests and long turns, and a button that switches the active course to the IELTS roadmap at the matching band.
+
+### Task 94 - B1 QA and Study Run
+
+Checklist:
+
+- Every B1 lesson can be completed end-to-end; long-turn and essay feedback are useful and within the AI quota; IELTS-style sets are graded correctly.
+- Full study run by the learner; content fixes logged and applied.

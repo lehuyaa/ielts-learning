@@ -31,7 +31,7 @@ const navigationItems = [
     match: (pathname: string) => pathname === "/dashboard",
   },
   {
-    label: "A1 Foundation",
+    label: "Foundation",
     to: "/foundation",
     icon: GraduationCap,
     match: (pathname: string) => pathname === "/foundation",

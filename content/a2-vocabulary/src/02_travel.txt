@@ -1,0 +1,81 @@
+## a2-travel-and-experiences | Travel & Experiences | Sân bay, khách sạn, tham quan, hành lý thất lạc và chia sẻ trải nghiệm | plane | blue
+### At the Airport
+flight|noun|chuyến bay|a journey in a plane|Our flight leaves at 6 a.m.|Chuyến bay của chúng tôi cất cánh lúc 6 giờ sáng.
+luggage|noun|hành lý|the bags you take on a trip|I only have one piece of luggage.|Tôi chỉ có một kiện hành lý.
+boarding pass|noun|thẻ lên máy bay|the card you show to get on a plane|Please show your boarding pass at the gate.|Vui lòng xuất trình thẻ lên máy bay ở cửa ra.
+gate|noun|cổng, cửa ra máy bay|the door at an airport where you get on a plane|The flight to Hanoi leaves from gate 12.|Chuyến bay đi Hà Nội khởi hành ở cửa số 12.
+departure|noun|sự khởi hành|the act of leaving a place|Check the departure board for your gate.|Hãy xem bảng khởi hành để biết cửa ra.
+arrival|noun|sự đến nơi|the act of reaching a place|Our arrival time is 10:30.|Giờ đến của chúng tôi là 10:30.
+delay|noun|sự chậm trễ|a time when something is later than planned|There is a two-hour delay.|Chuyến bay bị trễ hai tiếng.
+cancel|verb|hủy|to say that a planned thing will not happen|They canceled our flight because of the storm.|Họ hủy chuyến bay của chúng tôi vì cơn bão.
+take off|phrasal verb|cất cánh|(a plane) to leave the ground|The plane took off on time.|Máy bay cất cánh đúng giờ.
+land|verb|hạ cánh|(a plane) to come down to the ground|We landed in Bangkok at noon.|Chúng tôi hạ cánh ở Bangkok lúc trưa.
+customs|noun|hải quan|the place where officers check your bags|We waited at customs for an hour.|Chúng tôi chờ ở hải quan một tiếng.
+security|noun|khu kiểm tra an ninh|the place where they check you and your bags|Take your laptop out at security.|Hãy lấy laptop ra ở khu kiểm tra an ninh.
+passenger|noun|hành khách|a person who travels in a car, bus or plane|All passengers must wear a seat belt.|Tất cả hành khách phải thắt dây an toàn.
+aisle|noun|lối đi (giữa các hàng ghế)|the space between rows of seats|Can I have an aisle seat, please?|Cho tôi ghế cạnh lối đi được không?
+### Journeys & Transport
+journey|noun|hành trình, chuyến đi|traveling from one place to another|The journey takes three hours by train.|Hành trình mất ba tiếng bằng tàu hỏa.
+abroad|adverb|ở nước ngoài|in or to another country|Have you ever traveled abroad?|Bạn đã bao giờ đi nước ngoài chưa?
+destination|noun|điểm đến|the place you are going to|Da Nang is a popular destination.|Đà Nẵng là một điểm đến nổi tiếng.
+platform|noun|sân ga|the place where you get on a train|The train leaves from platform 3.|Tàu khởi hành từ sân ga số 3.
+return ticket|noun|vé khứ hồi|a ticket to go somewhere and come back|A return ticket to Hue, please.|Cho tôi một vé khứ hồi đi Huế.
+one-way|adjective|một chiều|for going to a place but not coming back|I bought a one-way ticket.|Tôi đã mua vé một chiều.
+traffic jam|noun|tắc đường|a long line of cars that cannot move|We were stuck in a traffic jam for an hour.|Chúng tôi bị kẹt xe một tiếng.
+rent|verb|thuê|to pay money to use something|We rented a motorbike for three days.|Chúng tôi thuê xe máy ba ngày.
+seat belt|noun|dây an toàn|a belt in a car or plane that keeps you safe|Please fasten your seat belt.|Vui lòng thắt dây an toàn.
+crowded|adjective|đông đúc|full of people|The train was very crowded.|Tàu rất đông người.
+on time|phrase|đúng giờ|at the planned time|The bus arrived on time.|Xe buýt đến đúng giờ.
+timetable|noun|lịch trình, thời gian biểu|a list of times when buses or trains leave|Check the timetable before you go.|Hãy xem lịch chạy xe trước khi đi.
+### At the Hotel
+reception|noun|quầy lễ tân|the desk in a hotel where you check in|Please leave your key at reception.|Vui lòng để lại chìa khóa ở quầy lễ tân.
+receptionist|noun|lễ tân|a person who works at reception|The receptionist gave us a map.|Lễ tân đưa cho chúng tôi một tấm bản đồ.
+reservation|noun|đặt chỗ|an arrangement to keep a room or table for you|I have a reservation for two nights.|Tôi đã đặt phòng hai đêm.
+single room|noun|phòng đơn|a hotel room for one person|A single room costs fifty dollars.|Phòng đơn giá năm mươi đô.
+double room|noun|phòng đôi|a hotel room with one big bed for two people|We'd like a double room, please.|Chúng tôi muốn một phòng đôi.
+available|adjective|còn trống, sẵn có|free to use or buy|Are there any rooms available tonight?|Tối nay còn phòng trống không?
+view|noun|tầm nhìn, cảnh|what you can see from a place|Our room has a view of the sea.|Phòng chúng tôi nhìn ra biển.
+balcony|noun|ban công|a small area outside a window, above the ground|We had breakfast on the balcony.|Chúng tôi ăn sáng ngoài ban công.
+check out|phrasal verb|trả phòng|to pay and leave a hotel|We must check out before twelve.|Chúng tôi phải trả phòng trước mười hai giờ.
+facilities|noun|tiện nghi|rooms and equipment for people to use|The hotel has good facilities.|Khách sạn có tiện nghi tốt.
+included|adjective|đã bao gồm|part of the price|Is breakfast included?|Có bao gồm bữa sáng không?
+wifi|noun|wifi, mạng không dây|a way to connect to the internet without wires|What is the wifi password?|Mật khẩu wifi là gì?
+complain|verb|phàn nàn|to say that something is wrong or not good|We complained about the noise.|Chúng tôi phàn nàn về tiếng ồn.
+### Sightseeing
+sightseeing|noun|tham quan|visiting famous places as a tourist|We went sightseeing in Hoi An.|Chúng tôi đi tham quan Hội An.
+tour|noun|chuyến tham quan|a trip to visit several places|We took a boat tour of Ha Long Bay.|Chúng tôi đi tour thuyền vịnh Hạ Long.
+guide|noun|hướng dẫn viên|a person who shows tourists around|Our guide spoke very good English.|Hướng dẫn viên của chúng tôi nói tiếng Anh rất giỏi.
+souvenir|noun|quà lưu niệm|a thing you buy to remember a place|I bought some souvenirs for my family.|Tôi mua vài món quà lưu niệm cho gia đình.
+sight|noun|cảnh đẹp, điểm tham quan|a famous place that tourists visit|We saw all the sights in one day.|Chúng tôi xem hết các điểm tham quan trong một ngày.
+historic|adjective|có tính lịch sử|important in history|Hue is a historic city.|Huế là một thành phố lịch sử.
+ancient|adjective|cổ xưa|very old|We visited an ancient temple.|Chúng tôi tham quan một ngôi đền cổ.
+local|adjective|địa phương|of the area near you|Try the local food.|Hãy thử đồ ăn địa phương.
+entrance|noun|lối vào|the door or gate where you go in|Let's meet at the main entrance.|Hẹn gặp nhau ở lối vào chính.
+exit|noun|lối ra|the door or gate where you go out|Where is the exit?|Lối ra ở đâu?
+admission|noun|phí vào cửa|the money you pay to go into a place|Admission is free on Sundays.|Chủ nhật vào cửa miễn phí.
+queue|noun|hàng (người xếp hàng)|a line of people waiting|There was a long queue for tickets.|Có một hàng dài người mua vé.
+backpack|noun|ba lô|a bag you carry on your back|I put my camera in my backpack.|Tôi để máy ảnh trong ba lô.
+### Lost Luggage & Travel Problems
+missing|adjective|bị mất, thất lạc|not in the right place and cannot be found|One of my bags is missing.|Một túi của tôi bị thất lạc.
+lost property|noun|phòng đồ thất lạc|a place where you can find things people have lost|Ask at the lost property office.|Hãy hỏi ở phòng đồ thất lạc.
+label|noun|nhãn|a small piece of paper with information on it|My name is on the label.|Tên tôi ở trên nhãn.
+handle|noun|tay cầm|the part of a bag or door that you hold|The handle of my suitcase is broken.|Tay cầm vali của tôi bị gãy.
+wheel|noun|bánh xe|a round thing that turns under a car or bag|My suitcase has four wheels.|Vali của tôi có bốn bánh xe.
+zip|noun|khóa kéo|a metal or plastic thing that closes a bag|The zip on my bag doesn't work.|Khóa kéo túi của tôi bị hỏng.
+deliver|verb|giao (hàng)|to take something to a person or place|They will deliver the bag to your hotel.|Họ sẽ giao túi đến khách sạn của bạn.
+contents|noun|đồ bên trong|the things inside a bag or box|Can you describe the contents of the bag?|Bạn có thể mô tả đồ bên trong túi không?
+lose touch|phrase|mất liên lạc|to stop talking or writing to someone|We lost touch after school.|Chúng tôi mất liên lạc sau khi ra trường.
+compensation|noun|tiền bồi thường|money you get because something bad happened|You can ask the airline for compensation.|Bạn có thể yêu cầu hãng bay bồi thường.
+fill in|phrasal verb|điền (mẫu đơn)|to write information in the spaces on a form|Please fill in this form.|Vui lòng điền vào mẫu đơn này.
+contact number|noun|số điện thoại liên hệ|a phone number where someone can call you|Can I have your contact number?|Cho tôi xin số điện thoại liên hệ của bạn.
+### Sharing Experiences
+experience|noun|trải nghiệm, kinh nghiệm|something that happens to you; knowledge from doing things|It was an amazing experience.|Đó là một trải nghiệm tuyệt vời.
+adventure|noun|cuộc phiêu lưu|an exciting and unusual trip or activity|Our trip to the mountains was a real adventure.|Chuyến đi núi của chúng tôi là một cuộc phiêu lưu thật sự.
+amazing|adjective|tuyệt vời, đáng kinh ngạc|very surprising and good|The view from the top was amazing.|Cảnh từ trên đỉnh thật tuyệt vời.
+unforgettable|adjective|khó quên|so good that you will always remember it|It was an unforgettable holiday.|Đó là một kỳ nghỉ khó quên.
+recommend|verb|giới thiệu, gợi ý|to say that something is good|I recommend this restaurant.|Tôi gợi ý nhà hàng này.
+worth|adjective|đáng (làm gì)|good enough to do or see|The museum is worth a visit.|Bảo tàng này đáng để ghé thăm.
+memorable|adjective|đáng nhớ|special and easy to remember|We had a memorable evening.|Chúng tôi có một buổi tối đáng nhớ.
+exhausted|adjective|kiệt sức|very tired|We were exhausted after the long walk.|Chúng tôi kiệt sức sau chuyến đi bộ dài.
+nervous|adjective|lo lắng, hồi hộp|a bit worried or afraid|I was nervous on my first flight.|Tôi hồi hộp trong chuyến bay đầu tiên.
+explore|verb|khám phá|to travel around a place to learn about it|We explored the old town on foot.|Chúng tôi đi bộ khám phá phố cổ.

@@ -18,6 +18,7 @@ import type {
 
 import { AudioButton } from "./AudioButton";
 import { DictationExercise } from "./DictationExercise";
+import { LongTurnExercise } from "./LongTurnExercise";
 import { choiceOptions, optionLabel, str, strList } from "./payload";
 
 export type ExerciseRendererProps = {
@@ -49,6 +50,7 @@ const renderers: Record<ExerciseType, Renderer> = {
   LISTEN_GAP_FILL: GapFillExercise,
   WORD_STRESS: WordStressExercise,
   SPEAK: SpeakExercise,
+  LONG_TURN: LongTurnExercise,
 };
 
 export function ExerciseRenderer(props: ExerciseRendererProps) {
@@ -93,9 +95,19 @@ function ChoiceExercise({ exercise, result, onChange }: ExerciseRendererProps) {
   const word = str(exercise.payload, "word");
   const sentence = str(exercise.payload, "sentence");
   const hasImages = options.some((option) => option.imageUrl);
+  const format = str(exercise.payload, "format");
+  const paragraph = str(exercise.payload, "paragraph");
 
   return (
     <div>
+      {format === "HEADING" && paragraph ? (
+        <p className="mb-4 text-center">
+          <span className="inline-flex items-center gap-2 rounded-full bg-primary/10 px-3 py-1 text-sm font-semibold text-primary">
+            <span className="flex size-6 items-center justify-center rounded-md bg-primary text-primary-foreground">{paragraph}</span>
+            Chọn tiêu đề đúng cho đoạn {paragraph}
+          </span>
+        </p>
+      ) : null}
       <ExerciseAudio exercise={exercise} />
       {ipa || word ? (
         <p className="mb-5 text-center text-2xl font-bold tracking-normal">
@@ -104,7 +116,7 @@ function ChoiceExercise({ exercise, result, onChange }: ExerciseRendererProps) {
         </p>
       ) : null}
       {sentence ? <p className="mb-5 text-center text-xl font-semibold tracking-normal">{sentence}</p> : null}
-      <div className={cn("grid gap-3", hasImages ? "grid-cols-2" : "sm:grid-cols-2")}>
+      <div className={cn("grid gap-3", hasImages ? "grid-cols-2" : format === "TFNG" ? "sm:grid-cols-3" : "sm:grid-cols-2")}>
         {options.map((option) => {
           const isChosen = chosen === option.id;
           const isCorrect = result && result.correctAnswer === option.id;
@@ -143,6 +155,12 @@ function ChoiceExercise({ exercise, result, onChange }: ExerciseRendererProps) {
           );
         })}
       </div>
+      {format === "TFNG" ? (
+        <p className="mt-4 rounded-xl bg-muted/50 p-3 text-sm text-muted-foreground">
+          <b>True</b>: bài nói đúng như câu này · <b>False</b>: bài nói ngược lại · <b>Not Given</b>: bài không nhắc
+          tới — đừng đoán theo hiểu biết của bạn.
+        </p>
+      ) : null}
     </div>
   );
 }
@@ -527,6 +545,8 @@ function GapFillExercise({ exercise, result, onChange }: ExerciseRendererProps) 
   const answered = result?.answer as { blanks?: Record<string, string> } | undefined;
   const shown = answered?.blanks ?? values;
   const parts = text.split(blankPattern);
+  const notes = str(exercise.payload, "format") === "NOTES";
+  const maxWords = Number((exercise.payload as { maxWords?: number }).maxWords ?? 0);
 
   function update(blank: string, value: string) {
     const next = { ...values, [blank]: value };
@@ -537,12 +557,20 @@ function GapFillExercise({ exercise, result, onChange }: ExerciseRendererProps) 
   return (
     <div>
       <ExerciseAudio exercise={exercise} />
-      <p className="rounded-2xl bg-muted/50 p-4 text-center text-lg leading-loose">
+      {notes && maxWords > 0 ? (
+        <p className="mb-2 text-center text-sm font-semibold text-muted-foreground">
+          Không quá {maxWords} từ mỗi chỗ trống (số viết bằng chữ số được tính là một từ)
+        </p>
+      ) : null}
+      <p className={cn("rounded-2xl bg-muted/50 p-4 text-lg leading-loose", notes ? "whitespace-pre-line text-left" : "text-center")}>
         {parts.map((part, i) =>
           i % 2 === 1 ? (
             <input
               aria-label={`Chỗ trống ${part}`}
-              className="mx-1 w-28 rounded-lg border-2 border-border bg-white px-2 py-1 text-center font-semibold outline-none focus:border-primary disabled:bg-muted"
+              className={cn(
+                "mx-1 rounded-lg border-2 border-border bg-white px-2 py-1 text-center font-semibold outline-none focus:border-primary disabled:bg-muted",
+                notes ? "w-44" : "w-28",
+              )}
               disabled={Boolean(result)}
               key={i}
               onChange={(event) => update(part, event.target.value)}

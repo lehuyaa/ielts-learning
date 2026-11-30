@@ -1,6 +1,6 @@
 """A1 writing prompts (Task D9, docs/foundation-spec.md §4.1).
 
-20 prompts over the 4 weeks, each with sentence frames and a model answer.
+5 prompts a week (40 over weeks 1-8), each with sentence frames and a model answer.
 A week's builder adds them as optional WRITING activities with
 writing_activity(PROMPTS[key]). Each prompt names the lesson it is attached to ("lesson").
 """
@@ -248,15 +248,289 @@ PROMPTS = {
         "targetVocabulary": ["a1-problem", "a1-broken", "a1-help"],
         "modelAnswer": "Dear IT team, I am writing about my laptop. Yesterday, it stopped working after an update. I tried to restart it, but the screen is still black. Can you check it this morning, please? Thank you, Minh",
     },
+
+    # Week 5 · Home and neighbourhood (G10 Wh- questions, G11 pronouns and possessives)
+    "w5-my-home": {
+        "lesson": "a1-w5-l1-describing-your-home",
+        "week": 5, "situation": "describing your home",
+        "title": "Viết: Nhà của tôi",
+        "promptVi": "Tả nhà hoặc căn hộ của bạn: ở đâu, có những phòng nào, phòng nào bạn thích nhất và vì sao.",
+        "promptEn": "Describe your home.",
+        "frame": ["I live in a ... in ...", "There are ... rooms.", "Downstairs/Upstairs there is ...", "My favourite room is ... because ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g5-there-is-prepositions", "g11-pronouns-possessives"],
+        "targetVocabulary": ["a1-apartment", "a1-bedroom", "a1-kitchen", "a1-living-room"],
+        "modelAnswer": "I live in a small apartment in Cau Giay with my wife. There are four rooms: a living room, a kitchen, a bedroom and a bathroom. The kitchen is next to the living room. My favourite room is the living room because it has a big window. We often watch films there in the evening.",
+    },
+    "w5-neighbourhood": {
+        "lesson": "a1-w5-l2-your-neighbourhood",
+        "week": 5, "situation": "your neighbourhood",
+        "title": "Viết: Khu phố của tôi",
+        "promptVi": "Giới thiệu khu phố của bạn: có gì gần nhà, đi bộ bao xa, bạn thích và không thích điều gì.",
+        "promptEn": "Write about your neighbourhood.",
+        "frame": ["I live on/in ...", "There is/are ... near my house.", "It's a ...-minute walk to ...", "I like it because ...", "The only problem is ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g5-there-is-prepositions"],
+        "targetVocabulary": ["a1-street", "a1-near", "a1-quiet", "a1-noisy"],
+        "modelAnswer": "I live on Le Van Luong Street. There is a big supermarket near my house. There are also some cafes and a small park. It's a ten-minute walk to my office. I like my neighbourhood because the people are friendly. The only problem is that it's very noisy at night.",
+    },
+    "w5-chores": {
+        "lesson": "a1-w5-l3-household-chores",
+        "week": 5, "situation": "household chores",
+        "title": "Viết: Việc nhà trong gia đình tôi",
+        "promptVi": "Viết về việc nhà trong gia đình bạn: ai làm việc gì và bao lâu một lần.",
+        "promptEn": "Who does the housework in your family?",
+        "frame": ["In my family, ...", "I usually ...", "My ... always/sometimes ...", "We ... once a week.", "Nobody likes ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g3-present-simple", "g10-wh-questions"],
+        "targetVocabulary": ["a1-clean", "a1-wash", "a1-share"],
+        "modelAnswer": "In my family, we share the housework. I usually cook dinner. My husband always does the washing-up. Our daughter tidies her room on Saturday. We clean the whole house once a week. Nobody likes ironing, so we don't do it very often!",
+    },
+    "w5-repair-request": {
+        "lesson": "a1-w5-l7-calling-a-repair-service",
+        "week": 5, "situation": "asking for a repair",
+        "title": "Viết: Nhờ sửa đồ",
+        "promptVi": "Viết tin nhắn cho chủ nhà hoặc thợ sửa: cái gì hỏng, từ khi nào, bạn ở nhà lúc nào và hỏi khi nào họ đến được.",
+        "promptEn": "Write a message to ask for a repair.",
+        "frame": ["Hi ..., this is ... from flat ...", "There is a problem with ...", "It doesn't ...", "I'm at home ...", "When can you ...?"],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g10-wh-questions", "g3-present-simple"],
+        "targetVocabulary": ["a1-broken", "a1-problem", "a1-check"],
+        "modelAnswer": "Hi Mr Long, this is Thu from flat 3C. There is a problem with the air conditioner in the bedroom. It doesn't turn on. I think it's broken. I'm at home every evening after six. When can you come to check it? Thank you!",
+    },
+    "w5-sunday": {
+        "lesson": "a1-w5-l9-a-typical-sunday",
+        "week": 5, "situation": "a typical Sunday",
+        "title": "Viết: Ngày Chủ nhật của tôi",
+        "promptVi": "Kể một ngày Chủ nhật bình thường của bạn: dậy lúc mấy giờ, làm gì buổi sáng, buổi chiều, buổi tối và với ai.",
+        "promptEn": "Describe a typical Sunday.",
+        "frame": ["On Sundays, I get up at ...", "In the morning, I ...", "In the afternoon, we ...", "In the evening, ...", "I like Sundays because ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g3-present-simple", "g11-pronouns-possessives"],
+        "targetVocabulary": ["a1-sunday", "a1-relax", "a1-together"],
+        "modelAnswer": "On Sundays, I get up at nine. In the morning, I have a long breakfast with my family. Then my son and I play football in the park. In the afternoon, we visit my parents and have dinner with them. In the evening, I prepare my clothes for Monday. I like Sundays because I can relax.",
+    },
+
+    # Week 6 · Food, clothes and health (G12 some / any, G13 like + -ing, would like)
+    "w6-favourite-dish": {
+        "lesson": "a1-w6-l1-cooking-at-home",
+        "week": 6, "situation": "cooking at home",
+        "title": "Viết: Món tôi hay nấu",
+        "promptVi": "Viết về một món bạn hay nấu ở nhà: cần những nguyên liệu gì và làm thế nào.",
+        "promptEn": "Write about a dish you often cook.",
+        "frame": ["I often cook ...", "You need some ... and some ...", "First, ...", "Then, ...", "We eat it with ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g12-some-any-quantity", "g14-imperatives-lets"],
+        "targetVocabulary": ["a1-cook-verb", "a1-egg", "a1-vegetable"],
+        "modelAnswer": "I often cook egg fried rice for my family. You need some rice, three eggs and some vegetables. First, fry the eggs in a little oil. Then, add the rice and the vegetables. Add some salt and fish sauce. We eat it with soup. My children love it!",
+    },
+    "w6-healthy-habits": {
+        "lesson": "a1-w6-l2-healthy-habits",
+        "week": 6, "situation": "healthy habits",
+        "title": "Viết: Thói quen sức khỏe của tôi",
+        "promptVi": "Viết về thói quen sức khỏe của bạn: bạn thích và ghét hoạt động gì, ăn uống và ngủ thế nào.",
+        "promptEn": "Write about your healthy (and unhealthy) habits.",
+        "frame": ["I love/like ...ing.", "I hate ...ing.", "I usually ...", "I don't ... any ...", "I want to ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g13-like-ing-would-like", "g3-present-simple"],
+        "targetVocabulary": ["a1-healthy", "a1-exercise", "a1-sleep"],
+        "modelAnswer": "I love walking, so I walk to work every day. I hate going to the gym because it's boring. I usually drink two litres of water. I don't drink any soft drinks. But I sleep only six hours, and that is not healthy. I want to go to bed earlier.",
+    },
+    "w6-what-they-wear": {
+        "lesson": "a1-w6-l5-describing-clothes",
+        "week": 6, "situation": "describing clothes",
+        "title": "Viết: Hôm nay họ mặc gì?",
+        "promptVi": "Tả quần áo của bạn và một người bạn / đồng nghiệp hôm nay: màu sắc, kiểu dáng, và bạn có thích không.",
+        "promptEn": "Describe what you and a friend are wearing today.",
+        "frame": ["Today I'm wearing ...", "My ... is wearing ...", "He/She usually wears ...", "I like ... because ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g4-present-continuous", "g6-adjectives-comparison"],
+        "targetVocabulary": ["a1-wear", "a1-shirt", "a1-shoe"],
+        "modelAnswer": "Today I'm wearing a white shirt, black trousers and brown shoes. My colleague Lan is wearing a long green dress. She usually wears jeans, but today she has a meeting. Her dress is very pretty. I like my new shoes because they are comfortable.",
+    },
+    "w6-sick-day": {
+        "lesson": "a1-w6-l8-feeling-sick-at-work",
+        "week": 6, "situation": "a sick day",
+        "title": "Viết: Email xin nghỉ ốm",
+        "promptVi": "Viết email cho quản lý: bạn bị ốm gì, hôm nay không đi làm được, ai làm thay việc của bạn và khi nào bạn quay lại.",
+        "promptEn": "Write an email to say you are sick.",
+        "frame": ["Dear ...,", "I'm sorry, but I can't come to work today.", "I have ...", "I'm going to ...", "... can ... for me.", "I hope to be back ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g4-present-continuous", "g9-future"],
+        "targetVocabulary": ["a1-sick", "a1-fever", "a1-doctor"],
+        "modelAnswer": "Dear Ms Huong, I'm sorry, but I can't come to work today. I have a fever and a bad headache. I'm going to see a doctor this morning. Nam can take my meeting at 3 p.m. I sent him the report. I hope to be back tomorrow. Best regards, Duc",
+    },
+    "w6-food-i-love": {
+        "lesson": "a1-w6-l9-food-you-like",
+        "week": 6, "situation": "food you like",
+        "title": "Viết: Món ăn tôi thích và không thích",
+        "promptVi": "Viết về món ăn bạn rất thích, món bạn không thích và món bạn muốn thử.",
+        "promptEn": "Write about food you love, food you hate and food you'd like to try.",
+        "frame": ["I love eating ...", "My favourite ... is ...", "I don't like ... because ...", "I'd like to try ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g13-like-ing-would-like"],
+        "targetVocabulary": ["a1-favorite", "a1-delicious", "a1-noodles"],
+        "modelAnswer": "I love eating noodles. My favourite dish is bun cha from Hanoi. I also enjoy fruit, especially mango. I don't like durian because the smell is too strong. I hate very spicy food. One day, I'd like to try real Italian pizza in Italy.",
+    },
+
+    # Week 7 · Free time and travel (G14 imperatives and Let's; review G6-G8)
+    "w7-my-sport": {
+        "lesson": "a1-w7-l1-sports-you-play",
+        "week": 7, "situation": "sports you play",
+        "title": "Viết: Thể thao và tôi",
+        "promptVi": "Viết về môn thể thao bạn chơi hoặc muốn chơi: chơi khi nào, với ai, bạn làm được gì và không làm được gì.",
+        "promptEn": "Write about the sports you play.",
+        "frame": ["I play / go ...", "I play it with ... every ...", "I can ..., but I can't ...", "I want to learn ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g7-can-must-should", "g3-present-simple"],
+        "targetVocabulary": ["a1-sport", "a1-play", "a1-team"],
+        "modelAnswer": "I play badminton with my colleagues every Thursday evening. We play on the third floor of our office. I can play quite well, but I can't run very fast. I also go swimming at the weekend. I want to learn tennis next year.",
+    },
+    "w7-trip-plan": {
+        "lesson": "a1-w7-l3-a-day-trip",
+        "week": 7, "situation": "a day trip",
+        "title": "Viết: Tin nhắn cho chuyến đi",
+        "promptVi": "Viết tin nhắn nhóm cho một chuyến đi chơi trong ngày: đi đâu, gặp ở đâu, mấy giờ, mang gì và lưu ý gì.",
+        "promptEn": "Write a group message about a day trip.",
+        "frame": ["Hi all! Our trip to ... is on ...", "Meet at ... at ...", "Bring ...", "Don't forget ...", "Don't ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g14-imperatives-lets"],
+        "targetVocabulary": ["a1-trip", "a1-bring", "a1-early"],
+        "modelAnswer": "Hi all! Our trip to Ba Vi is on Saturday. Meet at the office at 6:30. Please don't be late. Bring some water, a hat and sun cream. Wear comfortable shoes because we are going to walk a lot. Don't forget your phone charger. See you!",
+    },
+    "w7-museum-rules": {
+        "lesson": "a1-w7-l4-at-the-museum",
+        "week": 7, "situation": "rules",
+        "title": "Viết: Nội quy",
+        "promptVi": "Viết 5–8 điều nội quy cho một nơi bạn biết (văn phòng, thư viện, phòng gym, căn hộ…), dùng câu mệnh lệnh.",
+        "promptEn": "Write the rules for a place you know.",
+        "frame": ["Rules for ...", "Please ...", "Don't ...", "Always ...", "You mustn't ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g14-imperatives-lets", "g7-can-must-should"],
+        "targetVocabulary": ["a1-rule", "a1-quiet"],
+        "modelAnswer": "Rules for our office kitchen. Please wash your cup after you use it. Don't leave food in the fridge on Friday. Always turn off the coffee machine. Don't use the microwave for more than five minutes. You mustn't smoke here. Thank you!",
+    },
+    "w7-my-trip": {
+        "lesson": "a1-w7-l8-a-trip-you-took",
+        "week": 7, "situation": "a trip you took",
+        "title": "Viết: Một chuyến đi đáng nhớ",
+        "promptVi": "Kể về một chuyến đi bạn đã đi: đi đâu, khi nào, với ai, đi bằng gì, làm gì và cảm nhận.",
+        "promptEn": "Write about a trip you took.",
+        "frame": ["Last ..., I went to ... with ...", "We went by ...", "We visited / saw / ate ...", "The best thing was ...", "It was ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g8-past-simple", "g6-adjectives-comparison"],
+        "targetVocabulary": ["a1-trip", "a1-visit", "a1-beautiful"],
+        "modelAnswer": "Last summer, I went to Hoi An with my family. We went by plane to Da Nang and then by taxi. We visited the Old Town and rode bikes to the beach. We ate cao lau and drank a lot of coffee. The best thing was the lanterns at night. It was the most beautiful trip of the year.",
+    },
+    "w7-souvenirs": {
+        "lesson": "a1-w7-l9-buying-souvenirs",
+        "week": 7, "situation": "buying souvenirs",
+        "title": "Viết: Quà cho đồng nghiệp",
+        "promptVi": "Bạn đi du lịch về và mua quà: bạn mua gì, ở đâu, giá bao nhiêu, cho ai và vì sao chọn món đó.",
+        "promptEn": "Write about the souvenirs you bought on a trip.",
+        "frame": ["I bought ... for ...", "It was ... dong.", "It was cheaper / more beautiful than ...", "I chose it because ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g6-adjectives-comparison", "g8-past-simple"],
+        "targetVocabulary": ["a1-gift", "a1-buy", "a1-cheap"],
+        "modelAnswer": "I bought some coffee for my colleagues at a market in Da Lat. It was 100,000 dong a bag. It was cheaper than the coffee in the airport. I also bought a silk scarf for my mother. It was more expensive, but it was the most beautiful one in the shop. I chose it because her favourite colour is blue.",
+    },
+
+    # Week 8 · Real life review (G1-G14)
+    "w8-invitation": {
+        "lesson": "a1-w8-l1-birthday-party",
+        "week": 8, "situation": "a party invitation",
+        "title": "Viết: Lời mời dự tiệc",
+        "promptVi": "Viết tin nhắn mời bạn bè đến một bữa tiệc: tiệc gì, khi nào, ở đâu, có gì và cần mang gì.",
+        "promptEn": "Write a message to invite friends to a party.",
+        "frame": ["We're going to have a ... party on ...", "It's at ...", "There will be ...", "Please bring ...", "Would you like to come?"],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g9-future", "g13-like-ing-would-like"],
+        "targetVocabulary": ["a1-party", "a1-invite", "a1-celebrate"],
+        "modelAnswer": "Hi everyone! We're going to have a birthday party for Lan on Saturday. It's at my flat at 7 p.m. There will be pizza, cake and karaoke. Please bring a drink if you can. Don't tell Lan — it's a surprise! Would you like to come? Please reply by Thursday.",
+    },
+    "w8-tet": {
+        "lesson": "a1-w8-l2-tet-holiday",
+        "week": 8, "situation": "Tết",
+        "title": "Viết: Tết của gia đình tôi",
+        "promptVi": "Giới thiệu Tết của gia đình bạn cho một người bạn nước ngoài: chuẩn bị gì, ăn gì, đi đâu, làm gì.",
+        "promptEn": "Write about Tết in your family for a foreign friend.",
+        "frame": ["Tết is ...", "Before Tết, we ...", "We eat ...", "On the first day, we ...", "My favourite part is ..."],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g3-present-simple", "g13-like-ing-would-like"],
+        "targetVocabulary": ["a1-festival", "a1-family", "a1-visit"],
+        "modelAnswer": "Tết is the most important holiday in Vietnam. Before Tết, we clean the house and buy peach flowers. My mother makes banh chung with my grandmother. On the first day, we visit our grandparents and give lucky money to the children. We eat a lot and play cards. My favourite part is seeing all my family together.",
+    },
+    "w8-postcard": {
+        "lesson": "a1-w8-l4-writing-a-postcard",
+        "week": 8, "situation": "a postcard",
+        "title": "Viết: Bưu thiếp từ chuyến đi",
+        "promptVi": "Viết bưu thiếp cho một người bạn khi đang đi du lịch: bạn đang ở đâu, đang làm gì, hôm qua làm gì, ngày mai định làm gì.",
+        "promptEn": "Write a postcard from a trip.",
+        "frame": ["Dear ...,", "Greetings from ...!", "Right now I'm ...", "Yesterday we ...", "Tomorrow we're going to ...", "Wish you were here!"],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g4-present-continuous", "g8-past-simple", "g9-future"],
+        "targetVocabulary": ["a1-beach", "a1-weather", "a1-wish"],
+        "modelAnswer": "Dear Hoa, greetings from Nha Trang! Right now I'm sitting on the beach and drinking coconut water. The weather is sunny and hot. Yesterday we took a boat to the islands and swam in the sea. Tomorrow we're going to visit the Po Nagar towers. The seafood here is delicious. Wish you were here! Love, Mai",
+    },
+    "w8-job-application": {
+        "lesson": "a1-w8-l6-a-job-fair",
+        "week": 8, "situation": "a job application",
+        "title": "Viết: Email xin việc ngắn",
+        "promptVi": "Viết email ngắn ứng tuyển một công việc: bạn là ai, đã học / làm gì, bạn làm được gì và vì sao muốn công việc này.",
+        "promptEn": "Write a short email to apply for a job.",
+        "frame": ["Dear ...,", "I'd like to apply for the ... job.", "I studied ... / I worked at ... for ...", "I can ...", "I want this job because ...", "Best regards,"],
+        "minSentences": 5, "maxSentences": 8,
+        "targetGrammar": ["g7-can-must-should", "g8-past-simple", "g13-like-ing-would-like"],
+        "targetVocabulary": ["a1-job", "a1-company", "a1-speak"],
+        "modelAnswer": "Dear Ms Lan, I'd like to apply for the Customer Service Assistant job. I studied tourism at Hue University. I worked at a hotel in Da Nang for two years. I can speak English and a little Korean, and I can use a computer well. I want this job because I love helping people. Best regards, Hoang Minh",
+    },
+    "w8-then-and-now": {
+        "lesson": "a1-w8-l9-then-and-now",
+        "week": 8, "situation": "then and now",
+        "title": "Viết: Tôi ngày ấy và bây giờ",
+        "promptVi": "Bài viết cuối A1: kể về bạn mười năm trước, bây giờ và kế hoạch tương lai. Dùng quá khứ, hiện tại, tương lai và một câu so sánh.",
+        "promptEn": "Write about you: then, now and in the future.",
+        "frame": ["Ten years ago, I was / I lived ...", "I didn't ...", "Now I ...", "My life is ...er / more ... than before.", "In the future, I'm going to ..."],
+        "minSentences": 6, "maxSentences": 8,
+        "targetGrammar": ["g8-past-simple", "g3-present-simple", "g9-future", "g6-adjectives-comparison"],
+        "targetVocabulary": ["a1-then", "a1-now", "a1-different", "a1-dream"],
+        "modelAnswer": "Ten years ago, I was a student in Vinh. I lived with my parents and I rode my bike to school. I didn't speak any English. Now I live in Hanoi and I work as an accountant. My life is busier than before, but it's more interesting. I study English every evening. In the future, I'm going to work for an international company.",
+    },
 }
 
 
-def writing_activity(key, required=False):
-    """A WRITING activity for one prompt (spec §4.1)."""
-    prompt = PROMPTS[key]
+def paragraph_plan(*steps):
+    """A B1 paragraph plan (Task 90): steps of (title, hintVi, [frames])."""
+    return [{"title": title, "hintVi": hint, "frame": list(frames)} for title, hint, frames in steps]
+
+
+def check_word_prompt(key, prompt):
+    """A word-count prompt's model answer must fit its own rules (Task 92):
+    minWords-maxWords words and, with a plan, one line per paragraph."""
+    import re
+    import sys
+    model = prompt.get("modelAnswer", "")
+    words = len(re.findall(r"[\w'’-]+", model))
+    if not prompt["minWords"] <= words <= prompt["maxWords"]:
+        sys.exit(f"writing prompt {key}: model answer has {words} words (expected {prompt['minWords']}-{prompt['maxWords']})")
+    plan = prompt.get("paragraphPlan") or []
+    paragraphs = [line for line in model.split("\n") if line.strip()]
+    if plan and len(paragraphs) != len(plan):
+        sys.exit(f"writing prompt {key}: model answer has {len(paragraphs)} paragraphs, the plan {len(plan)}")
+
+
+def writing_activity(key, required=False, prompts=None):
+    """A WRITING activity for one prompt (spec §4.1). prompts: another
+    level's PROMPTS (content/a2 passes its own)."""
+    prompt = (prompts or PROMPTS)[key]
+    if prompt.get("minWords"):
+        check_word_prompt(key, prompt)
+    # Sentence prompts (A1-A2) or word-count prompts with a paragraph plan
+    # (B1, Task 90): only the fields the prompt has.
     content = {field: prompt[field] for field in (
         "promptVi", "promptEn", "frame", "minSentences", "maxSentences",
-        "targetGrammar", "targetVocabulary", "modelAnswer")}
+        "minWords", "maxWords", "paragraphPlan",
+        "targetGrammar", "targetVocabulary", "modelAnswer") if field in prompt}
     return {
         "slug": "writing", "type": "WRITING", "title": prompt["title"],
         "instructionsVi": "Viết đoạn văn theo đề. AI sẽ chấm điểm, chỉ ra lỗi; sửa lại bài để hoàn thành.",

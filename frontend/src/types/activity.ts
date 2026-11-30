@@ -35,6 +35,7 @@ export type ExerciseType =
   | 'ENDING_SOUND'
   | 'WORD_STRESS'
   | 'SPEAK'
+  | 'LONG_TURN'
 
 export type ActivityItem = {
   id: number
@@ -67,6 +68,46 @@ export type LessonActivitiesResponse = {
     nextActivityId: number | null
   }
   activities: ActivityItem[]
+  testOut: TestOutInfo
+  /** Set on a week's checkpoint opened before the week is done (Task 79). */
+  weekTestOut: { passScore: number; todayStatus?: TestOutStatus } | null
+}
+
+/** Quick test to skip a lesson the learner already knows (Task 78). */
+export type TestOutInfo = {
+  available: boolean
+  reason?: 'COMPLETED' | 'CHECKPOINT' | 'NOT_ENOUGH_ITEMS'
+  itemCount: number
+  passScore: number
+  todayStatus?: TestOutStatus
+  testOutId?: number
+}
+
+export type TestOutStatus = 'IN_PROGRESS' | 'PASSED' | 'FAILED'
+
+export type TestOutDetail = {
+  id: number
+  lessonId: number
+  status: TestOutStatus
+  score: number | null
+  passScore: number
+  xpAwarded: number
+  finishedAt: string | null
+  exercises: Exercise[]
+  answers: AnswerResult[]
+}
+
+export type TestOutResponse = {
+  lesson: LessonActivitiesResponse['lesson']
+  info: TestOutInfo
+  testOut: TestOutDetail | null
+}
+
+export type FinishTestOutResponse = {
+  testOut: TestOutDetail
+  passed: boolean
+  lesson: CompleteActivityResponse['lesson'] | null
+  nextLessonId: number | null
 }
 
 export type ActivityDetail = ActivityItem & {
@@ -186,6 +227,8 @@ export type CompleteActivityResponse = {
     passedRequired: number
     totalRequired: number
     justCompleted: boolean
+    /** CEFR level finished by this lesson — its final checkpoint (Task 86). */
+    completedLevel?: string | null
     score: number | null
     xpAwarded: number
   }

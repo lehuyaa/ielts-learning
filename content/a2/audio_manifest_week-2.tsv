@@ -1,0 +1,196 @@
+w2/l1-s1	Have you ever been abroad, Hien?	male
+w2/l1-s10	We visited temples, swam under a waterfall and ate a lot of sticky rice.	female
+w2/l1-s11	I've never tried Lao food. Is it spicy?	male
+w2/l1-s12	Some dishes are very spicy. Have you ever eaten papaya salad?	female
+w2/l1-s13	Yes, in Bangkok. I cried for ten minutes!	male
+w2/l1-s14	Then be careful in Laos. It's even hotter there.	female
+w2/l1-s15	OK. I've just decided. Laos is my next destination. Can you recommend a hotel?	male
+w2/l1-s16	Sure. I'll send you the name of the guesthouse we stayed at.	female
+w2/l1-s2	Yes, I've been to Thailand and Korea. What about you, Daniel?	female
+w2/l1-s3	Oh, I've been to about thirty countries. I love travelling.	male
+w2/l1-s4	Thirty! Which one is your favourite?	female
+w2/l1-s5	Probably Peru. I went there three years ago and walked to Machu Picchu.	male
+w2/l1-s6	That sounds amazing. Have you ever been to Laos? It's very close to Vietnam.	female
+w2/l1-s7	No, I haven't. Is it worth a visit?	male
+w2/l1-s8	Definitely. I went to Luang Prabang last year. It's quiet and very beautiful.	female
+w2/l1-s9	What did you do there?	male
+w2/l11-dict	Have you ever been to Thailand?
+w2/l11-heard	I've been to Japan twice.
+w2/l11-num	I've been to about thirty countries.
+w2/l11-stress	destination
+w2/l12-dict	I've never tried Lao food.
+w2/l12-heard	We've never been abroad.
+w2/l12-num	The train from Hanoi to Saigon takes about thirty hours.
+w2/l12-stress	experience
+w2/l2-s1	Hi! Guess what? I've got some big news.	female
+w2/l2-s10	Ha! Typical Nam. Is there a pay rise too?	female
+w2/l2-s11	Yes, about twenty percent. And I've already booked a table for dinner on Saturday to celebrate.	female
+w2/l2-s12	Where?	female
+w2/l2-s13	At that Italian place near the lake. You and your husband are invited.	female
+w2/l2-s14	Lovely. I'll call Nam and tell him the real story.	female
+w2/l2-s15	Please do. He's probably told the whole family by now!	female
+w2/l2-s2	Wait, cousin Nam says you've quit your job. Is it true?	female
+w2/l2-s3	No! I haven't quit. I've just got a promotion. I'm the new team leader.	female
+w2/l2-s4	Oh, that's different! Congratulations! When did you hear?	female
+w2/l2-s5	This morning. My manager called me into her office at nine.	female
+w2/l2-s6	Have you told Mum and Dad yet?	female
+w2/l2-s7	Not yet. I've only told you and my husband.	female
+w2/l2-s8	Mum will be so proud. So why did Nam say you quit?	female
+w2/l2-s9	I think he heard me on the phone. I said I'm leaving my old desk. I'm moving to an office upstairs.	female
+w2/l21-dict	He's already told his parents.
+w2/l21-heard	She's just moved to a new flat.
+w2/l21-num	Yes, about twenty percent.
+w2/l22-dict	I've already booked a table.
+w2/l3-s1	Wow, so much food! Minh, what have you tried here before?	female
+w2/l3-s10	Many foreigners say that. I've only eaten it twice myself.	male
+w2/l3-s11	What about that red soup over there? It looks very hot.	female
+w2/l3-s12	Be careful. That's the spiciest dish at the festival. My friend tried it and cried.	male
+w2/l3-s13	Then I'll skip it. Can you recommend something sweet?	female
+w2/l3-s14	Have you ever had che? There are about twenty kinds here.	male
+w2/l3-s15	I've had one kind, with beans and coconut. Let's try a new one.	female
+w2/l3-s2	I've tried almost everything. Have you ever eaten banh xeo, Sophie?	male
+w2/l3-s3	Yes, I have. I had it in Saigon last month. It was crispy and delicious.	female
+w2/l3-s4	Good. What about bun bo Hue? It's a spicy noodle soup.	male
+w2/l3-s5	I've never tried it. How spicy is it?	female
+w2/l3-s6	Quite spicy, but you can ask for less chilli.	male
+w2/l3-s7	OK. And what's that? The one with the long queue.	female
+w2/l3-s8	That's balut. Have you heard of it?	male
+w2/l3-s9	Yes, I've seen it on YouTube. It's a duck egg, right? I'm not brave enough.	female
+w2/l31-dict	What have you tried so far?
+w2/l31-gap	Has she ever eaten snails?
+w2/l31-heard	Have you had pho yet?
+w2/l31-num	There are about twenty kinds here.
+w2/l31-stress	delicious
+w2/l32-dict	I've only eaten it twice.
+w2/l32-num	We paid six hundred thousand dong for four people.
+w2/l4-s1	Movie night! What shall we watch? Have you seen Dune?	male
+w2/l4-s10	A comedy, then. Have you seen Home Alone?	female
+w2/l4-s11	Everybody has seen Home Alone! I've seen it about ten times.	male
+w2/l4-s12	Fine. What about a documentary? There's a new one about Son Doong cave.	female
+w2/l4-s13	Oh, I haven't seen that yet. And I've always wanted to visit Son Doong.	male
+w2/l4-s14	Perfect. Have we got any snacks?	female
+w2/l4-s15	I've just made popcorn. Let's start.	male
+w2/l4-s16	Wait, have you turned off your phone? You always check it during films.	female
+w2/l4-s17	OK, OK. It's off now. Press play!	male
+w2/l4-s2	Yes, I've already seen it. Twice, actually. I saw it at the cinema last year.	female
+w2/l4-s3	OK. What about that new Korean series everyone's talking about?	male
+w2/l4-s4	I've watched the first three episodes. You haven't started it yet, right?	female
+w2/l4-s5	No, I haven't. So that won't work either.	male
+w2/l4-s6	Have you seen any films by Tran Anh Hung?	female
+w2/l4-s7	No, I've never seen one. Is he a director?	male
+w2/l4-s8	Yes, he's Vietnamese, but he lives in France. His films are slow but very beautiful.	female
+w2/l4-s9	Hmm, I'm tired tonight. I want something funny.	male
+w2/l41-dict	We haven't watched the last episode yet.
+w2/l41-heard	I haven't seen it yet.
+w2/l41-stress	documentary
+w2/l41-w2i	series
+w2/l42-dict	I haven't seen that yet.
+w2/l42-heard	She hasn't read the book.
+w2/l42-num	The author has written three novels.
+w2/l5-s1	OK, let's check the list. Have you printed the tickets yet?	female
+w2/l5-s10	Our flight is at six. We need to leave at four.	male
+w2/l5-s11	I'll book it on the app right now. Four o'clock, right?	female
+w2/l5-s12	Yes. Have you asked your mum to feed the cat?	male
+w2/l5-s13	Yes, I've already given her the spare key.	female
+w2/l5-s14	Perfect. I think we're ready. Let's go to bed early.	male
+w2/l5-s15	Wait, have you charged the camera?	female
+w2/l5-s16	Not yet. I'll do it now.	male
+w2/l5-s17	And I'll set two alarms. We can't miss this flight.	female
+w2/l5-s2	Yes, I've already printed them. They're in the blue folder.	male
+w2/l5-s3	Good. And the passports?	female
+w2/l5-s4	In the folder too. Have you packed the kids' clothes?	male
+w2/l5-s5	I've packed Bin's clothes, but I haven't finished Na's bag yet. She can't decide which toys to bring.	female
+w2/l5-s6	Typical. What about the hotel? Have they confirmed the booking?	male
+w2/l5-s7	Yes, I got an email this afternoon. Breakfast is included.	female
+w2/l5-s8	Great. Have you booked the taxi to the airport?	male
+w2/l5-s9	Oh no. I haven't. I completely forgot.	female
+w2/l51-dict	I've already printed the tickets.
+w2/l51-end	packed
+w2/l51-num	Our flight is at six. We need to leave at four.
+w2/l52-dict	I haven't finished her bag yet.
+w2/l52-end	printed
+w2/l52-num	The tour bus picks us up at eight thirty.
+w2/l53-end	charged
+w2/l6-s1	Welcome to my new flat! Come in.	female
+w2/l6-s10	Oh no. I didn't know you had a cat.	male
+w2/l6-s11	We adopted her last weekend. Her name is Mochi.	female
+w2/l6-s12	Maybe we can put the plant on the balcony? Can Mochi go out there?	male
+w2/l6-s13	No, we always keep the balcony door closed. That's a great idea.	female
+w2/l6-s14	Good. And next time, I'll bring cat food instead!	male
+w2/l6-s15	Mochi will love you. Now, have you eaten? I've just made some spring rolls.	female
+w2/l6-s2	Wow, Thu, it's so bright! You've done a great job.	male
+w2/l6-s3	Thanks. We've painted all the walls white, and we've changed the curtains.	female
+w2/l6-s4	How long have you lived here? Oh wait, you moved in two weeks ago, right?	male
+w2/l6-s5	Yes, two weeks. We haven't unpacked everything yet. Don't look in the spare room!	female
+w2/l6-s6	Ha, OK. Have you met the neighbours yet?	male
+w2/l6-s7	Only the old lady next door. She's already brought us a cake.	female
+w2/l6-s8	That's kind. Oh, here's a little present for you.	male
+w2/l6-s9	A plant! It's beautiful. But, um, we've just got a cat, and she eats plants.	female
+w2/l61-dict	She's bought a new sofa.
+w2/l61-heard	You've done a great job!
+w2/l61-stress	furniture
+w2/l62-dict	We've just got a cat.
+w2/l62-heard	They've painted the walls.
+w2/l7-s1	Good afternoon. Welcome to Riverside Hotel. Do you have a booking?	male
+w2/l7-s10	OK, that works. Has the double room got a view of the river?	female
+w2/l7-s11	Yes, it has. And we'll give you a free dinner tonight for the problem.	male
+w2/l7-s12	That's very kind. Can I also have the wifi password?	female
+w2/l7-s13	Of course. It's on this card. Here's your key for room 305.	male
+w2/l7-s14	Thank you. Could you call me when the double room is ready?	female
+w2/l7-s15	Certainly. As soon as possible.	male
+w2/l7-s2	Yes, I've booked a double room for two nights. The name is Tran Van Minh.	female
+w2/l7-s3	Let me check. Yes, Mr Minh. I'm sorry, but your room isn't ready yet.	male
+w2/l7-s4	Oh. Check-in is at two, and it's already quarter past two.	female
+w2/l7-s5	I know. The cleaners haven't finished. A large group has just checked out.	male
+w2/l7-s6	The problem is I have a meeting at four, and I need to change first.	female
+w2/l7-s7	I understand. Can I offer you another room? We have a single room available now.	male
+w2/l7-s8	A single room? I've paid for a double.	female
+w2/l7-s9	Only for an hour. You can change there, and we'll move your luggage when the double room is ready.	male
+w2/l71-dict	We've waited for an hour.
+w2/l71-heard	The room hasn't been cleaned.
+w2/l71-num	It's already quarter past two.
+w2/l71-stress	reservation
+w2/l72-num	Here's your key for room three oh five.
+w2/l72-stress	receptionist
+w2/l8-s1	Hello. Is there a problem with your luggage?	female
+w2/l8-s10	Clothes, presents for my family and my work laptop. I need the laptop on Monday.	male
+w2/l8-s11	It should arrive on tomorrow's flight. Where are you staying?	female
+w2/l8-s12	At the Lotus Hotel in District 1. Will you deliver it?	male
+w2/l8-s13	Yes, we'll deliver it to your hotel by tomorrow evening. Please fill in this form.	female
+w2/l8-s14	And if it doesn't come? I've already missed one meeting today.	male
+w2/l8-s15	Then you can claim compensation. Keep the receipts for anything you buy.	female
+w2/l8-s2	Yes. I've waited for an hour, but my suitcase hasn't arrived.	male
+w2/l8-s3	I'm sorry. Which flight were you on?	female
+w2/l8-s4	VN 312 from Seoul. It landed at eleven.	male
+w2/l8-s5	Let me check the system. Hmm, your bag has gone to Bangkok. It was on the wrong plane.	female
+w2/l8-s6	Bangkok? How did that happen?	male
+w2/l8-s7	It sometimes happens when flights change. Can you describe it, please?	female
+w2/l8-s8	It's a large blue suitcase with four wheels. There's a yellow label on the handle.	male
+w2/l8-s9	What's inside?	female
+w2/l81-dict	It hasn't arrived yet.
+w2/l81-heard	Your suitcase has gone to Bangkok.
+w2/l81-num	Our flight was VN three one two from Seoul.
+w2/l81-stress	compensation
+w2/l82-num	It landed at eleven.
+w2/l83-num	We will pay you back up to one million five hundred thousand dong.
+w2/l9-s1	Hello? Hello? Can you hear me? The picture is frozen!	male
+w2/l9-s10	That's great news. And has Linh found a job?	female
+w2/l9-s11	She's had two interviews this month. She's waiting for an answer.	male
+w2/l9-s12	Tell her good luck from me. Mum, I've been a bit homesick lately.	female
+w2/l9-s13	Oh, sweetheart. We miss you too. Your room is ready for Tet.	male
+w2/l9-s14	I miss your cooking most! Sorry, the signal's bad again. I'll call you on Sunday.	female
+w2/l9-s15	OK. Love you. Eat well!	male
+w2/l9-s2	Mum, you're cutting out. Let me reconnect. One moment.	female
+w2/l9-s3	OK, I can see you now. How are you? You look thin!	male
+w2/l9-s4	I'm fine, Mum. I've been very busy this week. I've just finished a big project.	female
+w2/l9-s5	Have you eaten properly? Have you cooked anything?	male
+w2/l9-s6	Yes! I made pho on Sunday. It wasn't as good as yours, but my colleagues loved it.	female
+w2/l9-s7	Good. Has your company given you a holiday for Tet yet?	male
+w2/l9-s8	Not yet. I've asked my manager, but she hasn't replied. How's Dad? Has he been to the doctor yet?	female
+w2/l9-s9	Yes, he went yesterday. His blood pressure is better now.	male
+w2/l91-dict	What have you done this week?
+w2/l91-heard	Has Dad been to the doctor yet?
+w2/l91-stress	connection
+w2/l92-dict	I've been a bit homesick lately.
+w2/rv1-dict	She's already gone home.
+w2/rv1-stress	adventure

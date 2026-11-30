@@ -2,8 +2,10 @@ package roadmap
 
 import (
 	"errors"
+	"time"
 
 	"ielts-learning/backend/internal/models"
+	"ielts-learning/backend/internal/modules/weekgate"
 )
 
 var ErrUserNotFound = errors.New("user not found")
@@ -66,8 +68,12 @@ func (s Service) Get(userID uint, courseSlug string) (Response, error) {
 	if err != nil {
 		return Response{}, err
 	}
+	checkpoints, err := s.repository.CheckpointLessons(lessonIDs)
+	if err != nil {
+		return Response{}, err
+	}
 
-	return s.toResponse(course, user, bands, topics, lessons, progressRows, wordsMastered), nil
+	return s.toResponse(course, user, bands, topics, lessons, progressRows, wordsMastered, checkpoints), nil
 }
 
 func (s Service) toResponse(
@@ -78,6 +84,7 @@ func (s Service) toResponse(
 	lessons []models.Lesson,
 	progressRows []models.UserLessonProgress,
 	wordsMastered int,
+	checkpoints map[uint]bool,
 ) Response {
 	topicsByBand := groupTopicsByBand(topics)
 	lessonsByTopic := groupLessonsByTopic(lessons)
@@ -90,7 +97,7 @@ func (s Service) toResponse(
 	previousCompletedByTrack := make(map[models.TopicTrack]bool)
 
 	bandResponses := make([]BandLevelResponse, 0, len(bands))
-	for _, band := range bands {
+	for bandIndex, band := range bands {
 		bandTopics := topicsByBand[band.ID]
 		topicResponses := make([]TopicResponse, 0, len(bandTopics))
 		bandCompletedTopics := 0
@@ -139,17 +146,18 @@ func (s Service) toResponse(
 			totalTopics++
 
 			topicResponses = append(topicResponses, TopicResponse{
-				ID:                 topic.ID,
-				Title:              topic.Title,
-				Slug:               topic.Slug,
-				Track:              topic.Track,
-				Emoji:              topic.Emoji,
-				Color:              topic.Color,
-				Status:             topicStatus,
-				LessonsCompleted:   topicCompletedLessons,
-				TotalLessons:       len(topicLessons),
-				ProgressPercentage: percentage(topicCompletedLessons, len(topicLessons)),
-				Lessons:            lessonResponses,
+				ID:                  topic.ID,
+				Title:               topic.Title,
+				Slug:                topic.Slug,
+				Track:               topic.Track,
+				Emoji:               topic.Emoji,
+				Color:               topic.Color,
+				Status:              topicStatus,
+				LessonsCompleted:    topicCompletedLessons,
+				TotalLessons:        len(topicLessons),
+				ProgressPercentage:  percentage(topicCompletedLessons, len(topicLessons)),
+				Lessons:             lessonResponses,
+				WeekTestOutLessonID: weekTestOutLesson(topic, lessonResponses, checkpoints),
 			})
 		}
 
@@ -167,6 +175,10 @@ func (s Service) toResponse(
 			TotalTopics:        len(bandTopics),
 			Topics:             topicResponses,
 		})
+		bandResponses[len(bandResponses)-1].CompletedAt = levelCompletedAt(bandResponses[len(bandResponses)-1], progressByLesson)
+		if previous := bandIndex - 1; previous >= 0 {
+			bandResponses[len(bandResponses)-1].LockedReason = levelLockedReason(bandResponses[previous], bandResponses[len(bandResponses)-1])
+		}
 	}
 
 	return Response{
@@ -275,4 +287,72 @@ func percentage(completed int, total int) int {
 		return 0
 	}
 	return (completed * 100) / total
+}
+
+// weekTestOutLesson is the checkpoint of a started week whose lessons are
+// not all done: it can be taken early to skip the week (Task 79).
+func weekTestOutLesson(topic models.Topic, lessons []LessonResponse, checkpoints map[uint]bool) *uint {
+	if topic.IsAlwaysUnlocked() || len(lessons) < 2 {
+		return nil
+	}
+	first, last := lessons[0], lessons[len(lessons)-1]
+	if first.Status == models.LessonStatusLocked || last.Status != models.LessonStatusLocked || !checkpoints[last.ID] {
+		return nil
+	}
+	id := last.ID
+	return &id
+}
+
+// levelLockedReason explains why a CEFR level's weekly lessons (its CORE
+// path) are closed: the previous level is not finished, or the weeks are not
+// published yet (Task 81). Its vocabulary topics are always open (Task D11),
+// so the level itself may be unlocked while its weeks are not.
+func levelLockedReason(previous, band BandLevelResponse) *string {
+	if band.CEFRLevel == nil {
+		return nil
+	}
+	var firstWeek *TopicResponse
+	for i := range band.Topics {
+		if band.Topics[i].Track == models.TopicTrackCore && len(band.Topics[i].Lessons) > 0 {
+			firstWeek = &band.Topics[i]
+			break
+		}
+	}
+	if firstWeek == nil {
+		reason := "Bài học theo tuần của cấp này đang được soạn."
+		if band.Status == models.LessonStatusLocked {
+			reason = "Nội dung cấp này đang được soạn."
+		}
+		return &reason
+	}
+	if firstWeek.Lessons[0].Status != models.LessonStatusLocked || previous.CEFRLevel == nil {
+		return nil
+	}
+	reason := weekgate.LevelLockedReason(*previous.CEFRLevel, *band.CEFRLevel)
+	return &reason
+}
+
+// levelCompletedAt is when a CEFR level's final checkpoint (the last lesson of
+// its last week) was passed, or nil while it is not (Task 86).
+func levelCompletedAt(band BandLevelResponse, progressByLesson map[uint]models.UserLessonProgress) *time.Time {
+	if band.CEFRLevel == nil {
+		return nil
+	}
+	for i := len(band.Topics) - 1; i >= 0; i-- {
+		topic := band.Topics[i]
+		if topic.Track != models.TopicTrackCore || len(topic.Lessons) == 0 {
+			continue
+		}
+		final := topic.Lessons[len(topic.Lessons)-1]
+		if final.Status != models.LessonStatusCompleted {
+			return nil
+		}
+		progress := progressByLesson[final.ID]
+		at := progress.UpdatedAt
+		if progress.CompletedAt != nil {
+			at = *progress.CompletedAt
+		}
+		return &at
+	}
+	return nil
 }

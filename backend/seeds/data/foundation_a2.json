@@ -1,0 +1,584 @@
+{
+  "bandLevel": {
+    "bandScore": 2.0,
+    "cefrLevel": "A2",
+    "title": "A2 Elementary"
+  },
+  "topics": [
+    {
+      "slug": "a2-past-and-life-events",
+      "title": "Past, Stories & Life Events",
+      "description": "Kể chuyện quá khứ, tuổi thơ, sự kiện trong đời và các động từ bất quy tắc",
+      "icon": "book-open",
+      "color": "indigo",
+      "orderIndex": 1,
+      "emoji": "📖",
+      "lessons": [
+        {
+          "slug": "a2-irregular-verbs-1",
+          "title": "Irregular Verbs 1",
+          "orderIndex": 1,
+          "wordCount": 15
+        },
+        {
+          "slug": "a2-irregular-verbs-2",
+          "title": "Irregular Verbs 2",
+          "orderIndex": 2,
+          "wordCount": 13
+        },
+        {
+          "slug": "a2-childhood-growing-up",
+          "title": "Childhood & Growing Up",
+          "orderIndex": 3,
+          "wordCount": 13
+        },
+        {
+          "slug": "a2-life-events",
+          "title": "Life Events",
+          "orderIndex": 4,
+          "wordCount": 13
+        },
+        {
+          "slug": "a2-telling-a-story",
+          "title": "Telling a Story",
+          "orderIndex": 5,
+          "wordCount": 14
+        },
+        {
+          "slug": "a2-past-time-expressions",
+          "title": "Past Time Expressions",
+          "orderIndex": 6,
+          "wordCount": 13
+        }
+      ]
+    },
+    {
+      "slug": "a2-travel-and-experiences",
+      "title": "Travel & Experiences",
+      "description": "Sân bay, khách sạn, tham quan, hành lý thất lạc và chia sẻ trải nghiệm",
+      "icon": "plane",
+      "color": "blue",
+      "orderIndex": 2,
+      "emoji": "🧳",
+      "lessons": [
+        {
+          "slug": "a2-at-the-airport",
+          "title": "At the Airport",
+          "orderIndex": 1,
+          "wordCount": 14
+        },
+        {
+          "slug": "a2-journeys-transport",
+          "title": "Journeys & Transport",
+          "orderIndex": 2,
+          "wordCount": 12
+        },
+        {
+          "slug": "a2-at-the-hotel",
+          "title": "At the Hotel",
+          "orderIndex": 3,
+          "wordCount": 13
+        },
+        {
+          "slug": "a2-sightseeing",
+          "title": "Sightseeing",
+          "orderIndex": 4,
+          "wordCount": 13
+        },
+        {
+          "slug": "a2-lost-luggage-travel-problems",
+          "title": "Lost Luggage & Travel Problems",
+          "orderIndex": 5,
+          "wordCount": 12
+        },
+        {
+          "slug": "a2-sharing-experiences",
+          "title": "Sharing Experiences",
+          "orderIndex": 6,
+          "wordCount": 10
+        }
+      ]
+    },
+    {
+      "slug": "a2-work-and-career",
+      "title": "Work & Career",
+      "description": "Xin việc, phỏng vấn, công việc hằng ngày, báo cáo tiến độ và đánh giá",
+      "icon": "briefcase-business",
+      "color": "amber",
+      "orderIndex": 3,
+      "emoji": "💼",
+      "lessons": [
+        {
+          "slug": "a2-applying-for-a-job",
+          "title": "Applying for a Job",
+          "orderIndex": 1,
+          "wordCount": 12
+        },
+        {
+          "slug": "a2-at-the-job-interview",
+          "title": "At the Job Interview",
+          "orderIndex": 2,
+          "wordCount": 12
+        },
+        {
+          "slug": "a2-first-day-at-work",
+          "title": "First Day at Work",
+          "orderIndex": 3,
+          "wordCount": 12
+        },
+        {
+          "slug": "a2-daily-tasks-progress",
+          "title": "Daily Tasks & Progress",
+          "orderIndex": 4,
+          "wordCount": 13
+        },
+        {
+          "slug": "a2-performance-career",
+          "title": "Performance & Career",
+          "orderIndex": 5,
+          "wordCount": 13
+        }
+      ]
+    },
+    {
+      "slug": "a2-money-and-services",
+      "title": "Money, Documents & Services",
+      "description": "Ngân hàng, giấy tờ, báo mất đồ, bảo hiểm, chăm sóc khách hàng và sửa chữa",
+      "icon": "landmark",
+      "color": "sky",
+      "orderIndex": 4,
+      "emoji": "🏦",
+      "lessons": [
+        {
+          "slug": "a2-at-the-bank",
+          "title": "At the Bank",
+          "orderIndex": 1,
+          "wordCount": 13
+        },
+        {
+          "slug": "a2-documents-forms",
+          "title": "Documents & Forms",
+          "orderIndex": 2,
+          "wordCount": 13
+        },
+        {
+          "slug": "a2-crime-reporting-a-problem",
+          "title": "Crime & Reporting a Problem",
+          "orderIndex": 3,
+          "wordCount": 11
+        },
+        {
+          "slug": "a2-insurance-claims",
+          "title": "Insurance & Claims",
+          "orderIndex": 4,
+          "wordCount": 10
+        },
+        {
+          "slug": "a2-customer-service",
+          "title": "Customer Service",
+          "orderIndex": 5,
+          "wordCount": 12
+        },
+        {
+          "slug": "a2-repairs-repair-shops",
+          "title": "Repairs & Repair Shops",
+          "orderIndex": 6,
+          "wordCount": 11
+        }
+      ]
+    },
+    {
+      "slug": "a2-home-and-housing",
+      "title": "Home, Renting & Moving",
+      "description": "Thuê nhà, hóa đơn, sửa chữa trong nhà, chuyển nhà, việc nhà và hàng xóm",
+      "icon": "house",
+      "color": "emerald",
+      "orderIndex": 5,
+      "emoji": "🏠",
+      "lessons": [
+        {
+          "slug": "a2-renting-a-place",
+          "title": "Renting a Place",
+          "orderIndex": 1,
+          "wordCount": 11
+        },
+        {
+          "slug": "a2-bills-utilities",
+          "title": "Bills & Utilities",
+          "orderIndex": 2,
+          "wordCount": 11
+        },
+        {
+          "slug": "a2-problems-at-home",
+          "title": "Problems at Home",
+          "orderIndex": 3,
+          "wordCount": 12
+        },
+        {
+          "slug": "a2-furniture-appliances",
+          "title": "Furniture & Appliances",
+          "orderIndex": 4,
+          "wordCount": 11
+        },
+        {
+          "slug": "a2-moving-house-chores",
+          "title": "Moving House & Chores",
+          "orderIndex": 5,
+          "wordCount": 12
+        },
+        {
+          "slug": "a2-neighbors-favors",
+          "title": "Neighbors & Favors",
+          "orderIndex": 6,
+          "wordCount": 11
+        }
+      ]
+    },
+    {
+      "slug": "a2-food-and-cooking",
+      "title": "Food, Cooking & Parties",
+      "description": "Đi chợ, nấu ăn theo công thức, đặt đồ ăn online và tổ chức tiệc",
+      "icon": "utensils",
+      "color": "rose",
+      "orderIndex": 6,
+      "emoji": "🍳",
+      "lessons": [
+        {
+          "slug": "a2-grocery-shopping",
+          "title": "Grocery Shopping",
+          "orderIndex": 1,
+          "wordCount": 14
+        },
+        {
+          "slug": "a2-ingredients",
+          "title": "Ingredients",
+          "orderIndex": 2,
+          "wordCount": 13
+        },
+        {
+          "slug": "a2-following-a-recipe",
+          "title": "Following a Recipe",
+          "orderIndex": 3,
+          "wordCount": 14
+        },
+        {
+          "slug": "a2-taste-texture",
+          "title": "Taste & Texture",
+          "orderIndex": 4,
+          "wordCount": 12
+        },
+        {
+          "slug": "a2-ordering-food-online",
+          "title": "Ordering Food Online",
+          "orderIndex": 5,
+          "wordCount": 12
+        },
+        {
+          "slug": "a2-planning-a-party",
+          "title": "Planning a Party",
+          "orderIndex": 6,
+          "wordCount": 12
+        }
+      ]
+    },
+    {
+      "slug": "a2-health-and-fitness",
+      "title": "Health, Doctors & Fitness",
+      "description": "Triệu chứng, đi khám, nha sĩ, nhà thuốc, chấn thương và tập gym",
+      "icon": "heart-pulse",
+      "color": "red",
+      "orderIndex": 7,
+      "emoji": "🩺",
+      "lessons": [
+        {
+          "slug": "a2-symptoms",
+          "title": "Symptoms",
+          "orderIndex": 1,
+          "wordCount": 13
+        },
+        {
+          "slug": "a2-at-the-doctor-s",
+          "title": "At the Doctor's",
+          "orderIndex": 2,
+          "wordCount": 13
+        },
+        {
+          "slug": "a2-at-the-pharmacy",
+          "title": "At the Pharmacy",
+          "orderIndex": 3,
+          "wordCount": 11
+        },
+        {
+          "slug": "a2-at-the-dentist",
+          "title": "At the Dentist",
+          "orderIndex": 4,
+          "wordCount": 8
+        },
+        {
+          "slug": "a2-injuries-first-aid",
+          "title": "Injuries & First Aid",
+          "orderIndex": 5,
+          "wordCount": 10
+        },
+        {
+          "slug": "a2-fitness-healthy-living",
+          "title": "Fitness & Healthy Living",
+          "orderIndex": 6,
+          "wordCount": 13
+        }
+      ]
+    },
+    {
+      "slug": "a2-rules-and-education",
+      "title": "Rules, School & Courses",
+      "description": "Nội quy, quy định nơi làm việc và tòa nhà, họp phụ huynh, đăng ký khóa học và thị thực",
+      "icon": "graduation-cap",
+      "color": "violet",
+      "orderIndex": 8,
+      "emoji": "📋",
+      "lessons": [
+        {
+          "slug": "a2-rules-permission",
+          "title": "Rules & Permission",
+          "orderIndex": 1,
+          "wordCount": 12
+        },
+        {
+          "slug": "a2-workplace-building-rules",
+          "title": "Workplace & Building Rules",
+          "orderIndex": 2,
+          "wordCount": 11
+        },
+        {
+          "slug": "a2-school-parents",
+          "title": "School & Parents",
+          "orderIndex": 3,
+          "wordCount": 12
+        },
+        {
+          "slug": "a2-courses-learning",
+          "title": "Courses & Learning",
+          "orderIndex": 4,
+          "wordCount": 12
+        },
+        {
+          "slug": "a2-visa-official-appointments",
+          "title": "Visa & Official Appointments",
+          "orderIndex": 5,
+          "wordCount": 11
+        }
+      ]
+    },
+    {
+      "slug": "a2-plans-weather-and-nature",
+      "title": "Plans, Weather & Nature",
+      "description": "Lên kế hoạch, gợi ý, dự báo thời tiết, đặt tour và môi trường",
+      "icon": "cloud-sun",
+      "color": "green",
+      "orderIndex": 9,
+      "emoji": "🌦️",
+      "lessons": [
+        {
+          "slug": "a2-making-plans",
+          "title": "Making Plans",
+          "orderIndex": 1,
+          "wordCount": 11
+        },
+        {
+          "slug": "a2-suggestions-invitations",
+          "title": "Suggestions & Invitations",
+          "orderIndex": 2,
+          "wordCount": 11
+        },
+        {
+          "slug": "a2-weather-forecasts",
+          "title": "Weather & Forecasts",
+          "orderIndex": 3,
+          "wordCount": 11
+        },
+        {
+          "slug": "a2-booking-a-tour",
+          "title": "Booking a Tour",
+          "orderIndex": 4,
+          "wordCount": 12
+        },
+        {
+          "slug": "a2-nature-the-environment",
+          "title": "Nature & the Environment",
+          "orderIndex": 5,
+          "wordCount": 13
+        }
+      ]
+    },
+    {
+      "slug": "a2-people-and-feelings",
+      "title": "People, Personality & Feelings",
+      "description": "Miêu tả ngoại hình, tính cách, cảm xúc và các mối quan hệ",
+      "icon": "users-round",
+      "color": "purple",
+      "orderIndex": 10,
+      "emoji": "🙂",
+      "lessons": [
+        {
+          "slug": "a2-describing-appearance",
+          "title": "Describing Appearance",
+          "orderIndex": 1,
+          "wordCount": 14
+        },
+        {
+          "slug": "a2-personality",
+          "title": "Personality",
+          "orderIndex": 2,
+          "wordCount": 14
+        },
+        {
+          "slug": "a2-feelings-emotions",
+          "title": "Feelings & Emotions",
+          "orderIndex": 3,
+          "wordCount": 14
+        },
+        {
+          "slug": "a2-relationships",
+          "title": "Relationships",
+          "orderIndex": 4,
+          "wordCount": 14
+        },
+        {
+          "slug": "a2-introducing-people-teams",
+          "title": "Introducing People & Teams",
+          "orderIndex": 5,
+          "wordCount": 11
+        }
+      ]
+    },
+    {
+      "slug": "a2-technology-and-media",
+      "title": "Technology, Phones & Media",
+      "description": "Điện thoại, gói cước, họp trực tuyến, mạng xã hội, phim và sách",
+      "icon": "cpu",
+      "color": "cyan",
+      "orderIndex": 11,
+      "emoji": "📱",
+      "lessons": [
+        {
+          "slug": "a2-phones-apps",
+          "title": "Phones & Apps",
+          "orderIndex": 1,
+          "wordCount": 12
+        },
+        {
+          "slug": "a2-phone-plans-internet",
+          "title": "Phone Plans & Internet",
+          "orderIndex": 2,
+          "wordCount": 12
+        },
+        {
+          "slug": "a2-online-meetings",
+          "title": "Online Meetings",
+          "orderIndex": 3,
+          "wordCount": 11
+        },
+        {
+          "slug": "a2-social-media",
+          "title": "Social Media",
+          "orderIndex": 4,
+          "wordCount": 9
+        },
+        {
+          "slug": "a2-films-books",
+          "title": "Films & Books",
+          "orderIndex": 5,
+          "wordCount": 14
+        }
+      ]
+    },
+    {
+      "slug": "a2-opinions-and-comparing",
+      "title": "Opinions, Comparing & Linking Words",
+      "description": "Nêu ý kiến, so sánh lựa chọn, mặc cả, trạng từ chỉ cách thức và từ nối",
+      "icon": "scale",
+      "color": "slate",
+      "orderIndex": 12,
+      "emoji": "⚖️",
+      "lessons": [
+        {
+          "slug": "a2-giving-opinions",
+          "title": "Giving Opinions",
+          "orderIndex": 1,
+          "wordCount": 12
+        },
+        {
+          "slug": "a2-comparing-options",
+          "title": "Comparing Options",
+          "orderIndex": 2,
+          "wordCount": 12
+        },
+        {
+          "slug": "a2-shopping-negotiating",
+          "title": "Shopping & Negotiating",
+          "orderIndex": 3,
+          "wordCount": 12
+        },
+        {
+          "slug": "a2-adverbs-of-manner-degree",
+          "title": "Adverbs of Manner & Degree",
+          "orderIndex": 4,
+          "wordCount": 12
+        },
+        {
+          "slug": "a2-linking-words",
+          "title": "Linking Words",
+          "orderIndex": 5,
+          "wordCount": 12
+        },
+        {
+          "slug": "a2-quantity-words",
+          "title": "Quantity Words",
+          "orderIndex": 6,
+          "wordCount": 12
+        }
+      ]
+    },
+    {
+      "slug": "a2-phrasal-verbs-and-collocations",
+      "title": "Phrasal Verbs & Collocations",
+      "description": "Cụm động từ và cụm từ cố định dùng hằng ngày (make, do, take, get, have)",
+      "icon": "link",
+      "color": "orange",
+      "orderIndex": 13,
+      "emoji": "🔗",
+      "lessons": [
+        {
+          "slug": "a2-phrasal-verbs-1",
+          "title": "Phrasal Verbs 1",
+          "orderIndex": 1,
+          "wordCount": 12
+        },
+        {
+          "slug": "a2-phrasal-verbs-2",
+          "title": "Phrasal Verbs 2",
+          "orderIndex": 2,
+          "wordCount": 13
+        },
+        {
+          "slug": "a2-make-do",
+          "title": "Make & Do",
+          "orderIndex": 3,
+          "wordCount": 12
+        },
+        {
+          "slug": "a2-take-have-get",
+          "title": "Take, Have & Get",
+          "orderIndex": 4,
+          "wordCount": 13
+        },
+        {
+          "slug": "a2-time-everyday-collocations",
+          "title": "Time & Everyday Collocations",
+          "orderIndex": 5,
+          "wordCount": 12
+        }
+      ]
+    }
+  ]
+}

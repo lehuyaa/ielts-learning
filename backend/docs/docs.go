@@ -2631,6 +2631,126 @@ const docTemplate = `{
                 }
             }
         },
+        "/lessons/{lessonId}/test-out": {
+            "get": {
+                "security": [
+                    {
+                        "BearerAuth": []
+                    }
+                ],
+                "description": "Whether the lesson can be skipped with a quick test (6 items from its exercises, pass mark 90, one per lesson per day) and today's test with its answers, if any.",
+                "produces": [
+                    "application/json"
+                ],
+                "tags": [
+                    "Activities"
+                ],
+                "summary": "Lesson quick test status",
+                "parameters": [
+                    {
+                        "type": "integer",
+                        "description": "Lesson ID",
+                        "name": "lessonId",
+                        "in": "path",
+                        "required": true
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "schema": {
+                            "allOf": [
+                                {
+                                    "$ref": "#/definitions/response.SuccessResponse"
+                                },
+                                {
+                                    "type": "object",
+                                    "properties": {
+                                        "data": {
+                                            "$ref": "#/definitions/lessonactivity.TestOutResponse"
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    "403": {
+                        "description": "Forbidden",
+                        "schema": {
+                            "$ref": "#/definitions/response.ErrorResponse"
+                        }
+                    },
+                    "404": {
+                        "description": "Not Found",
+                        "schema": {
+                            "$ref": "#/definitions/response.ErrorResponse"
+                        }
+                    }
+                }
+            },
+            "post": {
+                "security": [
+                    {
+                        "BearerAuth": []
+                    }
+                ],
+                "description": "Draws today's quick test for the lesson (or returns the open one). Not available for completed lessons and checkpoints.",
+                "produces": [
+                    "application/json"
+                ],
+                "tags": [
+                    "Activities"
+                ],
+                "summary": "Start a lesson quick test",
+                "parameters": [
+                    {
+                        "type": "integer",
+                        "description": "Lesson ID",
+                        "name": "lessonId",
+                        "in": "path",
+                        "required": true
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "schema": {
+                            "allOf": [
+                                {
+                                    "$ref": "#/definitions/response.SuccessResponse"
+                                },
+                                {
+                                    "type": "object",
+                                    "properties": {
+                                        "data": {
+                                            "$ref": "#/definitions/lessonactivity.TestOutResponse"
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    "400": {
+                        "description": "Bad Request",
+                        "schema": {
+                            "$ref": "#/definitions/response.ErrorResponse"
+                        }
+                    },
+                    "403": {
+                        "description": "Forbidden",
+                        "schema": {
+                            "$ref": "#/definitions/response.ErrorResponse"
+                        }
+                    },
+                    "409": {
+                        "description": "Conflict",
+                        "schema": {
+                            "$ref": "#/definitions/response.ErrorResponse"
+                        }
+                    }
+                }
+            }
+        },
         "/me/active-course": {
             "patch": {
                 "security": [
@@ -3839,6 +3959,146 @@ const docTemplate = `{
                     },
                     "500": {
                         "description": "Internal Server Error",
+                        "schema": {
+                            "$ref": "#/definitions/response.ErrorResponse"
+                        }
+                    }
+                }
+            }
+        },
+        "/test-outs/{testOutId}/answers": {
+            "post": {
+                "security": [
+                    {
+                        "BearerAuth": []
+                    }
+                ],
+                "description": "Grades one item of an open quick test. Wrong answers go to the mistake log.",
+                "consumes": [
+                    "application/json"
+                ],
+                "produces": [
+                    "application/json"
+                ],
+                "tags": [
+                    "Activities"
+                ],
+                "summary": "Answer a quick test item",
+                "parameters": [
+                    {
+                        "type": "integer",
+                        "description": "Quick test ID",
+                        "name": "testOutId",
+                        "in": "path",
+                        "required": true
+                    },
+                    {
+                        "description": "Answer",
+                        "name": "request",
+                        "in": "body",
+                        "required": true,
+                        "schema": {
+                            "$ref": "#/definitions/lessonactivity.SubmitAnswerRequest"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "schema": {
+                            "allOf": [
+                                {
+                                    "$ref": "#/definitions/response.SuccessResponse"
+                                },
+                                {
+                                    "type": "object",
+                                    "properties": {
+                                        "data": {
+                                            "$ref": "#/definitions/lessonactivity.AnswerResult"
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    "400": {
+                        "description": "Bad Request",
+                        "schema": {
+                            "$ref": "#/definitions/response.ErrorResponse"
+                        }
+                    },
+                    "404": {
+                        "description": "Not Found",
+                        "schema": {
+                            "$ref": "#/definitions/response.ErrorResponse"
+                        }
+                    },
+                    "409": {
+                        "description": "Conflict",
+                        "schema": {
+                            "$ref": "#/definitions/response.ErrorResponse"
+                        }
+                    }
+                }
+            }
+        },
+        "/test-outs/{testOutId}/finish": {
+            "post": {
+                "security": [
+                    {
+                        "BearerAuth": []
+                    }
+                ],
+                "description": "Scores the quick test. At 90 or more every required activity of the lesson is passed, the lesson is completed (quick-test XP only) and the next lesson unlocks.",
+                "produces": [
+                    "application/json"
+                ],
+                "tags": [
+                    "Activities"
+                ],
+                "summary": "Finish a quick test",
+                "parameters": [
+                    {
+                        "type": "integer",
+                        "description": "Quick test ID",
+                        "name": "testOutId",
+                        "in": "path",
+                        "required": true
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "schema": {
+                            "allOf": [
+                                {
+                                    "$ref": "#/definitions/response.SuccessResponse"
+                                },
+                                {
+                                    "type": "object",
+                                    "properties": {
+                                        "data": {
+                                            "$ref": "#/definitions/lessonactivity.FinishTestOutResponse"
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    "403": {
+                        "description": "Forbidden",
+                        "schema": {
+                            "$ref": "#/definitions/response.ErrorResponse"
+                        }
+                    },
+                    "404": {
+                        "description": "Not Found",
+                        "schema": {
+                            "$ref": "#/definitions/response.ErrorResponse"
+                        }
+                    },
+                    "409": {
+                        "description": "Conflict",
                         "schema": {
                             "$ref": "#/definitions/response.ErrorResponse"
                         }
@@ -6287,6 +6547,23 @@ const docTemplate = `{
                 }
             }
         },
+        "lessonactivity.FinishTestOutResponse": {
+            "type": "object",
+            "properties": {
+                "lesson": {
+                    "$ref": "#/definitions/lessonactivity.LessonResult"
+                },
+                "nextLessonId": {
+                    "type": "integer"
+                },
+                "passed": {
+                    "type": "boolean"
+                },
+                "testOut": {
+                    "$ref": "#/definitions/lessonactivity.TestOutDetail"
+                }
+            }
+        },
         "lessonactivity.GrammarPointCard": {
             "type": "object",
             "properties": {
@@ -6339,6 +6616,14 @@ const docTemplate = `{
                 },
                 "progress": {
                     "$ref": "#/definitions/lessonactivity.ActivitiesProgress"
+                },
+                "testOut": {
+                    "description": "TestOut says whether the lesson can be skipped with a quick test (Task 78).",
+                    "allOf": [
+                        {
+                            "$ref": "#/definitions/lessonactivity.TestOutInfo"
+                        }
+                    ]
                 }
             }
         },
@@ -6556,6 +6841,83 @@ const docTemplate = `{
                 },
                 "text": {
                     "type": "string"
+                }
+            }
+        },
+        "lessonactivity.TestOutDetail": {
+            "type": "object",
+            "properties": {
+                "answers": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/lessonactivity.AnswerResult"
+                    }
+                },
+                "exercises": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/lessonactivity.ExerciseResponse"
+                    }
+                },
+                "finishedAt": {
+                    "type": "string"
+                },
+                "id": {
+                    "type": "integer"
+                },
+                "lessonId": {
+                    "type": "integer"
+                },
+                "passScore": {
+                    "type": "integer"
+                },
+                "score": {
+                    "type": "integer"
+                },
+                "status": {
+                    "type": "string"
+                },
+                "xpAwarded": {
+                    "type": "integer"
+                }
+            }
+        },
+        "lessonactivity.TestOutInfo": {
+            "type": "object",
+            "properties": {
+                "available": {
+                    "type": "boolean"
+                },
+                "itemCount": {
+                    "type": "integer"
+                },
+                "passScore": {
+                    "type": "integer"
+                },
+                "reason": {
+                    "description": "Reason is COMPLETED, CHECKPOINT or NOT_ENOUGH_ITEMS when not available.",
+                    "type": "string"
+                },
+                "testOutId": {
+                    "type": "integer"
+                },
+                "todayStatus": {
+                    "description": "TodayStatus is the status of today's test (IN_PROGRESS, PASSED, FAILED).",
+                    "type": "string"
+                }
+            }
+        },
+        "lessonactivity.TestOutResponse": {
+            "type": "object",
+            "properties": {
+                "info": {
+                    "$ref": "#/definitions/lessonactivity.TestOutInfo"
+                },
+                "lesson": {
+                    "$ref": "#/definitions/lessonactivity.LessonSummary"
+                },
+                "testOut": {
+                    "$ref": "#/definitions/lessonactivity.TestOutDetail"
                 }
             }
         },

@@ -52,7 +52,25 @@ func (s Service) Get(userID uint, topicID uint) (Response, error) {
 	if err != nil {
 		return Response{}, err
 	}
-	return s.toResponse(topic, lessons, progressRows, wordCounts, previousWeekDone), nil
+	weekReason := weekgate.LockedReason
+	if !previousWeekDone {
+		if weekReason, err = s.repository.WeekLockReason(topic); err != nil {
+			return Response{}, err
+		}
+	}
+	response := s.toResponse(topic, lessons, progressRows, wordCounts, previousWeekDone, weekReason)
+	if n := len(response.Lessons); !topic.IsAlwaysUnlocked() && n >= 2 &&
+		response.Lessons[0].Status != models.LessonStatusLocked && response.Lessons[n-1].Status == models.LessonStatusLocked {
+		checkpoints, err := s.repository.CheckpointLessons([]uint{response.Lessons[n-1].ID})
+		if err != nil {
+			return Response{}, err
+		}
+		if checkpoints[response.Lessons[n-1].ID] {
+			id := response.Lessons[n-1].ID
+			response.WeekTestOutLessonID = &id
+		}
+	}
+	return response, nil
 }
 
 func (s Service) toResponse(
@@ -61,6 +79,7 @@ func (s Service) toResponse(
 	progressRows []models.UserLessonProgress,
 	wordCounts map[uint]int,
 	previousWeekDone bool,
+	weekReason string,
 ) Response {
 	progressByLesson := mapProgressByLesson(progressRows)
 
@@ -88,7 +107,7 @@ func (s Service) toResponse(
 			XPReward:           lesson.XPReward,
 			Status:             status,
 			ProgressPercentage: lessonProgressPercentage(status, progress),
-			LockedReason:       lockedReason(status, len(lessonResponses) == 0 && !previousWeekDone),
+			LockedReason:       lockedReason(status, len(lessonResponses) == 0 && !previousWeekDone, weekReason),
 		})
 
 		previousLessonCompleted = status == models.LessonStatusCompleted
@@ -157,12 +176,12 @@ func lessonProgressPercentage(status models.LessonStatus, progress models.UserLe
 	return 0
 }
 
-func lockedReason(status models.LessonStatus, waitsForPreviousWeek bool) *string {
+func lockedReason(status models.LessonStatus, waitsForPreviousWeek bool, weekReason string) *string {
 	if status != models.LessonStatusLocked {
 		return nil
 	}
 	if waitsForPreviousWeek {
-		reason := weekgate.LockedReason
+		reason := weekReason
 		return &reason
 	}
 

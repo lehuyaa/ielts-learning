@@ -1,0 +1,175 @@
+w8/l1-s1	So, which laptop should we buy for the team? We need five.	male
+w8/l1-s10	What if we buy three Dells for the office staff and two MacBooks for the people who travel?	female
+w8/l1-s11	Let me calculate. Sixty plus fifty-six. A hundred and sixteen million. Still too much.	male
+w8/l1-s12	The Lenovo is lighter than the Dell and it's twenty-two million. Two of those for the travellers?	female
+w8/l1-s13	Sixty plus forty-four. A hundred and four. That's close enough. I'll ask the boss about the extra four million.	male
+w8/l1-s2	I've compared two models. The MacBook Air is lighter and faster, and the battery lasts much longer.	female
+w8/l1-s3	Sounds great. How much is it?	male
+w8/l1-s4	About twenty-eight million each. For five, that's a hundred and forty million.	female
+w8/l1-s5	That's too expensive. Our budget is a hundred million.	male
+w8/l1-s6	Then the Dell is the other option. It's twenty million each, so it fits the budget.	female
+w8/l1-s7	Is it fast enough for our work?	male
+w8/l1-s8	For emails and reports, yes. It isn't as fast as the MacBook, but it's fast enough. The problem is the weight. It's nearly two kilos.	female
+w8/l1-s9	Hmm. Some of us travel a lot. Two kilos is too heavy for every day.	male
+w8/l11-dict	It's too expensive for us.
+w8/l11-heard	The other one is lighter.
+w8/l11-num	We need five.
+w8/l11-stress	comparison
+w8/l12-dict	I agree with you.
+w8/l12-num	A hundred and four.
+w8/l13-num	The Lenovo weighs one point four kilos.
+w8/l2-s1	Wasn't that amazing? Best film this year!	female
+w8/l2-s10	Personally, I like endings which explain everything. And it wasn't as good as the book.	male
+w8/l2-s11	Have you read the book?	female
+w8/l2-s12	Yes, last year. The book explains the daughter's story much more carefully.	male
+w8/l2-s13	OK, maybe I should read it. But I still think the film was great.	female
+w8/l2-s14	Deal. And dinner is on me tonight, because you came with me.	female
+w8/l2-s15	Thanks! Fine. Next time, I choose the film. A comedy, and not longer than two hours!	male
+w8/l2-s2	Really? To be honest, I didn't enjoy it very much.	male
+w8/l2-s3	What? Why not?	female
+w8/l2-s4	It was too long. Three hours! And the middle part was really slow.	male
+w8/l2-s5	I see your point, but the story needed time. The characters were so real.	female
+w8/l2-s6	The actors played their roles well, I agree. The old man was brilliant.	male
+w8/l2-s7	Exactly! And the music was beautiful.	female
+w8/l2-s8	Yes, but the ending wasn't clear enough. I don't know what happened to the daughter.	male
+w8/l2-s9	That's the point. You have to decide for yourself.	female
+w8/l21-dict	The last part was too long.
+w8/l21-heard	We saw it last night.
+w8/l21-num	Three hours!
+w8/l21-stress	disappointing
+w8/l22-dict	I don't know why you liked it.
+w8/l3-s1	This bike is in great condition. Fifteen million dong.	female
+w8/l3-s10	Twelve million.	male
+w8/l3-s11	Twelve is too low. I'm gonna give you a good price. Fourteen.	female
+w8/l3-s12	Thirteen, and I'll pay in cash today.	male
+w8/l3-s13	Thirteen and a half. That's my final price.	female
+w8/l3-s14	OK, it's a deal. Can you give me the papers now?	male
+w8/l3-s15	Yes, they're in the box under the seat.	female
+w8/l3-s2	How long have you had it?	male
+w8/l3-s3	I bought it new in 2021. I've only ridden it to work and back.	female
+w8/l3-s4	Can I look at it more carefully? Hmm, the back tire isn't new enough. It looks very old.	male
+w8/l3-s5	It still works. But OK, you might need a new one soon.	female
+w8/l3-s6	And the front brake doesn't work very well. I think it needs to be fixed.	male
+w8/l3-s7	That's a small thing. It only costs about two hundred thousand at a garage.	female
+w8/l3-s8	Still, fifteen million is too much for a bike with problems. A new one is twenty-two.	male
+w8/l3-s9	What's your price?	female
+w8/l31-dict	I'm gonna give you a good price.
+w8/l31-heard	You've got to check the brakes.
+w8/l31-num	Fifteen million dong.
+w8/l31-stress	negotiate
+w8/l32-dict	Do you wanna try it?
+w8/l32-num	Thirteen and a half. That's my final price.
+w8/l33-num	It has done eighteen thousand kilometres.
+w8/l4-s1	Hi! Are you looking for a new phone plan?	male
+w8/l4-s10	Do I have to sign a contract?	female
+w8/l4-s11	For twelve months, yes. If you choose the contract, the first month is free.	male
+w8/l4-s12	What if I don't want a contract?	female
+w8/l4-s13	Then it's two hundred and twenty thousand a month, and you can stop at any time.	male
+w8/l4-s14	Hmm. Twelve months is OK. I've used the same company for five years anyway. I'll take the Smart plan with the contract.	female
+w8/l4-s2	Yes. My plan is too expensive, but I use a lot of data.	female
+w8/l4-s3	How much data do you use a month?	male
+w8/l4-s4	About twenty gigabytes. I watch videos on the bus every day.	female
+w8/l4-s5	OK. Our cheapest plan is ninety-nine thousand a month, but it only has five gigabytes.	male
+w8/l4-s6	That isn't enough for me. What else do you have?	female
+w8/l4-s7	The Smart plan has thirty gigabytes and unlimited calls for a hundred and ninety-nine thousand.	male
+w8/l4-s8	Is the speed as good as my home wifi?	female
+w8/l4-s9	In the city, yes. It's 5G. But the signal might be weaker in the countryside.	male
+w8/l41-dict	I go online every day.
+w8/l41-num	It's ninety-nine thousand a month.
+w8/l41-stress	unlimited
+w8/l42-dict	The first month is free.
+w8/l42-num	About twenty gigabytes.
+w8/l43-num	Smart is one hundred and ninety-nine thousand a month.
+w8/l5-s1	Reception, good evening. How can I help you?	female
+w8/l5-s10	That sounds perfect. Can someone help us with the bags?	male
+w8/l5-s11	Of course. A porter will come up in five minutes. And we'll send some extra pillows.	female
+w8/l5-s12	Thank you. You've solved it very quickly.	male
+w8/l5-s13	It's our mistake. Please enjoy a free breakfast tomorrow.	female
+w8/l5-s2	Hi, this is room 512. We've just arrived, and I'm afraid there's a problem with the room.	male
+w8/l5-s3	I'm sorry to hear that. What's wrong?	female
+w8/l5-s4	We booked a family room for two adults and two children. But this room is too small for four people.	male
+w8/l5-s5	Let me check your reservation. Yes, you booked a family room.	female
+w8/l5-s6	There's only one double bed, and it isn't big enough for all of us. There aren't enough towels either.	male
+w8/l5-s7	I do apologize. There must be a mistake. Our family rooms are on the seventh floor.	female
+w8/l5-s8	Is one available tonight? The kids are very tired.	male
+w8/l5-s9	Let me look. Yes, room 708 is free. It's bigger, and it has a view of the sea.	female
+w8/l51-dict	The bed is too old and too small.
+w8/l51-heard	There isn't enough space for the kids.
+w8/l51-num	Hi, this is room 512.
+w8/l51-stress	uncomfortable
+w8/l52-dict	We booked a family room.
+w8/l52-num	Yes, room 708 is free.
+w8/l53-num	Within twenty minutes we were in a family room.
+w8/l6-s1	Honestly, the countryside is so boring. Let's stay in the city this weekend!	female
+w8/l6-s10	It's only an hour away. Although it's a long day, I think it's worth it.	female
+w8/l6-s11	Fine. But if it rains, we'll stay in the city.	female
+w8/l6-s12	Deal. And you're buying the coffee on the way!	female
+w8/l6-s2	Boring? I don't agree. It isn't as boring as you think.	female
+w8/l6-s3	There's nothing to do there. No cafés, no cinemas, no shopping.	female
+w8/l6-s4	That's the point. The city is too noisy to relax. We've worked hard all week.	female
+w8/l6-s5	But in the city, there's a new exhibition, and my favourite band is playing on Saturday.	female
+w8/l6-s6	OK, that's a good point. On the other hand, the tickets are probably too expensive now.	female
+w8/l6-s7	Actually, they're not. I've already checked. There are still some cheap ones.	female
+w8/l6-s8	Hmm. What if we do both? If we leave on Saturday morning, we'll have enough time to swim in the river and come back for the concert.	female
+w8/l6-s9	Is it close enough?	female
+w8/l61-dict	The city isn't as boring as you think.
+w8/l61-num	It's only an hour away.
+w8/l61-stress	countryside
+w8/l62-dict	I don't agree with you.
+w8/l7-s1	Good evening. Did you enjoy your dinner tonight?	male
+w8/l7-s10	Big enough, and the prices are reasonable. The fish was cooked perfectly.	female
+w8/l7-s11	Thank you. Do you have any suggestions?	male
+w8/l7-s12	Maybe you could tell customers about the wait when they order. Then they won't worry.	female
+w8/l7-s13	That's a great idea. Please let me offer you dessert for free tonight.	male
+w8/l7-s14	That's very kind. We'll definitely come back, and next time we'll bring our friends.	female
+w8/l7-s15	Wonderful. Have a lovely evening, and thank you for your honest feedback.	male
+w8/l7-s2	The food was excellent, thank you. Can I give you some honest feedback?	female
+w8/l7-s3	Of course. We always want to improve.	male
+w8/l7-s4	Well, the service was too slow. We waited forty minutes for our main dishes.	female
+w8/l7-s5	I'm very sorry. We have a big group upstairs tonight, and there aren't enough staff.	male
+w8/l7-s6	I understand. The waiter was very kind. She explained the menu clearly and apologized politely.	female
+w8/l7-s7	That's good to hear. Anything else?	male
+w8/l7-s8	The music was a bit too loud. It was hard to talk.	female
+w8/l7-s9	I'll turn it down. What did you think of the portions?	male
+w8/l71-dict	The food was excellent.
+w8/l71-heard	The waiter spoke very politely.
+w8/l71-num	We waited forty minutes for our main dishes.
+w8/l71-stress	excellent
+w8/l72-dict	It was just a little slow.
+w8/l8-s1	I can't believe it's my last day! Will you say a few words, Mai?	female
+w8/l8-s10	So, everyone, let's make a toast. To Hien!	female
+w8/l8-s11	Thank you so much, everyone. I'm really grateful. I'll miss you all, especially the Friday lunches.	female
+w8/l8-s2	Oh no, I've forgotten my notes. OK, I'll try. Everyone, can I have your attention?	female
+w8/l8-s3	Hien and I have worked together for five years. When I joined, I didn't know anything, and Hien was the person who taught me everything.	female
+w8/l8-s4	She used to bring us cakes every Friday, and she always remembered everyone's birthday.	female
+w8/l8-s5	I remember one day when we were preparing for a huge client event. Suddenly, the power went off.	female
+w8/l8-s6	Everyone was panicking, but Hien calmly found candles and we finished the presentation by candlelight. The client loved it!	female
+w8/l8-s7	Ha! I'd forgotten that.	female
+w8/l8-s8	Hien, we're very proud of you. Your new job in Singapore is a big step, and you'll be brilliant.	female
+w8/l8-s9	If you ever come back to Hanoi, you'll always have a desk here. And please keep in touch.	female
+w8/l81-dict	We've worked together for five years.
+w8/l81-num	Hien and I have worked together for five years.
+w8/l81-stress	congratulations
+w8/l82-dict	Thank you for everything.
+w8/l9-s1	Thank you for meeting me. How has your life changed in ten years?	female
+w8/l9-s10	There are too many cars, and I spend too much time in traffic jams. And the cost of living has gone up a lot.	male
+w8/l9-s11	What do you miss most?	female
+w8/l9-s12	My family and the quiet evenings. We used to sit outside and talk after dinner.	male
+w8/l9-s13	And the future? Will you stay in Hanoi?	female
+w8/l9-s14	For a few years, yes. But if prices keep rising, I might move back home and work online.	male
+w8/l9-s2	A lot! Ten years ago, I used to live in a small town in Thanh Hoa. I was studying to be a teacher.	male
+w8/l9-s3	And now?	female
+w8/l9-s4	Now I work for a tech company in Hanoi. I've lived here since 2016.	male
+w8/l9-s5	What's the biggest difference?	female
+w8/l9-s6	Technology. When I was a student, I didn't have a smartphone. Now I can't live without it.	male
+w8/l9-s7	Is life better now?	female
+w8/l9-s8	In some ways. I earn more money, and I've travelled to five countries. But life isn't as relaxed as it was.	male
+w8/l9-s9	Why not?	female
+w8/l91-dict	I used to live in a small town.
+w8/l91-num	I've lived here since 2016.
+w8/l91-stress	technology
+w8/l92-dict	Life has changed a lot since then.
+w8/l92-num	I've travelled to five countries.
+w8/l93-dict	I'm gonna stay here for a few years.
+w8/l93-num	The population has risen to almost nine million.
+w8/rv1-dict	It's too expensive for us.

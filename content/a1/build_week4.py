@@ -449,7 +449,7 @@ lessons.append({
     "activities": [{
         "slug": "checkpoint", "type": "CHECKPOINT", "title": "Kiểm tra cuối tuần 4",
         "instructionsVi": "15 câu ngẫu nhiên từ các bài trong tuần, rồi một cuộc hội thoại với AI (không có gợi ý). "
-                          "Cần 70 điểm và hoàn thành nhiệm vụ nói để hoàn thành chặng A1.",
+                          "Cần 70 điểm và hoàn thành nhiệm vụ nói để mở tuần 5 (85 điểm nếu làm sớm để vượt tuần).",
         "scenarioSlug": "a1-w4-checkpoint",
         "content": {"fromActivityTypes": ["GRAMMAR", "LISTENING", "READING"], "itemCount": 15, "speaking": True},
         "exercises": [

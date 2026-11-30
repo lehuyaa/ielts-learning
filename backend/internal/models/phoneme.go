@@ -13,6 +13,10 @@ const (
 	PhonemeVowel     PhonemeKind = "VOWEL"
 	PhonemeDiphthong PhonemeKind = "DIPHTHONG"
 	PhonemeConsonant PhonemeKind = "CONSONANT"
+	// PhonemeConnected is a connected-speech rule card (weak forms, linking,
+	// elision, contractions, gonna / wanna — A2, Task 85). Its example
+	// "words" are phrases with how they are really said.
+	PhonemeConnected PhonemeKind = "CONNECTED"
 )
 
 // Phoneme is a sound card (docs/foundation-spec.md §3.3). Symbol is the IPA

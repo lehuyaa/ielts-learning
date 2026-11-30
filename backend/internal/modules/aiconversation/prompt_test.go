@@ -31,6 +31,37 @@ func TestBuildSystemPromptA1(t *testing.T) {
 	}
 }
 
+func TestBuildSystemPromptA2Problem(t *testing.T) {
+	level := "A2"
+	scenario := models.AIConversationScenario{
+		Title: "Hotel problems", Role: "a hotel receptionist", Task: "check in, and solve the problem",
+		Description: "You arrive at 2 p.m. Problem: Your room isn't ready yet.", CEFRLevel: &level, MaxTurns: 10,
+	}
+	prompt := buildSystemPrompt(scenario, 1)
+	for _, want := range []string{"max 15 words per sentence", "Problem: Your room isn't ready yet.", "let the learner solve it"} {
+		if !strings.Contains(prompt, want) {
+			t.Errorf("prompt is missing %q:\n%s", want, prompt)
+		}
+	}
+	if strings.Contains(buildSystemPrompt(models.AIConversationScenario{Title: "Greetings", Description: "At the office."}, 1), "let the learner solve it") {
+		t.Error("a scenario without a problem gets no problem rule")
+	}
+}
+
+func TestBuildSystemPromptB1(t *testing.T) {
+	level := "B1"
+	scenario := models.AIConversationScenario{
+		Title: "Debating a proposal", Role: "a colleague", Task: "agree on the new office hours",
+		Description: "Your team discusses flexible hours.", CEFRLevel: &level, MaxTurns: 12,
+	}
+	prompt := buildSystemPrompt(scenario, 1)
+	for _, want := range []string{"CEFR B1", "max 20 words per sentence", "disagree politely once"} {
+		if !strings.Contains(prompt, want) {
+			t.Errorf("prompt is missing %q:\n%s", want, prompt)
+		}
+	}
+}
+
 func TestCustomScenarioLevel(t *testing.T) {
 	if got := scenarioLevel(models.AIConversationScenario{Level: models.DifficultyBeginner}); got != "A2" {
 		t.Errorf("beginner custom scenario = %s", got)

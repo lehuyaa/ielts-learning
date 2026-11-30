@@ -1,0 +1,94 @@
+## b1-food-and-eating-out | Food & Eating Out | Nấu ăn, mùi vị, nhà hàng, quán cà phê và ăn uống lành mạnh | utensils | orange
+### Tastes and Textures
+savory|adjective|mặn, có vị đậm (không ngọt)|salty or spicy rather than sweet|I prefer savory snacks to sweet ones.|Tôi thích đồ ăn vặt mặn hơn đồ ngọt.
+bland|adjective|nhạt nhẽo|without much taste|The soup was bland, so I added some fish sauce.|Món canh nhạt nên tôi cho thêm nước mắm.
+tender|adjective|mềm (thịt)|soft and easy to cut or eat|The beef was tender and full of flavor.|Thịt bò mềm và đậm đà.
+overcooked|adjective|nấu quá chín|cooked for too long|The pasta was overcooked and soft.|Mì Ý bị nấu quá chín và nhũn.
+rare|adjective|tái (thịt)|cooked for only a short time|I like my steak rare.|Tôi thích món bít tết tái.
+medium|adjective|chín vừa (thịt)|cooked so that the meat is a little pink inside|Could I have my steak medium, please?|Cho tôi bít tết chín vừa nhé.
+well done|adjective|chín kỹ (thịt)|cooked for a long time|My father always orders his meat well done.|Bố tôi luôn gọi thịt chín kỹ.
+greasy|adjective|nhiều dầu mỡ|containing too much oil|The fries were too greasy for me.|Khoai tây chiên quá nhiều dầu mỡ với tôi.
+stale|adjective|bị cũ, ôi (bánh mì)|no longer fresh|The bread is stale; let's buy some more.|Bánh mì cũ rồi, mua thêm đi.
+mouth-watering|adjective|hấp dẫn, ngon chảy nước miếng|looking or smelling delicious|The bakery is full of mouth-watering cakes.|Tiệm bánh đầy những chiếc bánh trông ngon tuyệt.
+creamy|adjective|béo ngậy, có kem|thick and smooth, like cream|This coconut soup is rich and creamy.|Món súp dừa này béo ngậy.
+juicy|adjective|mọng nước|containing a lot of juice|These mangoes are sweet and juicy.|Những quả xoài này ngọt và mọng nước.
+taste of|phrase|có vị|to have a particular flavor|This drink tastes of lemon and ginger.|Đồ uống này có vị chanh và gừng.
+sweet tooth|phrase|thích đồ ngọt|a love of sweet food|My son has a real sweet tooth.|Con trai tôi rất hảo ngọt.
+tasteless|adjective|nhạt nhẽo|having no flavor|The soup was tasteless, so I added salt.|Súp nhạt quá nên tôi cho thêm muối.
+disgusting|adjective|kinh tởm, dở tệ|very unpleasant|The coffee was cold and disgusting.|Cà phê nguội ngắt và dở tệ.
+### Cooking
+roast|verb|quay, nướng (trong lò)|to cook meat or vegetables in an oven|We roasted a chicken for Sunday lunch.|Chúng tôi quay một con gà cho bữa trưa Chủ nhật.
+steam|verb|hấp|to cook food over boiling water|Steam the fish for about ten minutes.|Hấp cá khoảng mười phút.
+heat up|phrasal verb|hâm nóng|to make food warm again|I heated up the soup in the microwave.|Tôi hâm nóng canh bằng lò vi sóng.
+melt|verb|tan chảy, làm tan|to change from solid to liquid with heat|Melt the butter in a pan.|Đun chảy bơ trong chảo.
+frying pan|phrase|chảo rán|a flat pan for frying food|Heat some oil in a frying pan.|Đun nóng ít dầu trong chảo.
+saucepan|noun|nồi có cán|a deep round pan with a handle|Boil the eggs in a small saucepan.|Luộc trứng trong một chiếc nồi nhỏ.
+barbecue|noun|tiệc nướng, lò nướng ngoài trời|a meal cooked outside over a fire|We had a barbecue in the garden on Saturday.|Thứ Bảy chúng tôi tổ chức tiệc nướng trong vườn.
+cuisine|noun|ẩm thực|a style of cooking of a country|Vietnamese cuisine is famous for fresh herbs.|Ẩm thực Việt Nam nổi tiếng với rau thơm.
+homemade|adjective|tự làm ở nhà|made at home, not in a factory|My grandmother's homemade jam is the best.|Mứt bà tôi tự làm là ngon nhất.
+herbs|noun|rau thơm, thảo mộc|plants used to add flavor to food|Add some fresh herbs before you serve the soup.|Cho thêm rau thơm trước khi dọn canh.
+spices|noun|gia vị|dried seeds or powders used to add flavor|Indian food uses a lot of spices.|Món Ấn dùng rất nhiều gia vị.
+ginger|noun|gừng|a hot-tasting root used in cooking|Ginger tea is good when you have a cold.|Trà gừng tốt khi bị cảm.
+vinegar|noun|giấm|a sour liquid used in cooking|Mix the oil and vinegar for the salad.|Trộn dầu và giấm cho món salad.
+grate|verb|bào, nạo|to cut food into very small pieces with a tool|Grate some cheese over the pasta.|Bào ít phô mai lên mì Ý.
+season|verb|nêm gia vị|to add salt, pepper or spices to food|Season the meat with salt and pepper.|Nêm thịt với muối và tiêu.
+### Food Shopping and Quantities
+quantity|noun|số lượng|an amount of something|We buy rice in large quantities.|Chúng tôi mua gạo với số lượng lớn.
+container|noun|hộp đựng|a box or bottle for keeping things in|Put the leftover rice in a plastic container.|Cho cơm thừa vào hộp nhựa.
+carton|noun|hộp giấy (sữa, nước)|a box made of thick paper for liquids|Could you buy a carton of milk?|Bạn mua giúp một hộp sữa nhé?
+bunch|noun|chùm, bó|a group of things joined together|I bought a bunch of bananas and some grapes.|Tôi mua một nải chuối và ít nho.
+loaf|noun|ổ (bánh mì)|bread baked in one large piece|We need a loaf of bread for breakfast.|Chúng ta cần một ổ bánh mì cho bữa sáng.
+dozen|noun|tá (mười hai)|a group of twelve|I bought a dozen eggs at the market.|Tôi mua một tá trứng ở chợ.
+spoonful|noun|thìa đầy|the amount a spoon holds|Add a spoonful of sugar to the sauce.|Cho một thìa đường vào nước sốt.
+pinch|noun|nhúm|a very small amount held between finger and thumb|Add a pinch of salt.|Thêm một nhúm muối.
+bar of chocolate|phrase|thanh sô cô la|a flat block of chocolate|I bought a bar of chocolate for the trip.|Tôi mua một thanh sô cô la cho chuyến đi.
+organic|adjective|hữu cơ|grown without chemicals|Organic vegetables are more expensive.|Rau hữu cơ đắt hơn.
+canned|adjective|đóng hộp|kept in a metal container|Canned fish is useful when you go camping.|Cá hộp tiện lợi khi đi cắm trại.
+expiry date|phrase|hạn sử dụng|the date after which food should not be used|Check the expiry date on the milk.|Kiểm tra hạn sử dụng trên hộp sữa.
+shellfish|noun|động vật có vỏ (tôm, cua, sò)|sea animals with shells that you can eat|Some people are allergic to shellfish.|Một số người dị ứng với hải sản có vỏ.
+prawns|noun|tôm|small sea animals with long legs that you can eat|We had grilled prawns at the beach.|Chúng tôi ăn tôm nướng ở bãi biển.
+### Restaurants and Cafés
+book a table|phrase|đặt bàn|to arrange to have a table at a restaurant|I booked a table for six at eight o'clock.|Tôi đã đặt bàn sáu người lúc tám giờ.
+starter|noun|món khai vị|a small dish before the main meal|We shared some spring rolls as a starter.|Chúng tôi gọi nem rán làm món khai vị.
+main course|phrase|món chính|the largest part of a meal|For the main course, I'll have the fish.|Món chính tôi sẽ ăn cá.
+dessert|noun|món tráng miệng|sweet food eaten at the end of a meal|Would you like to see the dessert menu?|Anh chị có muốn xem thực đơn tráng miệng không?
+side dish|phrase|món ăn kèm|a small amount of food served with the main dish|The steak comes with a side dish of salad.|Món bít tết có kèm salad.
+specialty|noun|món đặc sản|a dish that a place is famous for|Bun cha is the specialty of this restaurant.|Bún chả là món đặc sản của nhà hàng này.
+service charge|phrase|phí phục vụ|extra money added to a bill for the service|A ten percent service charge is included.|Đã bao gồm phí phục vụ mười phần trăm.
+tip|noun|tiền boa|extra money you give to a waiter|We left a tip because the service was excellent.|Chúng tôi để lại tiền boa vì phục vụ rất tốt.
+napkin|noun|khăn ăn|a piece of paper or cloth for cleaning your hands|Could we have some more napkins, please?|Cho chúng tôi thêm khăn giấy nhé.
+tray|noun|khay|a flat board for carrying food and drinks|The waiter brought our drinks on a tray.|Người phục vụ mang đồ uống ra bằng khay.
+decaf|noun|cà phê không caffeine|coffee without caffeine|I drink decaf in the evening.|Buổi tối tôi uống cà phê không caffeine.
+herbal tea|phrase|trà thảo mộc|a drink made from herbs, not tea leaves|Would you like a cup of herbal tea?|Bạn có muốn một tách trà thảo mộc không?
+dine|verb|dùng bữa|to eat dinner (formal)|We dined at a famous restaurant on our last night.|Chúng tôi ăn tối ở một nhà hàng nổi tiếng vào tối cuối.
+appetite|noun|sự thèm ăn|the feeling of wanting to eat|I lost my appetite when I was sick.|Tôi chán ăn khi bị ốm.
+### Eating Habits
+nutritious|adjective|bổ dưỡng|containing things your body needs|Pho is a nutritious and cheap meal.|Phở là bữa ăn bổ dưỡng mà rẻ.
+junk food|phrase|đồ ăn vặt không lành mạnh|food that is quick to eat but not healthy|Try to eat less junk food.|Hãy cố ăn ít đồ ăn vặt hơn.
+vegan|noun|người ăn thuần chay|a person who eats no animal products|My cousin is a vegan, so she doesn't eat eggs.|Em họ tôi ăn thuần chay nên không ăn trứng.
+skip a meal|phrase|bỏ bữa|to not eat a meal|Don't skip breakfast if you have a busy day.|Đừng bỏ bữa sáng nếu bạn có một ngày bận rộn.
+starving|adjective|đói lả|very hungry (informal)|I'm starving; let's get something to eat.|Tôi đói lả rồi, đi ăn gì đi.
+street food|phrase|đồ ăn đường phố|food sold in the street from small stalls|Hanoi is famous for its street food.|Hà Nội nổi tiếng với đồ ăn đường phố.
+portion size|phrase|khẩu phần|how much food is served to one person|Portion sizes in American restaurants are huge.|Khẩu phần ở nhà hàng Mỹ rất lớn.
+fussy|adjective|kén ăn, khó tính|difficult to please about food|My daughter is a fussy eater.|Con gái tôi kén ăn.
+ingredients|noun|nguyên liệu|the foods used to make a dish|What ingredients do you need for pho?|Bạn cần những nguyên liệu gì để nấu phở?
+pie|noun|bánh nướng có nhân|food baked in pastry|She made an apple pie for dessert.|Cô ấy làm bánh táo cho món tráng miệng.
+chili|noun|ớt|a small, very hot vegetable|This dish has a lot of chili in it.|Món này có rất nhiều ớt.
+sparkling|adjective|có ga|with bubbles|Would you like still or sparkling water?|Bạn muốn nước lọc hay nước có ga?
+smoothie|noun|sinh tố|a thick drink made from fruit|I have a mango smoothie every morning.|Sáng nào tôi cũng uống sinh tố xoài.
+### Fruit, Vegetables and Seafood
+aubergine|noun|cà tím|a vegetable with a dark purple skin|We had grilled aubergine with garlic.|Chúng tôi ăn cà tím nướng mỡ hành tỏi.
+broccoli|noun|bông cải xanh|a green vegetable with a thick stem|Children often don't like broccoli.|Trẻ em thường không thích bông cải xanh.
+cabbage|noun|bắp cải|a large round vegetable with green leaves|My mother makes soup with cabbage.|Mẹ tôi nấu canh bắp cải.
+cucumber|noun|dưa chuột|a long green vegetable you eat raw|Add some cucumber to the salad.|Cho thêm ít dưa chuột vào món salad.
+lettuce|noun|rau xà lách|a vegetable with large green leaves used in salads|Wash the lettuce carefully.|Rửa rau xà lách thật kỹ.
+spinach|noun|rau chân vịt, cải bó xôi|a vegetable with dark green leaves|Spinach is full of iron.|Rau chân vịt chứa nhiều sắt.
+mushroom|noun|nấm|a plant with a round top that you can eat|I'd like a pizza with mushrooms.|Tôi muốn một chiếc pizza nấm.
+peas|noun|đậu Hà Lan|small round green seeds you eat as a vegetable|Fried rice often has peas and carrots.|Cơm rang thường có đậu Hà Lan và cà rốt.
+pineapple|noun|quả dứa|a large tropical fruit with sweet yellow flesh|Pineapple juice is my favorite drink.|Nước ép dứa là đồ uống tôi thích nhất.
+peach|noun|quả đào|a soft, round fruit with a large stone|These peaches are very juicy.|Những quả đào này rất mọng nước.
+coconut|noun|quả dừa|a large nut with white flesh and juice inside|We drank fresh coconut on the beach.|Chúng tôi uống nước dừa tươi trên bãi biển.
+salmon|noun|cá hồi|a large fish with pink flesh|I ordered grilled salmon.|Tôi gọi món cá hồi nướng.
+crab|noun|cua|a sea animal with a hard shell and claws|Crab soup is popular in Vietnam.|Canh cua rất phổ biến ở Việt Nam.
+lamb|noun|thịt cừu|meat from a young sheep|Have you ever tried roast lamb?|Bạn đã bao giờ ăn thịt cừu nướng chưa?
+olives|noun|quả ô liu|small green or black fruits used for oil|There are olives on the pizza.|Có ô liu trên chiếc pizza.

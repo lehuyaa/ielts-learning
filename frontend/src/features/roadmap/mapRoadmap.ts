@@ -54,6 +54,8 @@ function mapBand(band: RoadmapBandLevel): RoadmapBand {
       0,
     ),
     topicCount: band.totalTopics,
+    lockedReason: band.lockedReason ?? null,
+    completedAt: band.completedAt ?? null,
     topics: band.topics.map(mapTopic),
   };
 }
@@ -68,6 +70,7 @@ function mapTopic(topic: RoadmapTopic) {
     icon: getTopicDisplayIcon(topic),
     completedLessons: topic.lessonsCompleted,
     totalLessons: topic.totalLessons,
+    weekTestOutLessonId: topic.weekTestOutLessonId ?? null,
     lessons: topic.lessons.map((lesson) => ({
       id: String(lesson.id),
       title: lesson.title,

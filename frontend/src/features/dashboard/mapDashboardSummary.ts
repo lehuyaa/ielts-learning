@@ -52,6 +52,12 @@ export type DashboardViewModel = {
     label: string
     value: string
   }>
+  /** Finished CEFR levels, shown as badges with their date (Task 86). */
+  completedLevels: Array<{
+    level: string
+    title: string
+    dateLabel: string
+  }>
 }
 
 export const loadingDashboardViewModel: DashboardViewModel = {
@@ -118,6 +124,7 @@ export const loadingDashboardViewModel: DashboardViewModel = {
     { label: 'Mastery', value: '0%' },
     { label: 'Review Due', value: '0' },
   ],
+  completedLevels: [],
 }
 
 export function mapDashboardSummaryToViewModel(
@@ -209,6 +216,15 @@ export function mapDashboardSummaryToViewModel(
           : 'Nice work. New review cards will appear here when their schedule is due.',
     },
     recentActivity: summary.recentActivity.map(mapActivity),
+    completedLevels: (summary.completedLevels ?? []).map((item) => ({
+      level: item.level,
+      title: item.title,
+      dateLabel: new Date(item.completedAt).toLocaleDateString('vi-VN', {
+        day: '2-digit',
+        month: '2-digit',
+        year: 'numeric',
+      }),
+    })),
     vocabularyStats: [
       {
         label: 'Total Learned',

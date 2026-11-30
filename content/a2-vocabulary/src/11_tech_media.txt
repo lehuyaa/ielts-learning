@@ -1,0 +1,64 @@
+## a2-technology-and-media | Technology, Phones & Media | Điện thoại, gói cước, họp trực tuyến, mạng xã hội, phim và sách | cpu | cyan
+### Phones & Apps
+smartphone|noun|điện thoại thông minh|a mobile phone that works like a small computer|My smartphone is two years old.|Điện thoại thông minh của tôi đã dùng hai năm.
+download|verb|tải xuống|to copy a file or app from the internet|Download the app from the store.|Tải ứng dụng từ cửa hàng.
+upload|verb|tải lên|to send a file to the internet|I uploaded the photos to the cloud.|Tôi tải ảnh lên đám mây.
+install|verb|cài (ứng dụng)|to put a new program on a computer or phone|I installed a new app.|Tôi đã cài một ứng dụng mới.
+delete|verb|xóa|to remove something from a computer or phone|I deleted all my old messages.|Tôi đã xóa hết tin nhắn cũ.
+charge|verb|sạc (pin)|to put electricity into a battery|I need to charge my phone.|Tôi cần sạc điện thoại.
+username|noun|tên đăng nhập|the name you use to log in|Enter your username and password.|Nhập tên đăng nhập và mật khẩu.
+log out|phrasal verb|đăng xuất|to finish using a computer system|Don't forget to log out.|Đừng quên đăng xuất.
+settings|noun|phần cài đặt|the options you can change on a device|Change the language in the settings.|Đổi ngôn ngữ trong phần cài đặt.
+notification|noun|thông báo|a message from an app on your phone|I turned off notifications at night.|Tôi tắt thông báo vào ban đêm.
+keyboard|noun|bàn phím|the keys you press to type|This keyboard is too small.|Bàn phím này nhỏ quá.
+storage|noun|bộ nhớ lưu trữ|space for files on a device|My phone has no storage left.|Điện thoại của tôi hết bộ nhớ.
+### Phone Plans & Internet
+phone plan|noun|gói cước điện thoại|an agreement for calls and data each month|Which phone plan do you have?|Bạn đang dùng gói cước nào?
+mobile data|noun|dữ liệu di động|internet on your phone from the phone company|I've used all my mobile data.|Tôi đã dùng hết dữ liệu di động.
+unlimited|adjective|không giới hạn|with no limit|This plan has unlimited calls.|Gói này gọi không giới hạn.
+monthly|adjective|hằng tháng|happening every month|The monthly fee is 120,000 dong.|Phí hằng tháng là 120.000 đồng.
+signal|noun|sóng (điện thoại)|the power of the phone connection|There's no signal in the basement.|Dưới tầng hầm không có sóng.
+connection|noun|kết nối|a link to the internet or phone network|The internet connection is very slow.|Kết nối mạng rất chậm.
+SIM card|noun|thẻ SIM|a small card in a phone with your number|I bought a local SIM card at the airport.|Tôi mua một thẻ SIM nội địa ở sân bay.
+top up|phrasal verb|nạp tiền (điện thoại)|to add more money to a phone account|I need to top up my phone.|Tôi cần nạp tiền điện thoại.
+speed|noun|tốc độ|how fast something moves or works|The internet speed is great here.|Tốc độ mạng ở đây rất tốt.
+router|noun|bộ phát wifi|a machine that sends the internet around a home|Try turning the router off and on.|Thử tắt bộ phát wifi rồi bật lại.
+cheaper|adjective|rẻ hơn|costing less money|Is there a cheaper plan?|Có gói nào rẻ hơn không?
+switch|verb|chuyển (sang)|to change from one thing to another|I switched to a new phone company.|Tôi chuyển sang nhà mạng mới.
+### Online Meetings
+video call|noun|cuộc gọi video|a phone call where you can see each other|I have a video call with my family every Sunday.|Chủ nhật nào tôi cũng gọi video với gia đình.
+mute|verb|tắt tiếng|to turn off the sound|Please mute your microphone.|Vui lòng tắt micro.
+microphone|noun|micro|a thing that records your voice|My microphone isn't working.|Micro của tôi không hoạt động.
+share your screen|phrase|chia sẻ màn hình|to let others see your computer screen|Can you share your screen?|Bạn chia sẻ màn hình được không?
+link|noun|đường liên kết|an address you click to open a page|I'll send you the meeting link.|Tôi sẽ gửi bạn đường link cuộc họp.
+can you hear me|phrase|bạn có nghe thấy tôi không|asking if your sound is working|Hello? Can you hear me?|Alô? Bạn có nghe thấy tôi không?
+cut out|phrasal verb|bị mất tiếng, bị ngắt|(sound) to stop suddenly|Sorry, you're cutting out.|Xin lỗi, tiếng của bạn bị ngắt quãng.
+background noise|noun|tiếng ồn xung quanh|sound behind the person who is speaking|There's a lot of background noise.|Có nhiều tiếng ồn xung quanh.
+headphones|noun|tai nghe|a thing you wear on your ears to listen|I use headphones in meetings.|Tôi dùng tai nghe trong cuộc họp.
+reconnect|verb|kết nối lại|to connect again|Let me reconnect. One moment.|Để tôi kết nối lại. Chờ chút.
+agenda|noun|chương trình họp|a list of things to talk about at a meeting|Let's look at the agenda.|Hãy xem chương trình cuộc họp.
+### Social Media
+social media|noun|mạng xã hội|websites and apps where people share things|I spend too much time on social media.|Tôi dành quá nhiều thời gian cho mạng xã hội.
+post|verb|đăng (bài)|to put a message or photo online|She posted a photo of her cat.|Cô ấy đăng ảnh con mèo.
+follower|noun|người theo dõi|a person who follows you on social media|He has ten thousand followers.|Anh ấy có mười nghìn người theo dõi.
+comment|noun|bình luận|a written opinion under a post|Thanks for all the nice comments.|Cảm ơn mọi người vì những bình luận dễ thương.
+profile|noun|trang cá nhân|information about a person on a website|Update your profile picture.|Hãy cập nhật ảnh đại diện.
+privacy|noun|quyền riêng tư|keeping your personal life secret|Check your privacy settings.|Hãy kiểm tra cài đặt quyền riêng tư.
+fake news|noun|tin giả|false stories that look like news|Be careful of fake news.|Hãy cẩn thận với tin giả.
+blog|noun|blog, nhật ký trực tuyến|a website where someone writes regularly|She writes a travel blog.|Cô ấy viết blog du lịch.
+podcast|noun|chương trình podcast|a radio-like show you listen to online|I listen to a podcast on the way to work.|Tôi nghe podcast trên đường đi làm.
+### Films & Books
+series|noun|phim bộ|a set of programs on the same subject|I'm watching a Korean series.|Tôi đang xem một bộ phim Hàn.
+episode|noun|tập (phim)|one part of a series|I watched three episodes last night.|Tối qua tôi xem ba tập.
+documentary|noun|phim tài liệu|a film about real events|We watched a documentary about whales.|Chúng tôi xem phim tài liệu về cá voi.
+director|noun|đạo diễn|the person who makes a film|Who is the director of this film?|Ai là đạo diễn của bộ phim này?
+plot|noun|cốt truyện|the story of a film or book|The plot was hard to follow.|Cốt truyện khó theo dõi.
+character|noun|nhân vật|a person in a story|The main character is a young doctor.|Nhân vật chính là một bác sĩ trẻ.
+subtitles|noun|phụ đề|words on the screen that translate the speech|I watch films with English subtitles.|Tôi xem phim có phụ đề tiếng Anh.
+comedy|noun|phim hài|a funny film or play|Let's watch a comedy tonight.|Tối nay xem phim hài nhé.
+horror film|noun|phim kinh dị|a film that makes you afraid|I never watch horror films alone.|Tôi không bao giờ xem phim kinh dị một mình.
+novel|noun|tiểu thuyết|a long story in a book|I'm reading a novel by a Vietnamese writer.|Tôi đang đọc một cuốn tiểu thuyết của một nhà văn Việt Nam.
+author|noun|tác giả|a person who writes books|Who is the author?|Tác giả là ai?
+chapter|noun|chương (sách)|one part of a book|I read one chapter every night.|Mỗi tối tôi đọc một chương.
+ending|noun|kết thúc|the last part of a story|I didn't like the ending.|Tôi không thích đoạn kết.
+streaming|noun|xem trực tuyến|watching films online without downloading|Streaming services are popular now.|Các dịch vụ xem phim trực tuyến hiện nay rất phổ biến.

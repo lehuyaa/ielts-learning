@@ -479,6 +479,296 @@
       ],
       "cefrLevel": "A1",
       "orderIndex": 9
+    },
+    {
+      "slug": "g10-wh-questions",
+      "title": "Wh- questions: what, where, when, who, why, how",
+      "titleVi": "Câu hỏi có từ để hỏi",
+      "summaryVi": "Câu hỏi bắt đầu bằng từ để hỏi để hỏi thông tin, không trả lời Yes/No. Trật tự giống câu hỏi Yes/No, chỉ thêm từ để hỏi ở đầu: từ để hỏi + am/is/are + chủ ngữ, hoặc từ để hỏi + do/does/did + chủ ngữ + động từ. Các từ hay dùng: What (cái gì), Where (ở đâu), When (khi nào), Who (ai), Why (tại sao), Which (cái nào), How (thế nào), How old / How long / How often / How many / How much.",
+      "formula": "Wh- + am/is/are + S + …?         → Where is the kitchen?\nWh- + do/does/did + S + V?       → What time do you get up?\nHow + tính từ / trạng từ          → How old is your house? · How often do you clean it?\nWho làm chủ ngữ: Who + V-s?       → Who lives next door? (không dùng does)",
+      "examples": [
+        {
+          "en": "Where do you live? — In a flat near the park.",
+          "vi": "Bạn sống ở đâu? — Trong một căn hộ gần công viên."
+        },
+        {
+          "en": "How many rooms are there?",
+          "vi": "Có bao nhiêu phòng?"
+        },
+        {
+          "en": "What time does the supermarket close?",
+          "vi": "Siêu thị đóng cửa lúc mấy giờ?"
+        },
+        {
+          "en": "Why are you late? — Because I lost my keys.",
+          "vi": "Sao bạn đến muộn? — Vì tôi làm mất chìa khóa."
+        },
+        {
+          "en": "How often do you clean the bathroom?",
+          "vi": "Bạn dọn nhà tắm bao lâu một lần?"
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Where you live?",
+          "right": "Where do you live?",
+          "noteVi": "Câu hỏi với động từ thường cần do/does/did."
+        },
+        {
+          "wrong": "What time the shop opens?",
+          "right": "What time does the shop open?",
+          "noteVi": "Có does thì động từ chính bỏ -s."
+        },
+        {
+          "wrong": "Where your keys are?",
+          "right": "Where are your keys?",
+          "noteVi": "Với to be: đảo are lên trước chủ ngữ."
+        },
+        {
+          "wrong": "How much rooms are there?",
+          "right": "How many rooms are there?",
+          "noteVi": "rooms đếm được → How many."
+        },
+        {
+          "wrong": "Who does live next door?",
+          "right": "Who lives next door?",
+          "noteVi": "Who là chủ ngữ thì không dùng does."
+        }
+      ],
+      "cefrLevel": "A1",
+      "orderIndex": 10
+    },
+    {
+      "slug": "g11-pronouns-possessives",
+      "title": "Object pronouns and possessives: me, my, mine, whose",
+      "titleVi": "Đại từ tân ngữ và sở hữu",
+      "summaryVi": "Đại từ chủ ngữ (I, he…) đứng trước động từ; đại từ tân ngữ (me, him…) đứng sau động từ hoặc giới từ. Tính từ sở hữu (my, your…) luôn đi kèm danh từ; đại từ sở hữu (mine, yours…) đứng một mình, thay cho cả cụm. Hỏi chủ sở hữu bằng Whose…? và trả lời bằng 's hoặc mine/yours…",
+      "formula": "Chủ ngữ:     I · you · he · she · it · we · they\nTân ngữ:     me · you · him · her · it · us · them\nSở hữu + N:  my · your · his · her · its · our · their\nĐứng một mình: mine · yours · his · hers · ours · theirs\nWhose + N + is this? → It's Lan's. / It's mine.",
+      "examples": [
+        {
+          "en": "Can you help me?",
+          "vi": "Bạn giúp tôi được không?"
+        },
+        {
+          "en": "I don't know them. Do you know them?",
+          "vi": "Tôi không biết họ. Bạn có biết họ không?"
+        },
+        {
+          "en": "This is our flat. Their flat is next door.",
+          "vi": "Đây là căn hộ của chúng tôi. Căn của họ ở bên cạnh."
+        },
+        {
+          "en": "Whose keys are these? — They're mine.",
+          "vi": "Chùm chìa khóa này của ai? — Của tôi."
+        },
+        {
+          "en": "Is this bag yours or hers?",
+          "vi": "Cái túi này của bạn hay của cô ấy?"
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Can you help I?",
+          "right": "Can you help me?",
+          "noteVi": "Sau động từ dùng tân ngữ: me."
+        },
+        {
+          "wrong": "This is mine book.",
+          "right": "This is my book.",
+          "noteVi": "Trước danh từ dùng my, không dùng mine."
+        },
+        {
+          "wrong": "The keys are my.",
+          "right": "The keys are mine.",
+          "noteVi": "Đứng một mình (không có danh từ) dùng mine."
+        },
+        {
+          "wrong": "She loves he.",
+          "right": "She loves him.",
+          "noteVi": "Sau động từ: him."
+        },
+        {
+          "wrong": "Who's bag is this?",
+          "right": "Whose bag is this?",
+          "noteVi": "Hỏi chủ sở hữu: Whose (who's = who is)."
+        }
+      ],
+      "cefrLevel": "A1",
+      "orderIndex": 11
+    },
+    {
+      "slug": "g12-some-any-quantity",
+      "title": "some / any, countable and uncountable nouns, How much / How many",
+      "titleVi": "some / any, danh từ đếm được và không đếm được",
+      "summaryVi": "Danh từ đếm được có số ít và số nhiều (an egg, two eggs). Danh từ không đếm được không có số nhiều và không đi với a/an (water, rice, milk, money, bread). Some dùng trong câu khẳng định và lời mời/đề nghị; any dùng trong câu phủ định và câu hỏi. How many + danh từ đếm được số nhiều; How much + danh từ không đếm được (và để hỏi giá).",
+      "formula": "some + N số nhiều / không đếm được   → I need some eggs / some milk.\nnot … any / Are there any …?        → We don't have any rice. Is there any milk?\nMời, nhờ: Would you like some tea? · Can I have some water?\nHow many + N số nhiều? · How much + N không đếm được?\nĐếm vật không đếm được: a bottle of water · a kilo of rice · a loaf of bread",
+      "examples": [
+        {
+          "en": "There are some apples in the fridge.",
+          "vi": "Trong tủ lạnh có ít táo."
+        },
+        {
+          "en": "We don't have any milk.",
+          "vi": "Nhà mình không còn sữa."
+        },
+        {
+          "en": "Is there any bread? — Yes, there's some on the table.",
+          "vi": "Còn bánh mì không? — Còn, trên bàn ấy."
+        },
+        {
+          "en": "How many eggs do you need?",
+          "vi": "Bạn cần bao nhiêu quả trứng?"
+        },
+        {
+          "en": "How much rice do we have?",
+          "vi": "Mình còn bao nhiêu gạo?"
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I need a rice.",
+          "right": "I need some rice.",
+          "noteVi": "rice không đếm được, không dùng a."
+        },
+        {
+          "wrong": "We don't have some eggs.",
+          "right": "We don't have any eggs.",
+          "noteVi": "Câu phủ định dùng any."
+        },
+        {
+          "wrong": "How much eggs do you want?",
+          "right": "How many eggs do you want?",
+          "noteVi": "eggs đếm được → How many."
+        },
+        {
+          "wrong": "Can I have some waters?",
+          "right": "Can I have some water?",
+          "noteVi": "water không đếm được, không thêm -s."
+        },
+        {
+          "wrong": "There is any milk.",
+          "right": "There is some milk.",
+          "noteVi": "Câu khẳng định dùng some."
+        }
+      ],
+      "cefrLevel": "A1",
+      "orderIndex": 12
+    },
+    {
+      "slug": "g13-like-ing-would-like",
+      "title": "like / love / hate + -ing and would like",
+      "titleVi": "like + V-ing và would like",
+      "summaryVi": "Like, love, enjoy, hate, don't mind + V-ing (hoặc danh từ) để nói sở thích chung: I like cooking. Would like ('d like) là cách lịch sự để nói điều mình muốn bây giờ hoặc để mời: would like + danh từ (I'd like a coffee) hoặc would like + to + động từ (I'd like to try it). Đừng nhầm: Do you like…? hỏi sở thích; Would you like…? là lời mời.",
+      "formula": "like / love / enjoy / hate + V-ing  → I love cooking. She hates washing up.\nwould like + N                       → I'd like a glass of water.\nwould like + to + V                  → I'd like to book a table.\nMời: Would you like some tea? — Yes, please. / No, thank you.",
+      "examples": [
+        {
+          "en": "I like cooking at the weekend.",
+          "vi": "Tôi thích nấu ăn vào cuối tuần."
+        },
+        {
+          "en": "My husband hates ironing.",
+          "vi": "Chồng tôi ghét là quần áo."
+        },
+        {
+          "en": "I'd like a bowl of pho, please.",
+          "vi": "Cho tôi một bát phở."
+        },
+        {
+          "en": "Would you like to come for dinner?",
+          "vi": "Bạn có muốn đến ăn tối không?"
+        },
+        {
+          "en": "Do you like swimming? — Yes, I do.",
+          "vi": "Bạn có thích bơi không? — Có."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I like cook.",
+          "right": "I like cooking.",
+          "noteVi": "Sau like dùng V-ing (cooking)."
+        },
+        {
+          "wrong": "I would like a coffee? ",
+          "right": "Would you like a coffee?",
+          "noteVi": "Câu mời: Would you like…?"
+        },
+        {
+          "wrong": "I'd like order now.",
+          "right": "I'd like to order now.",
+          "noteVi": "would like + to + động từ."
+        },
+        {
+          "wrong": "She enjoy reading.",
+          "right": "She enjoys reading.",
+          "noteVi": "She → enjoys."
+        },
+        {
+          "wrong": "Do you like a tea? (mời)",
+          "right": "Would you like a tea?",
+          "noteVi": "Mời dùng Would you like, không dùng Do you like."
+        }
+      ],
+      "cefrLevel": "A1",
+      "orderIndex": 13
+    },
+    {
+      "slug": "g14-imperatives-lets",
+      "title": "Imperatives and Let's",
+      "titleVi": "Câu mệnh lệnh và Let's",
+      "summaryVi": "Câu mệnh lệnh dùng động từ nguyên mẫu ở đầu câu, không có chủ ngữ, để chỉ đường, hướng dẫn, ra lệnh hoặc cảnh báo: Turn left. Open the window. Phủ định: Don't + động từ. Thêm please để lịch sự hơn. Let's + động từ để rủ người khác cùng làm; phủ định: Let's not…",
+      "formula": "V + …                → Close the door, please.\nDon't + V + …        → Don't touch the screen.\nLet's + V + …        → Let's take a taxi.\nLet's not + V        → Let's not go today.",
+      "examples": [
+        {
+          "en": "Go straight and turn right at the bank.",
+          "vi": "Đi thẳng rồi rẽ phải ở ngân hàng."
+        },
+        {
+          "en": "Please wait here.",
+          "vi": "Xin vui lòng đợi ở đây."
+        },
+        {
+          "en": "Don't forget your ticket.",
+          "vi": "Đừng quên vé nhé."
+        },
+        {
+          "en": "Let's rent bikes and ride around the lake.",
+          "vi": "Mình thuê xe đạp đi vòng hồ đi."
+        },
+        {
+          "en": "Don't swim here. It's dangerous.",
+          "vi": "Đừng bơi ở đây. Nguy hiểm lắm."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "You turn left at the bank. (chỉ đường)",
+          "right": "Turn left at the bank.",
+          "noteVi": "Câu mệnh lệnh không cần chủ ngữ."
+        },
+        {
+          "wrong": "No touch the screen.",
+          "right": "Don't touch the screen.",
+          "noteVi": "Phủ định: Don't + động từ."
+        },
+        {
+          "wrong": "Let's to go.",
+          "right": "Let's go.",
+          "noteVi": "Let's + động từ nguyên mẫu, không có to."
+        },
+        {
+          "wrong": "Let's going to the beach.",
+          "right": "Let's go to the beach.",
+          "noteVi": "Không dùng V-ing sau Let's."
+        },
+        {
+          "wrong": "Don't to forget.",
+          "right": "Don't forget.",
+          "noteVi": "Don't + động từ nguyên mẫu, không có to."
+        }
+      ],
+      "cefrLevel": "A1",
+      "orderIndex": 14
     }
   ],
   "topics": []

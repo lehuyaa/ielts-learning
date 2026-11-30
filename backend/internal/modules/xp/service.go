@@ -19,6 +19,7 @@ const (
 	EventAchievementUnlocked EventType = "ACHIEVEMENT_UNLOCKED"
 	EventActivityCompleted   EventType = "ACTIVITY_COMPLETED"
 	EventSpeakingSession     EventType = "SPEAKING_SESSION"
+	EventLessonTestOut       EventType = "LESSON_TEST_OUT"
 )
 
 type AwardInput struct {

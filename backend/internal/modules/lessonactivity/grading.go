@@ -34,6 +34,9 @@ type GradeResult struct {
 	// PronunciationAttempt is set for a SPEAK answer scored by Azure
 	// ({"attemptId"}); the service grades it from the stored attempt (Task 71).
 	PronunciationAttempt uint
+	// LongTurnAttempt is set for a LONG_TURN answer ({"attemptId"}); the
+	// service grades it from the stored attempt (Task 89).
+	LongTurnAttempt uint
 }
 
 // Submitted is the union of answer shapes from docs/foundation-spec.md §5.1.
@@ -123,6 +126,11 @@ func Grade(exerciseType models.ExerciseType, payloadJSON []byte, answerJSON []by
 			return GradeResult{}, ErrInvalidAnswerShape
 		}
 		return GradeResult{IsCorrect: true, ScoreRatio: 1}, nil
+	case models.ExerciseLongTurn:
+		if submitted.AttemptID == nil || *submitted.AttemptID == 0 {
+			return GradeResult{}, ErrInvalidAnswerShape
+		}
+		return GradeResult{LongTurnAttempt: *submitted.AttemptID}, nil
 	default:
 		return GradeResult{}, fmt.Errorf("%w: unsupported exercise type %q", ErrInvalidAnswerKey, exerciseType)
 	}
@@ -283,6 +291,22 @@ var contractions = map[string]string{
 	"shouldn't": "should not", "mustn't": "must not", "let's": "let us",
 }
 
+// informalWords are spellings learners type for what they hear: forms
+// written without the apostrophe (only those that are not other words, so not
+// its / were / well / ill) and the spoken gonna / wanna / gotta, which
+// dictation teaches to recognise (Task 87).
+var informalWords = map[string]string{
+	"im": "i am", "youre": "you are", "theyre": "they are",
+	"ive": "i have", "youve": "you have", "weve": "we have", "theyve": "they have",
+	"thats": "that is", "whats": "what is", "theres": "there is", "wheres": "where is",
+	"dont": "do not", "doesnt": "does not", "didnt": "did not",
+	"isnt": "is not", "arent": "are not", "wasnt": "was not", "werent": "were not",
+	"havent": "have not", "hasnt": "has not", "hadnt": "had not",
+	"wouldnt": "would not", "cant": "cannot", "couldnt": "could not",
+	"shouldnt": "should not", "mustnt": "must not",
+	"gonna": "going to", "wanna": "want to", "gotta": "got to",
+}
+
 func normalizeText(value string) string {
 	text := strings.ToLower(value)
 	text = strings.NewReplacer("’", "'", "‘", "'", "“", `"`, "”", `"`).Replace(text)
@@ -296,6 +320,13 @@ func normalizeText(value string) string {
 		}
 		return word
 	})
+	words := strings.Fields(text)
+	for i, word := range words {
+		if expanded, ok := informalWords[word]; ok {
+			words[i] = expanded
+		}
+	}
+	text = strings.Join(words, " ")
 	text = strings.ReplaceAll(text, "can not", "cannot")
 	return whitespacePattern.ReplaceAllString(strings.TrimSpace(text), " ")
 }

@@ -1,0 +1,588 @@
+{
+  "version": 1,
+  "courseSlug": "foundation-english",
+  "cefrLevel": "A2",
+  "grammarPoints": [
+    {
+      "slug": "g15-past-continuous",
+      "title": "Past continuous; when and while",
+      "titleVi": "Thì quá khứ tiếp diễn; when và while",
+      "summaryVi": "Quá khứ tiếp diễn (was/were + V-ing) diễn tả một việc đang diễn ra tại một thời điểm trong quá khứ: At 8 p.m. I was cooking. Hay dùng nhất để kể chuyện: một hành động dài (quá khứ tiếp diễn) bị một hành động ngắn (quá khứ đơn) xen vào. 'While' đi với hành động dài, 'when' thường đi với hành động ngắn. Hai việc cùng diễn ra song song thì cả hai đều dùng quá khứ tiếp diễn.",
+      "formula": "I / He / She / It + was + V-ing     → I was driving.\nYou / We / They + were + V-ing      → They were sleeping.\nPhủ định: wasn't / weren't + V-ing · Câu hỏi: Was/Were + S + V-ing…?\n\nDài + ngắn: I was walking home when it started to rain.\n              While I was walking home, it started to rain.\nSong song:  I was cooking while he was watching TV.",
+      "examples": [
+        {
+          "en": "At nine last night, I was watching a film.",
+          "vi": "Lúc chín giờ tối qua, tôi đang xem phim."
+        },
+        {
+          "en": "I was having a shower when the phone rang.",
+          "vi": "Tôi đang tắm thì điện thoại reo."
+        },
+        {
+          "en": "While we were waiting for the bus, it started to rain.",
+          "vi": "Trong lúc chúng tôi đang chờ xe buýt thì trời bắt đầu mưa."
+        },
+        {
+          "en": "What were you doing when the lights went out?",
+          "vi": "Bạn đang làm gì khi đèn tắt?"
+        },
+        {
+          "en": "She wasn't listening, so she missed the address.",
+          "vi": "Cô ấy không nghe nên đã bỏ lỡ địa chỉ."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I was cook dinner when he called.",
+          "right": "I was cooking dinner when he called.",
+          "noteVi": "Sau was/were phải dùng V-ing."
+        },
+        {
+          "wrong": "They was playing football.",
+          "right": "They were playing football.",
+          "noteVi": "They / We / You đi với 'were'."
+        },
+        {
+          "wrong": "When I was walk home, I saw an accident.",
+          "right": "When I was walking home, I saw an accident.",
+          "noteVi": "Hành động đang diễn ra: was + walking."
+        },
+        {
+          "wrong": "I was knowing the answer.",
+          "right": "I knew the answer.",
+          "noteVi": "Động từ trạng thái (know, like, want) không dùng dạng tiếp diễn."
+        },
+        {
+          "wrong": "While the phone rang, I was sleeping.",
+          "right": "When the phone rang, I was sleeping.",
+          "noteVi": "Hành động ngắn (rang) đi với 'when', không đi với 'while'."
+        }
+      ],
+      "cefrLevel": "A2",
+      "orderIndex": 15
+    },
+    {
+      "slug": "g16-used-to",
+      "title": "Used to; more irregular past forms",
+      "titleVi": "Used to (đã từng) và thêm động từ bất quy tắc",
+      "summaryVi": "'Used to + động từ nguyên mẫu' nói về thói quen hoặc trạng thái trong quá khứ mà bây giờ không còn nữa: I used to live in Hue (bây giờ tôi không sống ở đó). Phủ định và câu hỏi dùng did và bỏ -d: didn't use to, Did you use to…? Khi kể tuổi thơ, hãy kết hợp used to với quá khứ đơn của các động từ bất quy tắc như fall → fell, steal → stole, lend → lent.",
+      "formula": "S + used to + V                 → I used to walk to school.\nS + didn't use to + V           → She didn't use to like coffee.\nDid + S + use to + V…?          → Did you use to play football?\n\nBất quy tắc A2: fall-fell · fight-fought · lend-lent · shake-shook · shine-shone\nshoot-shot · steal-stole · bite-bit · blow-blew · dig-dug · feed-fed\nhang-hung · freeze-froze · forgive-forgave · lie-lay · tear-tore · bend-bent\nbeat-beat · burn-burnt · spread-spread · stick-stuck · sink-sank · sweep-swept\nlead-led · rise-rose · swing-swung",
+      "examples": [
+        {
+          "en": "I used to live in a small village.",
+          "vi": "Tôi từng sống ở một ngôi làng nhỏ."
+        },
+        {
+          "en": "My father used to smoke, but he stopped.",
+          "vi": "Bố tôi từng hút thuốc nhưng đã bỏ rồi."
+        },
+        {
+          "en": "We didn't use to have a car.",
+          "vi": "Hồi trước nhà tôi không có ô tô."
+        },
+        {
+          "en": "Did you use to wear a uniform at school?",
+          "vi": "Hồi đi học bạn có phải mặc đồng phục không?"
+        },
+        {
+          "en": "I fell off my bike, but I didn't cry.",
+          "vi": "Tôi ngã xe đạp nhưng tôi không khóc."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I use to live in Hue.",
+          "right": "I used to live in Hue.",
+          "noteVi": "Câu khẳng định viết 'used to' (có -d)."
+        },
+        {
+          "wrong": "I used to living in Hue.",
+          "right": "I used to live in Hue.",
+          "noteVi": "Sau used to là động từ nguyên mẫu."
+        },
+        {
+          "wrong": "I didn't used to like fish.",
+          "right": "I didn't use to like fish.",
+          "noteVi": "Sau didn't bỏ -d: didn't use to."
+        },
+        {
+          "wrong": "I used to go to the gym now.",
+          "right": "I usually go to the gym now.",
+          "noteVi": "Thói quen hiện tại dùng 'usually', không dùng 'used to'."
+        },
+        {
+          "wrong": "Someone stealed my bike.",
+          "right": "Someone stole my bike.",
+          "noteVi": "steal là động từ bất quy tắc: steal → stole."
+        }
+      ],
+      "cefrLevel": "A2",
+      "orderIndex": 16
+    },
+    {
+      "slug": "g17-present-perfect",
+      "title": "Present perfect: ever, never, just, already, yet",
+      "titleVi": "Thì hiện tại hoàn thành: ever, never, just, already, yet",
+      "summaryVi": "Hiện tại hoàn thành (have/has + V3) nối quá khứ với hiện tại. Ở A2 dùng cho hai việc: (1) kinh nghiệm trong đời, không nói thời điểm cụ thể: Have you ever been to Japan? I've never eaten durian. (2) việc vừa xong hoặc đã/chưa xong tính đến bây giờ: I've just finished. She's already left. Have you paid yet? Khi nói thường rút gọn: I've, she's, we haven't. 'Been' dùng khi đã đi và đã về; 'gone' khi đi và chưa về.",
+      "formula": "I / You / We / They + have + V3     → I've visited Hue.\nHe / She / It + has + V3            → She's finished the report.\nPhủ định: haven't / hasn't + V3 · Câu hỏi: Have/Has + S + V3…?\n\never (câu hỏi) · never (= chưa bao giờ) · just (vừa mới, đứng trước V3)\nalready (đã… rồi, trước V3) · yet (chưa / chưa?, cuối câu phủ định và câu hỏi)\nbeen to (đã đến và đã về) · gone to (đã đi, chưa về)",
+      "examples": [
+        {
+          "en": "Have you ever been to Da Lat?",
+          "vi": "Bạn đã bao giờ đến Đà Lạt chưa?"
+        },
+        {
+          "en": "I've never tried snails.",
+          "vi": "Tôi chưa bao giờ ăn ốc."
+        },
+        {
+          "en": "She's just sent the email.",
+          "vi": "Cô ấy vừa gửi email."
+        },
+        {
+          "en": "We've already checked in.",
+          "vi": "Chúng tôi đã làm thủ tục rồi."
+        },
+        {
+          "en": "Have you packed your bag yet? — Not yet.",
+          "vi": "Bạn đã xếp đồ chưa? — Chưa."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Have you ever go to Japan?",
+          "right": "Have you ever been to Japan?",
+          "noteVi": "Sau have dùng V3: go → been/gone."
+        },
+        {
+          "wrong": "She have finished.",
+          "right": "She has finished.",
+          "noteVi": "He / She / It đi với 'has'."
+        },
+        {
+          "wrong": "I have seen him yesterday.",
+          "right": "I saw him yesterday.",
+          "noteVi": "Có thời điểm cụ thể (yesterday) thì dùng quá khứ đơn."
+        },
+        {
+          "wrong": "I didn't finish yet.",
+          "right": "I haven't finished yet.",
+          "noteVi": "'yet' đi với hiện tại hoàn thành."
+        },
+        {
+          "wrong": "I have never not seen it.",
+          "right": "I have never seen it.",
+          "noteVi": "never đã mang nghĩa phủ định, không thêm not."
+        }
+      ],
+      "cefrLevel": "A2",
+      "orderIndex": 17
+    },
+    {
+      "slug": "g18-perfect-vs-past",
+      "title": "Present perfect or past simple; for and since",
+      "titleVi": "Hiện tại hoàn thành hay quá khứ đơn; for và since",
+      "summaryVi": "Quá khứ đơn dùng khi việc đã kết thúc và có (hoặc ngầm hiểu) thời điểm: yesterday, in 2019, last year, when I was young, ago. Hiện tại hoàn thành dùng khi chưa nói thời điểm, hoặc việc bắt đầu trong quá khứ và vẫn còn đến bây giờ. Với việc vẫn còn tiếp diễn, dùng for + khoảng thời gian (for three years) và since + mốc bắt đầu (since 2020, since Monday). Câu hỏi: How long have you…? Thường kể chuyện bằng hiện tại hoàn thành rồi chuyển sang quá khứ đơn để nói chi tiết.",
+      "formula": "Đã xong + có thời điểm → quá khứ đơn: I worked there in 2019.\nVẫn còn đến nay        → hiện tại hoàn thành: I've worked here for two years.\n\nfor + khoảng thời gian: for ten minutes, for a long time, for five years\nsince + mốc thời gian:  since 9 o'clock, since Monday, since 2020, since I was a child\nHow long have you + V3…? → I've lived here since 2021.\n\nTin mới → chi tiết: I've lost my phone. I left it on the bus this morning.",
+      "examples": [
+        {
+          "en": "I've worked at this company for three years.",
+          "vi": "Tôi đã làm ở công ty này được ba năm."
+        },
+        {
+          "en": "She has lived in Hanoi since 2020.",
+          "vi": "Cô ấy sống ở Hà Nội từ năm 2020."
+        },
+        {
+          "en": "I worked in a bank before. I left in 2021.",
+          "vi": "Trước đây tôi làm ngân hàng. Tôi nghỉ năm 2021."
+        },
+        {
+          "en": "How long have you known Minh?",
+          "vi": "Bạn quen Minh bao lâu rồi?"
+        },
+        {
+          "en": "I've lost my wallet. I left it in a taxi.",
+          "vi": "Tôi bị mất ví. Tôi để quên nó trên taxi."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I live here since 2020.",
+          "right": "I've lived here since 2020.",
+          "noteVi": "Việc bắt đầu trong quá khứ và vẫn còn: dùng hiện tại hoàn thành."
+        },
+        {
+          "wrong": "I've worked here since three years.",
+          "right": "I've worked here for three years.",
+          "noteVi": "Khoảng thời gian dùng 'for'."
+        },
+        {
+          "wrong": "I've finished it last night.",
+          "right": "I finished it last night.",
+          "noteVi": "Có 'last night' thì dùng quá khứ đơn."
+        },
+        {
+          "wrong": "How long are you working here?",
+          "right": "How long have you worked here?",
+          "noteVi": "Hỏi khoảng thời gian đến nay: How long have you + V3."
+        },
+        {
+          "wrong": "When have you arrived?",
+          "right": "When did you arrive?",
+          "noteVi": "Câu hỏi 'When' dùng quá khứ đơn."
+        }
+      ],
+      "cefrLevel": "A2",
+      "orderIndex": 18
+    },
+    {
+      "slug": "g19-quantifiers",
+      "title": "Quantifiers: much, many, a lot of, a few, a little, too much",
+      "titleVi": "Từ chỉ số lượng: much, many, a lot of, a few, a little, too much",
+      "summaryVi": "Mở rộng G12 (some / any). Với danh từ đếm được số nhiều: many, a few (một vài, đủ dùng), few (rất ít, không đủ), too many. Với danh từ không đếm được: much, a little (một ít), little (rất ít), too much. 'A lot of / lots of' dùng được cho cả hai. Trong câu khẳng định, người bản xứ thường nói a lot of; much và many hay dùng trong câu phủ định và câu hỏi. 'Too much / too many' nghĩa là nhiều hơn mức cần (thường là vấn đề), 'enough' là vừa đủ.",
+      "formula": "Đếm được (eggs, people):      many · a few · few · too many · a lot of\nKhông đếm được (rice, time):  much · a little · little · too much · a lot of\n\nHow many + N số nhiều…? · How much + N không đếm được…?\nThere isn't much milk.  ·  We don't have many eggs.\na few / a little = có một ít (tích cực) · few / little = gần như không có\ntoo much / too many = nhiều quá · (not) enough + N = (không) đủ",
+      "examples": [
+        {
+          "en": "We need a few onions and a little garlic.",
+          "vi": "Chúng ta cần vài củ hành tây và một ít tỏi."
+        },
+        {
+          "en": "How much rice do we need for ten people?",
+          "vi": "Cần bao nhiêu gạo cho mười người?"
+        },
+        {
+          "en": "There aren't many people at the market today.",
+          "vi": "Hôm nay chợ không đông người lắm."
+        },
+        {
+          "en": "You put too much salt in the soup.",
+          "vi": "Bạn cho quá nhiều muối vào canh."
+        },
+        {
+          "en": "We have plenty of chairs but not enough cups.",
+          "vi": "Chúng ta có thừa ghế nhưng không đủ cốc."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "How many water do you drink?",
+          "right": "How much water do you drink?",
+          "noteVi": "water không đếm được → How much."
+        },
+        {
+          "wrong": "There are too much cars.",
+          "right": "There are too many cars.",
+          "noteVi": "cars đếm được → too many."
+        },
+        {
+          "wrong": "I have a little friends here.",
+          "right": "I have a few friends here.",
+          "noteVi": "friends đếm được → a few."
+        },
+        {
+          "wrong": "We don't have much eggs.",
+          "right": "We don't have many eggs.",
+          "noteVi": "eggs đếm được → many."
+        },
+        {
+          "wrong": "I'm busy. I have few time.",
+          "right": "I'm busy. I have little time.",
+          "noteVi": "time không đếm được → little / not much."
+        }
+      ],
+      "cefrLevel": "A2",
+      "orderIndex": 19
+    },
+    {
+      "slug": "g20-obligation-possibility",
+      "title": "have to, don't have to, mustn't; might and could",
+      "titleVi": "Bắt buộc, không cần, cấm; might và could (khả năng)",
+      "summaryVi": "'Have to' = phải (quy định, hoàn cảnh bắt buộc): I have to wear a uniform. 'Don't have to' = không cần (không bắt buộc, làm cũng được): You don't have to bring food. 'Mustn't' = không được phép (cấm): You mustn't smoke here. Người Việt hay nhầm don't have to với mustn't. 'Might / could + V' nói một việc có thể xảy ra nhưng không chắc: It might rain. The bus could be late. Phủ định khả năng: might not (có thể sẽ không).",
+      "formula": "I / You / We / They + have to + V     → We have to sign in.\nHe / She / It + has to + V           → She has to work on Saturday.\ndon't / doesn't have to + V          → You don't have to pay. (không cần)\nmustn't + V                          → You mustn't park here. (cấm)\nQuá khứ: had to / didn't have to\nCâu hỏi: Do I have to…? · Does she have to…?\n\nmight / could + V   → It might be expensive. (có thể)\nmight not + V       → I might not come. (có thể không)",
+      "examples": [
+        {
+          "en": "All visitors have to sign in at reception.",
+          "vi": "Tất cả khách phải ký tên ở quầy lễ tân."
+        },
+        {
+          "en": "You don't have to book. Just come.",
+          "vi": "Bạn không cần đặt trước. Cứ đến thôi."
+        },
+        {
+          "en": "You mustn't use your phone in the exam.",
+          "vi": "Bạn không được dùng điện thoại trong phòng thi."
+        },
+        {
+          "en": "Do I have to bring my passport?",
+          "vi": "Tôi có phải mang hộ chiếu không?"
+        },
+        {
+          "en": "Take an umbrella. It might rain later.",
+          "vi": "Mang theo ô nhé. Lát nữa có thể mưa."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "She have to work late.",
+          "right": "She has to work late.",
+          "noteVi": "He / She / It → has to."
+        },
+        {
+          "wrong": "I must to go now.",
+          "right": "I must go now.",
+          "noteVi": "Sau must / mustn't không có 'to'."
+        },
+        {
+          "wrong": "You mustn't come early. (= không cần)",
+          "right": "You don't have to come early.",
+          "noteVi": "Không bắt buộc → don't have to; mustn't là cấm."
+        },
+        {
+          "wrong": "Do I must pay now?",
+          "right": "Do I have to pay now?",
+          "noteVi": "Câu hỏi về bắt buộc: Do I have to…?"
+        },
+        {
+          "wrong": "It might rains tonight.",
+          "right": "It might rain tonight.",
+          "noteVi": "Sau might / could dùng động từ nguyên mẫu."
+        }
+      ],
+      "cefrLevel": "A2",
+      "orderIndex": 20
+    },
+    {
+      "slug": "g21-verb-ing-to",
+      "title": "Verb + -ing or verb + to-infinitive",
+      "titleVi": "Động từ + V-ing hay động từ + to V",
+      "summaryVi": "Mở rộng G13 (like + -ing). Một số động từ đi với V-ing: enjoy, finish, mind, practise, stop, avoid, keep, suggest. Một số động từ đi với to + V: want, hope, decide, plan, promise, agree, learn, need, forget, would like. Like, love, hate, start, begin dùng được cả hai mà nghĩa gần như không đổi. Sau giới từ (about, of, for, at, before, after) luôn dùng V-ing: I'm good at cooking. Thanks for helping.",
+      "formula": "+ V-ing:  enjoy · finish · mind · practise · stop · avoid · keep · suggest\n           → I enjoy cooking. Have you finished packing?\n+ to V:   want · hope · decide · plan · promise · agree · learn · need · forget\n           → We decided to rent a flat. I hope to see you soon.\nCả hai:   like · love · hate · start · begin\nSau giới từ: + V-ing → before leaving, interested in learning\nWould you mind + V-ing…? → Would you mind opening the window?",
+      "examples": [
+        {
+          "en": "I enjoy cooking for my friends.",
+          "vi": "Tôi thích nấu ăn cho bạn bè."
+        },
+        {
+          "en": "We've decided to move to a bigger flat.",
+          "vi": "Chúng tôi đã quyết định chuyển đến căn hộ lớn hơn."
+        },
+        {
+          "en": "Have you finished unpacking?",
+          "vi": "Bạn dỡ đồ xong chưa?"
+        },
+        {
+          "en": "I'm planning to have a party on Saturday.",
+          "vi": "Tôi định tổ chức tiệc vào thứ Bảy."
+        },
+        {
+          "en": "Would you mind watering my plants?",
+          "vi": "Bạn có phiền tưới cây giúp tôi không?"
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I enjoy to cook.",
+          "right": "I enjoy cooking.",
+          "noteVi": "enjoy + V-ing."
+        },
+        {
+          "wrong": "I want going home.",
+          "right": "I want to go home.",
+          "noteVi": "want + to V."
+        },
+        {
+          "wrong": "We decided renting a car.",
+          "right": "We decided to rent a car.",
+          "noteVi": "decide + to V."
+        },
+        {
+          "wrong": "Thanks for help me.",
+          "right": "Thanks for helping me.",
+          "noteVi": "Sau giới từ 'for' dùng V-ing."
+        },
+        {
+          "wrong": "Would you mind to close the door?",
+          "right": "Would you mind closing the door?",
+          "noteVi": "mind + V-ing."
+        }
+      ],
+      "cefrLevel": "A2",
+      "orderIndex": 21
+    },
+    {
+      "slug": "g22-first-conditional",
+      "title": "First conditional; when and as soon as",
+      "titleVi": "Câu điều kiện loại 1; when và as soon as",
+      "summaryVi": "Câu điều kiện loại 1 nói về một việc có thể xảy ra trong tương lai và kết quả của nó: If it rains, we'll stay at home. Mệnh đề 'if' dùng hiện tại đơn (không dùng will), mệnh đề kết quả dùng will / won't (hoặc might, can, câu mệnh lệnh). Hai mệnh đề đổi chỗ được; khi 'if' đứng đầu thì có dấu phẩy. 'When' dùng cho việc chắc chắn sẽ xảy ra, 'as soon as' = ngay khi, 'unless' = trừ khi (= if… not). Sau chúng cũng dùng hiện tại đơn.",
+      "formula": "If + hiện tại đơn, S + will / won't + V\n   → If you take a taxi, you'll arrive on time.\nS + will + V + if + hiện tại đơn\n   → You'll miss the bus if you don't hurry.\nWhen / As soon as + hiện tại đơn, S + will + V\n   → I'll call you as soon as I land.\nunless = if … not → We'll go unless it rains.",
+      "examples": [
+        {
+          "en": "If it rains tomorrow, we'll visit the museum.",
+          "vi": "Nếu mai trời mưa, chúng ta sẽ đi bảo tàng."
+        },
+        {
+          "en": "You won't get a seat if you don't book early.",
+          "vi": "Bạn sẽ không có chỗ nếu không đặt sớm."
+        },
+        {
+          "en": "I'll send you the photos when I get home.",
+          "vi": "Tôi sẽ gửi ảnh cho bạn khi về đến nhà."
+        },
+        {
+          "en": "Call me as soon as the tour bus arrives.",
+          "vi": "Gọi cho tôi ngay khi xe tour đến."
+        },
+        {
+          "en": "If you're free on Sunday, we can go hiking.",
+          "vi": "Nếu Chủ nhật bạn rảnh, chúng ta có thể đi leo núi."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "If it will rain, we'll stay home.",
+          "right": "If it rains, we'll stay home.",
+          "noteVi": "Sau 'if' dùng hiện tại đơn, không dùng will."
+        },
+        {
+          "wrong": "If you hurry, you catch the train.",
+          "right": "If you hurry, you'll catch the train.",
+          "noteVi": "Mệnh đề kết quả cần will."
+        },
+        {
+          "wrong": "I'll call you when I will arrive.",
+          "right": "I'll call you when I arrive.",
+          "noteVi": "Sau when / as soon as dùng hiện tại đơn."
+        },
+        {
+          "wrong": "If she come, I'll be happy.",
+          "right": "If she comes, I'll be happy.",
+          "noteVi": "She → comes (hiện tại đơn có -s)."
+        },
+        {
+          "wrong": "Unless you don't hurry, you'll be late.",
+          "right": "Unless you hurry, you'll be late.",
+          "noteVi": "unless đã có nghĩa phủ định (if not)."
+        }
+      ],
+      "cefrLevel": "A2",
+      "orderIndex": 22
+    },
+    {
+      "slug": "g23-relative-clauses",
+      "title": "Relative clauses: who, which, that, where",
+      "titleVi": "Mệnh đề quan hệ: who, which, that, where",
+      "summaryVi": "Mệnh đề quan hệ giúp nối hai câu và nói rõ người, vật hay nơi nào: The man who lives next door is a doctor. Dùng who cho người, which cho vật, that cho cả người và vật (thân mật hơn), where cho nơi chốn. Who/which/that thay cho chủ ngữ hoặc tân ngữ, nên không lặp lại he, she, it trong mệnh đề. Khi who/which/that là tân ngữ, có thể bỏ đi: The phone (that) I bought is great.",
+      "formula": "Người:  N + who / that + V…   → She's the colleague who helped me.\nVật:    N + which / that + V… → This is the app which tracks orders.\nNơi:    N + where + S + V…     → That's the cafe where we met.\n\nNối câu: I have a friend. She works in Japan.\n       → I have a friend who works in Japan.\nTân ngữ (có thể bỏ that): The film (that) we saw was long.",
+      "examples": [
+        {
+          "en": "Linh is the designer who made our new logo.",
+          "vi": "Linh là nhà thiết kế đã làm logo mới cho chúng ta."
+        },
+        {
+          "en": "This is the button which mutes the microphone.",
+          "vi": "Đây là nút tắt micro."
+        },
+        {
+          "en": "Hoi An is a town where you can walk everywhere.",
+          "vi": "Hội An là thị trấn mà bạn có thể đi bộ khắp nơi."
+        },
+        {
+          "en": "The hotel that we booked has a pool.",
+          "vi": "Khách sạn mà chúng tôi đặt có hồ bơi."
+        },
+        {
+          "en": "I need someone who speaks Japanese.",
+          "vi": "Tôi cần một người nói được tiếng Nhật."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The man which lives next door is kind.",
+          "right": "The man who lives next door is kind.",
+          "noteVi": "Người → who (hoặc that)."
+        },
+        {
+          "wrong": "The phone who I bought is broken.",
+          "right": "The phone that I bought is broken.",
+          "noteVi": "Vật → which / that."
+        },
+        {
+          "wrong": "She's the girl who she sings in the band.",
+          "right": "She's the girl who sings in the band.",
+          "noteVi": "Không lặp chủ ngữ 'she' sau who."
+        },
+        {
+          "wrong": "This is the cafe which we met.",
+          "right": "This is the cafe where we met.",
+          "noteVi": "Nơi chốn → where."
+        },
+        {
+          "wrong": "The book that I read it was great.",
+          "right": "The book that I read was great.",
+          "noteVi": "Không lặp tân ngữ 'it' trong mệnh đề."
+        }
+      ],
+      "cefrLevel": "A2",
+      "orderIndex": 23
+    },
+    {
+      "slug": "g24-comparison-adverbs",
+      "title": "too / enough, (not) as … as, adverbs of manner",
+      "titleVi": "too / enough, (not) as … as và trạng từ chỉ cách thức",
+      "summaryVi": "'Too + tính từ' = quá (nên có vấn đề): The room is too small. 'Tính từ + enough' = đủ: It's big enough. 'Enough + danh từ' = đủ cái gì: We don't have enough time. So sánh bằng: as + tính từ + as (bằng); not as … as (không bằng). Trạng từ chỉ cách thức nói hành động diễn ra thế nào, thường là tính từ + -ly: slow → slowly, careful → carefully, easy → easily. Bất quy tắc: good → well, fast → fast, hard → hard, late → late.",
+      "formula": "too + adj (+ for sb / to V)   → It's too expensive for me.\nadj + enough (+ to V)         → Is the car big enough?\nenough + N                    → There aren't enough seats.\nas + adj + as                 → This phone is as good as that one.\nnot as + adj + as             → The new hotel isn't as quiet as the old one.\nV + adv                       → She speaks English fluently.\nadj → adv: quick → quickly · happy → happily · good → well · fast → fast",
+      "examples": [
+        {
+          "en": "This room is too small for four people.",
+          "vi": "Căn phòng này quá nhỏ cho bốn người."
+        },
+        {
+          "en": "Is your English good enough for the interview?",
+          "vi": "Tiếng Anh của bạn có đủ tốt cho buổi phỏng vấn không?"
+        },
+        {
+          "en": "The new plan isn't as cheap as the old one.",
+          "vi": "Gói mới không rẻ bằng gói cũ."
+        },
+        {
+          "en": "Please drive carefully. The road is wet.",
+          "vi": "Lái xe cẩn thận nhé. Đường ướt đấy."
+        },
+        {
+          "en": "She explained everything clearly and patiently.",
+          "vi": "Cô ấy giải thích mọi thứ rõ ràng và kiên nhẫn."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The room is enough big.",
+          "right": "The room is big enough.",
+          "noteVi": "Tính từ đứng trước enough."
+        },
+        {
+          "wrong": "It's too much expensive.",
+          "right": "It's too expensive.",
+          "noteVi": "Không nói 'too much' trước tính từ."
+        },
+        {
+          "wrong": "This phone is as better as that one.",
+          "right": "This phone is as good as that one.",
+          "noteVi": "as + tính từ nguyên dạng + as."
+        },
+        {
+          "wrong": "He drives very careful.",
+          "right": "He drives very carefully.",
+          "noteVi": "Bổ nghĩa cho động từ dùng trạng từ (carefully)."
+        },
+        {
+          "wrong": "She speaks English very good.",
+          "right": "She speaks English very well.",
+          "noteVi": "good → well."
+        }
+      ],
+      "cefrLevel": "A2",
+      "orderIndex": 24
+    }
+  ],
+  "topics": []
+}

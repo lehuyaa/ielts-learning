@@ -1,0 +1,111 @@
+w8/l1-s1	It's Lan's birthday on Saturday. Let's have a surprise party for her!	female
+w8/l1-s2	Great idea. Where?	male
+w8/l1-s3	At my flat. I'm going to invite everyone from the team.	female
+w8/l1-s4	What can I do?	male
+w8/l1-s5	Can you order the cake? She loves chocolate.	female
+w8/l1-s6	Sure, I'll order it tomorrow. What about a present?	male
+w8/l1-s7	Let's buy her a nice bag. Everyone can give fifty thousand.	female
+w8/l1-s8	OK. And please don't tell her!	male
+w8/l11-num	Everyone can give fifty thousand.
+w8/l11-stress	birthday
+w8/l11-stress-s	It's her birthday on Saturday.
+w8/l12-stress-s	Let's buy her a cake.
+w8/l13-stress-s	I'll bring the drinks.
+w8/l2-s1	What's Tết like in Vietnam, Duc?	male
+w8/l2-s2	It's the biggest holiday of the year. Everyone goes home to their family.	female
+w8/l2-s3	What do you do?	male
+w8/l2-s4	Before Tết we clean the house and buy flowers. On the first day we visit our grandparents.	female
+w8/l2-s5	Do you eat special food?	male
+w8/l2-s6	Yes, banh chung — it's sticky rice with pork and beans. My mother makes it.	female
+w8/l2-s7	And how long is the holiday?	male
+w8/l2-s8	Usually about seven days.	female
+w8/l21-into	Do you visit your family at Tết?
+w8/l21-num	Usually about seven days.
+w8/l22-into	What do you eat at Tết?
+w8/l23-into	Is it a long holiday?
+w8/l24-into	Where does your family live?
+w8/l3-s1	Do you have any plans for December?	female
+w8/l3-s2	Yes, lots! I'm going to start a new job on the first.	male
+w8/l3-s3	Congratulations! What else?	female
+w8/l3-s4	I'm going to visit my parents in Nha Trang for a week. I haven't got much time, so I'll fly.	male
+w8/l3-s5	Sounds great. Are you going to do anything for Christmas?	female
+w8/l3-s6	My friends want to have a dinner. I think I'll cook!	male
+w8/l31-dict	I want to save some money.
+w8/l31-heard	I'm going to start an English course.
+w8/l32-heard	We plan a trip in August.
+w8/l33-heard	Let's ask about it.
+w8/l4-s1	Hi Mum! I'm calling from Con Dao.	female
+w8/l4-s2	Hello! How is it?	male
+w8/l4-s3	It's beautiful. I'm sitting on the beach right now. The sea is so blue.	female
+w8/l4-s4	Lucky you! What did you do yesterday?	male
+w8/l4-s5	We took a boat to a small island and saw some turtles.	female
+w8/l4-s6	Wow. Is the weather good?	male
+w8/l4-s7	It's sunny and hot every day. I'm sending you some photos now.	female
+w8/l4-s8	Have fun, and don't forget sun cream!	male
+w8/l41-heard	It's sunny and hot.
+w8/l41-stress-s	We're having a great time.
+w8/l42-heard	Lots of love.
+w8/l42-stress-s	I'm sitting at a cafe by the sea.
+w8/l5-s1	Hello, Fast Shop customer service.	male
+w8/l5-s2	Hi. I ordered a blue jacket last week, but you sent me a black one.	female
+w8/l5-s3	I'm sorry about that. What's your order number?	male
+w8/l5-s4	It's three oh two four five.	female
+w8/l5-s5	Thank you. Would you like a new blue jacket or your money back?	male
+w8/l5-s6	A new one, please. How long does it take?	female
+w8/l5-s7	Two or three days. And please send the black one back. It's free.	male
+w8/l51-num	It's thirteen dollars.
+w8/l51-stress	fifty
+w8/l52-num	It's thirty dollars.
+w8/l53-num	Delivery takes fifteen days.
+w8/l54-num	It's three oh two four five.
+w8/l6-s1	Hi! Are you interested in working for us?	male
+w8/l6-s2	Yes. I'd like to apply for the marketing job.	female
+w8/l6-s3	Great. Tell me about yourself.	male
+w8/l6-s4	I'm Mai. I studied business, and I worked at a travel company for two years.	female
+w8/l6-s5	Can you speak English?	male
+w8/l6-s6	Yes, I can. I use it every day. I can also make videos and design posters.	female
+w8/l6-s7	Perfect. Please send your CV to this email. We're doing interviews next week.	male
+w8/l61-num	I worked at a travel company for two years.
+w8/l61-stress	engineer
+w8/l62-stress	manager
+w8/l63-stress	computer
+w8/l64-stress	accountant
+w8/l7-s1	Excuse me, are you lost? Can I help you?	female
+w8/l7-s2	Yes, please. I'm looking for the Temple of Literature.	male
+w8/l7-s3	It's not far. Go straight on this street and turn left at the second traffic light.	female
+w8/l7-s4	The second light, then left.	male
+w8/l7-s5	Yes. Then walk for about five minutes. It's on your right, opposite a big hotel.	female
+w8/l7-s6	Thank you! Is there a good place to eat near there?	male
+w8/l7-s7	Yes, there's a nice bun cha restaurant on the corner. You should try it!	female
+w8/l71-into	Sorry?
+w8/l72-into	Where are you going?
+w8/l73-into	Can I help you?
+w8/l74-into	How long are you staying in Hanoi?
+w8/l8-s1	You look tired, Nam. Are you OK?	male
+w8/l8-s2	It's a crazy day. I usually finish at five, but today I'm working late.	female
+w8/l8-s3	Why?	male
+w8/l8-s4	The deadline for the big project is tomorrow. This morning I had three meetings.	female
+w8/l8-s5	Did you have lunch?	male
+w8/l8-s6	No, I didn't. I'm eating a sandwich now.	female
+w8/l8-s7	Can I help you with anything?	male
+w8/l8-s8	Yes, please! Can you check these numbers?	female
+w8/l81-heard	I'm working on the report.
+w8/l81-num	This morning I had three meetings.
+w8/l82-heard	She's in a meeting.
+w8/l83-heard	I'll call you back.
+w8/l84-heard	We didn't finish it.
+w8/l9-s1	Where did you grow up, Huong?	female
+w8/l9-s2	In a small village in Thanh Hoa. My parents were farmers.	male
+w8/l9-s3	What were you like as a child?	female
+w8/l9-s4	I was very shy. I didn't talk much at school.	male
+w8/l9-s5	And now? You're a teacher!	female
+w8/l9-s6	Yes! Now I talk all day. I'm much more confident than before.	male
+w8/l9-s7	What are your plans for the future?	female
+w8/l9-s8	I'm going to study for a master's degree, and I'd like to work abroad one day.	male
+w8/l91-end	changed
+w8/l91-mp	live
+w8/l92-mp	think
+w8/l93-mp	read
+w8/rv1-dict	I'm going to visit my parents next weekend.
+w8/rv1-into	Are you ready?
+w8/rv2-num	The train leaves at seven fifteen.

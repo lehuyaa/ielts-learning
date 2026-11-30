@@ -1,6 +1,8 @@
 package lessonactivity
 
 import (
+	"ielts-learning/backend/internal/shared/cefr"
+
 	"errors"
 	"fmt"
 	"time"
@@ -264,24 +266,35 @@ func (r Repository) SaveLessonProgress(progress *models.UserLessonProgress) erro
 	return nil
 }
 
-// UnlockNextLesson creates an UNLOCKED progress row for the next lesson of
-// the topic, mirroring what a passed quiz does.
-func (r Repository) UnlockNextLesson(userID uint, lesson models.Lesson, now time.Time) error {
+// NextLesson is the lesson after this one: the next in the topic, or the
+// first lesson of the next week after a week's checkpoint (Task 75).
+func (r Repository) NextLesson(lesson models.Lesson) (models.Lesson, bool, error) {
 	var nextLesson models.Lesson
 	err := r.db.
 		Where("topic_id = ? AND is_published = ? AND (order_index > ? OR (order_index = ? AND id > ?))", lesson.TopicID, true, lesson.OrderIndex, lesson.OrderIndex, lesson.ID).
 		Order("order_index ASC, id ASC").
 		First(&nextLesson).Error
 	if errors.Is(err, gorm.ErrRecordNotFound) {
-		// The last lesson (the week's checkpoint) opens the next week (Task 75).
-		var found bool
-		nextLesson, found, err = weekgate.NextWeekFirstLesson(r.db, lesson.TopicID)
-		if err != nil || !found {
-			return err
-		}
+		return weekgate.NextWeekFirstLesson(r.db, lesson.TopicID)
 	}
-	if err != nil && !errors.Is(err, gorm.ErrRecordNotFound) {
-		return fmt.Errorf("find next lesson: %w", err)
+	if err != nil {
+		return models.Lesson{}, false, fmt.Errorf("find next lesson: %w", err)
+	}
+	return nextLesson, true, nil
+}
+
+// CompletedLevel returns the CEFR level the lesson closes when it is the
+// level's final checkpoint (Task 86).
+func (r Repository) CompletedLevel(lesson models.Lesson) (string, bool, error) {
+	return weekgate.CompletedLevel(r.db, lesson)
+}
+
+// UnlockNextLesson creates an UNLOCKED progress row for the next lesson,
+// mirroring what a passed quiz does.
+func (r Repository) UnlockNextLesson(userID uint, lesson models.Lesson, now time.Time) error {
+	nextLesson, found, err := r.NextLesson(lesson)
+	if err != nil || !found {
+		return err
 	}
 
 	var count int64
@@ -302,6 +315,71 @@ func (r Repository) UnlockNextLesson(userID uint, lesson models.Lesson, now time
 	}
 	if err := r.db.Create(&progress).Error; err != nil {
 		return fmt.Errorf("unlock next lesson: %w", err)
+	}
+	return nil
+}
+
+// FindExercisesOfActivities loads the exercises of several activities.
+func (r Repository) FindExercisesOfActivities(activityIDs []uint) ([]models.Exercise, error) {
+	var exercises []models.Exercise
+	if len(activityIDs) == 0 {
+		return exercises, nil
+	}
+	if err := r.db.Where("activity_id IN ?", activityIDs).Order("activity_id ASC, order_index ASC, id ASC").Find(&exercises).Error; err != nil {
+		return nil, fmt.Errorf("find lesson exercises: %w", err)
+	}
+	return exercises, nil
+}
+
+// FindExercisesByIDs loads exercises by id (any order).
+func (r Repository) FindExercisesByIDs(ids []uint) ([]models.Exercise, error) {
+	var exercises []models.Exercise
+	if len(ids) == 0 {
+		return exercises, nil
+	}
+	if err := r.db.Where("id IN ?", ids).Find(&exercises).Error; err != nil {
+		return nil, fmt.Errorf("find exercises: %w", err)
+	}
+	return exercises, nil
+}
+
+// FindTodayTestOut returns the learner's test-out of a lesson for a day.
+func (r Repository) FindTodayTestOut(userID, lessonID uint, day string) (models.LessonTestOut, bool, error) {
+	var testOut models.LessonTestOut
+	err := r.db.Where("user_id = ? AND lesson_id = ? AND day = ?", userID, lessonID, day).Take(&testOut).Error
+	if errors.Is(err, gorm.ErrRecordNotFound) {
+		return testOut, false, nil
+	}
+	if err != nil {
+		return testOut, false, fmt.Errorf("find test-out: %w", err)
+	}
+	return testOut, true, nil
+}
+
+// FindTestOut loads one of the learner's test-outs, locked for update when lock is set.
+func (r Repository) FindTestOut(userID, id uint, lock bool) (models.LessonTestOut, bool, error) {
+	var testOut models.LessonTestOut
+	query := r.db.Where("id = ? AND user_id = ?", id, userID)
+	if lock {
+		query = query.Clauses(clause.Locking{Strength: "UPDATE"})
+	}
+	err := query.Take(&testOut).Error
+	if errors.Is(err, gorm.ErrRecordNotFound) {
+		return testOut, false, nil
+	}
+	if err != nil {
+		return testOut, false, fmt.Errorf("find test-out: %w", err)
+	}
+	return testOut, true, nil
+}
+
+func (r Repository) CreateTestOut(testOut *models.LessonTestOut) error {
+	return r.db.Create(testOut).Error
+}
+
+func (r Repository) SaveTestOut(testOut *models.LessonTestOut) error {
+	if err := r.db.Save(testOut).Error; err != nil {
+		return fmt.Errorf("save test-out: %w", err)
 	}
 	return nil
 }
@@ -413,10 +491,10 @@ func (r Repository) LevelOfActivity(activityID uint) string {
 		JOIN topics t ON t.id = l.topic_id
 		JOIN band_levels bl ON bl.id = t.band_level_id
 		WHERE a.id = ?`, activityID).Scan(&level)
-	if level == nil || *level == "" {
-		return "A1"
+	if level == nil {
+		return cefr.Default
 	}
-	return *level
+	return cefr.Normalize(*level)
 }
 
 // ---------------------------------------------------------------------------
@@ -448,6 +526,42 @@ func (r Repository) FindScenario(id uint) (models.AIConversationScenario, bool, 
 }
 
 // FindPronunciationAttempt returns a learner's scored recording (Task 71).
+func (r Repository) SaveLongTurnAttempt(attempt *models.LongTurnAttempt) error {
+	if err := r.db.Create(attempt).Error; err != nil {
+		return fmt.Errorf("save long turn attempt: %w", err)
+	}
+	return nil
+}
+
+func (r Repository) FindLongTurnAttempt(userID, attemptID uint) (models.LongTurnAttempt, bool, error) {
+	var attempt models.LongTurnAttempt
+	err := r.db.Where("id = ? AND user_id = ?", attemptID, userID).Take(&attempt).Error
+	if errors.Is(err, gorm.ErrRecordNotFound) {
+		return attempt, false, nil
+	}
+	if err != nil {
+		return attempt, false, fmt.Errorf("find long turn attempt: %w", err)
+	}
+	return attempt, true, nil
+}
+
+// CountExercisesOfType counts the exercises of one type per activity.
+func (r Repository) CountExercisesOfType(activityIDs []uint, exerciseType models.ExerciseType) (map[uint]int, error) {
+	result := make(map[uint]int, len(activityIDs))
+	if len(activityIDs) == 0 {
+		return result, nil
+	}
+	var rows []exerciseCount
+	if err := r.db.Model(&models.Exercise{}).Select("activity_id, COUNT(*) AS total").
+		Where("activity_id IN ? AND type = ?", activityIDs, exerciseType).Group("activity_id").Scan(&rows).Error; err != nil {
+		return nil, fmt.Errorf("count exercises: %w", err)
+	}
+	for _, row := range rows {
+		result[row.ActivityID] = row.Total
+	}
+	return result, nil
+}
+
 func (r Repository) FindPronunciationAttempt(userID, attemptID uint) (models.PronunciationAttempt, bool, error) {
 	var attempt models.PronunciationAttempt
 	err := r.db.Where("id = ? AND user_id = ?", attemptID, userID).Take(&attempt).Error

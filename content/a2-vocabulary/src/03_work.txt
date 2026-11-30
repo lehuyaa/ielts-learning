@@ -1,0 +1,68 @@
+## a2-work-and-career | Work & Career | Xin việc, phỏng vấn, công việc hằng ngày, báo cáo tiến độ và đánh giá | briefcase-business | amber
+### Applying for a Job
+apply|verb|nộp đơn, ứng tuyển|to ask for a job in writing|I applied for a job at a bank.|Tôi đã nộp đơn xin việc ở một ngân hàng.
+application|noun|đơn ứng tuyển|a written request for a job or a place|Please send your application by Friday.|Vui lòng gửi đơn ứng tuyển trước thứ Sáu.
+CV|noun|sơ yếu lý lịch, CV|a document about your education and work|I updated my CV last night.|Tối qua tôi đã cập nhật CV.
+candidate|noun|ứng viên|a person who applies for a job|There are five candidates for the job.|Có năm ứng viên cho vị trí này.
+position|noun|vị trí (công việc)|a job in a company|I am applying for the position of sales assistant.|Tôi ứng tuyển vị trí trợ lý bán hàng.
+vacancy|noun|vị trí còn trống|a job that is free for someone to do|We have a vacancy for a driver.|Chúng tôi đang tuyển một tài xế.
+salary|noun|lương (tháng, năm)|the money you get every month for your job|The salary is fifteen million dong a month.|Lương là mười lăm triệu đồng một tháng.
+skill|noun|kỹ năng|an ability to do something well|Good communication skills are important.|Kỹ năng giao tiếp tốt rất quan trọng.
+qualification|noun|bằng cấp, chứng chỉ|an exam or course you have passed|What qualifications do you have?|Bạn có những bằng cấp gì?
+hire|verb|thuê, tuyển dụng|to give someone a job|The company hired ten new people.|Công ty tuyển thêm mười người mới.
+full-time|adjective|toàn thời gian|working all the normal hours of a week|I have a full-time job.|Tôi làm việc toàn thời gian.
+part-time|adjective|bán thời gian|working only some hours of a week|She works part-time in a cafe.|Cô ấy làm bán thời gian ở một quán cà phê.
+### At the Job Interview
+strength|noun|điểm mạnh|something you are good at|My biggest strength is teamwork.|Điểm mạnh lớn nhất của tôi là làm việc nhóm.
+weakness|noun|điểm yếu|something you are not good at|One weakness is my public speaking.|Một điểm yếu là kỹ năng nói trước đám đông.
+responsible|adjective|chịu trách nhiệm|having the job of looking after something|I was responsible for the online shop.|Tôi phụ trách cửa hàng trực tuyến.
+in charge of|phrase|phụ trách|having control of something or someone|She is in charge of the sales team.|Cô ấy phụ trách nhóm bán hàng.
+achieve|verb|đạt được|to succeed in doing something|We achieved all our goals this year.|Năm nay chúng tôi đã đạt được mọi mục tiêu.
+confident|adjective|tự tin|sure about your own abilities|Try to look confident in the interview.|Hãy cố tỏ ra tự tin trong buổi phỏng vấn.
+reliable|adjective|đáng tin cậy|someone you can trust to do things well|He is a reliable worker.|Anh ấy là một nhân viên đáng tin cậy.
+hard-working|adjective|chăm chỉ|working with a lot of effort|My team is very hard-working.|Nhóm của tôi rất chăm chỉ.
+employer|noun|người sử dụng lao động|a person or company that pays people to work|My last employer was a big bank.|Nơi làm việc trước của tôi là một ngân hàng lớn.
+employee|noun|nhân viên|a person who is paid to work for a company|The company has two hundred employees.|Công ty có hai trăm nhân viên.
+quit|verb|nghỉ việc, bỏ|to leave your job|I quit my job last year.|Năm ngoái tôi đã nghỉ việc.
+look forward to|phrase|mong đợi|to feel happy about something that will happen|I look forward to hearing from you.|Tôi mong nhận được hồi âm từ anh/chị.
+### First Day at Work
+department|noun|phòng, ban|a part of a company|I work in the marketing department.|Tôi làm ở phòng marketing.
+reception desk|noun|bàn lễ tân|the desk near the entrance where visitors check in|Ask for your badge at the reception desk.|Hãy nhận thẻ ra vào ở bàn lễ tân.
+badge|noun|thẻ tên, thẻ ra vào|a small card with your name and photo|Wear your badge in the building.|Hãy đeo thẻ khi ở trong tòa nhà.
+canteen|noun|căng tin|a place where workers eat|Lunch is at twelve in the canteen.|Bữa trưa lúc mười hai giờ ở căng tin.
+show around|phrasal verb|dẫn đi xem|to take someone around a place|Lan will show you around the office.|Lan sẽ dẫn bạn đi xem văn phòng.
+training|noun|đào tạo|lessons to learn the skills for a job|New staff have one week of training.|Nhân viên mới được đào tạo một tuần.
+staff|noun|nhân viên (nói chung)|all the people who work for a company|All staff must attend the meeting.|Toàn bộ nhân viên phải dự họp.
+shift|noun|ca làm việc|a fixed time of work, for example at night|I work the night shift this week.|Tuần này tôi làm ca đêm.
+overtime|noun|giờ làm thêm|extra hours you work after the normal time|I worked two hours of overtime yesterday.|Hôm qua tôi làm thêm hai tiếng.
+log in|phrasal verb|đăng nhập|to enter your name and password on a computer|I couldn't log in to the system.|Tôi không đăng nhập được vào hệ thống.
+access|noun|quyền truy cập|the right to use or enter something|I don't have access to this folder.|Tôi không có quyền truy cập thư mục này.
+equipment|noun|thiết bị|the tools and machines you need for a job|Please look after the equipment.|Hãy giữ gìn thiết bị.
+### Daily Tasks & Progress
+task|noun|nhiệm vụ, công việc|a piece of work you have to do|I have three tasks to finish today.|Hôm nay tôi có ba việc phải làm xong.
+deadline|noun|hạn chót|the time when work must be finished|The deadline is next Monday.|Hạn chót là thứ Hai tuần sau.
+progress|noun|tiến độ|movement towards finishing something|We made good progress this week.|Tuần này chúng tôi tiến triển tốt.
+update|noun|thông tin cập nhật|the newest information about something|Can you give me a quick update?|Bạn cập nhật nhanh cho tôi được không?
+schedule|noun|lịch trình|a plan of when things will happen|The project is behind schedule.|Dự án đang chậm so với lịch.
+on track|phrase|đúng tiến độ|going as planned|Everything is on track for the launch.|Mọi thứ đang đúng tiến độ cho buổi ra mắt.
+fix|verb|sửa|to repair something|I fixed the bug yesterday.|Hôm qua tôi đã sửa lỗi.
+complete|verb|hoàn thành|to finish something|We completed the first part of the project.|Chúng tôi đã hoàn thành phần đầu của dự án.
+priority|noun|việc ưu tiên|the most important thing to do first|My top priority is the client report.|Ưu tiên hàng đầu của tôi là báo cáo cho khách hàng.
+client|noun|khách hàng (dịch vụ)|a person or company that pays for a service|I have a call with a client at ten.|Tôi có cuộc gọi với khách hàng lúc mười giờ.
+support|noun|sự hỗ trợ|help|Thanks for your support.|Cảm ơn sự hỗ trợ của bạn.
+issue|noun|vấn đề|a problem|We have an issue with the website.|Chúng tôi gặp vấn đề với trang web.
+handle|verb|xử lý|to deal with a situation or problem|Can you handle this request?|Bạn xử lý yêu cầu này được không?
+### Performance & Career
+performance|noun|hiệu suất, kết quả làm việc|how well you do your job|My manager is happy with my performance.|Quản lý hài lòng với kết quả làm việc của tôi.
+review|noun|buổi đánh giá|a meeting to check how well someone is doing|I have my performance review on Friday.|Tôi có buổi đánh giá công việc vào thứ Sáu.
+feedback|noun|góp ý, phản hồi|comments about how well you did something|Thank you for the feedback.|Cảm ơn bạn đã góp ý.
+improve|verb|cải thiện|to make something better|I want to improve my English.|Tôi muốn cải thiện tiếng Anh.
+target|noun|chỉ tiêu, mục tiêu|a result you try to achieve|We met our sales target.|Chúng tôi đã đạt chỉ tiêu doanh số.
+promotion|noun|sự thăng chức|a move to a higher job in a company|She got a promotion last month.|Tháng trước cô ấy được thăng chức.
+pay rise|noun|sự tăng lương|an increase in your salary|I asked my boss for a pay rise.|Tôi đề nghị sếp tăng lương.
+contract|noun|hợp đồng|a written legal agreement|I signed a one-year contract.|Tôi đã ký hợp đồng một năm.
+earn|verb|kiếm (tiền)|to get money for the work you do|She earns more than her husband.|Cô ấy kiếm nhiều tiền hơn chồng.
+effort|noun|nỗ lực|hard work you use to do something|Thank you for all your effort.|Cảm ơn mọi nỗ lực của bạn.
+successful|adjective|thành công|getting the result you wanted|The project was very successful.|Dự án rất thành công.
+unemployed|adjective|thất nghiệp|without a job|He was unemployed for six months.|Anh ấy thất nghiệp sáu tháng.
+retired|adjective|đã nghỉ hưu|no longer working because of your age|My parents are both retired.|Bố mẹ tôi đều đã nghỉ hưu.

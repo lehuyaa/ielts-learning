@@ -1,0 +1,192 @@
+w5/l1-s1	OK, the trolley is full. Do we really need all this?	female
+w5/l1-s10	A little. Maybe two kilos. Let's buy a five-kilo bag.	male
+w5/l1-s11	OK. We need a few onions, some garlic and a lot of vegetables.	female
+w5/l1-s12	And meat? Pork is cheaper than beef this week.	male
+w5/l1-s13	Half a kilo of pork, then. Let's go to the checkout and see how much it is.	female
+w5/l1-s14	Four hundred and sixty thousand. We did it!	male
+w5/l1-s15	And we've got forty thousand left. Let's buy a little fruit.	female
+w5/l1-s16	Good idea. A few bananas and some oranges. Then we really have to stop!	male
+w5/l1-s2	Let's check. We've only got five hundred thousand dong this week.	male
+w5/l1-s3	Right. How many packets of instant noodles have you put in?	female
+w5/l1-s4	Ten. They're on special offer!	male
+w5/l1-s5	That's too many. We said we'd cook more. Let's take five.	female
+w5/l1-s6	Fine. What about drinks? We've got six bottles of Coke.	male
+w5/l1-s7	That's a lot of sugar. Let's just get two. And we need some milk.	female
+w5/l1-s8	How much milk do we need?	male
+w5/l1-s9	Two litres is enough for the week. Have we got any rice at home?	female
+w5/l11-dict	We need a lot of eggs.
+w5/l11-gap	Half a kilo of pork, please.
+w5/l11-num	We've only got five hundred thousand dong this week.
+w5/l11-stress	supermarket
+w5/l12-dict	Get a bottle of fish sauce.
+w5/l12-num	Four hundred and sixty thousand.
+w5/l13-num	Pork is one hundred and twenty thousand dong a kilo.
+w5/l2-s1	OK, the recipe is open. What do we do first?	male
+w5/l2-s10	Really? There isn't any in the cupboard?	female
+w5/l2-s11	None. Only a little soy sauce.	male
+w5/l2-s12	Hmm. Let's use salt and a little sugar instead. It won't be perfect, but it'll be OK.	female
+w5/l2-s13	And the noodles? Have we got enough?	male
+w5/l2-s14	Two packets. That's enough for four people.	female
+w5/l2-s15	Then let's slice the beef very thin. Pass me the knife.	male
+w5/l2-s16	Here you are. Be careful, it's very sharp. And don't forget the herbs.	female
+w5/l2-s17	We've got plenty of basil, but only a few limes. Is that enough?	male
+w5/l2-s18	Three limes is enough. Everyone can add a little to their bowl.	female
+w5/l2-s2	First, we boil the bones for three hours. I did that this morning, so the broth is ready.	female
+w5/l2-s3	Great. What's next?	male
+w5/l2-s4	Next, we grill an onion and a piece of ginger. Can you do that?	female
+w5/l2-s5	Sure. How much ginger?	male
+w5/l2-s6	A small piece, about five centimetres. Then put them in the broth with the spices.	female
+w5/l2-s7	How many star anise?	male
+w5/l2-s8	Three or four. Not too many, or the soup tastes too strong.	female
+w5/l2-s9	Got it. Oh no, we've run out of fish sauce.	male
+w5/l21-mp	stir
+w5/l21-num	First, we boil the bones for three hours.
+w5/l21-w2i	strong
+w5/l22-mp	spring
+w5/l22-num	Soak the mushrooms and noodles for fifteen minutes.
+w5/l3-s1	Fresh mangoes, very sweet! One kilo for you?	female
+w5/l3-s10	That's a bit expensive. Can you lower the price a little?	female
+w5/l3-s11	For you, fifty-five. Final price.	female
+w5/l3-s12	OK, one box. And do you have any limes?	female
+w5/l3-s13	Plenty! Take a few for free. You're a good customer.	female
+w5/l3-s14	Thank you so much. How much is that altogether?	female
+w5/l3-s15	Three mangoes and the strawberries: eighty thousand.	female
+w5/l3-s16	Here's a hundred thousand.	female
+w5/l3-s17	And twenty thousand change. Come back next week. We'll have lychees from Bac Giang.	female
+w5/l3-s18	Lovely. I'll buy a whole kilo of those!	female
+w5/l3-s2	How much are they?	female
+w5/l3-s3	Forty thousand a kilo. They're from Cat Chu, the best mangoes.	female
+w5/l3-s4	They look nice, but a kilo is too much. I live alone. I only need a few.	female
+w5/l3-s5	OK, how many?	female
+w5/l3-s6	Three, please. Are they ripe? I want to eat them today.	female
+w5/l3-s7	These ones are ready. Smell them!	female
+w5/l3-s8	Mmm. And how much are the strawberries?	female
+w5/l3-s9	Sixty thousand for a small box. They're from Da Lat.	female
+w5/l31-mp	street
+w5/l31-num	Mangoes are forty thousand a kilo.
+w5/l31-stress	strawberries
+w5/l32-num	These ones are fourteen thousand.
+w5/l33-num	Forty thousand a kilo.
+w5/l34-num	For you, fifty-five. Final price.
+w5/l4-s1	Hello, Pho 24 online. How can I help?	female
+w5/l4-s10	Thank you. How long will it take? My guests are hungry.	male
+w5/l4-s11	About twenty-five minutes. You can track the driver in the app.	female
+w5/l4-s12	And what should we do with the chicken pho?	male
+w5/l4-s13	Please keep it. It's free. We won't charge you for the delivery fee either.	female
+w5/l4-s14	That's very kind. I'll give you a good rating.	male
+w5/l4-s2	Hi. I ordered from your restaurant about an hour ago, and there's a problem.	male
+w5/l4-s3	I'm sorry to hear that. What's your order number?	female
+w5/l4-s4	It's 3307. I ordered four bowls of pho and ten spring rolls.	male
+w5/l4-s5	Yes, I can see it. What's wrong?	female
+w5/l4-s6	Well, you sent the wrong pho. We wanted beef, but you sent chicken. And there aren't enough spring rolls. There are only six.	male
+w5/l4-s7	I'm very sorry. Did the drinks arrive?	female
+w5/l4-s8	No. None of the drinks are in the bag.	male
+w5/l4-s9	OK. We'll send four bowls of beef pho, four spring rolls and the drinks right away.	female
+w5/l41-dict	I'd like to change my order.
+w5/l41-gap	We need to call the restaurant.
+w5/l41-num	It's 3307.
+w5/l41-stress	restaurant
+w5/l42-dict	I want to order some noodles.
+w5/l42-num	About twenty-five minutes.
+w5/l5-s1	Come in! So, this is the flat. What do you think?	female
+w5/l5-s10	At least two years. I've just started a job nearby, and I don't want to move again soon.	male
+w5/l5-s11	Well, if you agree to sign a two-year lease, I can do six million.	female
+w5/l5-s12	That sounds fair. What about the deposit?	male
+w5/l5-s13	One month's rent. And you need to pay on the first of every month.	female
+w5/l5-s14	OK. I've decided to take it. When can I move in?	male
+w5/l5-s15	On Saturday, if you like.	female
+w5/l5-s2	It's bright and spacious. I really like the balcony.	male
+w5/l5-s3	It's on the eighth floor, so the view is great. It's fully furnished, too.	female
+w5/l5-s4	Can I ask about the price? The ad said five and a half million a month.	male
+w5/l5-s5	Ah, that was last month. Now it's six and a half.	female
+w5/l5-s6	Six and a half? That's a lot more. Are bills included?	male
+w5/l5-s7	Water and internet, yes. Electricity, no.	female
+w5/l5-s8	I see. I need to think about my budget. I was hoping to pay less than six.	male
+w5/l5-s9	How long do you want to stay?	female
+w5/l51-dict	We're hoping to move next month.
+w5/l51-heard	I need to see the bedroom.
+w5/l51-num	The ad said five and a half million a month.
+w5/l51-stress	available
+w5/l52-heard	We decided to rent it.
+w5/l52-num	If you agree to sign a two-year lease, I can do six million.
+w5/l53-num	The flat is fifty-five square metres.
+w5/l6-s1	Hello? Is everything OK with the flat?	female
+w5/l6-s10	Yes, Mrs Lien downstairs has a spare key. I'll ask her to open the door.	male
+w5/l6-s11	Perfect. I'll ask the plumber to come at nine.	female
+w5/l6-s12	Thank you. And one more thing. The light switch in the kitchen doesn't work.	male
+w5/l6-s13	I'll ask the electrician to check it next week. Please remember to send me a photo of the pipe.	female
+w5/l6-s14	Sure. I'll send it now.	male
+w5/l6-s2	Hi, Mr Hung. I'm sorry to call so late, but there's a leak in the bathroom.	male
+w5/l6-s3	Oh no. How bad is it?	female
+w5/l6-s4	Water is coming from the pipe under the sink. It started about an hour ago.	male
+w5/l6-s5	Have you turned off the water?	female
+w5/l6-s6	Yes, I've turned off the tap under the sink, but the floor is wet.	male
+w5/l6-s7	Good. I'll call the plumber. Would you mind waiting at home tomorrow morning?	female
+w5/l6-s8	That's the problem. I'm going away for the weekend. My train leaves at eight.	male
+w5/l6-s9	Hmm. Can you leave a key with your neighbour?	female
+w5/l61-dict	Could you ask the plumber to come today?
+w5/l61-mp	screw
+w5/l61-num	I'll ask the plumber to come at nine.
+w5/l62-mp	splash
+w5/l7-s1	Good morning, QuickMove. When do you want to move?	male
+w5/l7-s10	How much does it cost?	female
+w5/l7-s11	One million eight hundred thousand for the van and three workers.	male
+w5/l7-s12	Can I move on Friday if my new flat isn't ready until Saturday?	female
+w5/l7-s13	We can keep your things in the van overnight for an extra three hundred thousand.	male
+w5/l7-s14	Hmm. I'll ask the new landlord. Maybe he'll agree to give me the key on Friday.	female
+w5/l7-s2	Hi. I need to move out of my flat on Saturday the twentieth. My lease ends that day.	female
+w5/l7-s3	Let me check. I'm sorry, Saturday is fully booked. We have a lot of moves at the end of the month.	male
+w5/l7-s4	Oh no. What about Friday?	female
+w5/l7-s5	Friday afternoon is free. How much furniture do you have?	male
+w5/l7-s6	Not much. A bed, a sofa, a wardrobe and a washing machine. And about twenty boxes.	female
+w5/l7-s7	Then a small van is enough. Is there a lift in both buildings?	male
+w5/l7-s8	In the old one, yes. The new flat is on the third floor, and there's no lift.	female
+w5/l7-s9	OK, we'll send three workers. Carrying a wardrobe up the stairs takes time.	male
+w5/l71-dict	We're planning to move on Saturday.
+w5/l71-mp	straight
+w5/l71-num	And about twenty boxes.
+w5/l71-stress	furniture
+w5/l72-dict	I've got a lot of boxes.
+w5/l72-num	One million eight hundred thousand.
+w5/l8-s1	So, twenty people are coming to Hoa's party. What should we buy?	female
+w5/l8-s10	A few bottles of juice, some tea and plenty of water. No beer. It's at work.	female
+w5/l8-s11	Decorations?	female
+w5/l8-s12	Just a few balloons. I've got plenty at home from my son's birthday.	female
+w5/l8-s13	Great. Who's going to keep Hoa busy at four?	female
+w5/l8-s14	Her manager. He promised to take her to a fake meeting.	female
+w5/l8-s15	Ha! And what time should people arrive?	female
+w5/l8-s16	Four fifteen. That gives us fifteen minutes to get everything ready.	female
+w5/l8-s17	Is that enough time? We need to put out the food and the balloons.	female
+w5/l8-s18	If a few people help, it's plenty.	female
+w5/l8-s2	Our budget is only two million. A restaurant is too expensive, so let's have it in the meeting room.	female
+w5/l8-s3	Good idea. Have we got enough chairs?	female
+w5/l8-s4	There are twelve in the meeting room. We can take a few more from the office.	female
+w5/l8-s5	What about food? Pizza for twenty people costs a lot of money.	female
+w5/l8-s6	Let's ask everyone to bring a dish. Then we only need to buy the cake and drinks.	female
+w5/l8-s7	Perfect. How many cakes? Three?	female
+w5/l8-s8	That's too many. One big cake is enough. Hoa doesn't like very sweet things anyway.	female
+w5/l8-s9	And drinks?	female
+w5/l81-dict	We need a box of cakes and some juice.
+w5/l81-gap	Let's buy a few bags of ice.
+w5/l81-num	Our budget is only two million.
+w5/l81-stress	decoration
+w5/l82-num	Please put fifty thousand dong in the envelope.
+w5/l9-s1	Oh, hello! What can I do for you?	female
+w5/l9-s10	That's fine. I'll leave a lot of dry food in her bowl for the evening.	female
+w5/l9-s11	OK then. Can your cat get along with children? Mine might want to play with her.	female
+w5/l9-s12	She's very friendly. They're welcome to play with her.	female
+w5/l9-s13	Good. Leave me the spare key tomorrow.	female
+w5/l9-s14	Thank you so much. I really appreciate it. I'll bring you some dried squid from Da Nang in return!	female
+w5/l9-s2	Hi, Mrs Lien. I'm sorry to bother you. Can I ask you a favour?	female
+w5/l9-s3	Of course. What is it?	female
+w5/l9-s4	I'm going to Da Nang for a work trip from Thursday to Sunday. Would you mind feeding my cat?	female
+w5/l9-s5	Hmm, I'd like to help, but I'm very busy this week. My grandchildren are visiting.	female
+w5/l9-s6	I understand. It doesn't take long. You only need to give her a little food twice a day.	female
+w5/l9-s7	Does she need anything else?	female
+w5/l9-s8	Some fresh water, and please check that the balcony door is closed.	female
+w5/l9-s9	Twice a day is difficult for me. What about once, in the morning?	female
+w5/l91-dict	Would you mind feeding my cat?
+w5/l91-num	Mrs Lien has looked after six cats this year.
+w5/l91-stress	appreciate
+w5/l92-dict	You only need to give her a little food.
+w5/rv1-dict	We need to buy a lot of ice.

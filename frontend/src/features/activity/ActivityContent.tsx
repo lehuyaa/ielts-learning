@@ -32,6 +32,7 @@ export function ActivityContent({
     return (
       <section className="mb-6 rounded-3xl border bg-white p-5 shadow-sm">
         <ReadingView
+          paragraphLabels={content.paragraphLabels === true}
           passage={passage}
           readAloud={content.readAloud === true}
           tapToTranslate={content.tapToTranslate !== false}

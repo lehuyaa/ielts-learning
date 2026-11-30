@@ -1,0 +1,84 @@
+## a2-food-and-cooking | Food, Cooking & Parties | Đi chợ, nấu ăn theo công thức, đặt đồ ăn online và tổ chức tiệc | utensils | rose
+### Grocery Shopping
+grocery|noun|tạp hóa, thực phẩm|food and things for the home that you buy in a shop|I do the grocery shopping on Saturdays.|Tôi đi mua thực phẩm vào thứ Bảy.
+shopping list|noun|danh sách mua sắm|a list of things you need to buy|Don't forget the shopping list.|Đừng quên danh sách đồ cần mua.
+trolley|noun|xe đẩy (siêu thị)|a big basket on wheels in a supermarket|The trolleys are near the entrance.|Xe đẩy ở gần lối vào.
+basket|noun|giỏ|a container for carrying things you buy|I only need a basket, not a trolley.|Tôi chỉ cần giỏ, không cần xe đẩy.
+checkout|noun|quầy thanh toán|the place in a shop where you pay|There is a long line at the checkout.|Quầy thanh toán có hàng dài.
+cashier|noun|thu ngân|a person who takes your money in a shop|The cashier gave me a receipt.|Thu ngân đưa cho tôi hóa đơn.
+discount|noun|giảm giá|money taken off the normal price|There's a 20 percent discount on fruit today.|Hôm nay trái cây giảm giá 20 phần trăm.
+offer|noun|khuyến mãi, ưu đãi|a lower price for a short time|Buy one, get one free. It's a special offer.|Mua một tặng một. Đó là ưu đãi đặc biệt.
+packet|noun|gói|a small paper or plastic container|I bought a packet of biscuits.|Tôi mua một gói bánh quy.
+tin|noun|lon, hộp (đồ hộp)|a metal container for food|Get two tins of tomatoes.|Lấy hai hộp cà chua.
+jar|noun|lọ, hũ|a glass container for food|I need a jar of honey.|Tôi cần một hũ mật ong.
+kilo|noun|ki-lô-gam|a kilogram, 1,000 grams|Half a kilo of pork, please.|Cho tôi nửa cân thịt lợn.
+fresh|adjective|tươi|recently picked, caught or made|The fish is very fresh.|Cá rất tươi.
+frozen|adjective|đông lạnh|kept very cold so it becomes hard|We bought frozen vegetables.|Chúng tôi mua rau đông lạnh.
+### Ingredients
+ingredient|noun|nguyên liệu|one of the foods you use to make a dish|What ingredients do we need?|Chúng ta cần những nguyên liệu gì?
+salt|noun|muối|a white thing you add to food to give flavor|Add a little salt.|Thêm một chút muối.
+pepper|noun|hạt tiêu|a black or white spice|Do you want salt and pepper?|Bạn có muốn muối và tiêu không?
+oil|noun|dầu ăn|a liquid from plants, used for cooking|Heat some oil in a pan.|Đun nóng một ít dầu trong chảo.
+garlic|noun|tỏi|a small white vegetable with a strong taste|This sauce has a lot of garlic.|Nước sốt này có nhiều tỏi.
+onion|noun|hành tây|a round vegetable with a strong smell|Chop the onion into small pieces.|Thái hành tây thành miếng nhỏ.
+flour|noun|bột mì|white powder used to make bread and cakes|We need flour to make the cake.|Chúng ta cần bột mì để làm bánh.
+sauce|noun|nước sốt|a thick liquid you put on food|This fish sauce is delicious.|Nước mắm này rất ngon.
+herb|noun|rau thơm|a plant used to add flavor to food|Vietnamese food uses many fresh herbs.|Món ăn Việt dùng nhiều rau thơm.
+spice|noun|gia vị|a powder or seed that gives flavor to food|Indian food has a lot of spices.|Món Ấn Độ có rất nhiều gia vị.
+seafood|noun|hải sản|fish and other animals from the sea that you eat|We had seafood at the beach.|Chúng tôi ăn hải sản ở bãi biển.
+honey|noun|mật ong|a sweet food made by bees|I put honey in my tea.|Tôi cho mật ong vào trà.
+lemon|noun|chanh vàng|a yellow fruit with a sour taste|Add some lemon juice.|Thêm một ít nước cốt chanh.
+### Following a Recipe
+recipe|noun|công thức nấu ăn|instructions for cooking a dish|This is my mother's recipe.|Đây là công thức của mẹ tôi.
+boil|verb|luộc, đun sôi|to cook in very hot water|Boil the eggs for eight minutes.|Luộc trứng tám phút.
+fry|verb|chiên, rán|to cook in hot oil|Fry the onions until they are brown.|Phi hành đến khi vàng.
+bake|verb|nướng (bánh)|to cook in an oven|I baked a cake for her birthday.|Tôi nướng một chiếc bánh cho sinh nhật cô ấy.
+grill|verb|nướng (vỉ)|to cook over or under strong heat|We grilled fish on the beach.|Chúng tôi nướng cá trên bãi biển.
+chop|verb|thái, chặt|to cut into small pieces|Chop the vegetables.|Thái rau củ.
+slice|verb|thái lát|to cut into thin flat pieces|Slice the bread thinly.|Cắt bánh mì thành lát mỏng.
+mix|verb|trộn|to put things together and stir them|Mix the flour and the eggs.|Trộn bột mì với trứng.
+stir|verb|khuấy|to move a spoon around in a liquid|Stir the soup slowly.|Khuấy súp từ từ.
+pour|verb|đổ, rót|to make a liquid flow out of a container|Pour the water into the pot.|Đổ nước vào nồi.
+peel|verb|gọt vỏ, bóc vỏ|to take the skin off fruit or vegetables|Peel the potatoes first.|Gọt vỏ khoai tây trước.
+pan|noun|chảo|a flat metal pot for frying|Heat the pan before you add the oil.|Làm nóng chảo trước khi cho dầu.
+pot|noun|nồi|a deep round container for cooking|Put the rice in a pot.|Cho gạo vào nồi.
+step|noun|bước|one action in a list of actions|The first step is to wash the rice.|Bước đầu tiên là vo gạo.
+### Taste & Texture
+spicy|adjective|cay|with a hot, strong taste|This soup is too spicy for me.|Món súp này quá cay với tôi.
+sour|adjective|chua|with a taste like lemon|The fish soup is a little sour.|Canh cá hơi chua.
+salty|adjective|mặn|with a lot of salt|The noodles are too salty.|Mì mặn quá.
+bitter|adjective|đắng|with a strong, unpleasant taste like black coffee|Black coffee is bitter.|Cà phê đen có vị đắng.
+raw|adjective|sống (chưa nấu)|not cooked|Don't eat raw chicken.|Đừng ăn thịt gà sống.
+crispy|adjective|giòn|hard and easy to break when you bite it|I love crispy spring rolls.|Tôi rất thích nem rán giòn.
+tasty|adjective|ngon|having a good flavor|The soup was really tasty.|Món súp thật sự rất ngon.
+flavor|noun|hương vị|the taste of food|Which ice cream flavor do you like?|Bạn thích kem vị gì?
+vegetarian|adjective|ăn chay|without meat or fish|Do you have a vegetarian menu?|Quán có thực đơn chay không?
+allergic|adjective|bị dị ứng|ill when you eat or touch something|I'm allergic to peanuts.|Tôi bị dị ứng đậu phộng.
+portion|noun|suất, phần ăn|the amount of food for one person|The portions are very big here.|Ở đây phần ăn rất lớn.
+leftovers|noun|đồ ăn thừa|food that is not eaten at the end of a meal|We had the leftovers for lunch.|Chúng tôi ăn đồ thừa vào bữa trưa.
+### Ordering Food Online
+delivery|noun|giao hàng|bringing things to a person's home|Delivery is free for orders over 200,000 dong.|Miễn phí giao hàng cho đơn trên 200.000 đồng.
+app|noun|ứng dụng|a program on a phone|I order food with an app.|Tôi đặt đồ ăn bằng ứng dụng.
+place an order|phrase|đặt hàng|to ask a shop for something you want to buy|I placed an order an hour ago.|Tôi đã đặt hàng cách đây một tiếng.
+add to cart|phrase|thêm vào giỏ hàng|to choose something to buy online|Add the noodles to the cart.|Thêm món mì vào giỏ hàng.
+delivery fee|noun|phí giao hàng|the money you pay to get something delivered|The delivery fee is 15,000 dong.|Phí giao hàng là 15.000 đồng.
+on the way|phrase|đang trên đường đến|coming now|Your food is on the way.|Đồ ăn của bạn đang trên đường đến.
+track|verb|theo dõi (đơn hàng)|to follow where something is|You can track your order in the app.|Bạn có thể theo dõi đơn hàng trong ứng dụng.
+wrong order|noun|giao nhầm món|food or goods that are not what you asked for|I think this is the wrong order.|Tôi nghĩ đây là đơn bị giao nhầm.
+cutlery|noun|dao, dĩa, thìa|knives, forks and spoons|Please don't send plastic cutlery.|Vui lòng không gửi kèm dao dĩa nhựa.
+takeaway|noun|đồ ăn mang đi|food you buy at a restaurant and eat at home|Let's get a takeaway tonight.|Tối nay mua đồ ăn mang về nhé.
+cash on delivery|phrase|thanh toán khi nhận hàng|paying when the goods arrive|Can I pay cash on delivery?|Tôi trả tiền khi nhận hàng được không?
+rating|noun|đánh giá (sao)|a score that shows how good something is|This restaurant has a high rating.|Nhà hàng này được đánh giá cao.
+### Planning a Party
+invitation|noun|lời mời, thiệp mời|a request to come to an event|Thanks for the invitation.|Cảm ơn lời mời của bạn.
+host|noun|chủ nhà, người tổ chức|a person who invites guests|The host welcomed us at the door.|Chủ nhà đón chúng tôi ở cửa.
+decorate|verb|trang trí|to make a place look nice for a special day|We decorated the room with flowers.|Chúng tôi trang trí phòng bằng hoa.
+decoration|noun|đồ trang trí|a thing you use to make a place look nice|Can you buy the decorations?|Bạn mua đồ trang trí được không?
+balloon|noun|bóng bay|a small colored rubber bag filled with air|The kids loved the balloons.|Bọn trẻ rất thích bóng bay.
+snack|noun|đồ ăn vặt|a small amount of food between meals|We need some snacks for the party.|Chúng ta cần ít đồ ăn vặt cho bữa tiệc.
+budget|noun|ngân sách|the amount of money you can spend|Our budget is two million dong.|Ngân sách của chúng ta là hai triệu đồng.
+organize|verb|tổ chức|to plan and prepare an event|Who is organizing the party?|Ai tổ chức bữa tiệc?
+surprise party|noun|tiệc bất ngờ|a party that the special person does not know about|We're planning a surprise party for Mai.|Chúng tôi đang lên kế hoạch tiệc bất ngờ cho Mai.
+toast|noun|lời chúc (nâng ly)|raising glasses and saying good wishes|Let's make a toast to the happy couple.|Hãy nâng ly chúc mừng cặp đôi.
+congratulations|interjection|chúc mừng|what you say when someone has good news|Congratulations on your new job!|Chúc mừng công việc mới của bạn!
+bring a dish|phrase|mang theo một món ăn|to take some food to a party|Everyone can bring a dish.|Mỗi người có thể mang theo một món.

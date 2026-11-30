@@ -1,0 +1,75 @@
+## a2-home-and-housing | Home, Renting & Moving | Thuê nhà, hóa đơn, sửa chữa trong nhà, chuyển nhà, việc nhà và hàng xóm | house | emerald
+### Renting a Place
+landlord|noun|chủ nhà (cho thuê)|a person who rents a house or flat to you|I called the landlord about the rent.|Tôi gọi chủ nhà về tiền thuê.
+tenant|noun|người thuê nhà|a person who pays rent to live in a place|The new tenants moved in yesterday.|Những người thuê mới đã chuyển đến hôm qua.
+rent|noun|tiền thuê nhà|money you pay every month to live in a place|The rent is six million dong a month.|Tiền thuê là sáu triệu đồng một tháng.
+flat|noun|căn hộ|an apartment|We live in a small flat in the city center.|Chúng tôi sống trong một căn hộ nhỏ ở trung tâm.
+furnished|adjective|có sẵn đồ đạc|with furniture in it|Is the flat furnished?|Căn hộ có sẵn nội thất không?
+lease|noun|hợp đồng thuê nhà|a legal agreement to rent a place|I signed a twelve-month lease.|Tôi đã ký hợp đồng thuê mười hai tháng.
+security deposit|noun|tiền đặt cọc|money you pay first and get back when you leave|The security deposit is one month's rent.|Tiền đặt cọc bằng một tháng tiền thuê.
+studio|noun|căn hộ studio|a small flat with one main room|I rent a studio near my office.|Tôi thuê một căn studio gần văn phòng.
+location|noun|vị trí|the place where something is|The location is perfect for work.|Vị trí rất thuận tiện cho công việc.
+spacious|adjective|rộng rãi|having a lot of space|The living room is bright and spacious.|Phòng khách sáng sủa và rộng rãi.
+nearby|adverb|ở gần|not far away|There is a supermarket nearby.|Có một siêu thị ở gần đây.
+### Bills & Utilities
+electricity|noun|điện|power that makes lights and machines work|The electricity bill is very high this month.|Hóa đơn tiền điện tháng này rất cao.
+gas|noun|ga, khí đốt|a substance like air that you burn for cooking or heating|We cook with gas.|Chúng tôi nấu bằng bếp ga.
+heating|noun|hệ thống sưởi|a system that makes a building warm|The heating is not working.|Hệ thống sưởi không hoạt động.
+water bill|noun|hóa đơn tiền nước|the money you pay for the water you use|I paid the water bill online.|Tôi đã trả hóa đơn tiền nước trực tuyến.
+meter|noun|đồng hồ (điện, nước)|a machine that measures how much you use|Someone came to read the electricity meter.|Có người đến ghi số đồng hồ điện.
+switch|noun|công tắc|a button that turns electricity on or off|The light switch is by the door.|Công tắc đèn ở cạnh cửa.
+socket|noun|ổ cắm|the place in a wall where you connect electrical things|There is no socket near the bed.|Không có ổ cắm nào gần giường.
+turn on|phrasal verb|bật|to make a machine or light start working|Can you turn on the fan?|Bạn bật quạt lên được không?
+turn off|phrasal verb|tắt|to make a machine or light stop working|Turn off the lights when you go out.|Tắt đèn khi bạn ra ngoài.
+save energy|phrase|tiết kiệm năng lượng|to use less electricity or gas|We save energy by using LED lights.|Chúng tôi tiết kiệm điện bằng đèn LED.
+cost of living|noun|chi phí sinh hoạt|how much money you need to live in a place|The cost of living in Hanoi is rising.|Chi phí sinh hoạt ở Hà Nội đang tăng.
+### Problems at Home
+leak|noun|chỗ rò rỉ|a hole where water or gas comes out|There is a leak in the bathroom.|Phòng tắm bị rò rỉ nước.
+tap|noun|vòi nước|a thing you turn to get water|The kitchen tap is dripping.|Vòi nước trong bếp bị nhỏ giọt.
+pipe|noun|ống nước|a tube that carries water or gas|A pipe broke under the sink.|Một đường ống bị vỡ dưới bồn rửa.
+plumber|noun|thợ sửa ống nước|a person who repairs water pipes|We need to call a plumber.|Chúng ta cần gọi thợ sửa ống nước.
+electrician|noun|thợ điện|a person who repairs electrical things|The electrician fixed the lights.|Thợ điện đã sửa đèn.
+blocked|adjective|bị tắc|closed so that nothing can go through|The toilet is blocked.|Bồn cầu bị tắc.
+damp|adjective|ẩm thấp|a little wet|The bedroom walls are damp.|Tường phòng ngủ bị ẩm.
+cockroach|noun|con gián|a brown insect that lives in dirty places|I saw a cockroach in the kitchen.|Tôi thấy một con gián trong bếp.
+smell|noun|mùi|what you notice with your nose|There is a strange smell in the fridge.|Có mùi lạ trong tủ lạnh.
+noise|noun|tiếng ồn|a loud or unpleasant sound|I can't sleep because of the noise.|Tôi không ngủ được vì tiếng ồn.
+as soon as possible|phrase|càng sớm càng tốt|very quickly|Please fix it as soon as possible.|Làm ơn sửa càng sớm càng tốt.
+urgent|adjective|khẩn cấp|needing to be done immediately|It's urgent. Water is everywhere.|Việc này khẩn cấp. Nước tràn khắp nơi.
+### Furniture & Appliances
+washing machine|noun|máy giặt|a machine that washes clothes|The washing machine is very noisy.|Máy giặt kêu rất to.
+microwave|noun|lò vi sóng|a small oven that heats food quickly|Heat the rice in the microwave.|Hâm cơm trong lò vi sóng.
+oven|noun|lò nướng|a box for cooking food with heat|Put the cake in the oven for 30 minutes.|Cho bánh vào lò nướng 30 phút.
+cupboard|noun|tủ (có cánh)|a piece of furniture with doors, for keeping things|The cups are in the cupboard.|Cốc ở trong tủ.
+drawer|noun|ngăn kéo|a box that slides in and out of furniture|My keys are in the top drawer.|Chìa khóa của tôi ở ngăn kéo trên cùng.
+wardrobe|noun|tủ quần áo|a tall cupboard for clothes|My wardrobe is full of clothes.|Tủ quần áo của tôi đầy quần áo.
+carpet|noun|thảm|a thick cloth that covers a floor|We have a red carpet in the living room.|Chúng tôi có tấm thảm đỏ ở phòng khách.
+curtain|noun|rèm cửa|a piece of cloth that covers a window|Please close the curtains.|Làm ơn kéo rèm lại.
+pillow|noun|gối|a soft thing for your head in bed|I need another pillow.|Tôi cần thêm một cái gối.
+blanket|noun|chăn|a warm cover for a bed|It's cold. Do you have an extra blanket?|Trời lạnh. Bạn có thêm chăn không?
+dishwasher|noun|máy rửa bát|a machine that washes plates and cups|Put the plates in the dishwasher.|Cho đĩa vào máy rửa bát.
+### Moving House & Chores
+pack|verb|đóng gói|to put things into boxes or bags|I packed all my books into boxes.|Tôi đóng hết sách vào thùng.
+unpack|verb|dỡ đồ|to take things out of boxes or bags|We are still unpacking.|Chúng tôi vẫn đang dỡ đồ.
+van|noun|xe tải nhỏ|a small truck for carrying things|We hired a van to move our things.|Chúng tôi thuê một chiếc xe tải nhỏ để chuyển đồ.
+move in|phrasal verb|dọn đến ở|to start living in a new home|We moved in last weekend.|Chúng tôi dọn đến cuối tuần trước.
+move out|phrasal verb|dọn đi|to leave your home and live somewhere else|My flatmate is moving out next month.|Bạn cùng phòng tôi sẽ dọn đi tháng sau.
+housework|noun|việc nhà|work you do to keep your home clean|We share the housework.|Chúng tôi chia nhau làm việc nhà.
+do the laundry|phrase|giặt giũ|to wash clothes|I do the laundry on Sundays.|Tôi giặt đồ vào Chủ nhật.
+iron|verb|là (ủi) quần áo|to make clothes flat with a hot tool|I need to iron my shirt.|Tôi cần là áo sơ mi.
+vacuum|verb|hút bụi|to clean the floor with a machine|I vacuum the flat every week.|Tôi hút bụi căn hộ mỗi tuần.
+tidy|adjective|gọn gàng|neat, with everything in its place|Keep your room tidy.|Hãy giữ phòng gọn gàng.
+mess|noun|sự bừa bộn|a dirty or untidy state|Sorry about the mess.|Xin lỗi vì bừa bộn quá.
+take out the rubbish|phrase|đổ rác|to carry the garbage outside|It's your turn to take out the rubbish.|Đến lượt bạn đi đổ rác.
+### Neighbors & Favors
+favor|noun|việc giúp đỡ|something kind you do for someone|Can you do me a favor?|Bạn giúp tôi một việc được không?
+water the plants|phrase|tưới cây|to give water to plants|Could you water the plants while I'm away?|Bạn có thể tưới cây giúp tôi khi tôi đi vắng không?
+ladder|noun|cái thang|a thing with steps for climbing up|I need a ladder to change the light.|Tôi cần cái thang để thay bóng đèn.
+spare key|noun|chìa khóa dự phòng|an extra key|My neighbor has a spare key.|Hàng xóm giữ chìa khóa dự phòng của tôi.
+parcel|noun|bưu kiện|a package you send or receive by post|Can you take my parcel if I'm out?|Bạn nhận giúp bưu kiện nếu tôi vắng nhà nhé?
+keep an eye on|phrase|để mắt đến, trông giúp|to watch something to keep it safe|Can you keep an eye on my house?|Bạn trông giúp nhà tôi được không?
+upstairs|adverb|tầng trên|on a higher floor|The people upstairs are very noisy.|Những người ở tầng trên rất ồn.
+downstairs|adverb|tầng dưới|on a lower floor|My neighbor downstairs has a dog.|Hàng xóm tầng dưới có nuôi một con chó.
+pet sitter|noun|người trông thú cưng|a person who looks after your pet when you are away|We found a pet sitter for our cat.|Chúng tôi đã tìm người trông mèo.
+appreciate|verb|cảm kích, trân trọng|to be thankful for something|I really appreciate your help.|Tôi rất cảm kích sự giúp đỡ của bạn.
+in return|phrase|để đáp lại|as a way of thanking someone|I cooked dinner for them in return.|Để đáp lại, tôi nấu bữa tối cho họ.

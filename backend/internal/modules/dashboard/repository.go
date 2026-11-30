@@ -8,6 +8,7 @@ import (
 	"gorm.io/gorm"
 
 	"ielts-learning/backend/internal/models"
+	"ielts-learning/backend/internal/modules/weekgate"
 )
 
 type Repository struct {
@@ -114,4 +115,25 @@ func (r Repository) FindRecentXPEvents(userID uint, limit int) ([]models.UserXPE
 	}
 
 	return events, nil
+}
+
+// FindLevelCompletions lists the finished CEFR levels of the user's active
+// course (or the first published course, as the roadmap does).
+func (r Repository) FindLevelCompletions(user models.User) ([]weekgate.LevelCompletion, error) {
+	var course models.Course
+	query := r.db.Where("is_published = ?", true)
+	err := gorm.ErrRecordNotFound
+	if user.ActiveCourseID != nil {
+		err = query.Session(&gorm.Session{}).Where("id = ?", *user.ActiveCourseID).Take(&course).Error
+	}
+	if errors.Is(err, gorm.ErrRecordNotFound) {
+		err = query.Order("order_index ASC, id ASC").Take(&course).Error
+	}
+	if errors.Is(err, gorm.ErrRecordNotFound) {
+		return []weekgate.LevelCompletion{}, nil
+	}
+	if err != nil {
+		return nil, fmt.Errorf("find active course: %w", err)
+	}
+	return weekgate.LevelCompletions(r.db, user.ID, course.ID)
 }

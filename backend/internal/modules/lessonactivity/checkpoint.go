@@ -43,11 +43,30 @@ func (s Service) attemptExercises(userID uint, activity models.LessonActivity, a
 	if err != nil {
 		return nil, err
 	}
-	count := checkpointItemCount(activity)
+	return checkpointDraw(exercises, checkpointItemCount(activity), drawSeed(userID, activity.ID, attempt)), nil
+}
+
+// checkpointDraw draws count items from a checkpoint's exercises (all of them
+// when count is 0 or larger than the pool). Its long turns are always given,
+// after the drawn items (Task 89).
+func checkpointDraw(exercises []models.Exercise, count int, seed int64) []models.Exercise {
 	if count == 0 || count >= len(exercises) {
-		return exercises, nil
+		return exercises
 	}
-	return drawExercises(exercises, count, drawSeed(userID, activity.ID, attempt)), nil
+	var pool, longTurns []models.Exercise
+	for _, exercise := range exercises {
+		if exercise.Type == models.ExerciseLongTurn {
+			longTurns = append(longTurns, exercise)
+		} else {
+			pool = append(pool, exercise)
+		}
+	}
+	drawn := drawExercises(pool, count, seed)
+	for i, exercise := range longTurns {
+		exercise.OrderIndex = len(drawn) + i + 1
+		drawn = append(drawn, exercise)
+	}
+	return drawn
 }
 
 func drawSeed(userID, activityID uint, attempt int) int64 {

@@ -14,7 +14,7 @@ import { scoreTone } from "@/features/pronunciation/scoreColors";
 import { usePronunciationStatus } from "@/features/pronunciation/hooks/usePronunciation";
 import { cn } from "@/lib/utils";
 import { usePhoneme } from "@/features/pronunciation/hooks/usePhonemes";
-import { phonemePath } from "@/lib/ipa";
+import { isRuleSymbol, phonemePath, ruleLevel } from "@/lib/ipa";
 import { playPronunciation } from "@/lib/pronunciation";
 import type { MinimalPair, PhonemeCard } from "@/types/phoneme";
 
@@ -22,6 +22,7 @@ const kindLabel: Record<PhonemeCard["kind"], string> = {
   VOWEL: "Nguyên âm",
   DIPHTHONG: "Nguyên âm đôi",
   CONSONANT: "Phụ âm",
+  CONNECTED: "Nói nối",
 };
 
 export function PronunciationDetailPage() {
@@ -32,6 +33,8 @@ export function PronunciationDetailPage() {
 
   const data = query.data;
   const phoneme = data?.phoneme;
+  // A connected-speech rule card (Task 85): phrases instead of words.
+  const isRule = phoneme?.kind === "CONNECTED";
 
   return (
     <div className="mx-auto max-w-3xl space-y-5 py-2" key={symbol}>
@@ -67,13 +70,16 @@ export function PronunciationDetailPage() {
               }
               type="button"
             >
-              /{phoneme.symbol}/
+              {isRule ? <span className="font-sans text-base">{phoneme.symbol}</span> : `/${phoneme.symbol}/`}
               <Volume2 className="mt-1 size-4" />
             </button>
             <div className="min-w-0 flex-1">
-              <h1 className="text-2xl font-bold tracking-normal">Âm {phoneme.nameVi}</h1>
+              <h1 className="text-2xl font-bold tracking-normal">{isRule ? phoneme.nameVi : `Âm ${phoneme.nameVi}`}</h1>
               <div className="mt-2 flex flex-wrap gap-2">
-                <Badge variant="outline">{kindLabel[phoneme.kind]}</Badge>
+                <Badge variant="outline">
+                  {kindLabel[phoneme.kind]}
+                  {isRule ? ` (${ruleLevel(phoneme.orderIndex)})` : ""}
+                </Badge>
                 {phoneme.voiced !== null ? (
                   <Badge variant="outline">{phoneme.voiced ? "Hữu thanh — rung cổ" : "Vô thanh — không rung cổ"}</Badge>
                 ) : null}
@@ -81,12 +87,12 @@ export function PronunciationDetailPage() {
             </div>
           </section>
 
-          <Section icon={<GraduationCap className="size-4" />} title="Khẩu hình">
+          <Section icon={<GraduationCap className="size-4" />} title={isRule ? "Cách nói" : "Khẩu hình"}>
             <p className="leading-relaxed">{phoneme.mouthVi}</p>
           </Section>
 
-          <Section icon={<Volume2 className="size-4" />} title="Từ ví dụ">
-            <div className="grid gap-2 sm:grid-cols-3">
+          <Section icon={<Volume2 className="size-4" />} title={isRule ? "Ví dụ: viết → nói" : "Từ ví dụ"}>
+            <div className={cn("grid gap-2", isRule ? "sm:grid-cols-2" : "sm:grid-cols-3")}>
               {phoneme.exampleWords.map((word) => (
                 <button
                   className="flex cursor-pointer items-center justify-between gap-2 rounded-2xl border px-4 py-3 text-left hover:border-primary/40"
@@ -107,7 +113,9 @@ export function PronunciationDetailPage() {
           {pronunciation.data?.enabled && phoneme.exampleWords.length > 0 ? (
             <Section icon={<Mic className="size-4" />} title="Luyện nói">
               <p className="mb-3 text-sm text-muted-foreground">
-                {!pronunciation.data.phonemes ? (
+                {isRule ? (
+                  <>Nghe mẫu rồi nói cả cụm theo cách nói nối, không tách từng từ.</>
+                ) : !pronunciation.data.phonemes ? (
                   <>Nói từng từ, AI kiểm tra bạn nói có ra đúng từ không (chế độ này chưa chấm riêng âm /{phoneme.symbol}/).</>
                 ) : data.progress.practised ? (
                   <>
@@ -169,7 +177,7 @@ export function PronunciationDetailPage() {
           ) : null}
 
           {data.lessons.length > 0 ? (
-            <Section icon={<GraduationCap className="size-4" />} title="Bài học có âm này">
+            <Section icon={<GraduationCap className="size-4" />} title={isRule ? "Bài học có quy tắc này" : "Bài học có âm này"}>
               <ul className="divide-y">
                 {data.lessons.map((lesson) => (
                   <li key={lesson.activityId}>
@@ -230,7 +238,8 @@ function NeighbourLink({ symbol, direction }: { symbol: string | null; direction
       className="inline-flex items-center gap-1 rounded-xl border bg-white px-3 py-1.5 font-mono text-sm font-semibold hover:border-primary/40"
       to={phonemePath(symbol)}
     >
-      {direction === "previous" ? <ChevronLeft className="size-4" /> : null}/{symbol}/
+      {direction === "previous" ? <ChevronLeft className="size-4" /> : null}
+      {isRuleSymbol(symbol) ? symbol : `/${symbol}/`}
       {direction === "next" ? <ChevronRight className="size-4" /> : null}
     </Link>
   );

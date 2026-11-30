@@ -1,0 +1,170 @@
+w6/l1-s1	Welcome to the company. Let me explain a few rules before you start.	female
+w6/l1-s10	The wedding is in four days. I didn't know about this rule.	male
+w6/l1-s11	Then send her an email today and explain. She might say yes if you finish your tasks first.	female
+w6/l1-s12	I will. And what about the safety training?	male
+w6/l1-s13	That's compulsory. Everyone has to do it in the first week. It's on Thursday morning.	female
+w6/l1-s14	OK. Thanks for explaining everything.	male
+w6/l1-s2	Thank you. Do I have to wear a uniform?	male
+w6/l1-s3	No, you don't have to wear a uniform, but there's a dress code: smart clothes, no shorts. On Fridays you can wear jeans.	female
+w6/l1-s4	OK. What time do I have to arrive?	male
+w6/l1-s5	We start at eight thirty. You don't have to sign in on paper. Your badge does it automatically.	female
+w6/l1-s6	That's easy. Is there anything I mustn't do?	male
+w6/l1-s7	Yes, two important things. You mustn't share your password with anyone, and you mustn't eat at your desk.	female
+w6/l1-s8	Understood. Can I ask about leave? I have a family wedding on Friday afternoon. Is it OK if I leave early?	male
+w6/l1-s9	In your first month, you have to ask your manager for permission. Usually it's fine if you tell her a week before.	female
+w6/l11-cant	You can park in the basement.
+w6/l12-cant	You can't park in front of the gate.
+w6/l12-num	You get twelve days of annual leave a year.
+w6/l13-cant	Visitors can't use this lift.
+w6/l14-cant	We can wear jeans on Fridays.
+w6/l2-s1	Hi! Are you interested in joining?	male
+w6/l2-s10	Five thirty? That's early! But I might try it. Is it busy?	female
+w6/l2-s11	Mornings are quiet. Evenings can be very crowded.	male
+w6/l2-s12	Are there any rules I should know?	female
+w6/l2-s13	You have to bring a towel, and you mustn't use the pool without a swimming cap.	male
+w6/l2-s14	OK. Is there a personal trainer?	female
+w6/l2-s15	Yes, but you have to pay extra. The first session is free.	male
+w6/l2-s16	Great. I'll take the monthly plan and try the morning first.	female
+w6/l2-s2	Yes. How much is the membership?	female
+w6/l2-s3	It's five hundred thousand a month, or four and a half million for a year.	male
+w6/l2-s4	Do I have to sign a contract?	female
+w6/l2-s5	For the monthly plan, you don't have to. You can stop at any time.	male
+w6/l2-s6	Good. What time do you close? I usually work until seven.	female
+w6/l2-s7	We close at nine on weekdays.	male
+w6/l2-s8	Hmm. I might only get here at eight. One hour isn't enough.	female
+w6/l2-s9	You could come early in the morning. We open at five thirty.	male
+w6/l21-num	It's five hundred thousand a month.
+w6/l21-w2i	weight
+w6/l22-num	We open at five thirty.
+w6/l23-num	The yearly plan saves one point five million.
+w6/l3-s1	Hello again, Mr Khoa. How are you feeling this week?	male
+w6/l3-s10	Do I have to start the tablets again?	female
+w6/l3-s11	Your chest sounds clear, so you don't have to. But you mustn't smoke for at least two weeks.	male
+w6/l3-s12	I've already stopped. What about exercise?	female
+w6/l3-s13	You could start walking, but you mustn't go to the gym yet.	male
+w6/l3-s14	Do I have to come back?	female
+w6/l3-s15	Only if the cough comes back. Then call us.	male
+w6/l3-s2	My cough is much better, but I have to tell you something. I stopped taking the tablets three days ago.	female
+w6/l3-s3	Oh? Why was that?	male
+w6/l3-s4	They made me very dizzy, especially in the morning. I couldn't ride my motorbike.	female
+w6/l3-s5	I see. Dizziness can be a side effect. Did you take them before or after food?	male
+w6/l3-s6	Before breakfast. I didn't eat until lunch.	female
+w6/l3-s7	That might be the problem. You have to take them after meals.	male
+w6/l3-s8	Nobody told me that.	female
+w6/l3-s9	It's on the box, but it's very small. So, your cough is better. Let me listen to your chest.	male
+w6/l31-mp	chair
+w6/l31-num	I stopped taking the tablets three days ago.
+w6/l32-mp	wash
+w6/l33-mp	choose
+w6/l4-s1	Good morning, Smile Dental. Do you have an appointment?	female
+w6/l4-s10	OK. Do I have to bring anything?	male
+w6/l4-s11	Just your ID card. And you mustn't eat for an hour before, in case she has to give you an injection.	female
+w6/l4-s12	What can I do for the pain now?	male
+w6/l4-s13	You could take a painkiller and rinse with warm salt water.	female
+w6/l4-s14	Thank you. See you at four thirty.	male
+w6/l4-s2	No, I don't. But I have a terrible toothache. It started last night, and I couldn't sleep.	male
+w6/l4-s3	I'm sorry. Which tooth is it?	female
+w6/l4-s4	At the back, on the left. It hurts when I drink something cold.	male
+w6/l4-s5	It might be a hole in the tooth. The dentist can't see you this morning. She's fully booked.	female
+w6/l4-s6	Is there any time today? It's really urgent.	male
+w6/l4-s7	She can see you at four thirty, after her last appointment.	female
+w6/l4-s8	Four thirty is fine. I'll leave work early. How much is a filling?	male
+w6/l4-s9	It could be between three and six hundred thousand. It depends on the size.	female
+w6/l41-cant	The dentist can see you at four.
+w6/l41-num	She can see you at four thirty.
+w6/l41-stress	appointment
+w6/l42-cant	She can't see you this morning.
+w6/l42-num	Come back for a check-up every six months.
+w6/l43-cant	You can't eat for two hours.
+w6/l5-s1	Hello. What can I get for you?	male
+w6/l5-s10	Can I drink coffee with it?	female
+w6/l5-s11	Yes, that's fine. But you mustn't drink alcohol.	male
+w6/l5-s12	And the syrup?	female
+w6/l5-s13	One spoon three times a day. You don't have to finish the bottle if you feel better.	male
+w6/l5-s14	Anything else?	female
+w6/l5-s15	You could drink warm water with honey and lemon. And rest. If you still have a fever after three days, you have to see a doctor.	male
+w6/l5-s2	Hi. I've got a sore throat and a runny nose. I think it's a cold.	female
+w6/l5-s3	Do you have a temperature?	male
+w6/l5-s4	A little. Thirty-seven point eight this morning.	female
+w6/l5-s5	OK. I can give you some paracetamol for the temperature and a cough syrup.	male
+w6/l5-s6	My friend takes antibiotics for a cold. Can I buy some?	female
+w6/l5-s7	I'm sorry, you need a prescription for antibiotics. And they don't help with a cold anyway. It's a virus.	male
+w6/l5-s8	Oh, I didn't know that. How often do I have to take the paracetamol?	female
+w6/l5-s9	Two tablets every six hours, after food. You mustn't take more than eight in one day.	male
+w6/l51-mp	chest
+w6/l51-num	Thirty-seven point eight this morning.
+w6/l51-stress	pharmacist
+w6/l6-s1	Excuse me. Is the red motorbike by the lift yours?	male
+w6/l6-s10	Where do I take the rubbish?	female
+w6/l6-s11	To the room next to the stairs on each floor. You mustn't leave bags in the corridor.	male
+w6/l6-s12	And if my friends visit?	female
+w6/l6-s13	They have to sign in at reception. They don't have to pay for parking for the first two hours.	male
+w6/l6-s14	Thanks. Sorry again about the motorbike.	female
+w6/l6-s2	Yes, it is. Is there a problem?	female
+w6/l6-s3	I'm afraid so. Your neighbours have complained. You mustn't park motorbikes next to the lift. It's against the rules.	male
+w6/l6-s4	Oh, I'm sorry. I moved in last week, and nobody told me. Where do I have to park?	female
+w6/l6-s5	In the basement. Each flat has one parking space. Yours is number 47.	male
+w6/l6-s6	Do we have to pay for it?	female
+w6/l6-s7	Your first motorbike is free. For a second one, you have to pay a hundred thousand a month.	male
+w6/l6-s8	OK. I'll move it now. Are there any other rules I should know?	female
+w6/l6-s9	A few. Quiet hours are from ten at night to six in the morning. And you have to separate your rubbish: food, plastic and paper.	male
+w6/l61-cant	You can't park your motorbike here.
+w6/l61-num	Yours is number 47.
+w6/l7-s1	Hi. What's wrong with your phone?	male
+w6/l7-s10	And the repair?	female
+w6/l7-s11	A new screen is one point two million. The battery might be another four hundred thousand.	male
+w6/l7-s12	Is the phone still under warranty? I bought it eight months ago.	female
+w6/l7-s13	Yes, but the warranty doesn't cover a cracked screen. It might cover the battery, though. Do you have the receipt?	male
+w6/l7-s14	It's in my email. I'll show you.	female
+w6/l7-s2	The screen is cracked, and the battery dies very quickly. I dropped it last week.	female
+w6/l7-s3	Let me see. Hmm, the screen is easy. The battery problem could be the battery or the charging port.	male
+w6/l7-s4	How long will it take?	female
+w6/l7-s5	The screen, about two hours. But if it's the battery, we have to order a new one. It might take a week.	male
+w6/l7-s6	A week? I need my phone for work. I'm a delivery driver.	female
+w6/l7-s7	I understand. We can lend you a phone while we wait for the part. You just have to leave a deposit.	male
+w6/l7-s8	That's great. How much is the deposit?	female
+w6/l7-s9	Five hundred thousand. You get it back when you return the phone.	male
+w6/l71-cant	We can fix it this afternoon.
+w6/l71-mp	charge
+w6/l71-num	A new screen is one point two million.
+w6/l72-cant	We can't get the part until Friday.
+w6/l72-num	Every phone has a twelve-month warranty.
+w6/l8-s1	Thank you for coming. Your son is a lovely boy, but I'm a little worried.	female
+w6/l8-s10	That makes sense. Does he have to go to extra classes?	female
+w6/l8-s11	No, he doesn't have to. His English and maths are fine. The problem is only his concentration.	female
+w6/l8-s12	OK. We'll try the new bedtime and talk again in a month.	female
+w6/l8-s13	Good idea. I'll send you a short progress report every Friday.	female
+w6/l8-s2	Oh? What's the problem?	female
+w6/l8-s3	He doesn't pay attention in class. He often looks tired, and he's fallen asleep twice this month.	female
+w6/l8-s4	I'm sorry. I didn't know that. It might be because he plays games on his phone late at night.	female
+w6/l8-s5	That could explain it. How many hours does he sleep?	female
+w6/l8-s6	Maybe six or seven. He has to get up at six to get to school.	female
+w6/l8-s7	Children his age need about nine hours.	female
+w6/l8-s8	So what do you think we should do?	female
+w6/l8-s9	He mustn't use his phone in the bedroom at night. And he could go to bed by nine thirty.	female
+w6/l81-mp	cheap
+w6/l81-num	He's fallen asleep twice this month.
+w6/l81-stress	concentrate
+w6/l82-stress	behavior
+w6/l9-s1	Good morning. What is the purpose of your visit?	male
+w6/l9-s10	Can I send it by email? My bank can send it today.	female
+w6/l9-s11	Yes, you can. You have to send it within five working days, or we might reject the application.	male
+w6/l9-s12	I'll do it this afternoon. Do I have to come back for another interview?	female
+w6/l9-s13	No, you don't have to. If everything is OK, we'll send your passport back by post.	male
+w6/l9-s14	How long does it usually take?	female
+w6/l9-s15	It might take ten working days. Remember, you mustn't work in Australia with this visa.	male
+w6/l9-s16	Of course. I'm only going to help with the baby!	female
+w6/l9-s2	I'm planning to visit my sister in Melbourne. She's just had a baby.	female
+w6/l9-s3	Congratulations. How long are you going to stay?	male
+w6/l9-s4	Two weeks, from the tenth to the twenty-fourth of March.	female
+w6/l9-s5	And where will you stay?	male
+w6/l9-s6	At my sister's house. Here's her invitation letter.	female
+w6/l9-s7	Thank you. Now, you have to show bank statements for the last three months. I can only see two here.	male
+w6/l9-s8	Oh no. I thought two was enough. The website wasn't clear.	female
+w6/l9-s9	I'm afraid we can't process the application without the third one.	male
+w6/l91-cant	You can send it by email.
+w6/l91-num	Two weeks, from the tenth to the twenty-fourth of March.
+w6/l91-stress	application
+w6/l92-cant	We can't accept this document.
+w6/rv1-cant	You can't take photos in the museum.
+w6/rv1-mp	watch

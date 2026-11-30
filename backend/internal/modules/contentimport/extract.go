@@ -1,6 +1,8 @@
 package contentimport
 
 import (
+	"ielts-learning/backend/internal/shared/cefr"
+
 	"context"
 	"encoding/json"
 	"fmt"
@@ -189,7 +191,7 @@ func extractParts(request ExtractRequest) ([]ai.Part, error) {
 	total := 0
 	pdfs := 0
 	parts := []ai.Part{ai.TextPart(fmt.Sprintf(
-		"CEFR level: %s. Lesson topic: %s. %s", defaultString(request.CEFRLevel, "A1"), request.TopicTitle, request.Notes))}
+		"CEFR level: %s. Lesson topic: %s. %s", cefr.Normalize(request.CEFRLevel), request.TopicTitle, request.Notes))}
 	for _, file := range request.Files {
 		total += len(file.Data)
 		mimeType := http.DetectContentType(file.Data)
@@ -227,7 +229,7 @@ func buildExtractBundle(request ExtractRequest, reply extraction) (ExtractResult
 	bundle := map[string]any{
 		"version":    1,
 		"courseSlug": defaultString(request.CourseSlug, "foundation-english"),
-		"cefrLevel":  defaultString(request.CEFRLevel, "A1"),
+		"cefrLevel":  cefr.Normalize(request.CEFRLevel),
 	}
 
 	grammarPoints := []map[string]any{}

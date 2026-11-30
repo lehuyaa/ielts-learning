@@ -1,0 +1,99 @@
+## b1-society-crime-and-politics | Society, Crime & Politics | Tội phạm, pháp luật, chính phủ, bầu cử và các vấn đề xã hội | landmark | slate
+### Crimes and Criminals
+criminal|noun|tội phạm (người)|a person who commits a crime|The police caught the criminal at the airport.|Cảnh sát bắt được tên tội phạm ở sân bay.
+commit a crime|phrase|phạm tội|to do something illegal|He committed his first crime at sixteen.|Anh ta phạm tội lần đầu năm mười sáu tuổi.
+robbery|noun|vụ cướp|the crime of stealing from a person or place|There was a robbery at the bank yesterday.|Hôm qua có một vụ cướp ở ngân hàng.
+robber|noun|kẻ cướp|a person who steals using force|The robbers escaped in a black car.|Bọn cướp tẩu thoát bằng một chiếc xe màu đen.
+burglar|noun|kẻ trộm đột nhập|a person who gets into a building to steal|A burglar broke into our house last night.|Đêm qua một tên trộm đã đột nhập vào nhà chúng tôi.
+burglary|noun|vụ trộm đột nhập|the crime of getting into a building to steal|Burglaries often happen when people are on holiday.|Trộm đột nhập thường xảy ra khi mọi người đi nghỉ.
+break into|phrasal verb|đột nhập|to enter a building illegally|Someone broke into my car and took my bag.|Ai đó đã cạy xe tôi và lấy túi.
+shoplifting|noun|trộm đồ trong cửa hàng|stealing things from a shop|He was arrested for shoplifting.|Anh ta bị bắt vì ăn cắp trong cửa hàng.
+pickpocket|noun|kẻ móc túi|a person who steals from people's pockets|Watch out for pickpockets in crowded markets.|Coi chừng kẻ móc túi ở chợ đông người.
+theft|noun|vụ trộm cắp|the crime of stealing|Bicycle theft is common in the city.|Trộm xe đạp rất phổ biến trong thành phố.
+murder|noun|vụ giết người|the crime of killing someone on purpose|The murder shocked the whole village.|Vụ giết người làm cả làng bàng hoàng.
+murderer|noun|kẻ giết người|a person who kills someone|The murderer was sent to prison for life.|Kẻ giết người bị tù chung thân.
+fraud|noun|lừa đảo|the crime of tricking people to get money|She lost her savings in an online fraud.|Cô ấy mất hết tiền tiết kiệm vì một vụ lừa đảo trên mạng.
+offense|noun|hành vi phạm tội|a crime|Drink-driving is a serious offense.|Lái xe khi say rượu là hành vi phạm tội nghiêm trọng.
+### Violence and the Law
+violence|noun|bạo lực|behavior that hurts people|There is too much violence in these films.|Có quá nhiều bạo lực trong những bộ phim này.
+violent|adjective|bạo lực|using force to hurt people|Violent crime has fallen this year.|Tội phạm bạo lực đã giảm trong năm nay.
+gang|noun|băng nhóm|a group of criminals|The gang stole motorbikes and sold them.|Băng nhóm này trộm xe máy rồi bán đi.
+illegal|adjective|bất hợp pháp|not allowed by law|It's illegal to drive without a license.|Lái xe không có bằng là bất hợp pháp.
+legal|adjective|hợp pháp|allowed by law|Is it legal to fly drones here?|Bay drone ở đây có hợp pháp không?
+break the law|phrase|vi phạm pháp luật|to do something illegal|Anyone who breaks the law must pay a fine.|Ai vi phạm pháp luật đều phải nộp phạt.
+against the law|phrase|trái luật|illegal|Smoking in hospitals is against the law.|Hút thuốc trong bệnh viện là trái luật.
+ban|verb|cấm|to officially say that something is not allowed|The city banned cars from the old town.|Thành phố cấm ô tô vào khu phố cổ.
+get away|phrasal verb|trốn thoát|to escape|The thief got away on a motorbike.|Tên trộm tẩu thoát bằng xe máy.
+### The Police
+arrest|verb|bắt giữ|to take someone to a police station because of a crime|The police arrested two men.|Cảnh sát đã bắt giữ hai người đàn ông.
+under arrest|phrase|bị bắt giữ|held by the police|You are under arrest.|Anh đã bị bắt.
+detective|noun|thám tử|a police officer who finds out who did a crime|The detective asked us many questions.|Thám tử hỏi chúng tôi nhiều câu hỏi.
+victim|noun|nạn nhân|a person who is hurt by a crime|The victim was taken to hospital.|Nạn nhân được đưa đến bệnh viện.
+suspect|noun|nghi phạm|a person who may have done a crime|The police are questioning a suspect.|Cảnh sát đang thẩm vấn một nghi phạm.
+investigate|verb|điều tra|to try to find the truth about something|Police are investigating the fire.|Cảnh sát đang điều tra vụ cháy.
+evidence|noun|bằng chứng|facts that show something is true|There isn't enough evidence to arrest him.|Không đủ bằng chứng để bắt anh ta.
+report a crime|phrase|trình báo tội phạm|to tell the police about a crime|You should report the crime immediately.|Bạn nên trình báo ngay lập tức.
+security camera|phrase|camera an ninh|a camera that records what happens in a place|The security camera filmed the thief.|Camera an ninh đã quay được tên trộm.
+### In Court
+trial|noun|phiên tòa|a legal process to decide if someone is guilty|The trial will last two weeks.|Phiên tòa sẽ kéo dài hai tuần.
+judge|noun|thẩm phán|the person who controls a trial|The judge listened to both sides.|Thẩm phán lắng nghe cả hai bên.
+jury|noun|bồi thẩm đoàn|a group of people who decide if someone is guilty|The jury found her not guilty.|Bồi thẩm đoàn tuyên cô ấy vô tội.
+guilty|adjective|có tội|having done a crime|The court found him guilty.|Tòa tuyên anh ta có tội.
+innocent|adjective|vô tội|not guilty of a crime|She says she is innocent.|Cô ấy nói mình vô tội.
+prison|noun|nhà tù|a building where criminals are kept|He spent five years in prison.|Anh ta ngồi tù năm năm.
+jail|noun|nhà giam|a prison|He spent a night in jail.|Anh ta bị giam một đêm.
+punishment|noun|hình phạt|something done to someone because they did wrong|The punishment for drink-driving is very serious.|Hình phạt cho lái xe khi say rượu rất nặng.
+### Government and Politics
+government|noun|chính phủ|the group of people who control a country|The government will build a new airport.|Chính phủ sẽ xây một sân bay mới.
+politician|noun|chính trị gia|a person who works in politics|Politicians often make promises before elections.|Các chính trị gia thường hứa hẹn trước bầu cử.
+politics|noun|chính trị|activities connected with governing a country|I'm not very interested in politics.|Tôi không mấy quan tâm đến chính trị.
+political party|phrase|đảng chính trị|an organization with political ideas that wants power|Which political party won the election?|Đảng nào thắng cuộc bầu cử?
+election|noun|cuộc bầu cử|a time when people choose leaders by voting|The next election is in two years.|Cuộc bầu cử tiếp theo diễn ra sau hai năm nữa.
+general election|phrase|tổng tuyển cử|an election for the whole country|The general election is next year.|Tổng tuyển cử diễn ra vào năm tới.
+vote|verb|bỏ phiếu|to choose someone or something officially|You can vote when you are eighteen.|Bạn được bỏ phiếu khi đủ mười tám tuổi.
+elect|verb|bầu|to choose someone by voting|She was elected mayor last year.|Bà ấy được bầu làm thị trưởng năm ngoái.
+president|noun|tổng thống, chủ tịch|the leader of a country or organization|The president visited Vietnam last month.|Tổng thống đã thăm Việt Nam tháng trước.
+prime minister|phrase|thủ tướng|the leader of the government in some countries|The prime minister made a speech on TV.|Thủ tướng phát biểu trên truyền hình.
+minister|noun|bộ trưởng|a member of the government in charge of an area|The Minister of Education visited our school.|Bộ trưởng Bộ Giáo dục đã đến thăm trường chúng tôi.
+mayor|noun|thị trưởng|the leader of a town or city|The mayor opened the new bridge.|Thị trưởng khánh thành cây cầu mới.
+campaign|noun|chiến dịch|a series of actions to get a result|They started a campaign to stop plastic bags.|Họ phát động chiến dịch chống túi ni lông.
+tax|noun|thuế|money you pay to the government|Most of the price of petrol is tax.|Phần lớn giá xăng là thuế.
+### Citizens and Rights
+citizen|noun|công dân|a person who belongs to a country|She became an Australian citizen last year.|Cô ấy trở thành công dân Úc năm ngoái.
+nation|noun|quốc gia, dân tộc|a country and its people|The whole nation celebrated the victory.|Cả nước ăn mừng chiến thắng.
+international|adjective|quốc tế|between different countries|English is an international language.|Tiếng Anh là một ngôn ngữ quốc tế.
+protest|noun|cuộc biểu tình|a public event to show you disagree with something|There was a protest against the new law.|Có một cuộc biểu tình phản đối luật mới.
+freedom|noun|sự tự do|the right to do or say what you want|Freedom of speech is important.|Tự do ngôn luận rất quan trọng.
+powerful|adjective|có quyền lực|having a lot of control|He is one of the most powerful men in the country.|Ông ấy là một trong những người quyền lực nhất nước.
+equal|adjective|bình đẳng|the same in rights or amount|Men and women should get equal pay.|Nam và nữ nên được trả lương ngang nhau.
+fair|adjective|công bằng|treating people in the same way|It isn't fair that he gets more money.|Thật không công bằng khi anh ta được nhiều tiền hơn.
+equality|noun|sự bình đẳng|having the same rights and chances|Women are still fighting for equality at work.|Phụ nữ vẫn đang đấu tranh cho bình đẳng nơi làm việc.
+human rights|phrase|nhân quyền|the basic rights of every person|Education is a basic human right.|Giáo dục là một quyền cơ bản của con người.
+belief|noun|niềm tin|something you think is true|People have different religious beliefs.|Mọi người có niềm tin tôn giáo khác nhau.
+religion|noun|tôn giáo|belief in a god or gods|People of all religions live here.|Người thuộc mọi tôn giáo đều sống ở đây.
+tradition|noun|truyền thống|a custom that has existed for a long time|It's a family tradition to visit our grandparents at Tet.|Thăm ông bà dịp Tết là truyền thống gia đình.
+### Social Issues
+society|noun|xã hội|people living together in an organized way|Technology has changed our society.|Công nghệ đã thay đổi xã hội chúng ta.
+community|noun|cộng đồng|the people who live in one area|The whole community helped after the flood.|Cả cộng đồng giúp đỡ nhau sau lũ.
+population|noun|dân số|the number of people living in a place|The population of the city is growing fast.|Dân số thành phố tăng nhanh.
+poverty|noun|sự nghèo đói|being very poor|Millions of people still live in poverty.|Hàng triệu người vẫn sống trong nghèo đói.
+wealthy|adjective|giàu có|having a lot of money|They live in a wealthy part of the city.|Họ sống ở khu giàu có của thành phố.
+homeless|adjective|vô gia cư|having no home|The charity gives food to homeless people.|Tổ chức từ thiện phát đồ ăn cho người vô gia cư.
+charity|noun|tổ chức từ thiện|an organization that helps people in need|She works for a children's charity.|Cô ấy làm việc cho một tổ chức từ thiện trẻ em.
+donate|verb|quyên góp|to give money or things to help people|We donated old clothes to the flood victims.|Chúng tôi quyên góp quần áo cũ cho nạn nhân lũ lụt.
+raise money|phrase|gây quỹ|to collect money for a purpose|The students raised money for a new library.|Học sinh gây quỹ xây thư viện mới.
+immigrant|noun|người nhập cư|a person who comes to live in another country|Many immigrants work in the restaurant industry.|Nhiều người nhập cư làm trong ngành nhà hàng.
+public|adjective|công cộng|for everyone to use|Smoking is banned in public places.|Hút thuốc bị cấm ở nơi công cộng.
+provide|verb|cung cấp|to give people something they need|The government provides free schools.|Chính phủ cung cấp trường học miễn phí.
+majority|noun|đa số|more than half of a group|The majority of people agree.|Đa số mọi người đồng ý.
+minority|noun|thiểu số|less than half of a group|Only a minority of students failed.|Chỉ một số ít học sinh trượt.
+### War and Emergencies
+war|noun|chiến tranh|fighting between countries|My grandfather fought in the war.|Ông tôi từng chiến đấu trong chiến tranh.
+peace|noun|hòa bình|a time without war|Everyone wants to live in peace.|Ai cũng muốn sống trong hòa bình.
+army|noun|quân đội|the soldiers of a country|He joined the army at eighteen.|Anh ấy nhập ngũ năm mười tám tuổi.
+attack|verb|tấn công|to try to hurt someone with violence|The dog attacked a child in the park.|Con chó tấn công một đứa trẻ trong công viên.
+enemy|noun|kẻ thù|a person or country that fights against you|The two countries were enemies for many years.|Hai nước từng là kẻ thù nhiều năm.
+bomb|noun|bom|a weapon that explodes|An old bomb was found near the river.|Một quả bom cũ được tìm thấy gần sông.
+explode|verb|nổ|to burst with a loud noise|The gas tank exploded.|Bình ga phát nổ.
+defend|verb|bảo vệ, phòng thủ|to protect someone from attack|Soldiers defended the city.|Binh lính bảo vệ thành phố.
+emergency services|phrase|các dịch vụ khẩn cấp|the police, fire and ambulance services|Call the emergency services immediately.|Gọi ngay các dịch vụ khẩn cấp.

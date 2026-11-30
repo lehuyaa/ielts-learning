@@ -20,6 +20,18 @@ const (
 	GenreArticle   PassageGenre = "ARTICLE"
 	GenreProfile   PassageGenre = "PROFILE"
 	GenreMonologue PassageGenre = "MONOLOGUE"
+	// A2 reading texts (spec §2.4, Task D14): reviews, adverts and rules.
+	GenreReview PassageGenre = "REVIEW"
+	GenreAd     PassageGenre = "AD"
+	GenreRules  PassageGenre = "RULES"
+	// B1 (Task 91): listening monologues and longer texts.
+	GenreAnnouncement PassageGenre = "ANNOUNCEMENT"
+	GenreTalk         PassageGenre = "TALK"
+	GenrePodcast      PassageGenre = "PODCAST"
+	GenreVoicemail    PassageGenre = "VOICEMAIL"
+	GenreReport       PassageGenre = "REPORT"
+	GenreBlog         PassageGenre = "BLOG"
+	GenreGuide        PassageGenre = "GUIDE"
 )
 
 // Passage is a text and/or recording used by LISTENING and READING
@@ -41,4 +53,14 @@ type Passage struct {
 	CreatedAt    time.Time      `json:"createdAt"`
 	UpdatedAt    time.Time      `json:"updatedAt"`
 	DeletedAt    gorm.DeletedAt `gorm:"index" json:"-"`
+}
+
+// IsListening reports whether a genre is a recording to listen to (a
+// dialogue or a monologue) rather than a text to read (Task 91).
+func (genre PassageGenre) IsListening() bool {
+	switch genre {
+	case GenreDialogue, GenreMonologue, GenreAnnouncement, GenreTalk, GenrePodcast, GenreVoicemail:
+		return true
+	}
+	return false
 }

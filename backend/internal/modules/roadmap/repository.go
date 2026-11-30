@@ -7,6 +7,7 @@ import (
 	"gorm.io/gorm"
 
 	"ielts-learning/backend/internal/models"
+	"ielts-learning/backend/internal/modules/weekgate"
 )
 
 var ErrRoadmapNotFound = errors.New("roadmap not found")
@@ -134,4 +135,9 @@ func (r Repository) CountMasteredWords(userID uint) (int, error) {
 	}
 
 	return int(count), nil
+}
+
+// CheckpointLessons returns which lessons are a week's checkpoint (Task 79).
+func (r Repository) CheckpointLessons(lessonIDs []uint) (map[uint]bool, error) {
+	return weekgate.CheckpointLessons(r.db, lessonIDs)
 }

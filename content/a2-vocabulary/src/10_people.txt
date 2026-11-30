@@ -1,0 +1,73 @@
+## a2-people-and-feelings | People, Personality & Feelings | Miêu tả ngoại hình, tính cách, cảm xúc và các mối quan hệ | users-round | purple
+### Describing Appearance
+appearance|noun|ngoại hình|the way someone looks|She changed her appearance completely.|Cô ấy thay đổi ngoại hình hoàn toàn.
+slim|adjective|thon thả|thin in a nice way|He is tall and slim.|Anh ấy cao và thon gọn.
+overweight|adjective|thừa cân|too heavy|The doctor said I was overweight.|Bác sĩ nói tôi bị thừa cân.
+medium height|phrase|chiều cao trung bình|not tall and not short|He's of medium height.|Anh ấy cao trung bình.
+curly|adjective|xoăn|with lots of curves|She has long curly hair.|Cô ấy có mái tóc xoăn dài.
+blond|adjective|vàng hoe (tóc)|(hair) light yellow|The man had short blond hair.|Người đàn ông có mái tóc ngắn màu vàng.
+bald|adjective|hói|with no hair on the head|My uncle is bald.|Chú tôi bị hói.
+beard|noun|râu quai nón|hair on a man's chin and cheeks|My brother has a beard.|Anh trai tôi để râu.
+moustache|noun|ria mép|hair above a man's top lip|He has a thin moustache.|Anh ấy có ria mép mỏng.
+good-looking|adjective|ưa nhìn, đẹp|attractive|Her husband is very good-looking.|Chồng cô ấy rất đẹp trai.
+attractive|adjective|hấp dẫn, thu hút|nice to look at|It's an attractive design.|Đó là một thiết kế đẹp mắt.
+in his thirties|phrase|ở độ tuổi ba mươi|between thirty and thirty-nine years old|The thief was in his thirties.|Tên trộm khoảng ngoài ba mươi tuổi.
+look like|phrasal verb|trông giống|to be similar in appearance to|You look like your mother.|Bạn trông giống mẹ bạn.
+tattoo|noun|hình xăm|a picture drawn on the skin|He had a tattoo on his arm.|Hắn có một hình xăm trên cánh tay.
+### Personality
+personality|noun|tính cách|the kind of person you are|She has a strong personality.|Cô ấy có cá tính mạnh.
+generous|adjective|hào phóng|happy to give money or time|My boss is very generous.|Sếp tôi rất hào phóng.
+honest|adjective|trung thực|always telling the truth|I like him because he's honest.|Tôi thích anh ấy vì anh ấy thật thà.
+patient|adjective|kiên nhẫn|able to wait without getting angry|Teachers need to be patient.|Giáo viên cần phải kiên nhẫn.
+impatient|adjective|thiếu kiên nhẫn|not able to wait calmly|Don't be so impatient!|Đừng nóng vội thế!
+selfish|adjective|ích kỷ|thinking only about yourself|It was selfish of him to take all the cake.|Anh ta thật ích kỷ khi lấy hết bánh.
+outgoing|adjective|hướng ngoại, cởi mở|friendly and liking to meet people|My sister is very outgoing.|Em gái tôi rất cởi mở.
+calm|adjective|bình tĩnh|not worried or excited|Stay calm and call for help.|Hãy bình tĩnh và gọi trợ giúp.
+cheerful|adjective|vui vẻ|happy and positive|She is always cheerful in the morning.|Buổi sáng cô ấy luôn vui vẻ.
+talkative|adjective|nói nhiều|liking to talk a lot|Our new colleague is very talkative.|Đồng nghiệp mới của chúng tôi rất nói nhiều.
+easy-going|adjective|dễ tính|relaxed and not easily worried|My dad is very easy-going.|Bố tôi rất dễ tính.
+ambitious|adjective|tham vọng|wanting to be very successful|She is young and ambitious.|Cô ấy trẻ và đầy hoài bão.
+creative|adjective|sáng tạo|good at making new things or ideas|He's a creative designer.|Anh ấy là một nhà thiết kế sáng tạo.
+sensible|adjective|biết điều, hợp lý|showing good judgment|That's a sensible idea.|Đó là một ý kiến hợp lý.
+### Feelings & Emotions
+proud|adjective|tự hào|happy about something you or others did|I'm proud of my daughter.|Tôi tự hào về con gái mình.
+embarrassed|adjective|xấu hổ, ngượng|feeling silly in front of other people|I was embarrassed when I fell.|Tôi thấy xấu hổ khi bị ngã.
+disappointed|adjective|thất vọng|sad because something was not as good as you hoped|I was disappointed with the hotel.|Tôi thất vọng về khách sạn.
+upset|adjective|buồn bực|unhappy or worried about something|She was upset about the news.|Cô ấy buồn vì tin đó.
+annoyed|adjective|bực mình|a little angry|I was annoyed because he was late.|Tôi bực mình vì anh ấy đến muộn.
+relaxed|adjective|thư thái|calm and not worried|I feel relaxed after yoga.|Tôi thấy thư thái sau khi tập yoga.
+jealous|adjective|ghen tị|unhappy because someone has what you want|He was jealous of his brother's new car.|Anh ấy ghen tị với chiếc xe mới của em trai.
+confused|adjective|bối rối|not able to understand|I'm confused. Can you explain again?|Tôi thấy rối quá. Bạn giải thích lại được không?
+grateful|adjective|biết ơn|thankful|I'm grateful for your help.|Tôi biết ơn sự giúp đỡ của bạn.
+stressed|adjective|bị căng thẳng|worried because of too much work or problems|I'm stressed about the exam.|Tôi căng thẳng vì kỳ thi.
+homesick|adjective|nhớ nhà|sad because you are far from home|I felt homesick in my first month abroad.|Tháng đầu ở nước ngoài tôi thấy nhớ nhà.
+delighted|adjective|rất vui mừng|very pleased|We were delighted with the result.|Chúng tôi rất vui với kết quả.
+frightened|adjective|hoảng sợ|afraid|The child was frightened of the dog.|Đứa trẻ sợ con chó.
+in a good mood|phrase|tâm trạng tốt|feeling happy|The boss is in a good mood today.|Hôm nay sếp đang vui.
+### Relationships
+relationship|noun|mối quan hệ|the way two people feel and behave towards each other|I have a good relationship with my parents.|Tôi có mối quan hệ tốt với bố mẹ.
+get on with|phrasal verb|hòa thuận với|to have a friendly relationship with|I get on well with my colleagues.|Tôi hòa hợp với đồng nghiệp.
+close friend|noun|bạn thân|a friend you know very well|She is my close friend from school.|Cô ấy là bạn thân của tôi từ hồi đi học.
+couple|noun|cặp đôi|two people in a relationship|They are a lovely couple.|Họ là một cặp đôi dễ thương.
+argue|verb|cãi nhau|to talk angrily with someone who disagrees|They argue about money.|Họ cãi nhau về tiền bạc.
+argument|noun|cuộc cãi vã|an angry talk between people who disagree|We had an argument last night.|Tối qua chúng tôi đã cãi nhau.
+trust|verb|tin tưởng|to believe someone is honest|You can trust me.|Bạn có thể tin tôi.
+break up|phrasal verb|chia tay|to end a romantic relationship|They broke up last month.|Họ chia tay tháng trước.
+make friends|phrase|kết bạn|to start a friendship|It's easy to make friends at university.|Kết bạn ở đại học rất dễ.
+keep in touch|phrase|giữ liên lạc|to continue to talk or write to someone|Let's keep in touch.|Hãy giữ liên lạc nhé.
+fiance|noun|vị hôn phu|the man someone is going to marry|This is my fiance, Nam.|Đây là chồng sắp cưới của tôi, Nam.
+flatmate|noun|bạn cùng nhà|a person you share a flat with|My flatmate is from Hue.|Bạn cùng nhà của tôi đến từ Huế.
+support|verb|ủng hộ, hỗ trợ|to help and encourage someone|My family always supports me.|Gia đình luôn ủng hộ tôi.
+apology|noun|lời xin lỗi|words that say you are sorry|Please accept my apology.|Xin hãy nhận lời xin lỗi của tôi.
+### Introducing People & Teams
+introduce yourself|phrase|tự giới thiệu|to tell people your name and about you|Could you introduce yourself?|Bạn có thể tự giới thiệu không?
+role|noun|vai trò|the job or position someone has|What's your role in the team?|Vai trò của bạn trong nhóm là gì?
+teammate|noun|đồng đội, thành viên cùng nhóm|a person in the same team as you|My teammates helped me a lot.|Đồng đội đã giúp tôi rất nhiều.
+experienced|adjective|có kinh nghiệm|having skills from doing something many times|She's an experienced engineer.|Cô ấy là một kỹ sư giàu kinh nghiệm.
+expert|noun|chuyên gia|a person who knows a lot about something|He's an expert in marketing.|Anh ấy là chuyên gia marketing.
+newcomer|noun|người mới đến|a person who has just arrived|Please welcome our newcomer, Linh.|Xin chào đón thành viên mới, Linh.
+join|verb|tham gia|to become a member of a group|Minh joined our team last month.|Minh tham gia nhóm chúng tôi tháng trước.
+work closely with|phrase|làm việc chặt chẽ với|to work a lot together with someone|I work closely with the design team.|Tôi làm việc chặt chẽ với nhóm thiết kế.
+contact person|noun|người liên hệ|the person you should talk to about something|Hoa is your contact person for IT problems.|Hoa là người liên hệ khi có vấn đề IT.
+background|noun|lý lịch, nền tảng|your family, education and experience|She has a background in finance.|Cô ấy có nền tảng về tài chính.
+skilled|adjective|lành nghề|having the ability to do something well|We need skilled workers.|Chúng tôi cần lao động lành nghề.

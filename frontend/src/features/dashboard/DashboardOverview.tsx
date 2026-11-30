@@ -1,4 +1,5 @@
 import {
+  Award,
   ArrowUpRight,
   BookOpen,
   Brain,
@@ -125,6 +126,29 @@ export function DashboardOverview({
           </div>
         </Card>
       </section>
+
+      {dashboard.completedLevels.length > 0 ? (
+        <section aria-label="Completed levels" className="flex flex-wrap gap-3">
+          {dashboard.completedLevels.map((item) => (
+            <Card
+              className="flex items-center gap-3 border-emerald-200 bg-emerald-50 px-4 py-3"
+              key={item.level}
+            >
+              <div className="flex size-10 items-center justify-center rounded-full bg-emerald-500 text-white">
+                <Award className="size-5" aria-hidden="true" />
+              </div>
+              <div>
+                <div className="text-sm font-bold text-emerald-900">
+                  Đã hoàn thành {item.level}
+                </div>
+                <div className="text-xs text-emerald-700">
+                  {item.title} · {item.dateLabel}
+                </div>
+              </div>
+            </Card>
+          ))}
+        </section>
+      ) : null}
 
       <section className="grid grid-cols-2 gap-4 lg:grid-cols-4">
         {dashboard.progressCards.map((card) => (

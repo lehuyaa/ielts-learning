@@ -802,6 +802,819 @@
       "group": "Week 4 · Plans and Problems",
       "duration": "7 min",
       "orderIndex": 40
+    },
+    {
+      "slug": "a1-w5-describing-your-home",
+      "title": "Tả nhà của bạn",
+      "description": "A new colleague wants to know about your home.",
+      "cefrLevel": "A1",
+      "role": "a new colleague called Anna",
+      "task": "say where you live, what kind of home it is, how many rooms it has and your favourite room",
+      "targetPatterns": [
+        "I live in a ... in ...",
+        "There are ... rooms.",
+        "My favourite room is ...",
+        "Where do you live?"
+      ],
+      "maxTurns": 7,
+      "openingLine": "So, where do you live? Is it a house or a flat?",
+      "group": "Week 5 · Home and Neighbourhood",
+      "duration": "5 min",
+      "orderIndex": 41,
+      "passageSlug": "a1-w5-l1-dialogue"
+    },
+    {
+      "slug": "a1-w5-your-neighbourhood",
+      "title": "Khu phố của bạn",
+      "description": "A friend is thinking about moving to your area.",
+      "cefrLevel": "A1",
+      "role": "a friend called Ben",
+      "task": "say what there is near your home, how far things are, and one good and one bad thing about the area",
+      "targetPatterns": [
+        "There is/are ... near my house.",
+        "It's a ...-minute walk.",
+        "It's quiet/noisy.",
+        "The only problem is ..."
+      ],
+      "maxTurns": 7,
+      "openingLine": "I want to move to your area. What's it like?",
+      "group": "Week 5 · Home and Neighbourhood",
+      "duration": "5 min",
+      "orderIndex": 42,
+      "passageSlug": "a1-w5-l2-dialogue"
+    },
+    {
+      "slug": "a1-w5-household-chores",
+      "title": "Việc nhà",
+      "description": "You and your flatmate plan the housework for the week.",
+      "cefrLevel": "A1",
+      "role": "your flatmate, Chris",
+      "task": "agree who does which chores and how often",
+      "targetPatterns": [
+        "I can ...",
+        "How often do we ...?",
+        "You do ... and I do ...",
+        "Once/Twice a week."
+      ],
+      "maxTurns": 7,
+      "openingLine": "The flat is a mess! Let's plan the housework.",
+      "group": "Week 5 · Home and Neighbourhood",
+      "duration": "5 min",
+      "orderIndex": 43,
+      "passageSlug": "a1-w5-l3-dialogue"
+    },
+    {
+      "slug": "a1-w5-meeting-a-new-neighbour",
+      "title": "Gặp hàng xóm mới",
+      "description": "In the lift you meet a family who moved in next door.",
+      "cefrLevel": "A1",
+      "role": "a new neighbour called Mrs Hanh",
+      "task": "welcome her, introduce yourself and your family, and offer help",
+      "targetPatterns": [
+        "Welcome to the building!",
+        "I'm ... from flat ...",
+        "This is my ...",
+        "Let me know if you need anything."
+      ],
+      "maxTurns": 6,
+      "openingLine": "Hello! Do you live on this floor too?",
+      "group": "Week 5 · Home and Neighbourhood",
+      "duration": "5 min",
+      "orderIndex": 44,
+      "passageSlug": "a1-w5-l4-dialogue"
+    },
+    {
+      "slug": "a1-w5-at-the-supermarket",
+      "title": "Trong siêu thị",
+      "description": "You can't find some things in a big supermarket.",
+      "cefrLevel": "A1",
+      "role": "a supermarket assistant",
+      "task": "ask where to find three things and ask about one price",
+      "targetPatterns": [
+        "Excuse me, where can I find ...?",
+        "Do you have ...?",
+        "How much is ...?",
+        "Thank you!"
+      ],
+      "maxTurns": 6,
+      "openingLine": "Hello! Can I help you find something?",
+      "group": "Week 5 · Home and Neighbourhood",
+      "duration": "5 min",
+      "orderIndex": 45,
+      "passageSlug": "a1-w5-l5-dialogue"
+    },
+    {
+      "slug": "a1-w5-paying-bills",
+      "title": "Hỏi về hóa đơn",
+      "description": "Your water bill is much higher this month. You go to the building office.",
+      "cefrLevel": "A1",
+      "role": "the building office manager",
+      "task": "explain the problem with your bill, ask why and ask when and how to pay",
+      "targetPatterns": [
+        "I have a question about my bill.",
+        "It's ... this month.",
+        "When do I have to pay?",
+        "Can I pay online?"
+      ],
+      "maxTurns": 7,
+      "openingLine": "Good morning. How can I help you?",
+      "group": "Week 5 · Home and Neighbourhood",
+      "duration": "5 min",
+      "orderIndex": 46,
+      "passageSlug": "a1-w5-l6-dialogue"
+    },
+    {
+      "slug": "a1-w5-calling-a-repair-service",
+      "title": "Gọi thợ sửa",
+      "description": "Your fridge is broken. You phone a repair company.",
+      "cefrLevel": "A1",
+      "role": "a repair company receptionist",
+      "task": "say what is broken, give your address, and agree a time and the price",
+      "targetPatterns": [
+        "My ... is broken.",
+        "It doesn't ...",
+        "My address is ...",
+        "When can you come?",
+        "How much does it cost?"
+      ],
+      "maxTurns": 7,
+      "openingLine": "Hello, Home Fix. What can we do for you?",
+      "group": "Week 5 · Home and Neighbourhood",
+      "duration": "5 min",
+      "orderIndex": 47,
+      "passageSlug": "a1-w5-l7-dialogue"
+    },
+    {
+      "slug": "a1-w5-lost-keys",
+      "title": "Mất chìa khóa",
+      "description": "You can't get into your flat. You go to the building security desk.",
+      "cefrLevel": "A1",
+      "role": "the building security guard",
+      "task": "explain that you lost your keys, say where you had them last and describe them",
+      "targetPatterns": [
+        "I lost my keys.",
+        "I had them at ...",
+        "They're on a ... keyring.",
+        "Whose keys are these?",
+        "They're mine!"
+      ],
+      "maxTurns": 6,
+      "openingLine": "Good evening. Is everything OK?",
+      "group": "Week 5 · Home and Neighbourhood",
+      "duration": "5 min",
+      "orderIndex": 48,
+      "passageSlug": "a1-w5-l8-dialogue"
+    },
+    {
+      "slug": "a1-w5-a-typical-sunday",
+      "title": "Ngày Chủ nhật",
+      "description": "Monday at work. A colleague asks how you usually spend Sundays.",
+      "cefrLevel": "A1",
+      "role": "a colleague called Linda",
+      "task": "describe a typical Sunday: when you get up, what you do and who with, and ask about her Sunday",
+      "targetPatterns": [
+        "On Sundays I ...",
+        "I usually ...",
+        "We visit ...",
+        "What about you?"
+      ],
+      "maxTurns": 7,
+      "openingLine": "What do you usually do on Sundays?",
+      "group": "Week 5 · Home and Neighbourhood",
+      "duration": "5 min",
+      "orderIndex": 49,
+      "passageSlug": "a1-w5-l9-dialogue"
+    },
+    {
+      "slug": "a1-w5-checkpoint",
+      "title": "Kiểm tra tuần 5: Ngôi nhà mới",
+      "description": "You moved into a new flat last week. A colleague asks you about it at lunch.",
+      "cefrLevel": "A1",
+      "role": "a curious colleague called Thao",
+      "task": "describe your new home and neighbourhood, say who does the chores, and answer her questions about your neighbours and a problem in the flat",
+      "targetPatterns": [
+        "I live in a ... near ...",
+        "There are ...",
+        "My ... does the ...",
+        "My neighbours are ...",
+        "The ... is broken, so ..."
+      ],
+      "maxTurns": 8,
+      "openingLine": "I heard you moved! Where's your new place?",
+      "group": "Week 5 · Home and Neighbourhood",
+      "duration": "7 min",
+      "orderIndex": 50
+    },
+    {
+      "slug": "a1-w6-cooking-at-home",
+      "title": "Nấu bữa tối",
+      "description": "You and your flatmate want to cook dinner. You check what is in the kitchen.",
+      "cefrLevel": "A1",
+      "role": "your flatmate, Sam",
+      "task": "decide what to cook, check what food you have and what you need to buy",
+      "targetPatterns": [
+        "Is there any ...?",
+        "We have some ...",
+        "We don't have any ...",
+        "Let's cook ...",
+        "We need to buy ..."
+      ],
+      "maxTurns": 7,
+      "openingLine": "I'm so hungry! What can we cook tonight?",
+      "group": "Week 6 · Food, Clothes and Health",
+      "duration": "5 min",
+      "orderIndex": 51,
+      "passageSlug": "a1-w6-l1-dialogue"
+    },
+    {
+      "slug": "a1-w6-healthy-habits",
+      "title": "Thói quen sức khỏe",
+      "description": "A health app coach asks about your lifestyle.",
+      "cefrLevel": "A1",
+      "role": "a friendly health coach",
+      "task": "talk about your sleep, food and exercise, say what you like and hate doing, and agree one new habit",
+      "targetPatterns": [
+        "I usually ...",
+        "I love ...ing.",
+        "I hate ...ing.",
+        "I don't ... any ...",
+        "I'll try to ..."
+      ],
+      "maxTurns": 7,
+      "openingLine": "Hi! Let's talk about your habits. How many hours do you sleep?",
+      "group": "Week 6 · Food, Clothes and Health",
+      "duration": "5 min",
+      "orderIndex": 52,
+      "passageSlug": "a1-w6-l2-dialogue"
+    },
+    {
+      "slug": "a1-w6-breakfast-at-a-cafe",
+      "title": "Gọi đồ ăn sáng",
+      "description": "A busy café in the morning.",
+      "cefrLevel": "A1",
+      "role": "a café waiter",
+      "task": "order breakfast and a drink, answer the waiter's questions and ask for the price",
+      "targetPatterns": [
+        "I'd like ..., please.",
+        "No sugar, thanks.",
+        "Do you have any ...?",
+        "For here, please.",
+        "How much is that?"
+      ],
+      "maxTurns": 6,
+      "openingLine": "Good morning! What would you like?",
+      "group": "Week 6 · Food, Clothes and Health",
+      "duration": "5 min",
+      "orderIndex": 53,
+      "passageSlug": "a1-w6-l3-dialogue"
+    },
+    {
+      "slug": "a1-w6-clothes-shopping",
+      "title": "Mua quần áo",
+      "description": "You are in a clothes shop looking for something for work.",
+      "cefrLevel": "A1",
+      "role": "a shop assistant",
+      "task": "say what you are looking for, your size and colour, try it on and ask for a different size",
+      "targetPatterns": [
+        "I'm looking for ...",
+        "Do you have it in ...?",
+        "Can I try it on?",
+        "It's too big/small.",
+        "I'll take it."
+      ],
+      "maxTurns": 7,
+      "openingLine": "Hi there! Are you looking for anything special?",
+      "group": "Week 6 · Food, Clothes and Health",
+      "duration": "5 min",
+      "orderIndex": 54,
+      "passageSlug": "a1-w6-l4-dialogue"
+    },
+    {
+      "slug": "a1-w6-describing-clothes",
+      "title": "Tả quần áo",
+      "description": "You are meeting a friend's friend at a busy station. She calls to find you.",
+      "cefrLevel": "A1",
+      "role": "a friend's friend called Rosie",
+      "task": "describe what you are wearing so she can find you, and ask what she is wearing",
+      "targetPatterns": [
+        "I'm wearing ...",
+        "I have a ... bag.",
+        "I'm standing near ...",
+        "What are you wearing?"
+      ],
+      "maxTurns": 6,
+      "openingLine": "Hi! I'm at the station. How can I find you?",
+      "group": "Week 6 · Food, Clothes and Health",
+      "duration": "5 min",
+      "orderIndex": 55,
+      "passageSlug": "a1-w6-l5-dialogue"
+    },
+    {
+      "slug": "a1-w6-at-the-pharmacy",
+      "title": "Ở hiệu thuốc",
+      "description": "You have a cold and go to a pharmacy.",
+      "cefrLevel": "A1",
+      "role": "a pharmacist",
+      "task": "describe your symptoms, ask for medicine and how to take it, and ask the price",
+      "targetPatterns": [
+        "I have a ...",
+        "Do you have anything for ...?",
+        "How many tablets do I take?",
+        "How much is it?"
+      ],
+      "maxTurns": 6,
+      "openingLine": "Hello. What can I get for you?",
+      "group": "Week 6 · Food, Clothes and Health",
+      "duration": "5 min",
+      "orderIndex": 56,
+      "passageSlug": "a1-w6-l6-dialogue"
+    },
+    {
+      "slug": "a1-w6-making-a-doctors-appointment",
+      "title": "Đặt lịch khám",
+      "description": "You phone a clinic because your back hurts.",
+      "cefrLevel": "A1",
+      "role": "a clinic receptionist",
+      "task": "make an appointment, say what the problem is and agree a day and time that works for you",
+      "targetPatterns": [
+        "I'd like to make an appointment.",
+        "I have a pain in my ...",
+        "Is there anything on ...?",
+        "My name is ..."
+      ],
+      "maxTurns": 6,
+      "openingLine": "Good morning, City Clinic. How can I help?",
+      "group": "Week 6 · Food, Clothes and Health",
+      "duration": "5 min",
+      "orderIndex": 57,
+      "passageSlug": "a1-w6-l7-dialogue"
+    },
+    {
+      "slug": "a1-w6-feeling-sick-at-work",
+      "title": "Ốm ở chỗ làm",
+      "description": "You feel ill in the office. Your manager comes to your desk.",
+      "cefrLevel": "A1",
+      "role": "your manager, Mr Long",
+      "task": "say how you feel, ask to go home early and say who can do your work",
+      "targetPatterns": [
+        "I'm not feeling well.",
+        "I have a ...",
+        "Can I go home early?",
+        "... can do ... for me."
+      ],
+      "maxTurns": 6,
+      "openingLine": "Are you OK? You look very tired.",
+      "group": "Week 6 · Food, Clothes and Health",
+      "duration": "5 min",
+      "orderIndex": 58,
+      "passageSlug": "a1-w6-l8-dialogue"
+    },
+    {
+      "slug": "a1-w6-food-you-like",
+      "title": "Món ăn yêu thích",
+      "description": "A foreign colleague wants to try Vietnamese food with you.",
+      "cefrLevel": "A1",
+      "role": "a colleague from Australia called Jack",
+      "task": "say what food you love and hate, recommend a dish and invite him to try it",
+      "targetPatterns": [
+        "I love eating ...",
+        "I don't like ...",
+        "You should try ...",
+        "Would you like to ...?"
+      ],
+      "maxTurns": 7,
+      "openingLine": "I want to try some Vietnamese food. What do you like eating?",
+      "group": "Week 6 · Food, Clothes and Health",
+      "duration": "5 min",
+      "orderIndex": 59,
+      "passageSlug": "a1-w6-l9-dialogue"
+    },
+    {
+      "slug": "a1-w6-checkpoint",
+      "title": "Kiểm tra tuần 6: Đi chợ và ăn uống",
+      "description": "You are planning a dinner for friends. A friend helps you at the market and asks about you.",
+      "cefrLevel": "A1",
+      "role": "a friend called Hoa",
+      "task": "decide what to cook and what to buy (how much / how many), say what food your guests like, describe what you are going to wear and say you feel a bit tired",
+      "targetPatterns": [
+        "We need some ...",
+        "How many ... do we need?",
+        "My friends love ...ing.",
+        "I'd like to ...",
+        "I'm going to wear ..."
+      ],
+      "maxTurns": 8,
+      "openingLine": "OK, we're at the market. What do we need for the dinner?",
+      "group": "Week 6 · Food, Clothes and Health",
+      "duration": "7 min",
+      "orderIndex": 60
+    },
+    {
+      "slug": "a1-w7-sports-you-play",
+      "title": "Thể thao",
+      "description": "A new colleague wants to join a company sports club.",
+      "cefrLevel": "A1",
+      "role": "a new colleague called Ryan",
+      "task": "talk about the sports you play, what you can and can't do, and invite him to a club",
+      "targetPatterns": [
+        "I play/go ...",
+        "I can ..., but I can't ...",
+        "We play every ...",
+        "Why don't you join us?"
+      ],
+      "maxTurns": 7,
+      "openingLine": "Hi! Do you play any sports here at the company?",
+      "group": "Week 7 · Free Time and Travel",
+      "duration": "5 min",
+      "orderIndex": 61,
+      "passageSlug": "a1-w7-l1-dialogue"
+    },
+    {
+      "slug": "a1-w7-going-to-the-cinema",
+      "title": "Đi xem phim",
+      "description": "Friday evening. You and a friend want to see a film.",
+      "cefrLevel": "A1",
+      "role": "a friend called Emma",
+      "task": "suggest a film and a time, disagree with one idea politely and agree a plan",
+      "targetPatterns": [
+        "Let's ...",
+        "How about ...?",
+        "Let's not ...",
+        "Good idea!",
+        "What time does it start?"
+      ],
+      "maxTurns": 7,
+      "openingLine": "I'm free tonight. Shall we do something?",
+      "group": "Week 7 · Free Time and Travel",
+      "duration": "5 min",
+      "orderIndex": 62,
+      "passageSlug": "a1-w7-l2-dialogue"
+    },
+    {
+      "slug": "a1-w7-a-day-trip",
+      "title": "Chuyến đi trong ngày",
+      "description": "You are organising a day trip for your team. A colleague asks about it.",
+      "cefrLevel": "A1",
+      "role": "a colleague called Mike",
+      "task": "explain where you're going, when and where to meet, and what to bring and not to bring",
+      "targetPatterns": [
+        "We're going to ...",
+        "Meet at ... at ...",
+        "Bring ...",
+        "Don't forget ...",
+        "Don't ..."
+      ],
+      "maxTurns": 7,
+      "openingLine": "So, what's the plan for the trip on Saturday?",
+      "group": "Week 7 · Free Time and Travel",
+      "duration": "5 min",
+      "orderIndex": 63,
+      "passageSlug": "a1-w7-l3-dialogue"
+    },
+    {
+      "slug": "a1-w7-at-the-museum",
+      "title": "Ở bảo tàng",
+      "description": "At the ticket desk of a museum.",
+      "cefrLevel": "A1",
+      "role": "a museum ticket seller",
+      "task": "buy tickets, ask about the audio guide, photos and closing time",
+      "targetPatterns": [
+        "Two adults, please.",
+        "Can we take photos?",
+        "Is there an audio guide?",
+        "What time do you close?"
+      ],
+      "maxTurns": 6,
+      "openingLine": "Hello! How many tickets would you like?",
+      "group": "Week 7 · Free Time and Travel",
+      "duration": "5 min",
+      "orderIndex": 64,
+      "passageSlug": "a1-w7-l4-dialogue"
+    },
+    {
+      "slug": "a1-w7-renting-a-bike",
+      "title": "Thuê xe đạp",
+      "description": "A bike rental shop in Hoi An.",
+      "cefrLevel": "A1",
+      "role": "a bike rental shop owner",
+      "task": "rent a bike for the day, ask the price and the rules, and ask for a place to ride to",
+      "targetPatterns": [
+        "I'd like to rent a bike.",
+        "How much is it per day?",
+        "When do I return it?",
+        "Where can I ride?"
+      ],
+      "maxTurns": 6,
+      "openingLine": "Hello! Bike or motorbike today?",
+      "group": "Week 7 · Free Time and Travel",
+      "duration": "5 min",
+      "orderIndex": 65,
+      "passageSlug": "a1-w7-l5-dialogue"
+    },
+    {
+      "slug": "a1-w7-taking-a-photo",
+      "title": "Nhờ chụp ảnh",
+      "description": "You are at a famous place and want a photo with your friend.",
+      "cefrLevel": "A1",
+      "role": "a friendly tourist",
+      "task": "ask the tourist to take a photo, explain which button to press and where to stand, and thank them",
+      "targetPatterns": [
+        "Excuse me, could you take a photo of us?",
+        "Just press ...",
+        "Can you get the ... in the photo?",
+        "Thank you so much!"
+      ],
+      "maxTurns": 6,
+      "openingLine": "Hi! Do you need some help?",
+      "group": "Week 7 · Free Time and Travel",
+      "duration": "5 min",
+      "orderIndex": 66,
+      "passageSlug": "a1-w7-l6-dialogue"
+    },
+    {
+      "slug": "a1-w7-camping-weekend",
+      "title": "Cắm trại",
+      "description": "You and a friend plan a camping weekend.",
+      "cefrLevel": "A1",
+      "role": "a friend called Tom",
+      "task": "choose a campsite (compare them), decide who brings what and agree a time to leave",
+      "targetPatterns": [
+        "Let's go to ...",
+        "... is the cheapest/most beautiful.",
+        "I'll bring ...",
+        "Don't forget ..."
+      ],
+      "maxTurns": 7,
+      "openingLine": "Let's go camping this weekend! Where should we go?",
+      "group": "Week 7 · Free Time and Travel",
+      "duration": "5 min",
+      "orderIndex": 67,
+      "passageSlug": "a1-w7-l7-dialogue"
+    },
+    {
+      "slug": "a1-w7-a-trip-you-took",
+      "title": "Kể về chuyến đi",
+      "description": "Back at work after a holiday.",
+      "cefrLevel": "A1",
+      "role": "a colleague called Sophie",
+      "task": "tell her where you went, how you got there, what you did and how it was",
+      "targetPatterns": [
+        "I went to ...",
+        "We went by ...",
+        "We visited/saw/ate ...",
+        "It was ..."
+      ],
+      "maxTurns": 7,
+      "openingLine": "Welcome back! How was your holiday?",
+      "group": "Week 7 · Free Time and Travel",
+      "duration": "5 min",
+      "orderIndex": 68,
+      "passageSlug": "a1-w7-l8-dialogue"
+    },
+    {
+      "slug": "a1-w7-buying-souvenirs",
+      "title": "Mua quà lưu niệm",
+      "description": "At a souvenir stall in a market.",
+      "cefrLevel": "A1",
+      "role": "a market seller",
+      "task": "ask about prices, compare two things, ask for a discount and buy presents",
+      "targetPatterns": [
+        "How much is this?",
+        "This one is cheaper/more beautiful.",
+        "Can you give me a discount?",
+        "I'll take ..."
+      ],
+      "maxTurns": 6,
+      "openingLine": "Hello! Lanterns, scarves, coffee — what are you looking for?",
+      "group": "Week 7 · Free Time and Travel",
+      "duration": "5 min",
+      "orderIndex": 69,
+      "passageSlug": "a1-w7-l9-dialogue"
+    },
+    {
+      "slug": "a1-w7-checkpoint",
+      "title": "Kiểm tra tuần 7: Kế hoạch cuối tuần",
+      "description": "A friend wants to plan a weekend trip with you and asks about your last trip.",
+      "cefrLevel": "A1",
+      "role": "a friend called Ngoc",
+      "task": "tell her about a trip you took (past simple), suggest a place for this weekend and compare two options, and say what to bring and what not to forget",
+      "targetPatterns": [
+        "Last ... I went to ...",
+        "Let's go to ...",
+        "... is cheaper / the most beautiful.",
+        "Bring ...",
+        "Don't forget ..."
+      ],
+      "maxTurns": 8,
+      "openingLine": "I need a break! Where did you go on your last trip? Let's plan something.",
+      "group": "Week 7 · Free Time and Travel",
+      "duration": "7 min",
+      "orderIndex": 70
+    },
+    {
+      "slug": "a1-w8-birthday-party",
+      "title": "Tiệc sinh nhật bất ngờ",
+      "description": "You and a colleague plan a surprise birthday party for your manager.",
+      "cefrLevel": "A1",
+      "role": "a colleague called Kate",
+      "task": "agree when and where, who does what (cake, present, invitations) and keep it a secret",
+      "targetPatterns": [
+        "Let's have a party on ...",
+        "I'll ...",
+        "We're going to ...",
+        "Let's buy her ...",
+        "Don't tell her!"
+      ],
+      "maxTurns": 7,
+      "openingLine": "It's Ms Hoa's birthday next Friday! Shall we do something?",
+      "group": "Week 8 · Real Life Review",
+      "duration": "5 min",
+      "orderIndex": 71,
+      "passageSlug": "a1-w8-l1-dialogue"
+    },
+    {
+      "slug": "a1-w8-tet-holiday",
+      "title": "Giới thiệu Tết",
+      "description": "A foreign colleague asks about Tết.",
+      "cefrLevel": "A1",
+      "role": "a colleague from Canada called David",
+      "task": "explain what Tết is, what your family does and eats, and invite him to visit",
+      "targetPatterns": [
+        "Tết is ...",
+        "Before Tết, we ...",
+        "We eat ...",
+        "On the first day, we ...",
+        "Would you like to come to my house?"
+      ],
+      "maxTurns": 8,
+      "openingLine": "Everyone is talking about Tết! What is it like?",
+      "group": "Week 8 · Real Life Review",
+      "duration": "5 min",
+      "orderIndex": 72,
+      "passageSlug": "a1-w8-l2-dialogue"
+    },
+    {
+      "slug": "a1-w8-plans-for-next-month",
+      "title": "Kế hoạch tháng tới",
+      "description": "A friend asks about your plans for next month.",
+      "cefrLevel": "A1",
+      "role": "a friend called Lucy",
+      "task": "talk about two or three plans (going to), one prediction (will) and something you want to do",
+      "targetPatterns": [
+        "I'm going to ...",
+        "I think it will be ...",
+        "I want to ...",
+        "What about you?"
+      ],
+      "maxTurns": 7,
+      "openingLine": "So, what are your plans for next month?",
+      "group": "Week 8 · Real Life Review",
+      "duration": "5 min",
+      "orderIndex": 73,
+      "passageSlug": "a1-w8-l3-dialogue"
+    },
+    {
+      "slug": "a1-w8-writing-a-postcard",
+      "title": "Gọi về từ chuyến đi",
+      "description": "You are on holiday and your friend calls you.",
+      "cefrLevel": "A1",
+      "role": "a friend called Anh",
+      "task": "say where you are and what you are doing now, what you did yesterday and your plan for tomorrow",
+      "targetPatterns": [
+        "I'm in ...",
+        "Right now I'm ...",
+        "Yesterday we ...",
+        "Tomorrow we're going to ..."
+      ],
+      "maxTurns": 7,
+      "openingLine": "Hey! How's your holiday going? Where are you now?",
+      "group": "Week 8 · Real Life Review",
+      "duration": "5 min",
+      "orderIndex": 74,
+      "passageSlug": "a1-w8-l4-dialogue"
+    },
+    {
+      "slug": "a1-w8-shopping-online",
+      "title": "Đơn hàng online bị sai",
+      "description": "You received the wrong item from an online shop. You call customer service.",
+      "cefrLevel": "A1",
+      "role": "an online shop customer service worker",
+      "task": "explain what you ordered and what you got, give your order number and ask for the right item or your money back",
+      "targetPatterns": [
+        "I ordered ...",
+        "But you sent me ...",
+        "My order number is ...",
+        "Can you send ...?",
+        "How long does it take?"
+      ],
+      "maxTurns": 7,
+      "openingLine": "Hello, Fast Shop customer service. How can I help?",
+      "group": "Week 8 · Real Life Review",
+      "duration": "5 min",
+      "orderIndex": 75,
+      "passageSlug": "a1-w8-l5-dialogue"
+    },
+    {
+      "slug": "a1-w8-a-job-fair",
+      "title": "Hội chợ việc làm",
+      "description": "At a company stand at a job fair.",
+      "cefrLevel": "A1",
+      "role": "a recruiter from a travel company",
+      "task": "introduce yourself, say what you studied and did before, what you can do, and ask about the job",
+      "targetPatterns": [
+        "I'd like to apply for ...",
+        "I studied ...",
+        "I worked at ... for ...",
+        "I can ...",
+        "What are the working hours?"
+      ],
+      "maxTurns": 8,
+      "openingLine": "Hi! Are you interested in working with us?",
+      "group": "Week 8 · Real Life Review",
+      "duration": "5 min",
+      "orderIndex": 76,
+      "passageSlug": "a1-w8-l6-dialogue"
+    },
+    {
+      "slug": "a1-w8-helping-a-tourist",
+      "title": "Giúp khách du lịch",
+      "description": "A tourist looks lost near Hoan Kiem Lake.",
+      "cefrLevel": "A1",
+      "role": "a lost tourist from Germany",
+      "task": "offer help, give directions to a place and recommend something to eat or see",
+      "targetPatterns": [
+        "Can I help you?",
+        "Go straight and turn ...",
+        "It's next to / opposite ...",
+        "You should try ..."
+      ],
+      "maxTurns": 7,
+      "openingLine": "Excuse me, do you speak English? I think I'm lost.",
+      "group": "Week 8 · Real Life Review",
+      "duration": "5 min",
+      "orderIndex": 77,
+      "passageSlug": "a1-w8-l7-dialogue"
+    },
+    {
+      "slug": "a1-w8-a-busy-day-at-work",
+      "title": "Ngày làm việc bận rộn",
+      "description": "At the end of a busy day, your colleague asks how your day was.",
+      "cefrLevel": "A1",
+      "role": "a colleague called Ben",
+      "task": "say what you usually do, what is different today and what you did this morning",
+      "targetPatterns": [
+        "I usually ...",
+        "But today I'm ...",
+        "This morning I ...",
+        "I didn't have time to ..."
+      ],
+      "maxTurns": 7,
+      "openingLine": "Wow, you look tired! How's your day?",
+      "group": "Week 8 · Real Life Review",
+      "duration": "5 min",
+      "orderIndex": 78,
+      "passageSlug": "a1-w8-l8-dialogue"
+    },
+    {
+      "slug": "a1-w8-then-and-now",
+      "title": "Ngày ấy và bây giờ",
+      "description": "A new friend wants to know about your life.",
+      "cefrLevel": "A1",
+      "role": "a new friend called Jess",
+      "task": "talk about your childhood, your life now and your dream for the future, with one comparison",
+      "targetPatterns": [
+        "When I was a child, I ...",
+        "Now I ...",
+        "My life is ...er than before.",
+        "In the future, I'm going to ..."
+      ],
+      "maxTurns": 8,
+      "openingLine": "Tell me about yourself! Where did you grow up?",
+      "group": "Week 8 · Real Life Review",
+      "duration": "5 min",
+      "orderIndex": 79,
+      "passageSlug": "a1-w8-l9-dialogue"
+    },
+    {
+      "slug": "a1-w8-checkpoint",
+      "title": "Kiểm tra cuối A1: Gặp đồng nghiệp mới",
+      "description": "Your first day in a new team. A friendly colleague takes you for lunch and wants to know everything about you.",
+      "cefrLevel": "A1",
+      "role": "a friendly colleague called Phuong",
+      "task": "introduce yourself and your family, describe your home and a normal day, talk about a past trip, say what food you like and order lunch, and talk about your plans for next year",
+      "targetPatterns": [
+        "My name is ... I'm a/an ...",
+        "I live in ...",
+        "I usually ...",
+        "Last ... I went to ...",
+        "I'd like ...",
+        "Next year I'm going to ..."
+      ],
+      "maxTurns": 10,
+      "openingLine": "Welcome to the team! Let's have lunch. So, tell me about yourself!",
+      "group": "Week 8 · Real Life Review",
+      "duration": "7 min",
+      "orderIndex": 80
     }
   ]
 }

@@ -5,6 +5,8 @@
 package practice
 
 import (
+	"ielts-learning/backend/internal/shared/cefr"
+
 	"context"
 	"encoding/json"
 	"errors"
@@ -148,7 +150,7 @@ func (s Service) fromAI(ctx context.Context, userID uint, tag string) ([]Item, e
 
 // focus collects what the AI needs to know about the weakness.
 func (s Service) focus(userID uint, tag string) (focus, error) {
-	f := focus{Tag: tag, Level: "A1", Title: mistakes.SkillLabel(tag, nil)}
+	f := focus{Tag: tag, Level: s.learnerLevel(userID), Title: mistakes.SkillLabel(tag, nil)}
 	if slug, ok := strings.CutPrefix(tag, "grammar:"); ok {
 		var point models.GrammarPoint
 		err := s.db.Where("slug = ?", slug).Take(&point).Error
@@ -376,4 +378,20 @@ func (s Service) response(set models.PracticeSet) (SetResponse, error) {
 		}
 	}
 	return response, nil
+}
+
+// learnerLevel is the CEFR level of the lesson the learner studied last
+// (Task 82): practice for a weakness is written at that level.
+func (s Service) learnerLevel(userID uint) string {
+	var level *string
+	s.db.Raw(`SELECT bl.cefr_level FROM user_lesson_progresses p
+		JOIN lessons l ON l.id = p.lesson_id
+		JOIN topics t ON t.id = l.topic_id
+		JOIN band_levels bl ON bl.id = t.band_level_id
+		WHERE p.user_id = ? AND bl.cefr_level IS NOT NULL
+		ORDER BY p.last_studied_at DESC, p.updated_at DESC LIMIT 1`, userID).Scan(&level)
+	if level == nil {
+		return cefr.Default
+	}
+	return cefr.Normalize(*level)
 }

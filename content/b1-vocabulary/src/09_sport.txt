@@ -1,0 +1,92 @@
+## b1-sport-entertainment-and-events | Sport, Entertainment & Events | Thể thao, thi đấu, phim ảnh, sách, âm nhạc, nghệ thuật và lễ hội | trophy | violet
+### Sport and Exercise
+athlete|noun|vận động viên|a person who is good at sport|Olympic athletes train every day.|Các vận động viên Olympic tập luyện mỗi ngày.
+athletics|noun|điền kinh|sports such as running and jumping|She won a medal in athletics.|Cô ấy giành huy chương môn điền kinh.
+boxing|noun|quyền anh|a sport in which two people fight with their hands|He watches boxing on TV every weekend.|Anh ấy xem quyền anh trên TV mỗi cuối tuần.
+court|noun|sân (quần vợt, bóng rổ)|an area for playing tennis or basketball|The tennis courts are behind the hotel.|Sân quần vợt ở phía sau khách sạn.
+pitch|noun|sân bóng|an area of grass for playing football|The players walked onto the pitch.|Các cầu thủ bước ra sân.
+stadium|noun|sân vận động|a large place for sports with seats around it|The stadium holds forty thousand people.|Sân vận động chứa được bốn mươi nghìn người.
+goalkeeper|noun|thủ môn|the player who stops the ball going into the goal|The goalkeeper saved a penalty.|Thủ môn cản được một quả phạt đền.
+referee|noun|trọng tài|a person who controls a game|The referee blew the whistle.|Trọng tài thổi còi.
+keep fit|phrase|giữ dáng, giữ sức khỏe|to stay healthy with exercise|I go swimming to keep fit.|Tôi đi bơi để giữ sức khỏe.
+jogging|noun|chạy bộ|running slowly for exercise|I go jogging in the park before work.|Tôi chạy bộ trong công viên trước khi đi làm.
+rock climbing|phrase|leo núi đá|climbing up rocks as a sport|We tried rock climbing in Ha Long Bay.|Chúng tôi thử leo núi đá ở vịnh Hạ Long.
+sailing|noun|chèo thuyền buồm|the sport of traveling in a boat with sails|Sailing is popular in summer.|Đi thuyền buồm rất phổ biến vào mùa hè.
+scuba diving|phrase|lặn có bình dưỡng khí|swimming underwater with a tank of air|We went scuba diving in Nha Trang.|Chúng tôi đi lặn biển ở Nha Trang.
+martial arts|phrase|võ thuật|fighting sports such as karate|My son does martial arts after school.|Con trai tôi học võ sau giờ học.
+### Competitions
+competition|noun|cuộc thi|an event in which people try to win|She entered a singing competition.|Cô ấy tham gia một cuộc thi hát.
+tournament|noun|giải đấu|a series of games to find the best player or team|The tournament lasts two weeks.|Giải đấu kéo dài hai tuần.
+league|noun|giải vô địch (theo mùa)|a group of teams that play against each other|Our team is top of the league.|Đội chúng tôi đang dẫn đầu giải.
+championship|noun|giải vô địch|a competition to find the best player or team|He won the national championship last year.|Anh ấy vô địch quốc gia năm ngoái.
+champion|noun|nhà vô địch|the winner of a competition|She is the world champion in badminton.|Cô ấy là nhà vô địch thế giới môn cầu lông.
+final|noun|trận chung kết|the last game in a competition|Vietnam reached the final.|Việt Nam đã vào chung kết.
+opponent|noun|đối thủ|a person you play against|His opponent was much taller.|Đối thủ của anh ấy cao hơn nhiều.
+victory|noun|chiến thắng|a win in a game or war|The fans celebrated the victory in the streets.|Người hâm mộ ăn mừng chiến thắng trên đường phố.
+defeat|noun|thất bại|a loss in a game or competition|It was their first defeat of the season.|Đó là trận thua đầu tiên của họ trong mùa giải.
+score|verb|ghi bàn|to get a goal or point|He scored two goals in the second half.|Anh ấy ghi hai bàn trong hiệp hai.
+supporter|noun|cổ động viên|a person who likes and follows a team|Thousands of supporters went to the airport.|Hàng nghìn cổ động viên đã ra sân bay.
+spectator|noun|khán giả (thể thao)|a person who watches a sports event|There were fifty thousand spectators in the stadium.|Có năm mươi nghìn khán giả trong sân vận động.
+medal|noun|huy chương|a metal disc given as a prize|She won a gold medal in swimming.|Cô ấy giành huy chương vàng môn bơi.
+break a record|phrase|phá kỷ lục|to do better than anyone before|He broke the national record for the marathon.|Anh ấy phá kỷ lục quốc gia môn marathon.
+amateur|adjective|nghiệp dư|doing something for fun, not for money|He plays in an amateur football team.|Anh ấy chơi trong một đội bóng nghiệp dư.
+outstanding|adjective|xuất sắc|extremely good|It was an outstanding performance.|Đó là một màn trình diễn xuất sắc.
+### Films and Books
+cast|noun|dàn diễn viên|all the actors in a film or play|The film has a famous cast.|Bộ phim có dàn diễn viên nổi tiếng.
+scene|noun|cảnh (phim)|a part of a film or play in one place|The last scene made me cry.|Cảnh cuối làm tôi khóc.
+critic|noun|nhà phê bình|a person who writes opinions about films or books|The critics loved her new novel.|Các nhà phê bình rất thích tiểu thuyết mới của cô ấy.
+biography|noun|tiểu sử|a book about someone's life|I'm reading a biography of Steve Jobs.|Tôi đang đọc tiểu sử Steve Jobs.
+fiction|noun|tiểu thuyết, truyện hư cấu|stories about imaginary people and events|I prefer fiction to history books.|Tôi thích truyện hư cấu hơn sách lịch sử.
+science fiction|phrase|khoa học viễn tưởng|stories about the future and space|My brother loves science fiction films.|Anh trai tôi mê phim khoa học viễn tưởng.
+thriller|noun|phim (truyện) ly kỳ, giật gân|an exciting story about crime or danger|The thriller kept me awake all night.|Cuốn truyện ly kỳ khiến tôi thức cả đêm.
+animation|noun|phim hoạt hình|a film made from drawings or computer images|Children love this animation from Japan.|Trẻ em rất thích bộ phim hoạt hình Nhật này.
+soundtrack|noun|nhạc phim|the music of a film|I bought the soundtrack of the movie.|Tôi đã mua nhạc phim của bộ phim.
+bestseller|noun|sách bán chạy|a very popular book that sells many copies|Her first novel became a bestseller.|Cuốn tiểu thuyết đầu tay của cô ấy trở thành sách bán chạy.
+novelist|noun|tiểu thuyết gia|a person who writes novels|He is a famous Vietnamese novelist.|Ông ấy là một tiểu thuyết gia Việt Nam nổi tiếng.
+poetry|noun|thơ ca|poems|She reads poetry before bed.|Cô ấy đọc thơ trước khi ngủ.
+be set in|phrase|lấy bối cảnh ở|to happen in a particular place or time|The story is set in Hanoi in the 1960s.|Câu chuyện lấy bối cảnh Hà Nội những năm 1960.
+What's on?|phrase|Có gì chiếu / diễn?|a question about films or shows you can see|What's on at the cinema tonight?|Tối nay rạp chiếu phim gì?
+### Music and the Arts
+composer|noun|nhà soạn nhạc|a person who writes music|Trinh Cong Son is a famous composer.|Trịnh Công Sơn là một nhạc sĩ nổi tiếng.
+orchestra|noun|dàn nhạc giao hưởng|a large group of musicians|The orchestra played Beethoven.|Dàn nhạc chơi nhạc Beethoven.
+lyrics|noun|lời bài hát|the words of a song|I don't understand all the lyrics.|Tôi không hiểu hết lời bài hát.
+tune|noun|giai điệu|a series of musical notes|That tune is stuck in my head.|Giai điệu đó cứ vang lên trong đầu tôi.
+classical music|phrase|nhạc cổ điển|serious music by composers such as Mozart|I listen to classical music when I study.|Tôi nghe nhạc cổ điển khi học.
+folk music|phrase|nhạc dân gian|traditional music of a country|Quan ho is folk music from Bac Ninh.|Quan họ là dân ca Bắc Ninh.
+instrument|noun|nhạc cụ|an object for playing music|Can you play a musical instrument?|Bạn chơi được nhạc cụ nào không?
+perform|verb|biểu diễn|to sing, dance or act for an audience|The band will perform at the festival.|Ban nhạc sẽ biểu diễn tại lễ hội.
+audience|noun|khán giả|the people watching a show|The audience clapped for five minutes.|Khán giả vỗ tay suốt năm phút.
+stage|noun|sân khấu|the place where actors and musicians perform|She was nervous when she walked onto the stage.|Cô ấy hồi hộp khi bước lên sân khấu.
+exhibition|noun|triển lãm|a show of art or other things|There's a photography exhibition at the gallery.|Có một triển lãm ảnh ở phòng tranh.
+gallery|noun|phòng trưng bày tranh|a building where you can see art|The gallery is free on Sundays.|Phòng tranh miễn phí vào Chủ nhật.
+sculpture|noun|tác phẩm điêu khắc|art made from stone, wood or metal|There's a large sculpture in front of the museum.|Có một bức tượng lớn trước bảo tàng.
+entertaining|adjective|thú vị, mang tính giải trí|enjoyable and fun to watch|The show was very entertaining.|Chương trình rất thú vị.
+### Festivals and Special Events
+celebration|noun|lễ kỷ niệm, sự ăn mừng|a party or event for a special occasion|There was a big celebration after the wedding.|Có một buổi tiệc lớn sau đám cưới.
+fireworks|noun|pháo hoa|things that explode with colored lights in the sky|We watched the fireworks at midnight.|Chúng tôi xem pháo hoa lúc nửa đêm.
+parade|noun|cuộc diễu hành|a public walk to celebrate something|The parade went through the city center.|Cuộc diễu hành đi qua trung tâm thành phố.
+custom|noun|phong tục|a traditional way of doing something|It's a custom to give lucky money at Tet.|Lì xì vào dịp Tết là một phong tục.
+annual|adjective|hằng năm|happening once a year|The annual flower festival is in December.|Lễ hội hoa hằng năm diễn ra vào tháng Mười hai.
+gather|verb|tụ tập, tập hợp|to come together in a group|The whole family gathers for dinner on New Year's Eve.|Cả gia đình quây quần ăn tối đêm giao thừa.
+lantern|noun|đèn lồng|a light inside a paper or glass cover|Children carry lanterns at the Mid-Autumn Festival.|Trẻ em rước đèn lồng vào dịp Trung thu.
+costume|noun|trang phục (biểu diễn, hóa trang)|special clothes worn for a show or party|She wore a princess costume to the party.|Cô bé mặc trang phục công chúa đến bữa tiệc.
+dress up|phrasal verb|ăn diện, hóa trang|to wear special or formal clothes|We dressed up for the company party.|Chúng tôi ăn diện đi dự tiệc công ty.
+spectacular|adjective|ngoạn mục|very exciting to see|The view from the top was spectacular.|Quang cảnh từ trên đỉnh thật ngoạn mục.
+take place|phrase|diễn ra|to happen|The concert will take place in the park.|Buổi hòa nhạc sẽ diễn ra trong công viên.
+volunteer|noun|tình nguyện viên|a person who works without pay|Volunteers cleaned the beach after the festival.|Tình nguyện viên dọn bãi biển sau lễ hội.
+pastime|noun|thú tiêu khiển|something you do for fun|Fishing is my grandfather's favorite pastime.|Câu cá là thú tiêu khiển yêu thích của ông tôi.
+### More Sport and Music
+captain|noun|đội trưởng|the leader of a team|She is the captain of the volleyball team.|Cô ấy là đội trưởng đội bóng chuyền.
+winner|noun|người chiến thắng|a person who wins|The winner gets a trip to Paris.|Người thắng cuộc được một chuyến đi Paris.
+race|noun|cuộc đua|a competition to see who is fastest|He came second in the race.|Anh ấy về nhì trong cuộc đua.
+tent|noun|lều|a shelter made of cloth that you sleep in|We put up our tent near the river.|Chúng tôi dựng lều gần bờ sông.
+incredible|adjective|khó tin, tuyệt vời|extremely good or surprising|The final was incredible.|Trận chung kết thật không thể tin nổi.
+romantic comedy|phrase|phim hài lãng mạn|a funny film about love|Let's watch a romantic comedy tonight.|Tối nay xem phim hài lãng mạn đi.
+reviewer|noun|người viết bình luận|a person who writes opinions about books or films|The reviewer gave the film five stars.|Người bình luận chấm phim năm sao.
+album|noun|album nhạc|a collection of songs|Her new album comes out next week.|Album mới của cô ấy ra mắt tuần sau.
+come out|phrasal verb|ra mắt, phát hành|to become available to the public|When does the new film come out?|Khi nào phim mới ra mắt?
+conductor|noun|nhạc trưởng|a person who directs an orchestra|The conductor bowed to the audience.|Nhạc trưởng cúi chào khán giả.
+songwriter|noun|nhạc sĩ sáng tác|a person who writes songs|He is a singer and songwriter.|Anh ấy là ca sĩ kiêm nhạc sĩ.
+violin|noun|đàn vi-ô-lông|an instrument with four strings that you play with a bow|My daughter is learning the violin.|Con gái tôi đang học đàn vi-ô-lông.
+drums|noun|trống|instruments that you hit with sticks|He plays the drums in a rock band.|Anh ấy chơi trống trong một ban nhạc rock.
+traditional|adjective|truyền thống|following old customs|Women wear the traditional ao dai at Tet.|Phụ nữ mặc áo dài truyền thống dịp Tết.

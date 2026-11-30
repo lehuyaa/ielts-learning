@@ -27,6 +27,8 @@ type Config struct {
 	AIShortAnswerDailyLimit int
 	// AIWritingDailyLimit caps writing gradings (incl. rewrite checks) per user per day.
 	AIWritingDailyLimit int
+	// AILongTurnDailyLimit caps long-turn gradings (transcription + feedback) per user per day.
+	AILongTurnDailyLimit int
 	// AIChatDailyLimit caps AI conversation calls (turns, hints, reports) per user per day.
 	AIChatDailyLimit int
 	// Azure Speech pronunciation assessment (Task 71). Empty key disables scoring.
@@ -58,6 +60,7 @@ func Load() Config {
 		OpenAIBaseURL:           getEnv("OPENAI_BASE_URL", ""),
 		AIShortAnswerDailyLimit: getEnvInt("AI_SHORT_ANSWER_DAILY_LIMIT", 300),
 		AIWritingDailyLimit:     getEnvInt("AI_WRITING_DAILY_LIMIT", 30),
+		AILongTurnDailyLimit:    getEnvInt("AI_LONG_TURN_DAILY_LIMIT", 20),
 		AIChatDailyLimit:        getEnvInt("AI_CHAT_DAILY_LIMIT", 200),
 		OpenAITranscribeModel:   getEnv("OPENAI_TRANSCRIBE_MODEL", "whisper-1"),
 		MediaDir:                getEnv("MEDIA_DIR", "storage/media"),

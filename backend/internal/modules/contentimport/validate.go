@@ -9,6 +9,7 @@ import (
 
 	"ielts-learning/backend/internal/models"
 	"ielts-learning/backend/internal/modules/lessonactivity"
+	"ielts-learning/backend/internal/shared/cefr"
 )
 
 var slugPattern = regexp.MustCompile(`^[a-z0-9]+(?:-[a-z0-9]+)*$`)
@@ -74,6 +75,14 @@ func validateActivity(activity ActivityInput, knownVocabulary map[string]bool) [
 
 	if activity.Type == string(models.ActivityWriting) {
 		errs = append(errs, validateWritingContent(activity.Content)...)
+	}
+	if activity.Type != string(models.ActivitySpeaking) && activity.Type != string(models.ActivityCheckpoint) {
+		for _, exercise := range activity.Exercises {
+			if exercise.Type == string(models.ExerciseLongTurn) {
+				errs = append(errs, "LONG_TURN exercises belong in a SPEAKING or CHECKPOINT activity")
+				break
+			}
+		}
 	}
 
 	if activity.Type == string(models.ActivityVocabulary) {
@@ -166,6 +175,8 @@ func validateExercise(exercise ExerciseInput) []string {
 		return append(errs, "answer: "+err.Error())
 	}
 
+	errs = append(errs, validateConnectedSpeech(exerciseType, exercise.Payload)...)
+
 	var canonical any
 	switch exerciseType {
 	case models.ExerciseMultipleChoice, models.ExerciseListenPickImage, models.ExerciseMinimalPair,
@@ -183,6 +194,9 @@ func validateExercise(exercise ExerciseInput) []string {
 		}
 		if exerciseType == models.ExerciseIPAToWord && payload.IPA == "" {
 			errs = append(errs, "payload.ipa is required")
+		}
+		if exerciseType == models.ExerciseMultipleChoice {
+			errs = append(errs, validateQuestionFormat(exercise.Payload)...)
 		}
 		if answer.Correct != nil {
 			canonical = map[string]any{"optionId": *answer.Correct}
@@ -256,7 +270,27 @@ func validateExercise(exercise ExerciseInput) []string {
 		if len(blanks) == 0 {
 			errs = append(errs, "payload.text needs blanks like {{1}}")
 		}
-		if payload.AudioURL == "" {
+		notes := struct {
+			Format   string `json:"format"`
+			MaxWords int    `json:"maxWords"`
+		}{}
+		_ = json.Unmarshal(exercise.Payload, &notes)
+		switch {
+		case notes.Format == "NOTES":
+			// Note / sentence completion on the activity's passage (Task 92).
+			if notes.MaxWords < 1 || notes.MaxWords > 3 {
+				errs = append(errs, "NOTES needs payload.maxWords 1-3")
+			}
+			for key, answers := range answer.Blanks {
+				for _, accepted := range answers {
+					if notes.MaxWords > 0 && len(strings.Fields(accepted)) > notes.MaxWords {
+						errs = append(errs, fmt.Sprintf("answer.blanks.%s %q has more than %d words", key, accepted, notes.MaxWords))
+					}
+				}
+			}
+		case notes.Format != "":
+			errs = append(errs, fmt.Sprintf("payload.format %q must be NOTES", notes.Format))
+		case payload.AudioURL == "":
 			errs = append(errs, "payload.audioUrl is required")
 		}
 		first := map[string]string{}
@@ -281,6 +315,9 @@ func validateExercise(exercise ExerciseInput) []string {
 		} else {
 			canonical = map[string]any{"stressIndex": *answer.StressIndex}
 		}
+	case models.ExerciseLongTurn:
+		// Graded from a recording by the AI: only the card is checked (Task 89).
+		return append(errs, validateLongTurn(exercise.Payload, exercise.Answer)...)
 	case models.ExerciseSpeak:
 		if payload.Text == "" {
 			errs = append(errs, "payload.text is required")
@@ -457,7 +494,7 @@ func validatePhoneme(phoneme PhonemeInput) []string {
 		errs = append(errs, "symbol is required (max 10 bytes)")
 	}
 	switch models.PhonemeKind(phoneme.Kind) {
-	case models.PhonemeVowel, models.PhonemeDiphthong:
+	case models.PhonemeVowel, models.PhonemeDiphthong, models.PhonemeConnected:
 		if phoneme.Voiced != nil {
 			errs = append(errs, "voiced is only for consonants")
 		}
@@ -466,7 +503,7 @@ func validatePhoneme(phoneme PhonemeInput) []string {
 			errs = append(errs, "voiced is required for consonants")
 		}
 	default:
-		errs = append(errs, fmt.Sprintf("kind %q must be VOWEL, DIPHTHONG or CONSONANT", phoneme.Kind))
+		errs = append(errs, fmt.Sprintf("kind %q must be VOWEL, DIPHTHONG, CONSONANT or CONNECTED", phoneme.Kind))
 	}
 	if strings.TrimSpace(phoneme.MouthVI) == "" {
 		errs = append(errs, "mouthVi is required")
@@ -515,6 +552,25 @@ var passageGenres = map[string]bool{
 	string(models.GenreDialogue): true, string(models.GenreMessage): true, string(models.GenreEmail): true,
 	string(models.GenreNotice): true, string(models.GenreMenu): true, string(models.GenreSchedule): true,
 	string(models.GenreArticle): true, string(models.GenreProfile): true, string(models.GenreMonologue): true,
+	string(models.GenreReview): true, string(models.GenreAd): true, string(models.GenreRules): true,
+	string(models.GenreAnnouncement): true, string(models.GenreTalk): true, string(models.GenrePodcast): true,
+	string(models.GenreVoicemail): true, string(models.GenreReport): true, string(models.GenreBlog): true,
+	string(models.GenreGuide): true,
+}
+
+// passageLengthWarning is set when a passage is longer than its level
+// expects (a warning: real recordings may run longer, Task 91).
+func passageLengthWarning(passage PassageInput, level string) string {
+	listening := models.PassageGenre(passage.Genre).IsListening()
+	words, limit := len(strings.Fields(passage.BodyText)), cefr.MaxPassageWords(level, listening)
+	if words <= limit {
+		return ""
+	}
+	kind := "reading"
+	if listening {
+		kind = "listening"
+	}
+	return fmt.Sprintf("passage %q has %d words, more than the %d expected for %s %s", passage.Slug, words, limit, cefr.Normalize(level), kind)
 }
 
 type passageSegment struct {
@@ -533,7 +589,7 @@ type glossaryEntry struct {
 func validatePassage(passage PassageInput) []string {
 	errs := validateSlug(passage.Slug)
 	if !passageGenres[passage.Genre] {
-		errs = append(errs, fmt.Sprintf("genre %q must be one of DIALOGUE, MESSAGE, EMAIL, NOTICE, MENU, SCHEDULE, ARTICLE, PROFILE, MONOLOGUE", passage.Genre))
+		errs = append(errs, fmt.Sprintf("genre %q must be one of DIALOGUE, MONOLOGUE, ANNOUNCEMENT, TALK, PODCAST, VOICEMAIL, MESSAGE, EMAIL, NOTICE, MENU, SCHEDULE, ARTICLE, PROFILE, REVIEW, AD, RULES, REPORT, BLOG, GUIDE", passage.Genre))
 	}
 	if strings.TrimSpace(passage.Title) == "" {
 		errs = append(errs, "title is required")
@@ -588,6 +644,12 @@ type writingPrompt struct {
 	MinSentences int      `json:"minSentences"`
 	MaxSentences int      `json:"maxSentences"`
 	ModelAnswer  string   `json:"modelAnswer"`
+	// Word count and paragraph plan (B1, Task 90).
+	MinWords      int `json:"minWords"`
+	MaxWords      int `json:"maxWords"`
+	ParagraphPlan []struct {
+		Title string `json:"title"`
+	} `json:"paragraphPlan"`
 }
 
 // validateWritingContent checks a WRITING prompt (docs/foundation-spec.md §4.1).
@@ -600,8 +662,22 @@ func validateWritingContent(content json.RawMessage) []string {
 	if strings.TrimSpace(prompt.PromptVI) == "" {
 		errs = append(errs, "content.promptVi is required")
 	}
-	if prompt.MinSentences < 1 || prompt.MaxSentences < prompt.MinSentences {
-		errs = append(errs, "content needs 1 <= minSentences <= maxSentences")
+	switch {
+	case prompt.MinWords > 0 || prompt.MaxWords > 0:
+		if prompt.MinWords < 30 || prompt.MaxWords < prompt.MinWords || prompt.MaxWords > 400 {
+			errs = append(errs, "content needs 30 <= minWords <= maxWords <= 400")
+		}
+	case prompt.MinSentences < 1 || prompt.MaxSentences < prompt.MinSentences:
+		errs = append(errs, "content needs 1 <= minSentences <= maxSentences (or minWords / maxWords)")
+	}
+	if len(prompt.ParagraphPlan) == 1 || len(prompt.ParagraphPlan) > 6 {
+		errs = append(errs, "content.paragraphPlan needs 2-6 paragraphs")
+	}
+	for _, step := range prompt.ParagraphPlan {
+		if strings.TrimSpace(step.Title) == "" {
+			errs = append(errs, "every paragraphPlan step needs a title")
+			break
+		}
 	}
 	if strings.TrimSpace(prompt.ModelAnswer) == "" {
 		errs = append(errs, "content.modelAnswer is required")
@@ -637,4 +713,135 @@ func validateScenario(scenario ScenarioInput) []string {
 		errs = append(errs, "maxTurns must be between 1 and 30")
 	}
 	return errs
+}
+
+// validateConnectedSpeech checks the optional payload.connectedSpeech of a
+// DICTATION or LISTEN_GAP_FILL item (Task 85): how the sentence is really
+// said (spokenIpa) and the rule card that explains it (rule = its symbol).
+func validateConnectedSpeech(exerciseType models.ExerciseType, payload json.RawMessage) []string {
+	var fields struct {
+		ConnectedSpeech json.RawMessage `json:"connectedSpeech"`
+	}
+	_ = json.Unmarshal(payload, &fields)
+	if len(fields.ConnectedSpeech) == 0 || string(fields.ConnectedSpeech) == "null" {
+		return nil
+	}
+	if exerciseType != models.ExerciseDictation && exerciseType != models.ExerciseListenGapFill {
+		return []string{"payload.connectedSpeech is only for DICTATION and LISTEN_GAP_FILL"}
+	}
+	var speech struct {
+		SpokenIPA string `json:"spokenIpa"`
+		Rule      string `json:"rule"`
+		NoteVI    string `json:"noteVi"`
+	}
+	if err := json.Unmarshal(fields.ConnectedSpeech, &speech); err != nil {
+		return []string{"payload.connectedSpeech must be {spokenIpa, rule, noteVi}"}
+	}
+	var errs []string
+	if strings.TrimSpace(speech.SpokenIPA) == "" {
+		errs = append(errs, "payload.connectedSpeech.spokenIpa is required")
+	}
+	if strings.TrimSpace(speech.Rule) == "" || len(speech.Rule) > 10 {
+		errs = append(errs, "payload.connectedSpeech.rule must be a sound card symbol (max 10 bytes)")
+	}
+	return errs
+}
+
+// validateLongTurn checks a LONG_TURN topic card: a title, 2-5 prompts,
+// timings within the recorder's limit and an optional answer.minScore.
+func validateLongTurn(payloadJSON, answerJSON json.RawMessage) []string {
+	var card struct {
+		Title       string   `json:"title"`
+		Prompts     []string `json:"prompts"`
+		Phrases     []string `json:"phrases"`
+		PrepSeconds *int     `json:"prepSeconds"`
+		MinSeconds  *int     `json:"minSeconds"`
+		MaxSeconds  *int     `json:"maxSeconds"`
+	}
+	var answer struct {
+		MinScore *int `json:"minScore"`
+	}
+	if err := json.Unmarshal(payloadJSON, &card); err != nil {
+		return []string{"payload: " + err.Error()}
+	}
+	if err := json.Unmarshal(answerJSON, &answer); err != nil {
+		return []string{"answer: " + err.Error()}
+	}
+	var errs []string
+	if strings.TrimSpace(card.Title) == "" {
+		errs = append(errs, "payload.title is required")
+	}
+	if len(card.Prompts) < 2 || len(card.Prompts) > 5 {
+		errs = append(errs, "payload.prompts needs 2-5 prompts")
+	}
+	for _, prompt := range append(append([]string{}, card.Prompts...), card.Phrases...) {
+		if strings.TrimSpace(prompt) == "" {
+			errs = append(errs, "payload.prompts and payload.phrases cannot have empty items")
+			break
+		}
+	}
+	if card.PrepSeconds != nil && (*card.PrepSeconds < 0 || *card.PrepSeconds > 120) {
+		errs = append(errs, "payload.prepSeconds must be 0-120")
+	}
+	minSeconds, maxSeconds := 60, 120
+	if card.MinSeconds != nil {
+		minSeconds = *card.MinSeconds
+	}
+	if card.MaxSeconds != nil {
+		maxSeconds = *card.MaxSeconds
+	}
+	if minSeconds < 15 || maxSeconds > lessonactivity.MaxLongTurnSeconds || minSeconds > maxSeconds {
+		errs = append(errs, fmt.Sprintf("payload.minSeconds / maxSeconds must be within 15-%d and min ≤ max", lessonactivity.MaxLongTurnSeconds))
+	}
+	if answer.MinScore != nil && (*answer.MinScore < 1 || *answer.MinScore > 100) {
+		errs = append(errs, "answer.minScore must be 1-100")
+	}
+	return errs
+}
+
+// tfngOptions are the fixed options of a True / False / Not Given item.
+var tfngOptions = [][2]string{{"T", "True"}, {"F", "False"}, {"NG", "Not Given"}}
+
+var paragraphLetter = regexp.MustCompile(`^[A-Z]$`)
+
+// validateQuestionFormat checks the IELTS-style MULTIPLE_CHOICE formats
+// (Task 91): "TFNG" needs exactly the options T True, F False, NG Not Given;
+// "HEADING" (match a heading to paragraph X) needs payload.paragraph and at
+// least 3 headings.
+func validateQuestionFormat(payloadJSON json.RawMessage) []string {
+	var payload struct {
+		Format    string `json:"format"`
+		Paragraph string `json:"paragraph"`
+		Options   []struct {
+			ID   string `json:"id"`
+			Text string `json:"text"`
+		} `json:"options"`
+	}
+	if err := json.Unmarshal(payloadJSON, &payload); err != nil {
+		return nil // the option checks report the shape
+	}
+	switch payload.Format {
+	case "":
+		return nil
+	case "TFNG":
+		ok := len(payload.Options) == len(tfngOptions)
+		for i := 0; ok && i < len(tfngOptions); i++ {
+			ok = payload.Options[i].ID == tfngOptions[i][0] && payload.Options[i].Text == tfngOptions[i][1]
+		}
+		if !ok {
+			return []string{`TFNG options must be [{"id":"T","text":"True"},{"id":"F","text":"False"},{"id":"NG","text":"Not Given"}]`}
+		}
+	case "HEADING":
+		var errs []string
+		if !paragraphLetter.MatchString(payload.Paragraph) {
+			errs = append(errs, "HEADING needs payload.paragraph, a letter A-Z")
+		}
+		if len(payload.Options) < 3 {
+			errs = append(errs, "HEADING needs at least 3 headings in payload.options")
+		}
+		return errs
+	default:
+		return []string{fmt.Sprintf("payload.format %q must be TFNG or HEADING", payload.Format)}
+	}
+	return nil
 }

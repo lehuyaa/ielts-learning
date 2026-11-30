@@ -1,6 +1,8 @@
 package lessonactivity
 
 import (
+	"ielts-learning/backend/internal/shared/cefr"
+
 	"context"
 	"crypto/sha256"
 	"encoding/hex"
@@ -54,6 +56,11 @@ type jsonCompleter interface {
 	CompleteJSON(ctx context.Context, messages []ai.Message, schema ai.Schema, out any) error
 }
 
+// transcriber is the part of ai.Client that turns a recording into text.
+type transcriber interface {
+	Transcribe(ctx context.Context, filename string, data []byte) (ai.Transcription, error)
+}
+
 // AIGrader grades TRANSFORM / TRANSLATE_VI_EN answers with AI when normalised
 // matching fails (spec §6.4), with a per-user daily limit (§6.7) and a shared
 // cache per exercise + normalised answer.
@@ -64,8 +71,11 @@ type AIGrader struct {
 	dailyLimit int
 	// writingLimit caps writing gradings (incl. rewrite checks) per user per day.
 	writingLimit int
-	timeout      time.Duration
-	now          func() time.Time
+	// transcriber turns long-turn recordings into text (Task 89).
+	transcriber   transcriber
+	longTurnLimit int
+	timeout       time.Duration
+	now           func() time.Time
 }
 
 // WithWritingLimit sets the daily limit of AI writing gradings (spec §6.7).
@@ -76,9 +86,10 @@ func (g *AIGrader) WithWritingLimit(limit int) *AIGrader {
 
 // NewAIGrader returns a grader. A nil or unconfigured client disables AI.
 func NewAIGrader(db *gorm.DB, client *ai.Client, model string, dailyLimit int) *AIGrader {
-	grader := &AIGrader{db: db, model: model, dailyLimit: dailyLimit, writingLimit: 30, timeout: 25 * time.Second, now: time.Now}
+	grader := &AIGrader{db: db, model: model, dailyLimit: dailyLimit, writingLimit: 30, longTurnLimit: 20, timeout: 25 * time.Second, now: time.Now}
 	if client != nil {
 		grader.client = client
+		grader.transcriber = client
 	}
 	return grader
 }
@@ -259,10 +270,10 @@ func (g *AIGrader) levelOf(exerciseID uint) string {
 		JOIN topics t ON t.id = l.topic_id
 		JOIN band_levels bl ON bl.id = t.band_level_id
 		WHERE e.id = ?`, exerciseID).Scan(&level)
-	if level == nil || *level == "" {
-		return "A1"
+	if level == nil {
+		return cefr.Default
 	}
-	return *level
+	return cefr.Normalize(*level)
 }
 
 func transformInstructionEN(instruction string) string {

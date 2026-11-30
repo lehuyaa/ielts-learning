@@ -15,7 +15,7 @@ const maxHistoryMessages = 20
 var levelRules = map[string]string{
 	"A1": "max 10 words per sentence, only A1 words, one question per turn, speak slowly and clearly.",
 	"A2": "max 15 words per sentence, A1-A2 words, one or two questions per turn.",
-	"B1": "natural sentences, everyday idioms allowed, ask follow-up \"why/how\" questions.",
+	"B1": "max 20 words per sentence, natural everyday English and common idioms, ask follow-up \"why/how\" questions, disagree politely once and let the learner defend their view.",
 	"B2": "natural speed and vocabulary, challenge the learner's opinions politely.",
 }
 
@@ -83,6 +83,11 @@ Always:
 - If the learner is silent, off-topic or writes Vietnamese, give one short English sentence they can copy.
 - Reply with only what you say: no stage directions, no lists, no translations.
 `)
+	if strings.Contains(situation, "Problem:") {
+		// A2+ scenarios have a small problem for the learner to solve (Task D13).
+		b.WriteString("- The situation has a problem: bring it up early if the opening line has not, react as your character would, " +
+			"and let the learner solve it; do not solve it for them, but accept any reasonable solution.\n")
+	}
 	fmt.Fprintf(&b, "- End naturally after %d learner turns or when the task is complete, with a closing line. This is learner turn %d of %d.\n", limit, turn, limit)
 	if context := strings.TrimSpace(scenario.SituationContext); context != "" {
 		fmt.Fprintf(&b, "\nMore context from the learner: %s\n", context)

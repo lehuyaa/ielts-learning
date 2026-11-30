@@ -67,3 +67,14 @@ export function splitIpa(ipa: string): IpaSegment[] | null {
 export function phonemePath(symbol: string) {
   return `/pronunciation/${encodeURIComponent(symbol)}`
 }
+
+/** Connected-speech rule cards (A2) have word symbols such as "gonna",
+ * "h-drop"; IPA sounds are short symbols. */
+export function isRuleSymbol(symbol: string) {
+  return /^[a-z-]{4,}$/.test(symbol)
+}
+
+/** Level of a rule card: A2 cards are numbered 101+, B1 cards 201+ (Task D27). */
+export function ruleLevel(orderIndex: number) {
+  return orderIndex > 200 ? 'B1' : 'A2'
+}

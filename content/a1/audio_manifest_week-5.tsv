@@ -1,0 +1,112 @@
+w5/l1-s1	I hear you have a new flat, Hoa. Where is it?	male
+w5/l1-s2	It's in Tay Ho, near the lake.	female
+w5/l1-s3	Nice! How many rooms are there?	male
+w5/l1-s4	There are two bedrooms, a living room, a kitchen and a bathroom.	female
+w5/l1-s5	Is it big?	male
+w5/l1-s6	Not very big, but it has a small balcony. I love it.	female
+w5/l1-s7	Which floor is it on?	male
+w5/l1-s8	The seventh floor. There's a lift, so it's OK.	female
+w5/l11-heard	I live near the park.
+w5/l11-mp	live
+w5/l11-num	The seventh floor.
+w5/l12-mp	seat
+w5/l2-s1	How do you like your new neighbourhood?	male
+w5/l2-s2	I really like it. It's quiet, and the people are friendly.	female
+w5/l2-s3	Is there a supermarket near you?	male
+w5/l2-s4	Yes, there's one on the corner, and there's a market every morning.	female
+w5/l2-s5	What about schools for your son?	male
+w5/l2-s6	There's a good school about one kilometre away. He walks there.	female
+w5/l2-s7	And a park?	male
+w5/l2-s8	No, there isn't a park. That's the only problem.	female
+w5/l21-mp	pool
+w5/l21-num	There's a good school about one kilometre away.
+w5/l22-mp	full
+w5/l23-mp	look
+w5/l3-s1	Who does the housework in your family?	male
+w5/l3-s2	We share it. I cook, and my husband does the washing-up.	female
+w5/l3-s3	That's fair. How often do you clean the house?	male
+w5/l3-s4	We clean the whole house every Saturday morning.	female
+w5/l3-s5	Do your children help?	male
+w5/l3-s6	Yes. My daughter tidies her room, and my son takes out the rubbish.	female
+w5/l3-s7	Every day?	male
+w5/l3-s8	Well, he sometimes forgets!	female
+w5/l31-end	cooks
+w5/l32-end	cleans
+w5/l33-end	washes
+w5/l34-end	tidies
+w5/l4-s1	Hi! Are you the new family in 302?	female
+w5/l4-s2	Yes, we moved in on Monday. I'm Duc.	male
+w5/l4-s3	Nice to meet you, Duc. I'm Mai. I live next door, in 304.	female
+w5/l4-s4	Nice to meet you too. This is my son, Bao.	male
+w5/l4-s5	Hello, Bao! My daughter is about the same age. You can play with her.	female
+w5/l4-s6	Great. He doesn't know anyone here yet.	male
+w5/l4-s7	Let me know if you need anything.	female
+w5/l4-s8	Thank you, that's very kind.	male
+w5/l41-mp	man
+w5/l41-num	I live next door, in three oh four.
+w5/l42-mp	bed
+w5/l43-mp	sad
+w5/l5-s1	Excuse me, where can I find the rice?	male
+w5/l5-s2	It's in aisle four, next to the noodles.	female
+w5/l5-s3	Thanks. And do you have brown bread?	male
+w5/l5-s4	Yes, we do. You can find it in the bakery, at the back.	female
+w5/l5-s5	Great. What about eggs?	male
+w5/l5-s6	They're in the fridge near the checkout.	female
+w5/l5-s7	Thank you so much.	male
+w5/l5-s8	You're welcome.	female
+w5/l51-end	oranges
+w5/l51-heard	I need two bottles of water.
+w5/l51-num	It's in aisle four, next to the noodles.
+w5/l52-end	grapes
+w5/l53-end	eggs
+w5/l6-s1	Hi, I live in flat 6A. I have a question about my electricity bill.	female
+w5/l6-s2	Sure. What's the problem?	male
+w5/l6-s3	It's eight hundred thousand dong this month. Usually it's about four hundred.	female
+w5/l6-s4	Let me check. Oh, this is the bill for two months, July and August.	male
+w5/l6-s5	I see. When do I have to pay it?	female
+w5/l6-s6	Before the fifteenth. You can pay online or here in the office.	male
+w5/l61-num	It's eight hundred thousand dong this month.
+w5/l61-stress	money
+w5/l62-stress	water
+w5/l63-stress	receipt
+w5/l64-stress	account
+w5/l7-s1	Hello, Quick Fix. How can I help you?	male
+w5/l7-s2	Hi. My washing machine is broken. It doesn't turn on.	female
+w5/l7-s3	OK. What's your address?	male
+w5/l7-s4	Twenty-five Kim Ma Street, flat 12.	female
+w5/l7-s5	Our repairman can come tomorrow at two p.m. Is that OK?	male
+w5/l7-s6	Yes, that's fine. How much does it cost to check it?	female
+w5/l7-s7	The visit is one hundred and fifty thousand dong.	male
+w5/l71-mp	lock
+w5/l71-num	Our repairman can come tomorrow at two p.m.
+w5/l72-mp	cup
+w5/l72-num	The visit is one hundred and fifty thousand dong.
+w5/l73-mp	duck
+w5/l8-s1	Oh no! I can't find my keys. I think I'm locked out.	female
+w5/l8-s2	Did you check your bag?	male
+w5/l8-s3	Yes, and my pockets. They aren't there.	female
+w5/l8-s4	Where did you have them last?	male
+w5/l8-s5	At the cafe downstairs, I think.	female
+w5/l8-s6	Let's ask there. And don't worry, I have a spare key. Your mother gave it to me.	male
+w5/l8-s7	Really? You're a star!	female
+w5/l81-end	keys
+w5/l81-heard	These are his keys.
+w5/l81-mp	these
+w5/l82-mp	his
+w5/l9-s1	What do you usually do on Sundays?	male
+w5/l9-s2	I have a lie-in. I get up at about nine.	female
+w5/l9-s3	Lucky you! And then?	male
+w5/l9-s4	My husband makes pancakes for breakfast. Then we take the kids to the park.	female
+w5/l9-s5	What about the afternoon?	male
+w5/l9-s6	We visit my parents. My mother cooks a big lunch for us.	female
+w5/l9-s7	And in the evening?	male
+w5/l9-s8	We watch a film together. It's my favourite day of the week.	female
+w5/l91-mp	food
+w5/l91-num	I get up at about nine.
+w5/l91-stress	Sunday
+w5/l92-mp	pan
+w5/l92-stress	relax
+w5/rv1-dict	Where can I find the milk?
+w5/rv1-end	washes
+w5/rv1-mp	full
+w5/rv2-num	My flat is on the twelfth floor.

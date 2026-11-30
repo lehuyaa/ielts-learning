@@ -29,6 +29,7 @@ import { PronunciationDetailPage } from '@/pages/PronunciationDetailPage'
 import { AdminContentExtractPage } from '@/pages/AdminContentExtractPage'
 import { AdminPassageImportPage } from '@/pages/AdminPassageImportPage'
 import { PronunciationPage } from '@/pages/PronunciationPage'
+import { TestOutPage } from '@/pages/TestOutPage'
 import { LessonPlayerPage } from '@/pages/LessonPlayerPage'
 import { ReviewsPage } from '@/pages/ReviewsPage'
 import { RoadmapPage } from '@/pages/RoadmapPage'
@@ -92,6 +93,10 @@ export const router = createBrowserRouter([
           {
             path: '/lessons/:lessonId/learn',
             element: <LessonPlayerPage />,
+          },
+          {
+            path: '/lessons/:lessonId/test-out',
+            element: <TestOutPage />,
           },
           {
             path: '/grammar',
