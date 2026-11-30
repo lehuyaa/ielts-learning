@@ -1253,6 +1253,17 @@ definitions:
       type:
         $ref: '#/definitions/models.ExerciseType'
     type: object
+  lessonactivity.FinishTestOutResponse:
+    properties:
+      lesson:
+        $ref: '#/definitions/lessonactivity.LessonResult'
+      nextLessonId:
+        type: integer
+      passed:
+        type: boolean
+      testOut:
+        $ref: '#/definitions/lessonactivity.TestOutDetail'
+    type: object
   lessonactivity.GrammarPointCard:
     properties:
       cefrLevel:
@@ -1288,6 +1299,11 @@ definitions:
         $ref: '#/definitions/lessonactivity.LessonSummary'
       progress:
         $ref: '#/definitions/lessonactivity.ActivitiesProgress'
+      testOut:
+        allOf:
+        - $ref: '#/definitions/lessonactivity.TestOutInfo'
+        description: TestOut says whether the lesson can be skipped with a quick test
+          (Task 78).
     type: object
   lessonactivity.LessonResult:
     properties:
@@ -1431,6 +1447,59 @@ definitions:
         type: integer
       text:
         type: string
+    type: object
+  lessonactivity.TestOutDetail:
+    properties:
+      answers:
+        items:
+          $ref: '#/definitions/lessonactivity.AnswerResult'
+        type: array
+      exercises:
+        items:
+          $ref: '#/definitions/lessonactivity.ExerciseResponse'
+        type: array
+      finishedAt:
+        type: string
+      id:
+        type: integer
+      lessonId:
+        type: integer
+      passScore:
+        type: integer
+      score:
+        type: integer
+      status:
+        type: string
+      xpAwarded:
+        type: integer
+    type: object
+  lessonactivity.TestOutInfo:
+    properties:
+      available:
+        type: boolean
+      itemCount:
+        type: integer
+      passScore:
+        type: integer
+      reason:
+        description: Reason is COMPLETED, CHECKPOINT or NOT_ENOUGH_ITEMS when not
+          available.
+        type: string
+      testOutId:
+        type: integer
+      todayStatus:
+        description: TodayStatus is the status of today's test (IN_PROGRESS, PASSED,
+          FAILED).
+        type: string
+    type: object
+  lessonactivity.TestOutResponse:
+    properties:
+      info:
+        $ref: '#/definitions/lessonactivity.TestOutInfo'
+      lesson:
+        $ref: '#/definitions/lessonactivity.LessonSummary'
+      testOut:
+        $ref: '#/definitions/lessonactivity.TestOutDetail'
     type: object
   lessonactivity.VocabularyCard:
     properties:
@@ -4492,6 +4561,80 @@ paths:
       summary: Start lesson
       tags:
       - Lessons
+  /lessons/{lessonId}/test-out:
+    get:
+      description: Whether the lesson can be skipped with a quick test (6 items from
+        its exercises, pass mark 90, one per lesson per day) and today's test with
+        its answers, if any.
+      parameters:
+      - description: Lesson ID
+        in: path
+        name: lessonId
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            allOf:
+            - $ref: '#/definitions/response.SuccessResponse'
+            - properties:
+                data:
+                  $ref: '#/definitions/lessonactivity.TestOutResponse'
+              type: object
+        "403":
+          description: Forbidden
+          schema:
+            $ref: '#/definitions/response.ErrorResponse'
+        "404":
+          description: Not Found
+          schema:
+            $ref: '#/definitions/response.ErrorResponse'
+      security:
+      - BearerAuth: []
+      summary: Lesson quick test status
+      tags:
+      - Activities
+    post:
+      description: Draws today's quick test for the lesson (or returns the open one).
+        Not available for completed lessons and checkpoints.
+      parameters:
+      - description: Lesson ID
+        in: path
+        name: lessonId
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            allOf:
+            - $ref: '#/definitions/response.SuccessResponse'
+            - properties:
+                data:
+                  $ref: '#/definitions/lessonactivity.TestOutResponse'
+              type: object
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/response.ErrorResponse'
+        "403":
+          description: Forbidden
+          schema:
+            $ref: '#/definitions/response.ErrorResponse'
+        "409":
+          description: Conflict
+          schema:
+            $ref: '#/definitions/response.ErrorResponse'
+      security:
+      - BearerAuth: []
+      summary: Start a lesson quick test
+      tags:
+      - Activities
   /me/active-course:
     patch:
       consumes:
@@ -5236,6 +5379,93 @@ paths:
       summary: Get roadmap
       tags:
       - Roadmap
+  /test-outs/{testOutId}/answers:
+    post:
+      consumes:
+      - application/json
+      description: Grades one item of an open quick test. Wrong answers go to the
+        mistake log.
+      parameters:
+      - description: Quick test ID
+        in: path
+        name: testOutId
+        required: true
+        type: integer
+      - description: Answer
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/lessonactivity.SubmitAnswerRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            allOf:
+            - $ref: '#/definitions/response.SuccessResponse'
+            - properties:
+                data:
+                  $ref: '#/definitions/lessonactivity.AnswerResult'
+              type: object
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/response.ErrorResponse'
+        "404":
+          description: Not Found
+          schema:
+            $ref: '#/definitions/response.ErrorResponse'
+        "409":
+          description: Conflict
+          schema:
+            $ref: '#/definitions/response.ErrorResponse'
+      security:
+      - BearerAuth: []
+      summary: Answer a quick test item
+      tags:
+      - Activities
+  /test-outs/{testOutId}/finish:
+    post:
+      description: Scores the quick test. At 90 or more every required activity of
+        the lesson is passed, the lesson is completed (quick-test XP only) and the
+        next lesson unlocks.
+      parameters:
+      - description: Quick test ID
+        in: path
+        name: testOutId
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            allOf:
+            - $ref: '#/definitions/response.SuccessResponse'
+            - properties:
+                data:
+                  $ref: '#/definitions/lessonactivity.FinishTestOutResponse'
+              type: object
+        "403":
+          description: Forbidden
+          schema:
+            $ref: '#/definitions/response.ErrorResponse'
+        "404":
+          description: Not Found
+          schema:
+            $ref: '#/definitions/response.ErrorResponse'
+        "409":
+          description: Conflict
+          schema:
+            $ref: '#/definitions/response.ErrorResponse'
+      security:
+      - BearerAuth: []
+      summary: Finish a quick test
+      tags:
+      - Activities
   /topics/{topicId}:
     get:
       consumes:

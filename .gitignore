@@ -4,6 +4,8 @@ frontend/public/audio/vocab/
 .DS_Store
 # Generated lesson audio (content/a1/generate_lesson_audio.sh)
 frontend/public/audio/a1/
+frontend/public/audio/a2/
+content/books/
 
 # Uploaded media (imported recordings)
 backend/storage/
